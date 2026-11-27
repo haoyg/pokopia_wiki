@@ -130,6 +130,32 @@
     "keywords": "Pokemon Pokopia Confirmed Systems Analysis Editorial analysis of officially confirmed Pokemon Pokopia systems, including Ditto, moves, crafting, food, multiplayer, and beginner routines. Source-aware feature Source-aware feature"
   },
   {
+    "id": "pokopia-guide-app",
+    "type": "Feature",
+    "title": "Pokopia Guide App — Pokopia Wiki and Planning Tools",
+    "href": "/features/pokopia-guide-app",
+    "description": "Pokopia Cloud is a structured free guide app for Pokopia players. Browse the Pokemon database, habitat routes, recipes, and planning tools in any browser on phone or desktop.",
+    "meta": "Source-aware feature",
+    "status": "Source-aware feature",
+    "source": null,
+    "updatedAt": null,
+    "priority": 84,
+    "keywords": "Pokopia Guide App — Pokopia Wiki and Planning Tools Pokopia Cloud is a structured free guide app for Pokopia players. Browse the Pokemon database, habitat routes, recipes, and planning tools in any browser on phone or desktop. Source-aware feature Source-aware feature"
+  },
+  {
+    "id": "tags-hub",
+    "type": "Pokemon",
+    "title": "Browse Pokemon by Type, Rarity, and Role",
+    "href": "/tags",
+    "description": "Browse all Pokopia Pokemon filtered by type, rarity tier, and specialty role. Use these tag pages to find Pokemon by Fire type, Support role, legendary rarity, and more.",
+    "meta": "Pokemon filters",
+    "status": "Source-aware index",
+    "source": null,
+    "updatedAt": null,
+    "priority": 82,
+    "keywords": "Browse Pokemon by Type, Rarity, and Role Browse all Pokopia Pokemon filtered by type, rarity tier, and specialty role. Use these tag pages to find Pokemon by Fire type, Support role, legendary rarity, and more. Pokemon filters Source-aware index type rarity role tags filter fire water grass legendary rare uncommon common tank attacker assassin speedster support defender"
+  },
+  {
     "id": "editorial-policy",
     "type": "Trust",
     "title": "Editorial Policy",

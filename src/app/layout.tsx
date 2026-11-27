@@ -3,6 +3,7 @@ import './globals.css'
 import { OrganizationJsonLd, WebsiteJsonLd } from '@/components/seo/JsonLd'
 import { Header } from '@/components/layout/Header'
 import { Footer } from '@/components/layout/Footer'
+import { AnalyticsConsentProvider } from '@/components/analytics/AnalyticsConsentProvider'
 import { BASE_URL } from '@/lib/site'
 
 export const metadata: Metadata = {
@@ -89,6 +90,7 @@ export default function RootLayout({
         <Header />
         {children}
         <Footer />
+        <AnalyticsConsentProvider />
       </body>
     </html>
   )

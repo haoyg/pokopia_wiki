@@ -18,7 +18,7 @@ export default function PrivacyPolicyPage() {
         name="Privacy Policy"
         description="Pokopia Portal privacy policy covering analytics, advertising, cookies, Google ad services, user consent, and contact options."
         url="/privacy-policy"
-        dateModified="2026-07-21"
+        dateModified="2026-11-25"
       />
       <BreadcrumbJsonLd
         items={[
@@ -27,7 +27,7 @@ export default function PrivacyPolicyPage() {
         ]}
       />
       <article>
-        <p style={{ color: '#666', fontSize: '0.875rem' }}>Last updated: July 21, 2026</p>
+        <p style={{ color: '#666', fontSize: '0.875rem' }}>Last updated: November 25, 2026</p>
         <h1 style={{ marginTop: '0.5rem' }}>Privacy Policy</h1>
 
         <p style={{ marginTop: '1.5rem' }}>
@@ -39,9 +39,20 @@ export default function PrivacyPolicyPage() {
           Hosting infrastructure may process basic technical information such as browser type, device type, requested pages, referral URLs, IP-derived approximate region, and security or performance data. Pokopia Portal does not request GPS, Wi-Fi, cell-tower, or other precise-location permission through the website.
         </p>
 
+        <h2 style={{ marginTop: '2rem' }}>Analytics (Microsoft Clarity)</h2>
+        <p>
+          Pokopia Portal uses Microsoft Clarity, a session-recording and heatmap service from Microsoft Corporation, to understand which pages are confusing and where visitors get stuck. Clarity is loaded only after you accept it in the consent banner. Until you accept, no Clarity script is downloaded and no Clarity data is collected.
+        </p>
+        <p>
+          If you accept, Microsoft Clarity may collect the pages you visit, the referring site, your approximate region, your browser and device type, and recordings of your session. Clarity masks text fields and does not collect precise GPS location. You can decline, or withdraw your consent later, with the &ldquo;Cookie &amp; analytics settings&rdquo; button in the footer; declining or withdrawing also deletes the first-party cookies Clarity set.
+        </p>
+        <p>
+          Microsoft acts as a processor for this data and handles it under the Microsoft Privacy Statement and the Microsoft Products and Services Data Protection Addendum. Read more at <a href="https://learn.microsoft.com/en-us/privacy/policies/privacy-statement">Microsoft&apos;s privacy statement</a>.
+        </p>
+
         <h2 style={{ marginTop: '2rem' }}>Cookies and Advertising</h2>
         <p>
-          Pokopia Portal does not currently load Google AdSense, Google Analytics, or other advertising and analytics tags from this website's application code. Advertising and analytics remain disabled until an appropriate consent management implementation is configured and verified.
+          Pokopia Portal does not currently load Google AdSense, Google Analytics, or other advertising tags from this website&apos;s application code. Advertising remains disabled until an appropriate consent management implementation is configured and verified.
         </p>
         <p>
           If advertising is enabled later, third-party vendors, including Google, may use cookies, web beacons, IP addresses, and other identifiers to serve and measure ads. This policy will be updated to identify the products and providers actually enabled.

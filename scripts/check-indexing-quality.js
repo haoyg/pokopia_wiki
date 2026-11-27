@@ -151,8 +151,10 @@ const expectedUndatedSitemapPaths = new Set([
   '/official/',
   '/news/',
   '/news/weekly-event-tracker/',
+  '/tags/',
   '/features/',
   '/features/pokopia-animal-crossing/',
+  '/features/pokopia-guide-app/',
   '/features/friendship-requests-tracker/',
   '/features/creative-play-ideas/',
   '/features/meta-analysis/',
@@ -200,6 +202,30 @@ for (const pagePath of expectedNoindexPaths) {
   assert(hasNoindex(head), `expected noindex page is missing noindex meta: ${pagePath}`)
   assert(!sitemapPagePaths.includes(pagePath), `expected noindex page is present in sitemap: ${pagePath}`)
 }
+
+// The not-found page must answer with a real 404 status, never with a 200 that
+// only looks like an error page (Bing reports those as "Soft 404").
+const routableNotFound = path.join(root, 'out', '404', 'index.html')
+assert(
+  !fs.existsSync(routableNotFound),
+  'out/404/index.html exists: /404/ answers with HTTP 200 and reads as a soft 404. Run node scripts/prune-export-artifacts.js after next build.'
+)
+
+const notFoundDocument = path.join(root, 'out', '404.html')
+assert(fs.existsSync(notFoundDocument), 'out/404.html is missing: Cloudflare Pages needs it as the 404 error document.')
+if (fs.existsSync(notFoundDocument)) {
+  const head = fs.readFileSync(notFoundDocument, 'utf8').slice(0, 80000)
+  assert(hasNoindex(head), 'out/404.html is missing a noindex directive')
+  const robotsTags = [...head.matchAll(/<meta\s+name=["'](?:robots|googlebot)["'][^>]*content=["']([^"']*)["'][^>]*>/gi)]
+  for (const [, content] of robotsTags) {
+    const tokens = content.split(/[,\s]+/).map((token) => token.trim().toLowerCase()).filter(Boolean)
+    assert(
+      !tokens.includes('index'),
+      `out/404.html has a conflicting index directive in "${content}": the layout robots directive leaked into the not-found page`
+    )
+  }
+}
+assert(!sitemapPagePaths.includes('/404/'), 'sitemap includes the not-found route: /404/')
 
 const searchIndex = readJson('src/data/search-index.json')
 const publicSearchIndex = readJson('public/data/search-index.json')

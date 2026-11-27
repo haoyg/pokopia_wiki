@@ -206,6 +206,7 @@ const staticEntries = [
     ['weekly-event-tracker', 'Pokopia Weekly Event Tracker', '/news/weekly-event-tracker', 'A source-aware Pokopia weekly event tracker that separates confirmed official updates, topics to recheck, and archived information.'],
     ['pokopia-animal-crossing', 'Pokopia vs Animal Crossing', '/features/pokopia-animal-crossing', 'A source-aware comparison for cozy game players, separating confirmed Pokopia systems from broader life-sim expectations.'],
     ['meta-analysis', 'Pokemon Pokopia Confirmed Systems Analysis', '/features/meta-analysis', 'Editorial analysis of officially confirmed Pokemon Pokopia systems, including Ditto, moves, crafting, food, multiplayer, and beginner routines.'],
+    ['pokopia-guide-app', 'Pokopia Guide App — Pokopia Wiki and Planning Tools', '/features/pokopia-guide-app', 'Pokopia Cloud is a structured free guide app for Pokopia players. Browse the Pokemon database, habitat routes, recipes, and planning tools in any browser on phone or desktop.'],
   ].map(([id, title, href, description]) => entry({
     id,
     type: 'Feature',
@@ -216,6 +217,17 @@ const staticEntries = [
     status: 'Source-aware feature',
     priority: 84,
   })),
+  entry({
+    id: 'tags-hub',
+    type: 'Pokemon',
+    title: 'Browse Pokemon by Type, Rarity, and Role',
+    href: '/tags',
+    description: 'Browse all Pokopia Pokemon filtered by type, rarity tier, and specialty role. Use these tag pages to find Pokemon by Fire type, Support role, legendary rarity, and more.',
+    meta: 'Pokemon filters',
+    status: 'Source-aware index',
+    priority: 82,
+    keywords: 'type rarity role tags filter fire water grass legendary rare uncommon common tank attacker assassin speedster support defender',
+  }),
   ...[
     ['editorial-policy', 'Editorial Policy', '/editorial-policy', 'How Pokopia Portal reviews source-backed pages, guide advice, AI drafts, and corrections.'],
     ['source-policy', 'Source Policy', '/source-policy', 'How Pokopia Portal ranks official sources, third-party references, screenshots, submissions, and unsupported claims.'],

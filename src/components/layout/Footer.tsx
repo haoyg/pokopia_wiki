@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import { AnalyticsSettingsButton } from '@/components/analytics/AnalyticsSettingsButton'
 
 const footerGroups = [
   {
@@ -56,6 +57,7 @@ export function Footer() {
           <strong>Pokopia Portal</strong>
           <p>&copy; 2026 Pokopia Portal. Independent source-checked information, news roundups, and editorial features.</p>
           <p>Unofficial fan resource. Not affiliated with, endorsed by, or sponsored by Nintendo, The Pokémon Company, Game Freak, Creatures Inc., or other rights holders.</p>
+          <AnalyticsSettingsButton />
         </div>
         <nav className="site-footer-nav" aria-label="Footer navigation">
           {footerGroups.map((group) => (

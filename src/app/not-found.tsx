@@ -1,9 +1,15 @@
 import Link from 'next/link'
 import { Metadata } from 'next'
+import { noIndexMetadata } from '@/lib/indexing'
 
 export const metadata: Metadata = {
   title: 'Page Not Found',
   description: 'The page you are looking for does not exist.',
+  // The root layout declares `index, follow`. Next.js replaces the `robots`
+  // field wholesale from the page, so the not-found route must declare its own
+  // directive or the layout's indexable directive leaks in and contradicts the
+  // `noindex` Next.js injects for 404 pages.
+  robots: noIndexMetadata,
 }
 
 export default function NotFound() {

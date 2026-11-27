@@ -13,6 +13,8 @@ const expectedUndatedIds = new Set([
   'weekly-event-tracker',
   'pokopia-animal-crossing',
   'meta-analysis',
+  'pokopia-guide-app',
+  'tags-hub',
   'editorial-policy',
   'source-policy',
   'corrections',

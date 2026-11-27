@@ -1,2 +1,34 @@
+# Cloudflare Pages redirects.
+#
+# Every rule here is backed by a reviewed migration record in
+# reports/url-redirect-map.json (evidence for the equivalent page) and follows
+# the removal rules in docs/CONTENT_VERIFICATION_WORKFLOW.md:
+#   - a legacy URL that maps cleanly to a live replacement gets a 301
+#   - a legacy URL with no replacement and no valid subject gets a 410
+#     (see functions/[[path]].js, because Pages _redirects ignores 410)
+#   - removed pages are never redirected to the homepage
+#
+# Rules are matched top-down and the first match wins. Pages also answers the
+# slash-less variant of a source path with a 308 to the trailing-slash form,
+# so one rule per source path is enough.
+
 /news/pokemon-pokopia-multiplayer-gameshare-details/ /official/multiplayer-gameshare-cloud-island/ 301
 /news/pokemon-pokopia-switch-2-online-local-gameshare/ /official/multiplayer-gameshare-cloud-island/ 301
+
+# Guides retired in 0b146d3 (2026-08-16) that have a live equivalent.
+/guides/all-hidden-furniture-guide/ /guides/photo-ops-guide/ 301
+/guides/all-pokemon-in-bubbly-basin-dlc/ /guides/how-to-get-all-pokemon/ 301
+/guides/best-automatic-honey-farm-setups/ /guides/habitats-dex-list/ 301
+/guides/best-dolls-dream-islands/ /guides/dream-islands-guide/ 301
+/guides/bubbly-basin-dlc-guide/ /news/pokopia-expansion-pass-bubbly-basin-bonuses/ 301
+/guides/zorua-hide-and-sneak-event-release-date/ /guides/zorua-hide-and-sneak-contest-guide/ 301
+
+# News stubs retired in 6cd57d6 (2026-05-23) that have a live equivalent.
+/news/new-pokemon-update-v15/ /news/pokopia-dive-update-how-to-unlock-dive/ 301
+/news/patch-notes-v143/ /guides/update-history/ 301
+/news/patch-notes-v144/ /guides/update-history/ 301
+/news/shadow-marsh-release/ /guides/how-to-unlock-shadow-marsh/ 301
+/news/thunder-arena-opening/ /guides/how-to-unlock-thunder-arena/ 301
+/news/new-player-guide/ /news/pokemon-pokopia-official-beginner-tips/ 301
+/news/community-submissions-open/ /community/ 301
+/news/top-10-popular-pokemon/ /tier-list/ 301

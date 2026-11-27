@@ -54,7 +54,9 @@ const keyFeatures = [
 ]
 
 const relatedPages = [
-  { name: 'Beginner Route Guide', url: '/guides/beginner-route' },
+  // /guides/beginner-route/ is quarantined (noindex), so this indexable page
+  // points at the verified beginner guide instead.
+  { name: 'Official Beginner Tips', url: '/official/official-beginner-tips' },
   { name: 'Pokemon Database', url: '/wiki/pokemon' },
   { name: 'Planning Tools', url: '/tools' },
   { name: 'Roommate Matchmaker', url: '/features/roommate-matchmaker' },
@@ -206,8 +208,8 @@ export default function PokopiaGuideAppPage() {
           </article>
           <article className="topic-step-card">
             <strong>3. Start with the beginner guide</strong>
-            <p>New to Pokopia? The beginner route guide gives you a confirmed starting path without invented mechanics.</p>
-            <Link href="/guides/beginner-route" className="card-link">Read beginner guide</Link>
+            <p>New to Pokopia? The official beginner guide gives you a confirmed starting path without invented mechanics.</p>
+            <Link href="/official/official-beginner-tips" className="card-link">Read beginner guide</Link>
           </article>
         </div>
       </section>

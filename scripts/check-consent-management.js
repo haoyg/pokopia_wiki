@@ -9,6 +9,7 @@ const trackers = [
   'google-analytics.com',
   'googletagmanager.com',
   'doubleclick.net',
+  'clarity.ms',
 ]
 
 if (!fs.existsSync(configPath)) {
