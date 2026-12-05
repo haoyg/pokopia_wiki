@@ -14,6 +14,7 @@ import { WikiInfobox } from '@/components/content/WikiInfobox'
 import { MediaReviewPlaceholder } from '@/components/media/MediaReviewPlaceholder'
 import { isIndexableDatabaseEntry, noIndexMetadata } from '@/lib/indexing'
 import { pokemonImage, habitatImage, guideImage } from '@/lib/localImages'
+import { AdsterraSlot } from '@/components/ads/AdsterraSlot'
 
 type SourceReviewFields = {
   sources?: { label?: string; url?: string }[]
@@ -196,6 +197,8 @@ export default async function PokemonDetailPage({ params }: Props) {
           <p>{pokemon.skills}</p>
         </section>
 
+        <AdsterraSlot format="native-banner" />
+
         {pokemon.best_use && pokemon.best_use.length > 0 && (
           <section className="pokemon-guide-section">
             <h2>Best Use</h2>
@@ -275,6 +278,7 @@ export default async function PokemonDetailPage({ params }: Props) {
             ))}
           </section>
         )}
+      <AdsterraSlot format="banner" />
       </article>
 
       <aside className="related-content-panel">

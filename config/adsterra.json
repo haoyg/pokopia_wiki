@@ -1,0 +1,72 @@
+{
+  "network": "adsterra",
+  "enabled": true,
+  "activation_note": "To go live: (1) open the Adsterra dashboard, Websites -> pokopia.cloud -> All codes -> Get code, and paste each unit snippet into units.<key>.snippet; (2) set that unit's enabled to true; (3) set the top-level enabled to true. Nothing else has to change. The snippet is the complete code block Adsterra shows you. Two snippet shapes are supported. The classic banner shape sets a global atOptions object in an inline script and then loads a loader script; that loader reads the global, so it is rendered as a blocking script right after its own inline script and never deferred, and a script that clears the global follows it. The native banner shape loads one script next to a container element; that script is deferred so the container is parsed before it runs, and it therefore never sees the configuration of a classic unit, because that configuration is cleared once the document has been parsed. A placement may list several units, for example a desktop banner and a mobile banner that are switched by a media query.",
+  "permitted_formats": ["native-banner", "banner", "rectangle"],
+  "placement_scope": "content-pages-only",
+  "permitted_route_prefixes": [
+    "/guides/",
+    "/news/",
+    "/official/",
+    "/pokedex/",
+    "/wiki/pokemon/",
+    "/wiki/habitat/",
+    "/wiki/recipe/",
+    "/features/"
+  ],
+  "excluded_routes": [
+    "/",
+    "/about",
+    "/contact",
+    "/search",
+    "/privacy-policy",
+    "/terms",
+    "/disclaimer",
+    "/copyright",
+    "/editorial-policy",
+    "/source-policy",
+    "/corrections",
+    "/guides",
+    "/news",
+    "/official",
+    "/features",
+    "/pokedex",
+    "/tags",
+    "/tools",
+    "/wiki",
+    "/wiki/pokemon",
+    "/wiki/habitat",
+    "/wiki/recipe",
+    "/wiki/collection",
+    "/community",
+    "/builds",
+    "/tier-list"
+  ],
+  "groups": {
+    "native-banner": ["native-banner"],
+    "banner": ["banner-desktop", "banner-mobile"],
+    "rectangle": ["banner-rectangle"]
+  },
+  "units": {
+    "native-banner": {
+      "enabled": true,
+      "label": "Sponsored",
+      "snippet": "<script async fetchpriority=\"high\" data-cfasync=\"false\" src=\"https://bauval.org/21/09f2d0b172fc17bfa1c304daadd3a85a\"></script><div id=\"container-09f2d0b172fc17bfa1c304daadd3a85a\"></div>"
+    },
+    "banner-desktop": {
+      "enabled": true,
+      "label": "Advertisement",
+      "snippet": "<script>\n  atOptions = {\n    'key' : '050c99a86c0db309361a7785e08e198c',\n    'format' : 'iframe',\n    'height' : 90,\n    'width' : 728,\n    'params' : {}\n  };\n</script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/22/050c99a86c0db309361a7785e08e198c\"></script>"
+    },
+    "banner-mobile": {
+      "enabled": true,
+      "label": "Advertisement",
+      "snippet": "<script>\n  atOptions = {\n    'key' : '13845cd08d5c5bf3aba3a197b3159d8a',\n    'format' : 'iframe',\n    'height' : 50,\n    'width' : 320,\n    'params' : {}\n  };\n</script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/22/13845cd08d5c5bf3aba3a197b3159d8a\"></script>"
+    },
+    "banner-rectangle": {
+      "enabled": true,
+      "label": "Advertisement",
+      "snippet": "<script>\n  atOptions = {\n    'key' : 'c07ad304c63bd4d5b10d1497ea2fd31d',\n    'format' : 'iframe',\n    'height' : 250,\n    'width' : 300,\n    'params' : {}\n  };\n</script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/22/c07ad304c63bd4d5b10d1497ea2fd31d\"></script>"
+    }
+  }
+}

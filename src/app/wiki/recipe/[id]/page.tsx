@@ -13,6 +13,7 @@ import { SourceReview } from '@/components/content/SourceReview'
 import { WikiInfobox } from '@/components/content/WikiInfobox'
 import { isIndexableDatabaseEntry, noIndexMetadata } from '@/lib/indexing'
 import { recipeImage } from '@/lib/localImages'
+import { AdsterraSlot } from '@/components/ads/AdsterraSlot'
 
 type SourceReviewFields = {
   sources?: { label?: string; url?: string }[]
@@ -273,6 +274,7 @@ export default async function RecipeDetailPage({ params }: Props) {
             ))}
           </section>
         )}
+      <AdsterraSlot format="rectangle" />
       </article>
 
       <aside className="related-content-panel">

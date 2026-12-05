@@ -5,6 +5,7 @@ import { canonicalUrl } from '@/lib/site'
 import { cleanDescription, cleanTitle } from '@/lib/seoText'
 import { DataStatus } from '@/components/content/DataStatus'
 import { ArticleJsonLd, BreadcrumbJsonLd, FAQJsonLd } from '@/components/seo/JsonLd'
+import { AdsterraSlot } from '@/components/ads/AdsterraSlot'
 
 interface Props {
   params: Promise<{ slug: string }>
@@ -233,6 +234,7 @@ export default async function OfficialInfoDetailPage({ params }: Props) {
             ))}
           </div>
         </section>
+      <AdsterraSlot format="banner" />
       </article>
 
       <aside className="official-related-panel">

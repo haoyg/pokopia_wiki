@@ -3,6 +3,7 @@ import Link from 'next/link'
 import { DataStatus } from '@/components/content/DataStatus'
 import { BreadcrumbJsonLd, FAQJsonLd, ArticleJsonLd } from '@/components/seo/JsonLd'
 import { BASE_URL, canonicalUrl } from '@/lib/site'
+import { AdsterraSlot } from '@/components/ads/AdsterraSlot'
 
 const pageUrl = '/features/pokopia-guide-app'
 const reviewedAt = '2026-08-11'
@@ -262,6 +263,7 @@ export default function PokopiaGuideAppPage() {
           </details>
         ))}
       </section>
+    <AdsterraSlot format="banner" />
     </main>
   )
 }

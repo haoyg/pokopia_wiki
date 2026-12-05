@@ -9,6 +9,7 @@ import { OfficialContext } from '@/components/content/OfficialContext'
 import { DataStatus } from '@/components/content/DataStatus'
 import { canonicalUrl } from '@/lib/site'
 import { noIndexMetadata } from '@/lib/indexing'
+import { AdsterraSlot } from '@/components/ads/AdsterraSlot'
 
 const updatedAt = '2026-05-27'
 
@@ -280,6 +281,7 @@ export default function BeginnerRoutePage() {
           ))}
         </div>
       </section>
+    <AdsterraSlot format="banner" />
     </main>
   )
 }

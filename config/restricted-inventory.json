@@ -8,7 +8,7 @@
   "prescription_or_unapproved_drug_content_enabled": false,
   "video_content_enabled": false,
   "video_ads_enabled": false,
-  "ad_layout_review_status": "not-applicable-ads-disabled",
+  "ad_layout_review_status": "reviewed-for-content-pages-only",
   "last_reviewed_at": "2026-07-21",
-  "review_note": "The site publishes gaming information and browser-side tools. Fictional Pokemon move names are gameplay terminology, not real-world weapon, explosive, drug, or sales instructions. Any future restricted topic, video implementation, or advertising layout requires a new review before deployment."
+  "review_note": "The site publishes gaming information and browser-side tools. Fictional Pokemon move names are gameplay terminology, not real-world weapon, explosive, drug, or sales instructions. The advertising layout review covers display advertising on content pages only: native banners and standard banners placed after the article body, with reserved space to avoid layout shift. No video ads, no interstitial ads, and no advertising on the home page, tool pages, search, or legal and trust pages."
 }

@@ -4,6 +4,7 @@ import { BreadcrumbJsonLd, FAQJsonLd, ItemListJsonLd } from '@/components/seo/Js
 import { DataStatus } from '@/components/content/DataStatus'
 import { canonicalUrl, BASE_URL } from '@/lib/site'
 import { noIndexMetadata } from '@/lib/indexing'
+import { AdsterraSlot } from '@/components/ads/AdsterraSlot'
 
 export const metadata: Metadata = {
   robots: noIndexMetadata,
@@ -273,6 +274,7 @@ export default function PokopiaOverwhelmedPage() {
           ))}
         </div>
       </section>
+    <AdsterraSlot format="banner" />
     </main>
   )
 }

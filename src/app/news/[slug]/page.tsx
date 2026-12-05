@@ -10,6 +10,7 @@ import { DataStatus } from '@/components/content/DataStatus'
 import { hasClearedMediaRights } from '@/lib/mediaRights'
 import { NewsEditorialCover } from '@/components/news/NewsEditorialCover'
 import { isIndexableDatabaseEntry, isIndexableGuide } from '@/lib/indexing'
+import { AdsterraSlot } from '@/components/ads/AdsterraSlot'
 
 const categoryLabels: Record<string, string> = {
   official: 'Official',
@@ -237,6 +238,7 @@ export default async function NewsDetailPage({ params }: Props) {
               <p key={paragraph}>{paragraph}</p>
             ))}
           </section>
+        <AdsterraSlot format="banner" />
         </article>
 
         <aside className="news-follow-panel">

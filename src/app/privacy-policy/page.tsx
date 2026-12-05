@@ -1,6 +1,9 @@
 import type { Metadata } from 'next'
 import { canonicalUrl } from '@/lib/site'
 import { BreadcrumbJsonLd, WebPageJsonLd } from '@/components/seo/JsonLd'
+import adsterraConfig from '../../../config/adsterra.json'
+
+const advertisingEnabled = adsterraConfig.enabled
 
 export const metadata: Metadata = {
   title: 'Privacy Policy',
@@ -16,7 +19,7 @@ export default function PrivacyPolicyPage() {
       <WebPageJsonLd
         type="WebPage"
         name="Privacy Policy"
-        description="Pokopia Portal privacy policy covering analytics, advertising, cookies, Google ad services, user consent, and contact options."
+        description="Pokopia Portal privacy policy covering analytics, advertising, cookies, advertising providers, user consent, and contact options."
         url="/privacy-policy"
         dateModified="2026-07-21"
       />
@@ -40,30 +43,51 @@ export default function PrivacyPolicyPage() {
         </p>
 
         <h2 style={{ marginTop: '2rem' }}>Cookies and Advertising</h2>
-        <p>
-          Pokopia Portal does not currently load Google AdSense, Google Analytics, or other advertising and analytics tags from this website's application code. Advertising and analytics remain disabled until an appropriate consent management implementation is configured and verified.
-        </p>
-        <p>
-          If advertising is enabled later, third-party vendors, including Google, may use cookies, web beacons, IP addresses, and other identifiers to serve and measure ads. This policy will be updated to identify the products and providers actually enabled.
-        </p>
-        <p>
-          Google and its advertising partners may use advertising cookies to enable ad serving, frequency capping, aggregated reporting, fraud prevention, and ad personalization where permitted. You can learn more about how Google uses information from sites and apps that use Google services at <a href="https://policies.google.com/technologies/partner-sites">Google's partner sites policy</a>.
-        </p>
+        {advertisingEnabled ? (
+          <>
+            <p>
+              Pokopia Portal loads display advertising from <strong>Adsterra</strong> on guide, wiki, news, official-source, pokedex, and feature pages. Ads do not appear on the home page, planning tools, search, or the policy and contact pages.
+            </p>
+            <p>
+              Adsterra and its partners may use cookies, local storage, IP addresses, and other identifiers to select, serve, measure, and prevent fraud in advertising. These identifiers are used to deliver the ads you see, to limit how often the same ad is shown, and to report aggregated advertising performance.
+            </p>
+            <p>
+              Pokopia Portal does not load Google AdSense, Google Analytics, or other analytics tags. Google and its advertising partners therefore do not receive your browsing activity on this site, and Google advertising cookies are not set here.
+            </p>
+          </>
+        ) : (
+          <>
+            <p>
+              Pokopia Portal does not currently load Google AdSense, Google Analytics, or other advertising and analytics tags from this website's application code. Advertising and analytics remain disabled until an appropriate consent management implementation is configured and verified.
+            </p>
+            <p>
+              If advertising is enabled later, third-party vendors, including Google, may use cookies, web beacons, IP addresses, and other identifiers to serve and measure ads. This policy will be updated to identify the products and providers actually enabled.
+            </p>
+            <p>
+              Google and its advertising partners may use advertising cookies to enable ad serving, frequency capping, aggregated reporting, fraud prevention, and ad personalization where permitted. You can learn more about how Google uses information from sites and apps that use Google services at <a href="https://policies.google.com/technologies/partner-sites">Google's partner sites policy</a>.
+            </p>
+          </>
+        )}
 
         <h2 style={{ marginTop: '2rem' }}>Ad Personalization and Consent</h2>
         <p>
           Before serving personalized Google ads to users in the European Economic Area, the United Kingdom, or Switzerland, Pokopia Portal will configure a Google-certified consent management platform integrated with the IAB Transparency and Consent Framework. The consent message must allow users to consent, decline, manage choices, and later change or withdraw those choices. No such advertising is currently enabled.
         </p>
+        {advertisingEnabled && (
+          <p>
+            The consent message described above is provided by Google's certified consent management platform and applies to Google tags. It does not extend to the Adsterra advertising tags, because they are not Google products. If you are in the European Economic Area, the United Kingdom, or Switzerland, Adsterra advertising may therefore be served to you without a separate consent signal. We have recorded this gap and plan to revisit it before scaling European traffic.
+          </p>
+        )}
         <p>
           You can manage or turn off personalized advertising through <a href="https://adssettings.google.com/" rel="noreferrer">Google Ads Settings</a>, browser cookie controls, and industry opt-out tools where available. Disabling cookies may affect analytics, advertising, and some site functionality.
         </p>
 
-        <h2 style={{ marginTop: '2rem' }}>Personal Information and Google Services</h2>
+        <h2 style={{ marginTop: '2rem' }}>Personal Information and Advertising Services</h2>
         <p>
-          We do not intentionally send personally identifiable information, such as email addresses, phone numbers, or precise account identifiers, to Google ad services in ad requests. Site URLs, page titles, search queries, and contact form messages should not include sensitive personal information.
+          We do not intentionally send personally identifiable information, such as email addresses, phone numbers, or precise account identifiers, to advertising services in ad requests. Site URLs, page titles, search queries, and contact form messages should not include sensitive personal information.
         </p>
         <p>
-          Pokopia Portal does not collect precise GPS location data and does not use Google advertising products to build audience lists based on sensitive categories such as health, financial hardship, ethnicity, religion, political affiliation, sexual behavior, or child-directed activity.
+          Pokopia Portal does not collect precise GPS location data and does not use advertising products to build audience lists based on sensitive categories such as health, financial hardship, ethnicity, religion, political affiliation, sexual behavior, or child-directed activity.
         </p>
 
         <h2 style={{ marginTop: '2rem' }}>Third-Party Services</h2>

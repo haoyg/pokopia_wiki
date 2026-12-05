@@ -1,5 +1,6 @@
 const fs = require('fs')
 const path = require('path')
+const { adsterraState, adHostsOnBlockedRoute, unapprovedFrames } = require('./lib/ad-network')
 
 const root = path.join(__dirname, '..')
 const outputDir = path.join(root, 'out')
@@ -8,6 +9,7 @@ const requiredHeaderRoutes = ['/', '/pokedex', '/official', '/news', '/features'
 const requiredTrustRoutes = ['/about', '/contact', '/privacy-policy', '/terms', '/disclaimer', '/copyright']
 const sourceExtensions = new Set(['.js', '.jsx', '.ts', '.tsx'])
 const issues = new Set()
+const adState = adsterraState()
 
 function collectFiles(directory, predicate) {
   const files = []
@@ -116,12 +118,23 @@ for (const file of htmlFiles) {
   if (/<meta\b[^>]*http-equiv=["']refresh["']/i.test(rawHtml)) {
     issues.add(`${relative} contains a meta refresh redirect`)
   }
-  if (/<iframe\b/i.test(html)) issues.add(`${relative} contains an iframe`)
+  if (/<iframe\b/i.test(html) && unapprovedFrames(html, adState).length > 0) {
+    issues.add(`${relative} contains an iframe outside the approved advertising hosts`)
+  }
+  for (const source of adHostsOnBlockedRoute(rawHtml, normalizedRoute(new URL(pageUrlForFile(file)).pathname), adState)) {
+    issues.add(`${relative} loads advertising from ${source} on a route that must stay ad-free`)
+  }
+
   if (/<(?:a|button)\b[^>]*\bdownload(?:\s|=|>)/i.test(html)) {
     issues.add(`${relative} contains a download control`)
   }
-  if (/\b(?:adsbygoogle|ad-slot|ad-placeholder|fake-download)\b/i.test(html)) {
+  if (/\b(?:adsbygoogle|fake-download)\b/i.test(html)) {
     issues.add(`${relative} contains an ad-like or deceptive placeholder`)
+  }
+  // Ad container markup is only legitimate on the routes that carry advertising.
+  if (!adState.routeAllowsAds(normalizedRoute(new URL(pageUrlForFile(file)).pathname)) &&
+      /\b(?:ad-slot|ad-placeholder)\b/i.test(html)) {
+    issues.add(`${relative} contains an ad-like placeholder on a route that must stay ad-free`)
   }
 }
 

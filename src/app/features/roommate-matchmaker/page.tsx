@@ -6,6 +6,7 @@ import { BASE_URL } from '@/lib/site'
 import { DataStatus } from '@/components/content/DataStatus'
 import RoommateMatchmakerClient from './RoommateMatchmakerClient'
 import { noIndexMetadata } from '@/lib/indexing'
+import { AdsterraSlot } from '@/components/ads/AdsterraSlot'
 
 const PAGE_URL = '/features/roommate-matchmaker'
 const REVIEWED_AT = '2026-08-11'
@@ -146,6 +147,7 @@ export default function RoommateMatchmakerPage() {
           ))}
         </div>
       </section>
+    <AdsterraSlot format="banner" />
     </main>
   )
 }

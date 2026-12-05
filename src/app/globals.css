@@ -5477,3 +5477,56 @@ aside ul li {
 
 
 
+
+/* ============================================
+   Ad Slots (Adsterra)
+   ============================================ */
+
+.adsterra-slot {
+  display: block;
+  margin: 2rem 0;
+  padding: .75rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-bg-alt);
+  overflow: hidden;
+}
+
+.adsterra-slot__label {
+  display: block;
+  margin-bottom: .5rem;
+  font-size: .68rem;
+  font-weight: 900;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.adsterra-slot__body { display: block; min-height: 90px; }
+.adsterra-slot__body > * { max-width: 100%; }
+.adsterra-slot__body img { max-width: 100%; height: auto; }
+.adsterra-slot__body iframe { display: block; max-width: 100%; margin-inline: auto; border: 0; }
+
+/* The native banner has no fixed size in its snippet, so the container is bounded here. */
+.adsterra-slot--native-banner .adsterra-slot__body { max-width: 468px; margin-inline: auto; }
+
+/* A placement with two units shows the desktop variant on wide viewports and the mobile
+   variant on narrow ones. Only one of them is visible at a time. */
+.adsterra-slot--variant-0 { display: none; }
+.adsterra-slot--variant-1 { display: none; }
+
+@media (min-width: 768px) {
+  .adsterra-slot--variant-0 { display: block; }
+}
+
+@media (max-width: 767px) {
+  .adsterra-slot--variant-1 { display: block; }
+}
+
+.native-banner { display: block; }
+.native-banner a.native-banner-link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+.native-banner a.native-banner-link:hover { color: inherit; }

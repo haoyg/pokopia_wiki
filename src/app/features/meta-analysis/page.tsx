@@ -4,6 +4,7 @@ import { BASE_URL, canonicalUrl } from '@/lib/site'
 import { DataStatus } from '@/components/content/DataStatus'
 import { OfficialContext } from '@/components/content/OfficialContext'
 import { ArticleJsonLd, BreadcrumbJsonLd } from '@/components/seo/JsonLd'
+import { AdsterraSlot } from '@/components/ads/AdsterraSlot'
 
 const pageUrl = '/features/meta-analysis'
 const reviewedAt = '2026-07-11'
@@ -152,6 +153,7 @@ export default function MetaAnalysisPage() {
           <li>When a page uses site database data, say so near the top through Content Status.</li>
           <li>Prefer practical system explanations over authority claims that cannot be verified.</li>
         </ul>
+      <AdsterraSlot format="banner" />
       </article>
 
       <aside style={{ marginTop: '3rem', padding: '1.5rem', background: '#f8f9fa', borderRadius: '12px' }}>

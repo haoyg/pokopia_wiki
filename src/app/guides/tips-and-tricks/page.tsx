@@ -4,6 +4,7 @@ import { ArticleJsonLd, BreadcrumbJsonLd, FAQJsonLd, ItemListJsonLd } from '@/co
 import { DataStatus } from '@/components/content/DataStatus'
 import { canonicalUrl, BASE_URL } from '@/lib/site'
 import { noIndexMetadata } from '@/lib/indexing'
+import { AdsterraSlot } from '@/components/ads/AdsterraSlot'
 
 const updatedAt = '2026-08-11'
 
@@ -286,6 +287,7 @@ export default function TipsAndTricksPage() {
           </Link>
         </div>
       </section>
+    <AdsterraSlot format="banner" />
     </main>
   )
 }

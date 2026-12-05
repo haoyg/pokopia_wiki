@@ -1,5 +1,6 @@
 const fs = require('fs')
 const path = require('path')
+const { adsterraState, adHostsOnBlockedRoute, unapprovedFrames } = require('./lib/ad-network')
 
 const root = process.cwd()
 const outputDir = path.join(root, 'out')
@@ -98,8 +99,15 @@ for (const field of profileFields) {
 if (traffic.ad_code_enabled || traffic.placement_scope !== 'none') {
   issues.add('ADS-REST-08: advertising cannot be enabled until responsive overlap and video-ad placement review is completed')
 }
-if (restrictions.ad_layout_review_status !== 'not-applicable-ads-disabled') {
-  issues.add('ad_layout_review_status must remain not-applicable-ads-disabled while advertising is disabled')
+
+const adState = adsterraState()
+const REVIEWED_AD_LAYOUT = 'reviewed-for-content-pages-only'
+if (adState.enabled) {
+  if (restrictions.ad_layout_review_status !== REVIEWED_AD_LAYOUT) {
+    issues.add(`ad_layout_review_status must be ${REVIEWED_AD_LAYOUT} while advertising is enabled`)
+  }
+} else if (![REVIEWED_AD_LAYOUT, 'not-applicable-ads-disabled'].includes(restrictions.ad_layout_review_status)) {
+  issues.add('ad_layout_review_status must be reviewed-for-content-pages-only or not-applicable-ads-disabled')
 }
 
 const legalContextRoutes = new Set(publisherPolicy.legal_context_routes)
@@ -122,14 +130,24 @@ for (const file of htmlFiles) {
     }
   }
 
-  if (/<(?:video|audio|iframe|object|embed)\b/i.test(html)) {
+  if (/<(?:video|audio|object|embed)\b/i.test(html)) {
     issues.add(`ADS-REST-08: ${relative} contains embedded or playable media`)
+  }
+  if (/<iframe\b/i.test(html) && unapprovedFrames(html, adState).length > 0) {
+    issues.add(`ADS-REST-08: ${relative} contains an embedded frame outside the approved advertising hosts`)
+  }
+  for (const source of adHostsOnBlockedRoute(html, route, adState)) {
+    issues.add(`ADS-REST-08: ${relative} loads advertising from ${source} on a route that must stay ad-free`)
   }
   if (/\bautoplay\b/i.test(html)) {
     issues.add(`ADS-REST-08: ${relative} contains autoplay behavior`)
   }
-  if (/\b(?:adsbygoogle|ad-slot|ad-container|video-ad|outstream-ad)\b/i.test(html)) {
+  if (/\b(?:adsbygoogle|video-ad|outstream-ad)\b/i.test(html)) {
     issues.add(`ADS-REST-08: ${relative} contains an advertising or video-ad container`)
+  }
+  // Ad container markup is only legitimate on the routes that carry advertising.
+  if (!adState.routeAllowsAds(route) && /\b(?:ad-slot|ad-container)\b/i.test(html)) {
+    issues.add(`ADS-REST-08: ${relative} contains an advertising container on a route that must stay ad-free`)
   }
 }
 

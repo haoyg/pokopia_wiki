@@ -6,6 +6,7 @@ import { canonicalUrl, BASE_URL } from '@/lib/site'
 import pokemonData from '@/data/pokemon.json'
 import habitatsData from '@/data/habitats.json'
 import { noIndexMetadata } from '@/lib/indexing'
+import { AdsterraSlot } from '@/components/ads/AdsterraSlot'
 
 export const metadata: Metadata = {
   robots: noIndexMetadata,
@@ -683,6 +684,7 @@ export default function BestPokemonPage() {
           </Link>
         </div>
       </section>
+    <AdsterraSlot format="banner" />
     </main>
   )
 }

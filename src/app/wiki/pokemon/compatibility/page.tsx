@@ -3,6 +3,7 @@ import { canonicalUrl } from '@/lib/site'
 import { BreadcrumbJsonLd, FAQJsonLd } from '@/components/seo/JsonLd'
 import CompatibilityClient from './CompatibilityClient'
 import { noIndexMetadata } from '@/lib/indexing'
+import { AdsterraSlot } from '@/components/ads/AdsterraSlot'
 
 export const metadata: Metadata = {
   robots: noIndexMetadata,
@@ -63,6 +64,7 @@ export default function CompatibilityPage() {
         ]}
       />
       <CompatibilityClient />
+    <AdsterraSlot format="banner" />
     </main>
   )
 }

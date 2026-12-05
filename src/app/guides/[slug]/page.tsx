@@ -14,6 +14,7 @@ import { isIndexableGuide, noIndexMetadata } from '@/lib/indexing'
 import { hasClearedMediaRights } from '@/lib/mediaRights'
 import { guideImage, pokemonImage, habitatImage, recipeImage } from '@/lib/localImages'
 import { guideVerification } from '@/lib/guideVerification'
+import { AdsterraSlot } from '@/components/ads/AdsterraSlot'
 
 interface Props {
   params: Promise<{ slug: string }>
@@ -210,6 +211,8 @@ export default async function GuideDetailPage({ params }: Props) {
             ))}
           </section>
 
+          <AdsterraSlot format="native-banner" />
+
           <section className="guide-route-section">
             <div className="section-title-row">
               <div>
@@ -256,6 +259,7 @@ export default async function GuideDetailPage({ params }: Props) {
               ))}
             </section>
           )}
+        <AdsterraSlot format="banner" />
         </article>
 
         <aside className="related-content-panel">

@@ -14,6 +14,7 @@ import { WikiInfobox } from '@/components/content/WikiInfobox'
 import { MediaReviewPlaceholder } from '@/components/media/MediaReviewPlaceholder'
 import { isIndexableDatabaseEntry, noIndexMetadata } from '@/lib/indexing'
 import { habitatImage, pokemonImage, guideImage, recipeImage } from '@/lib/localImages'
+import { AdsterraSlot } from '@/components/ads/AdsterraSlot'
 
 type SourceReviewFields = {
   sources?: { label?: string; url?: string }[]
@@ -282,6 +283,7 @@ export default async function HabitatDetailPage({ params }: Props) {
             ))}
           </section>
         )}
+      <AdsterraSlot format="rectangle" />
       </article>
 
       <aside className="related-content-panel">

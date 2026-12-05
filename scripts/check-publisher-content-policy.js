@@ -1,5 +1,6 @@
 const fs = require('fs')
 const path = require('path')
+const { adsterraState, adHostsOnBlockedRoute, unapprovedFrames, unapprovedScripts } = require('./lib/ad-network')
 
 const root = process.cwd()
 const outputDir = path.join(root, 'out')
@@ -8,6 +9,7 @@ const policy = JSON.parse(
 )
 const issues = new Set()
 const siteOrigin = 'https://pokopia.cloud'
+const adState = adsterraState()
 
 const prohibitedTextRules = [
   {
@@ -102,7 +104,10 @@ if (
   issues.add('the current readiness profile only permits a static information site without UGC, accounts, commerce, or downloads')
 }
 
+// Hosts referenced by the reviewed advertising units are permitted alongside the
+// manually reviewed publisher hosts.
 const permittedHosts = new Set(policy.permitted_external_hosts)
+for (const host of adState.hosts) permittedHosts.add(host)
 const legalContextRoutes = new Set(policy.legal_context_routes)
 const htmlFiles = collectHtmlFiles(outputDir)
 
@@ -137,7 +142,10 @@ for (const file of htmlFiles) {
     if (url.origin !== siteOrigin && !permittedHosts.has(url.hostname)) {
       issues.add(`${relative} links to an unreviewed external host: ${url.hostname}`)
     }
-    if (/(?:^|[?&])(?:aff|affiliate|ref|tag|clickid|gclid)=/i.test(url.search)) {
+    if (
+      /(?:^|[?&])(?:aff|affiliate|ref|tag|clickid|gclid)=/i.test(url.search) &&
+      !adState.hosts.has(url.hostname)
+    ) {
       issues.add(`${relative} contains an affiliate or campaign-tracking link: ${href}`)
     }
   }
@@ -151,9 +159,14 @@ for (const file of htmlFiles) {
   if (/<(?:a|button)\b[^>]*\bdownload(?:\s|=|>)/i.test(html)) {
     issues.add(`${relative} contains a download control`)
   }
-  if (/<iframe\b/i.test(html)) issues.add(`${relative} contains embedded third-party content`)
-  if (/<script\b[^>]*src=["']https?:\/\//i.test(html)) {
-    issues.add(`${relative} contains an unreviewed external script`)
+  if (/<iframe\b/i.test(html) && unapprovedFrames(html, adState).length > 0) {
+    issues.add(`${relative} contains embedded third-party content`)
+  }
+  for (const source of unapprovedScripts(html, adState)) {
+    issues.add(`${relative} contains an unreviewed external script: ${source}`)
+  }
+  for (const source of adHostsOnBlockedRoute(html, route, adState)) {
+    issues.add(`${relative} loads advertising from ${source} on a route that must stay ad-free`)
   }
 }
 

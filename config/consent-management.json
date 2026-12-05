@@ -11,6 +11,15 @@
   "fresh_session_tested": true,
   "decline_cookie_tested": true,
   "owner_confirmation_at": "2026-07-21",
-  "last_reviewed_at": "2026-07-21",
-  "review_note": "The owner confirmed the built-in Google AdSense CMP is published for the EEA, United Kingdom, and Switzerland, supports IAB TCF v2.3, provides consent, decline, manage, and withdrawal controls, and passed fresh-session and decline-cookie tests. Advertising and analytics remain disabled."
+  "last_reviewed_at": "2026-12-05",
+  "non_google_ad_networks": [
+    {
+      "network": "adsterra",
+      "formats": ["native-banner", "banner", "rectangle"],
+      "cmp_covered": false,
+      "note": "Adsterra advertising codes are not covered by the Google-certified consent management platform, because they are not Google tags. The owner accepted this gap on 2026-12-05: the provider is named in the privacy policy, and the site is not registered with a certified CMP for non-Google tags. Revisit before scaling European traffic.",
+      "owner_reviewed_at": "2026-12-05"
+    }
+  ],
+  "review_note": "The owner confirmed the built-in Google AdSense CMP is published for the EEA, United Kingdom, and Switzerland, supports IAB TCF v2.3, provides consent, decline, manage, and withdrawal controls, and passed fresh-session and decline-cookie tests. Google advertising and analytics remain disabled. Non-Google advertising is declared separately in non_google_ad_networks."
 }

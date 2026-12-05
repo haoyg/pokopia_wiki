@@ -4,6 +4,7 @@ import { DataStatus } from '@/components/content/DataStatus'
 import { OfficialContext } from '@/components/content/OfficialContext'
 import { ArticleJsonLd, BreadcrumbJsonLd, FAQJsonLd, ItemListJsonLd } from '@/components/seo/JsonLd'
 import { BASE_URL, canonicalUrl } from '@/lib/site'
+import { AdsterraSlot } from '@/components/ads/AdsterraSlot'
 
 const pageUrl = '/features/creative-play-ideas'
 const reviewedAt = '2026-07-11'
@@ -238,6 +239,7 @@ export default function CreativePlayIdeasPage() {
           </details>
         ))}
       </section>
+    <AdsterraSlot format="banner" />
     </main>
   )
 }

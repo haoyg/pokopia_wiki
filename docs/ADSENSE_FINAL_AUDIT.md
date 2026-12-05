@@ -4,7 +4,7 @@ Audit date: 2026-07-21
 
 Target: `https://pokopia.cloud` and the deployment repository.
 
-Audit mode: normal public gaming-information website; AdSense application is in progress; advertising and analytics are disabled.
+Audit mode: normal public gaming-information website; AdSense application is in progress; Google advertising and analytics are disabled. A separate Adsterra display advertising integration exists in the repository and is documented in `docs/ADSTERRA_INTEGRATION.md`.
 
 Official basis refreshed on 2026-07-21:
 
@@ -26,6 +26,11 @@ The deployed site passes the repository, content, navigation, crawler, privacy-d
 ## High Risks
 
 No unresolved High-severity checklist item remains. Repeat the CMP and cookie tests after deploying the exact AdSense code.
+
+The Adsterra integration changes the advertising surface, so two points have to be revisited when AdSense is approved:
+
+- `ADS-PROG-*` and `ADS-SITE-01`: Adsterra is restricted to native banners and standard banners on content pages. Popunder, push, social bar, and interstitial units are rejected by `scripts/check-adsterra-integration.js`, because Google does not approve sites that run intrusive third-party ad code.
+- The AdSense and Adsterra units must not occupy the same position on the same page, and the responsive overlap review has to be repeated against the live Adsterra layout. See `docs/ADSTERRA_INTEGRATION.md`.
 
 ## Medium Risks
 

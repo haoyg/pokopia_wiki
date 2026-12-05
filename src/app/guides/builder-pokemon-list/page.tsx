@@ -6,6 +6,7 @@ import { BreadcrumbJsonLd, FAQJsonLd, ItemListJsonLd } from '@/components/seo/Js
 import { DataStatus } from '@/components/content/DataStatus'
 import { canonicalUrl } from '@/lib/site'
 import { noIndexMetadata } from '@/lib/indexing'
+import { AdsterraSlot } from '@/components/ads/AdsterraSlot'
 
 const updatedAt = '2026-08-10'
 
@@ -338,6 +339,7 @@ export default function BuilderPokemonListPage() {
           ))}
         </div>
       </section>
+    <AdsterraSlot format="banner" />
     </main>
   )
 }

@@ -9,6 +9,7 @@ import { DataStatus } from '@/components/content/DataStatus'
 import { OfficialContext } from '@/components/content/OfficialContext'
 import { canonicalUrl } from '@/lib/site'
 import { noIndexMetadata } from '@/lib/indexing'
+import { AdsterraSlot } from '@/components/ads/AdsterraSlot'
 
 const updatedAt = '2026-05-27'
 
@@ -280,6 +281,7 @@ export default function RareFarmingRoutePage() {
           ))}
         </div>
       </section>
+    <AdsterraSlot format="banner" />
     </main>
   )
 }

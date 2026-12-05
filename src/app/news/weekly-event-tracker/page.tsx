@@ -5,6 +5,7 @@ import { DataStatus } from '@/components/content/DataStatus'
 import { OfficialContext } from '@/components/content/OfficialContext'
 import { ArticleJsonLd, BreadcrumbJsonLd, FAQJsonLd, ItemListJsonLd } from '@/components/seo/JsonLd'
 import { BASE_URL, canonicalUrl } from '@/lib/site'
+import { AdsterraSlot } from '@/components/ads/AdsterraSlot'
 
 const pageUrl = '/news/weekly-event-tracker'
 const reviewedAt = '2026-07-11'
@@ -230,6 +231,7 @@ export default function WeeklyEventTrackerPage() {
           </details>
         ))}
       </section>
+    <AdsterraSlot format="banner" />
     </main>
   )
 }

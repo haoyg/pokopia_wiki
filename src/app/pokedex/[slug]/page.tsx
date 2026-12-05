@@ -6,6 +6,7 @@ import pokedex from '@/data/pokedex-verified.json'
 import { BreadcrumbJsonLd, WikiPageJsonLd } from '@/components/seo/JsonLd'
 import { canonicalUrl } from '@/lib/site'
 import { publishedPokedexDetails } from '@/lib/pokedexPublishing'
+import { AdsterraSlot } from '@/components/ads/AdsterraSlot'
 
 type PageProps = { params: Promise<{ slug: string }> }
 
@@ -152,6 +153,7 @@ export default async function PokedexDetailPage({ params }: PageProps) {
             </ul>
             <p><Link href="/source-policy">Read the source policy</Link> or <Link href="/corrections">report a correction</Link>.</p>
           </section>
+        <AdsterraSlot format="banner" />
         </article>
 
         <aside className="pokedex-detail-related" aria-label="Related Pokédex entries">
