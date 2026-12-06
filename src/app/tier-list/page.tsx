@@ -120,13 +120,13 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Pokopia Pokemon Tier List & Priority Index',
     description: 'See which Pokopia Pokemon rank highest for each role. Priority index based on rarity and specialty.',
-    images: ['/og-tier-list.png'],
+    images: ['/og-tier-list.svg'],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Pokopia Pokemon Tier List',
     description: 'See which Pokopia Pokemon rank highest for each role. Priority index based on rarity and specialty.',
-    images: ['/og-tier-list.png'],
+    images: ['/og-tier-list.svg'],
   },
   alternates: {
     canonical: canonicalUrl('/tier-list'),
