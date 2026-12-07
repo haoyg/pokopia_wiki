@@ -8764,13 +8764,16 @@
     "slug": "how-to-break-and-move-large-boulder-rocks",
     "category": "guide",
     "seo_keyword": "pokopia",
-    "content": "Large Boulder Rocks are one of the bigger environmental objects players will encounter in Pokémon Pokopia . Unlike most decorations and terrain objects, these rocks come with several limitations that can make them confusing to use at first. Players can place them around their island, build habitats near them, or remove them to clear space. However, the process for making, moving, or destroying Large Boulder Rocks is not immediately obvious. This guide explains exactly how Large Boulder Rocks work in Pokémon Pokopia and the different ways players can interact with them. How to Make Large Boulder Rocks Large Boulder Rocks cannot be crafted normally in Pokémon Pokopia. Instead, players need to duplicate them using the 3D Printer inside a Pokémon Center . Before this becomes available, players must first rebuild at least one Pokémon Center somewhere on the map . Once the Pokémon Center is active, the 3D Printer can be used to create objects that have been photographed. To create a Large Boulder Rock, players must first capture a reference photo of one. Pokémon Pokopia Guide: How to Break & Move Large Boulder Rocks Open the camera using the “-” button on the Nintendo Switch controller , then press “Y” to enter reference photo mode . While in this mode, take a picture of a Large Boulder Rock . The object will be labeled through the camera interface. After taking the photo, return to the Pokémon Center and interact with the 3D Printer . The rock will appear in the list of captured objects. Players can then exchange the required amount of Pokémetal to print a Large Boulder Rock. Once printed, the rock is added to the player’s inventory and can be placed like other decorative objects. However, once placed, Large Boulder Rocks cannot be picked up again normally , so it’s best to decide the placement carefully. How to Move Large Boulder Rocks Moving Large Boulder Rocks in Pokémon Pokopia is possible, but the options are limited. There are currently two main methods players can use. The first method involves learning the Strength ability from Machoke in Rocky Ridges . Once Strength is unlocked, players can push Large Boulder Rocks by holding the “A” button and moving in a direction . Pokémon Pokopia Guide: How to Break & Move Large Boulder Rocks This allows players to reposition the rock slightly, but the movement is restricted. Rocks can only be pushed along the ground and cannot be freely rotated or placed exactly where players might want them. The second method becomes available much later in the game through Magnemite ’s Transform ability using Magnet Rise . This ability provides far more precise object control, allowing players to hover and reposition objects more accurately . However, Magnet Rise is unlocked only during the post-game after completing the Team Initiation Challenge , making it a late-game solution for advanced building and terraforming. How to Destroy Large Boulder Rocks If players want to completely remove a Large Boulder Rock, they cannot rely on the standard Rock Smash ability. Instead, they must first upgrade Rock Smash using buffs obtained through cooking. After reaching Rocky Ridges and rescuing Chef Dente , players unlock the cooking system. Among the early recipes are burgers , which temporarily enhance Ditto ’s Rock Smash ability. With the upgraded Rock Smash active, players can break tougher environmental objects, including: Iron Ore blocks Gold Ore blocks Large Boulder Rocks Lava Rocks Once destroyed, the Large Boulder Rock does not drop another Boulder item . Instead, players receive a small amount of Stones as materials. This means destroying the rock is mainly useful for clearing terrain or gathering resources , rather than relocating the object. Final Tips for Using Large Boulder Rocks Large Boulder Rocks are mostly used for environment design and habitat building in Pokémon Pokopia. Because they cannot be picked up after placement, players should plan their builds carefully before placing one. Early in the game, players will mainly rely on Strength to push rocks around , while late-game players can use Magnet Rise for more accurate positioning . If space is needed, an upgraded Rock Smash can remove the rock entirely. Understanding these mechanics makes it much easier to manage terrain and design better habitats across the Pokopia map.",
+    "verification_status": "community-confirmed",
+    "verified_at": "2026-12-01",
+    "game_version": "Version not stated in gameplay references",
+    "content": "Check the object name before you act. Rocky Ridges has a Strength puzzle that asks you to push a boulder. If the goal is to move it, learn Strength from Machoke and push it toward the target without breaking it.\n\nIf the goal is to clear a Large Boulder, power up Rock Smash with a hamburger steak and use the boosted move on it. Breaking this item yields Stones. Leave puzzle rocks intact until you have finished the request.",
     "related_pokemon": "",
     "related_items": "",
     "related_habitats": "",
     "image_url": "/images/guides/how-to-break-and-move-large-boulder-rocks.jpg",
     "image_alt": "Pokémon Pokopia Guide: How to Break &amp; Move Large Boulder Rocks guide image",
-    "answer": "To break a Large Boulder Rock, eat a burger that powers up Rock Smash, then use Rock Smash on the boulder. To move it without destroying it, push it with Strength or reposition it with Magnet Rise once unlocked. Breaking the rock yields Stones rather than a boulder you can place again.",
+    "answer": "Use Strength to push the quest boulder in Rocky Ridges. To clear a Large Boulder, power up Rock Smash with a hamburger steak and break it into Stones.",
     "steps": [],
     "recommended_setup": [],
     "image_rights_status": "fair_use_editorial",
@@ -8785,28 +8788,22 @@
     "updated_at": "2026-05-01",
     "faqs": [
       {
-        "question": "What is Pokémon Pokopia Guide: How to Break &amp; Move Large Boulder Rocks in Pokopia?",
-        "answer": "This guide covers essential information about Pokémon Pokopia Guide: How to Break &amp; Move Large Boulder Rocks for Pokopia players."
+        "question": "Can I push the Rocky Ridges quest boulder?",
+        "answer": "Yes. Learn Strength from Machoke and use it to push the boulder toward the quest target."
       },
       {
-        "question": "How do I get started with this guide?",
-        "answer": "Follow the steps outlined in this guide to achieve the best results in Pokopia."
+        "question": "Can basic Rock Smash break a Large Boulder?",
+        "answer": "Power up Rock Smash with a hamburger steak first."
       },
       {
-        "question": "What are the key tips for success?",
-        "answer": "Consult the detailed steps and recommended setups in this guide for optimal outcomes."
+        "question": "What does a Large Boulder drop when broken?",
+        "answer": "It breaks into Stones."
       }
     ],
-    "data_status_note": "Guide content sourced from pokopiawiki.com and rewritten for Pokopia portal users.",
+    "data_status_note": "Checked against recorded Rocky Ridges gameplay and community item documentation.",
     "sources": [
-      {
-        "url": "https://www.nintendo.com/us/whatsnew/get-the-most-out-of-pokemon-pokopia-with-these-helpful-tips/",
-        "label": "Nintendo News - Helpful hints for Pokémon Pokopia"
-      },
-      {
-        "url": "https://pokopia.pokemon.com/en-us/create/",
-        "label": "Pokemon Pokopia: Create - Life in Town"
-      }
+      { "type": "community", "label": "Rocky Ridges gameplay and Strength demonstration", "url": "https://www.youtube.com/watch?v=8QeTLIZ2pJs" },
+      { "type": "community", "label": "Large boulder item behavior", "url": "https://bulbapedia.bulbagarden.net/wiki/Large_boulder" }
     ]
   },
   {
