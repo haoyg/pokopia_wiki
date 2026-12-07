@@ -2,14 +2,14 @@ name = "pokopiacloud"
 compatibility_date = "2024-01-01"
 pages_build_output_dir = "out"
 
-[[d1_databases]]
-binding = "DB"
-database_name = "pokopia-db"
-database_id = "b2a8c21c-efbd-42af-ae65-76d6b9ce6fe9"
-
-[[r2_buckets]]
-binding = "MEDIA"
-bucket_name = "pokopia-media"
+# The site is a fully static Next.js export. The only runtime binding is the
+# Pages asset store (env.ASSETS), used by functions/[[path]].js to serve the
+# 404 error document with a real 404 status.
+#
+# The previous D1 and R2 bindings pointed at resources that do not exist in
+# this account (database "pokopia-db", bucket "pokopia-media"), which blocks
+# a Pages deployment that ships Functions. Add them back when a Worker that
+# actually uses them exists.
 
 [[kv_namespaces]]
 binding = "CACHE"

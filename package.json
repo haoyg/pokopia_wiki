@@ -6,8 +6,8 @@
     "audit:content": "node scripts/generate-content-inventory.js",
     "validate:evidence": "node scripts/validate-content-evidence.js",
     "dev": "next dev",
-    "check:prebuild": "node scripts/check-adsense-identity.js && node scripts/check-ad-program-policy.js && node scripts/check-privacy-audience.js && node scripts/check-consent-management.js source && node scripts/check-adsense-audit-completeness.js && node scripts/check-image-credits.js && node scripts/check-pokedex-image-quality.js && node scripts/check-meta-quality.js && node scripts/validate-content-evidence.js && node scripts/generate-responsive-media.js && node scripts/generate-tool-data.js && node scripts/generate-search-index.js && node scripts/generate-content-inventory.js",
-    "check:postbuild": "node scripts/check-indexing-quality.js && node scripts/check-indexing-link-boundaries.js && node scripts/check-search-date-quality.js && node scripts/check-content-quality.js && node scripts/check-html-structure.js && node scripts/check-rendered-seo.js && node scripts/check-rendered-media-rights.js && node scripts/check-pokedex-detail-quality.js && node scripts/audit-rendered-image-usage.js --fail-unused && node scripts/check-consent-management.js rendered && node scripts/check-publisher-identity.js && node scripts/check-crawler-readiness.js && node scripts/check-navigation-trust.js && node scripts/check-publisher-content-policy.js && node scripts/check-publisher-restrictions.js && node scripts/check-adsterra-integration.js",
+    "check:prebuild": "node scripts/check-adsense-identity.js && node scripts/check-ad-program-policy.js && node scripts/check-privacy-audience.js && node scripts/check-consent-management.js source && node scripts/check-adsense-audit-completeness.js && node scripts/check-image-credits.js && node scripts/check-pokedex-image-quality.js && node scripts/check-meta-quality.js && node scripts/validate-content-evidence.js && node scripts/generate-responsive-media.js && node scripts/generate-tool-data.js && node scripts/generate-search-index.js && node scripts/generate-content-inventory.js && node scripts/indexnow.js --prepare",
+    "check:postbuild": "node scripts/check-indexing-quality.js && node scripts/check-indexing-link-boundaries.js && node scripts/check-search-date-quality.js && node scripts/check-content-quality.js && node scripts/check-html-structure.js && node scripts/check-rendered-seo.js && node scripts/check-rendered-media-rights.js && node scripts/check-pokedex-detail-quality.js && node scripts/audit-rendered-image-usage.js --fail-unused && node scripts/check-consent-management.js rendered && node scripts/check-publisher-identity.js && node scripts/check-crawler-readiness.js && node scripts/check-navigation-trust.js && node scripts/check-publisher-content-policy.js && node scripts/check-publisher-restrictions.js && node scripts/check-adsterra-integration.js && node scripts/check-analytics-consent.js",
     "check:site": "npm run check:prebuild && npm run check:postbuild",
     "check:external-media": "node scripts/check-external-media.js",
     "diversify:official-images": "node scripts/diversify-official-images.js",
@@ -15,10 +15,12 @@
     "generate:responsive-media": "node scripts/generate-responsive-media.js",
     "generate:pokedex-images": "node scripts/generate-pokedex-images.js",
     "migrate:gematsu-images": "node scripts/migrate-gematsu-images.js",
-    "build": "npm run check:prebuild && next build && npm run check:postbuild",
-    "build:fast": "node scripts/generate-responsive-media.js && node scripts/generate-tool-data.js && node scripts/generate-search-index.js && next build",
+    "build": "npm run check:prebuild && next build && node scripts/prune-export-artifacts.js && npm run check:postbuild",
+    "build:fast": "node scripts/generate-responsive-media.js && node scripts/generate-tool-data.js && node scripts/generate-search-index.js && next build && node scripts/prune-export-artifacts.js",
     "deploy": "echo \"Cloudflare Pages deploys the out directory automatically after npm run build.\"",
-    "preview": "npm run dev"
+    "preview": "npm run dev",
+    "notify:bing": "node scripts/indexnow.js --notify",
+    "notify:bing:removed": "node scripts/indexnow.js --removed"
   },
   "dependencies": {
     "next": "^15.0.0",

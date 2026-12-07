@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "include": [
+    "/guides/all-human-records-locations-guide",
+    "/guides/all-human-records-locations-guide/",
+    "/guides/all-treasure-map-locations-and-solutions",
+    "/guides/all-treasure-map-locations-and-solutions/",
+    "/guides/best-settings",
+    "/guides/best-settings/",
+    "/guides/bleak-beach-guide",
+    "/guides/bleak-beach-guide/",
+    "/404",
+    "/404/",
+    "/404.html"
+  ],
+  "exclude": []
+}

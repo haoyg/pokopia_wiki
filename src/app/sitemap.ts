@@ -23,11 +23,16 @@ const staticPages = [
   { url: '/official/', priority: 0.9, changefreq: 'weekly' },
   { url: '/news/', priority: 0.85, changefreq: 'weekly' },
   { url: '/news/weekly-event-tracker/', priority: 0.76, changefreq: 'weekly' },
+  // /tier-list/ is intentionally not listed here: it links to the quarantined
+  // /wiki/pokemon/ entries (the planning index is built on unverified site
+  // database fields), so the indexing link boundary check rejects it.
   { url: '/features/', priority: 0.65, changefreq: 'monthly' },
   { url: '/features/pokopia-animal-crossing/', priority: 0.72, changefreq: 'monthly' },
+  { url: '/features/pokopia-guide-app/', priority: 0.72, changefreq: 'monthly' },
   { url: '/features/friendship-requests-tracker/', priority: 0.7, changefreq: 'monthly' },
   { url: '/features/creative-play-ideas/', priority: 0.68, changefreq: 'monthly' },
   { url: '/features/meta-analysis/', priority: 0.7, changefreq: 'monthly' },
+  { url: '/tags/', priority: 0.6, changefreq: 'weekly' },
   { url: '/about/', priority: 0.35, changefreq: 'yearly' },
   { url: '/contact/', priority: 0.35, changefreq: 'yearly' },
   { url: '/editorial-policy/', priority: 0.42, changefreq: 'yearly' },
