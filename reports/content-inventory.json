@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T00:06:50.495Z",
+  "generatedAt": "2026-12-07T11:38:55.866Z",
   "summary": {
     "total": 287,
     "byType": {
@@ -8,7 +8,8 @@
       "recipe": 15,
       "guide": 147
     },
-    "NOINDEX": 287
+    "NOINDEX": 286,
+    "KEEP_INDEXED": 1
   },
   "rows": [
     {
@@ -2221,9 +2222,9 @@
       "type": "guide",
       "id": "guid137",
       "title": "How to Break or Move Large Boulder Rocks in Pokémon Pokopia",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/how-to-find-the-windup-inkay",

@@ -33,6 +33,24 @@
       "width": 512
     }
   ],
+  "/images/guides/how-to-break-and-move-large-boulder-rocks.jpg": [
+    {
+      "src": "/images/guides/how-to-break-and-move-large-boulder-rocks-480.webp",
+      "width": 480
+    },
+    {
+      "src": "/images/guides/how-to-break-and-move-large-boulder-rocks-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/images/guides/how-to-break-and-move-large-boulder-rocks-1440.webp",
+      "width": 1440
+    },
+    {
+      "src": "/images/guides/how-to-break-and-move-large-boulder-rocks-1920.webp",
+      "width": 1920
+    }
+  ],
   "/images/guides/pokopia-official-1.png": [
     {
       "src": "/images/guides/pokopia-official-1-480.webp",

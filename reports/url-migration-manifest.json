@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T00:06:50.497Z",
+  "generatedAt": "2026-12-07T11:38:55.867Z",
   "policy": "Do not issue a 301 without an evidence-backed equivalent. Use 410 only after manual review confirms no replacement.",
   "urls": [
     {
@@ -1712,13 +1712,6 @@
     },
     {
       "from": "/guides/how-to-befriend-with-raikou-entei-and-suicune",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "from": "/guides/how-to-break-and-move-large-boulder-rocks",
       "currentAction": "NOINDEX",
       "proposedAction": "MANUAL_REVIEW",
       "redirectTo": null,
