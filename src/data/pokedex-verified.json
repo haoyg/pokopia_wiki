@@ -1,7 +1,7 @@
 {
   "dataset_version": "2026-11-05",
   "reviewed_at": "2026-11-05",
-  "current_game_version": "2.0.1",
+  "current_game_version": "3.0.0",
   "scope": {
     "base_game": 300,
     "bubbly_basin": 50,

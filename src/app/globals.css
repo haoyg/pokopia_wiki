@@ -1948,6 +1948,17 @@ section h2::before {
   line-height: 1.35;
 }
 
+.related-content-card--text {
+  grid-template-columns: 1fr;
+}
+
+.related-content-subhead {
+  margin: var(--space-6) 0 var(--space-3);
+  color: var(--color-text);
+  font-size: var(--font-size-lg);
+  font-weight: 900;
+}
+
 .type-kicker {
   text-align: center;
   color: var(--color-primary);

@@ -1,7 +1,7 @@
 {
   "generatedAt": "2026-11-24T00:00:00.000Z",
   "policy": "Do not issue a 301 without an evidence-backed equivalent. Use 410 only after manual review confirms no replacement.",
-  "reviewNote": "Manual review of the 29 URLs that were published in an earlier sitemap and now have no page. Each entry records the retired title, the live equivalent that was checked, the confidence, and the reason. recommendation=redirect -> 301 in public/_redirects. recommendation=gone -> 410 in functions/[[path]].js. recommendation=unclear -> left as 404 pending an editorial decision; no live page links to them.",
+  "reviewNote": "Manual review of 34 URLs that were published in an earlier sitemap or exported as a page and now have no page of their own. Each entry records the retired title, the live equivalent that was checked, the confidence, and the reason. recommendation=redirect -> 301 in public/_redirects. recommendation=gone -> 410 in functions/[[path]].js. recommendation=unclear -> left as 404 pending an editorial decision; no live page links to them.",
   "urls": [
     {
       "url": "/guides/3d-printer-best-items-duplicate/",
@@ -154,10 +154,10 @@
       "found_in_history": true,
       "old_data_status": "absent",
       "recommendation": "redirect",
-      "target": "/guides/dream-islands-guide/",
-      "target_title": "Pokémon Pokopia Dream Islands Complete Guide",
+      "target": "/guides/how-to-get-legendary-pokemon/",
+      "target_title": "How to Befriend Legendary Pokemon in Pokemon Pokopia",
       "confidence": "high",
-      "rationale": "The live Dream Islands guide contains a 'Dolls and Island Types' table mapping every doll (Pikachu, Eevee, Clefairy, Arcanine, Dragonite, Ditto) to its biome, key resources and best use, answering the same question the old best-dolls page answered. The target is currently noindex, so confirm indexability before shipping the 301."
+      "rationale": "The target changed on 2026-12-11. The Dream Islands page this rule used to point at was a near-verbatim copy of a pokopiawiki article and has been retired; the new target is indexable, is built from fetched sources, and publishes the same doll-to-island mapping in the legendaries section."
     },
     {
       "url": "/guides/best-settings/",
@@ -379,6 +379,97 @@
       "target_title": "Pokopia Pokemon Tier List & Priority Index",
       "confidence": "high",
       "rationale": "The old post itself pointed at the site's tier list, and the live /tier-list/ page carries the site's actual role rankings and is indexable, so this is the closest old-to-live pair in the set. The old vote numbers (Pikafire #1, Flamexor #2) were unsourced and are not preserved anywhere live."
+    },
+    {
+      "url": "/guides/dream-islands-guide/",
+      "kind": "guide",
+      "old_title": "Pokémon Pokopia Dream Islands Complete Guide",
+      "old_summary": "Dream Islands are randomly generated resource hubs that are opened with a doll, and each island type has its own materials and its own legendaries to befriend.",
+      "found_in_history": true,
+      "old_data_status": "Community guide copy",
+      "recommendation": "redirect",
+      "target": "/guides/how-to-get-legendary-pokemon/",
+      "target_title": "How to Befriend Legendary Pokemon in Pokemon Pokopia",
+      "confidence": "high",
+      "rationale": "The retired page was a near-verbatim copy of a pokopiawiki.com article, and that origin site cannot be read (it answers with a bot check), so the copy could not be verified where it came from. The new target was written from the Nintendo Support update history and the pokopiaguide.com pages it lists, is indexable, and answers the same question: the doll, the kit or the collectible that gets you each legendary Pokemon."
+    },
+    {
+      "url": "/guides/how-to-befriend-mew-and-mewtwo/",
+      "kind": "guide",
+      "old_title": "Pokemon Pokopia Guide: Mew and Mewtwo Befriending Guide",
+      "old_summary": "Mew and Mewtwo sit at entries 299 and 300 in the Pokedex, and getting either one into the village takes patience and knowing exactly where to look.",
+      "found_in_history": true,
+      "old_data_status": "Community guide copy",
+      "recommendation": "redirect",
+      "target": "/guides/how-to-get-legendary-pokemon/",
+      "target_title": "How to Befriend Legendary Pokemon in Pokemon Pokopia",
+      "confidence": "high",
+      "rationale": "The retired page was a near-verbatim copy of a pokopiawiki.com article, and that origin site cannot be read (it answers with a bot check), so the copy could not be verified where it came from. The new target was written from the Nintendo Support update history and the pokopiaguide.com pages it lists, is indexable, and answers the same question: the doll, the kit or the collectible that gets you each legendary Pokemon."
+    },
+    {
+      "url": "/guides/how-to-befriend-the-kanto-legendary-birds/",
+      "kind": "guide",
+      "old_title": "Pokemon Pokopia Guide: Kanto Legendary Birds Befriending Guide",
+      "old_summary": "Articuno, Zapdos and Moltres can all live in your islands, but each one is a much bigger undertaking than dropping a few grass patches.",
+      "found_in_history": true,
+      "old_data_status": "Community guide copy",
+      "recommendation": "redirect",
+      "target": "/guides/how-to-get-legendary-pokemon/",
+      "target_title": "How to Befriend Legendary Pokemon in Pokemon Pokopia",
+      "confidence": "high",
+      "rationale": "The retired page was a near-verbatim copy of a pokopiawiki.com article, and that origin site cannot be read (it answers with a bot check), so the copy could not be verified where it came from. The new target was written from the Nintendo Support update history and the pokopiaguide.com pages it lists, is indexable, and answers the same question: the doll, the kit or the collectible that gets you each legendary Pokemon."
+    },
+    {
+      "url": "/guides/how-to-befriend-with-ho-oh-and-lugia/",
+      "kind": "guide",
+      "old_title": "Pokémon Pokopia Guide: How to Befriend with Ho-Oh & Lugia",
+      "old_summary": "Ho-Oh and Lugia can be called down and befriended instead of merely being spotted overhead, but the game does not publish how that works.",
+      "found_in_history": true,
+      "old_data_status": "Community guide copy",
+      "recommendation": "redirect",
+      "target": "/guides/how-to-get-legendary-pokemon/",
+      "target_title": "How to Befriend Legendary Pokemon in Pokemon Pokopia",
+      "confidence": "high",
+      "rationale": "The retired page was a near-verbatim copy of a pokopiawiki.com article, and that origin site cannot be read (it answers with a bot check), so the copy could not be verified where it came from. The new target was written from the Nintendo Support update history and the pokopiaguide.com pages it lists, is indexable, and answers the same question: the doll, the kit or the collectible that gets you each legendary Pokemon."
+    },
+    {
+      "url": "/guides/how-to-befriend-with-raikou-entei-and-suicune/",
+      "kind": "guide",
+      "old_title": "Pokemon Pokopia Guide: Raikou Entei Suicune Befriending Guide",
+      "old_summary": "Raikou, Entei and Suicune are hidden in cave dens inside Dream Islands rather than in a fixed habitat with a straightforward spawn route.",
+      "found_in_history": true,
+      "old_data_status": "Community guide copy",
+      "recommendation": "redirect",
+      "target": "/guides/how-to-get-legendary-pokemon/",
+      "target_title": "How to Befriend Legendary Pokemon in Pokemon Pokopia",
+      "confidence": "high",
+      "rationale": "The retired page was a near-verbatim copy of a pokopiawiki.com article, and that origin site cannot be read (it answers with a bot check), so the copy could not be verified where it came from. The new target was written from the Nintendo Support update history and the pokopiaguide.com pages it lists, is indexable, and answers the same question: the doll, the kit or the collectible that gets you each legendary Pokemon."
+    },
+    {
+      "url": "/guides/lumber-farming/",
+      "kind": "guide",
+      "old_title": "How to Get Lumber Fast in Pokopia (Complete Guide)",
+      "old_summary": "A complete guide on farming lumber efficiently, learning where to chop and how to turn the logs into Lumber as fast as possible.",
+      "found_in_history": true,
+      "old_data_status": "Community guide copy",
+      "recommendation": "redirect",
+      "target": "/guides/how-to-get-lumber/",
+      "target_title": "How to Get Lumber in Pokemon Pokopia",
+      "confidence": "high",
+      "rationale": "The retired page was a near-verbatim copy of a pokopiawiki.com article, and that origin site answers with a bot check, so the copy could not be verified where it came from. The new target was written from the pokopiaguide.com Lumber, materials and recipe guides, is indexable, and answers the same question: where Lumber comes from, how Small Logs convert into it, and which recipes spend it."
+    },
+    {
+      "url": "/guides/team-initiation-guide/",
+      "kind": "guide",
+      "old_title": "Pokemon Pokopia: Team Initiation Challenge Complete Walkthrough",
+      "old_summary": "A walkthrough of the eight-stage Team Initiation Challenge at the tower on the beach, from the first Leppa Berry delivery to the ending.",
+      "found_in_history": true,
+      "old_data_status": "Community guide copy",
+      "recommendation": "redirect",
+      "target": "/guides/team-initiation-challenge/",
+      "target_title": "How to Complete the Team Initiation Challenge in Pokemon Pokopia",
+      "confidence": "high",
+      "rationale": "The retired page was a near-verbatim copy of a pokopiawiki.com article (94% measured overlap) and that origin site answers with a bot check, so its stage list could not be verified where it came from. The target was written from the pokopiaguide.com tower challenge walkthrough, is indexable, and answers the same question: the eight stages, the items each one needs and how the ending is triggered. Where the two disagree the target page says so."
     }
   ]
 }

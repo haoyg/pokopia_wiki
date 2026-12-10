@@ -1,6 +1,7 @@
 const fs = require('node:fs')
 const path = require('node:path')
 const { isIndexableDatabaseEntry, isIndexableGuide } = require('./lib/indexing')
+const { isFutureDate } = require('./lib/dates')
 
 const root = path.join(__dirname, '..')
 const publishableStatuses = new Set(['official-confirmed', 'community-confirmed'])
@@ -17,6 +18,12 @@ function readJson(file) {
 
 function validDate(value) {
   if (!value) return false
+  // A date-only value is a calendar day, not an instant, so it is compared in
+  // the local calendar frame instead of against Date.now().
+  if (typeof value === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(value)) {
+    if (Number.isNaN(new Date(`${value}T00:00:00Z`).getTime())) return false
+    return !isFutureDate(value)
+  }
   const date = new Date(value)
   return !Number.isNaN(date.getTime()) && date.getTime() <= Date.now()
 }

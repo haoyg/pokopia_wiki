@@ -30,6 +30,135 @@ Community-confirmed claims should include more than one independent source where
 
 Official facts that are not sufficient to populate a full database page belong in `src/data/verified-intake.json`. This intake file is evidence storage, not a publishable Pokédex: do not infer favorite food, spawn window, drops, rarity, habitat, or encounter availability from a trailer appearance or incidental official mention.
 
+## Guide publishing gates
+
+Guides are fail-closed in the same way, with two extra checks that database
+pages do not need.
+
+A guide is indexable only when `isIndexableGuide` (`src/lib/indexing.ts`,
+mirrored in `scripts/lib/indexing.js` - keep the twins in sync) accepts it:
+the `data_status` must end in "guide", `verification_status` must be
+`official-confirmed` or `community-confirmed`, `verified_at` and a review date
+must be valid, `sources` must hold typed external HTTP(S) URLs, `related_pokemon`
+must not reference a quarantined `pkm###` record, and the status must not carry
+a noindex flag word. `Community guide copy` is explicitly unpublishable.
+
+Two more gates apply at build time:
+
+- `scripts/check-guide-provenance.js` (in `check:prebuild`) fails the build when
+  an indexable guide's body text is a near-verbatim copy of anything in
+  `scraped_data/`. `scripts/audit-guide-originality.js` writes the
+  classification to `reports/guide-originality.json`.
+- `scripts/check-orphan-pages.js` (in `check:postbuild`) fails the build when a
+  sitemap page has no inbound `<a href>` from any exported page.
+
+An indexable guide may only link the verified Pokédex (`related_pokedex`),
+because the `pkm###` records and the `/wiki/*` detail pages are still
+quarantined. `scripts/check-indexing-link-boundaries.js` fails the build if a
+sitemap page links a quarantined route.
+
+### Verification labels on the page
+
+- `official-confirmed` - the claims are supported by Nintendo pages (official
+  game site, Nintendo Store, Nintendo News, Nintendo Support) read on the date
+  the guide records. Where two official pages disagree, the guide states both.
+- `community-confirmed` - the mechanics come from community guides for
+  subjects Nintendo does not publish, such as material tables, habitat recipes
+  and quest walkthroughs. These guides use the `Community source guide`
+  `data_status`, name the community source, and the guide template switches its
+  wording from "Official sources" to "Sources" so the page never implies an
+  official claim it cannot support.
+
+The reader-visible framing on a guide page follows the guide's own
+`verification_status`, not the mere presence of an official URL. A guide is
+titled "Official Baseline for This Guide" only when its status is
+`official-confirmed`, and its source list is titled "Official sources" only
+when every listed source is an official one. A `community-confirmed` guide
+that cites one official page - for instance an official character description
+next to community walkthrough steps - is presented as a source roundup and
+says which parts come from where.
+
+`src/app/source-policy` and `src/app/editorial-policy` publish the same labels
+for readers.
+
+### Release scripts
+
+Guides are released by re-runnable scripts rather than by hand-editing the
+JSON, so the evidence trail can be re-checked at any time:
+
+- `scripts/rewrite-guides-batch-official.js` - seven guides rewritten against
+  Nintendo Store, Expansion Pass, update and multiplayer pages.
+- `scripts/rewrite-guides-batch-community.js` - twelve guides rewritten
+  against community guides that were fetched and read on December 10, 2026.
+  It also renames the three town walkthrough slugs, which were never indexed.
+- `scripts/rewrite-guides-batch-official-update.js` - three guides rewritten
+  against the Nintendo Support update history, multiplayer and Expansion Pass
+  articles. It corrects the update-history guide, which previously claimed
+  that no official changelog existed, and publishes the one-day difference
+  between the Store listing and the Support article on the Part 1 DLC date.
+- `scripts/expand-thin-guides.js` - the first pass over the thin published
+  guides, rewritten against Nintendo pages and community guides that were
+  fetched and read on December 10, 2026.
+- `scripts/expand-thin-guides-part2.js` - the second pass over the last nine
+  thin guides, rewritten against the same official pages plus the community
+  Rocky Ridges walkthrough, the excavation collectibles guide and the
+  community materials page, all read on December 11, 2026. It also relabels
+  the DJ Rotom guide as `community-confirmed`, because it cited a community
+  walkthrough while claiming an official label, and rewrites the boulder
+  guide after its Bulbapedia and YouTube citations could not be verified.
+- `scripts/rewrite-guides-batch-legendary.js` - the legendary Pokemon guide,
+  written from the Nintendo Support update history and five pokopiaguide.com
+  pages read on December 11, 2026. It publishes one page for the question
+  "how do I get the legendary Pokemon" and retires the five pages that
+  answered the same question with the same unverified copy
+  (`dream-islands-guide`, `how-to-befriend-mew-and-mewtwo`,
+  `how-to-befriend-the-kanto-legendary-birds`,
+  `how-to-befriend-with-ho-oh-and-lugia`,
+  `how-to-befriend-with-raikou-entei-and-suicune`). It also writes the 301
+  rules for those five URLs, repoints the older `best-dolls-dream-islands`
+  rule at the new page, and records every decision in
+  `reports/url-redirect-map.json`. Where two community pages disagree - the
+  doll environment levels and the names of the three Legendary Bird kits -
+  the page publishes both sets instead of picking one.
+- `scripts/rewrite-guides-batch-materials.js` - the Lumber and Glass guides,
+  written from the pokopiaguide.com lumber, glass, materials and recipe pages
+  and the Nintendo Support update history, all read on December 11, 2026. It
+  also retires `lumber-farming`, which answered the Lumber question a second
+  time from the same unverified copy, and writes the 301 for it. Where the two
+  community pages disagree on the furnace inputs - Volcanic Ash, beach sand
+  and ordinary sand against Volcanic Ash, Sand and Sandstone - the Glass page
+  publishes both lists instead of picking one.
+- `scripts/rewrite-guides-batch-paint.js` - the paint guide, rewritten from
+  the Nintendo Support update history, the Nintendo tips article, the official
+  character page and two pokopiaguide.com pages, all read on December 11,
+  2026. The near-verbatim `how-to-get-paint` record is rewritten in place
+  under the question "which paint color comes from which berry", so it does not
+  repeat the customization question that `item-customization-guide` already
+  answers. The page says which parts only one of the two community pages
+  covers: the black berry results and the Palette Town shop levels come from
+  the paint guide alone, and the white paint guide names no black route at all.
+- `scripts/rewrite-guides-batch-team-initiation.js` - the tower challenge
+  walkthrough, written from the pokopiaguide.com Recruitment Challenge page,
+  the Nintendo Support update history and the official site, all read on
+  December 11, 2026. It merges the two records that answered the same
+  question - `team-initiation-challenge` and `team-initiation-guide`, both
+  near-verbatim copies of a pokopiawiki.com article - into one page, writes
+  the 301 for the retired URL and records it in `reports/url-redirect-map.json`.
+  The retired copy came from an origin site that answers with a bot check, so
+  its numbers could not be verified; it listed ten Leppa Berries for the first
+  stage against five, different badge names, and two Party Poppers for the
+  last delivery against two Crackers. The page follows the walkthrough that
+  could be read and states the disagreement in `editorial_limits` instead of
+  quietly dropping it.
+
+Review dates are calendar days, not instants. `verified_at` and `updated_at`
+are written as `YYYY-MM-DD`, and `scripts/lib/dates.js` compares them in the
+reviewer's local frame, so a review dated today is not rejected because UTC
+has not rolled over yet.
+
+Run a script, then `node scripts/check-guide-provenance.js`,
+`node scripts/check-guide-editorial.js --slug=<slug>` and `npm run build`.
+
 ## Removal and migration rules
 
 1. Keep unsafe URLs available with `noindex,follow` during evidence review.

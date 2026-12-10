@@ -5,7 +5,7 @@ import { ArticleJsonLd, BreadcrumbJsonLd } from '@/components/seo/JsonLd'
 import { BASE_URL, canonicalUrl } from '@/lib/site'
 
 const pageUrl = '/editorial-policy'
-const reviewedAt = '2026-07-11'
+const reviewedAt = '2026-12-10'
 
 export const metadata: Metadata = {
   title: 'Editorial Policy',
@@ -54,7 +54,7 @@ export default function EditorialPolicyPage() {
       <DataStatus
         status="Review process page"
         note="This policy explains how pages are selected, reviewed, labeled, updated, and corrected before they are treated as public search pages."
-        updatedAt="July 11, 2026"
+        updatedAt="December 10, 2026"
       />
 
       <section className="guide-content-section">
@@ -68,6 +68,16 @@ export default function EditorialPolicyPage() {
         <h2>Indexing Rules</h2>
         <p>
           Pages are eligible for indexing only when they provide a clear purpose, source context, internal links, review dates, and useful original structure. Placeholder pages, broad topic drafts, speculative database entries, and pages with weak source support are kept out of the sitemap and marked noindex until they are improved.
+        </p>
+      </section>
+
+      <section className="guide-content-section">
+        <h2>Guide Verification Labels</h2>
+        <p>
+          A guide is published under one of two verified labels, and the label follows the evidence rather than the tone of the writing. Official-confirmed guides rest on Nintendo pages that were read and checked on the date the page records. Community-confirmed guides rest on community guides for subjects Nintendo does not publish, and they say so on the page.
+        </p>
+        <p>
+          Two automated checks back the labels up at build time. A guide whose body text closely copies a third-party article fails the provenance check and cannot be published. A page that reaches the sitemap without an inbound link from another page fails the orphan-page check. A guide that links to a quarantined route fails the indexing boundary check.
         </p>
       </section>
 

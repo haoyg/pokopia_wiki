@@ -98,3 +98,18 @@ npx wrangler deploy   # Deploy Workers
 3. **Internal linking** - Every page links to related pages (SEO network effect)
 4. **MVP first** - Launch with: 1 homepage + News + 30 guides + 50 Pokémon + 20 habitats + basic search
 5. **Media on R2** - No egress fees, critical for media-heavy site
+
+---
+
+## Content Release Rules
+
+Before writing or releasing any page, read:
+
+- `docs/SEO_PLAYBOOK.md` - the method (question → keyword → evidence → page
+  shape → internal links → gates), the field reference for `guides.json`, and
+  the gate-to-fix table.
+- `docs/CONTENT_VERIFICATION_WORKFLOW.md` - the evidence and indexing rules.
+- `docs/CODEX_TASKS.md` - ready-to-run task packets for each recurring job.
+
+Releasing a page means `npm run build` passes: `check:prebuild`,
+`check:postbuild`, `validate:evidence` and the provenance gate all run there.

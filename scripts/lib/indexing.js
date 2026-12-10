@@ -11,6 +11,11 @@ const noIndexFlags = [
 ]
 const publishableVerificationStatuses = new Set(['official-confirmed', 'community-confirmed'])
 
+// A guide body that is a near-verbatim copy of a third-party article can never
+// be published as our own sourced guide, whatever metadata it carries.
+// scripts/check-guide-provenance.js enforces the same rule at build time.
+const unpublishableGuideStatuses = new Set(['community guide copy'])
+
 function hasValidReviewDate(value) {
   if (!value) return false
   return !Number.isNaN(new Date(value).getTime())
@@ -46,8 +51,16 @@ function shouldNoIndex(status, indexStatus) {
 }
 
 function isIndexableGuide(entry) {
+  const status = entry.data_status || ''
+  // A publishable guide has to say what kind of guide it is: the status has to
+  // end in "guide". Statuses such as "Community guide copy" and "Editorial
+  // planning guide" describe material that is withheld from the index, so they
+  // must not slip through on a bare source URL.
+  const hasGuideStatus = Boolean(status) && /\bguide$/i.test(String(status))
+  const isUnpublishable = unpublishableGuideStatuses.has(String(status).trim().toLowerCase())
   return Boolean(entry) &&
-    /\bguide$/i.test(String(entry.data_status || '')) &&
+    hasGuideStatus &&
+    !isUnpublishable &&
     hasValidReviewDate(entry.updated_at || entry.published_at) &&
     hasValidReviewDate(entry.verified_at) &&
     publishableVerificationStatuses.has(String(entry.verification_status || '').trim().toLowerCase()) &&

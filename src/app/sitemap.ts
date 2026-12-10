@@ -10,6 +10,7 @@ import recipesData from '@/data/recipes.json'
 import { BASE_URL } from '@/lib/site'
 import { isIndexableDatabaseEntry, isIndexableGuide } from '@/lib/indexing'
 import { publishedPokedexDetails } from '@/lib/pokedexPublishing'
+import { publishedTagGroups } from '@/lib/pokedexTags'
 
 const POKEDEX_REVIEWED_AT = new Date('2026-11-05')
 const REDIRECTED_NEWS_SLUGS = new Set([
@@ -23,16 +24,17 @@ const staticPages = [
   { url: '/official/', priority: 0.9, changefreq: 'weekly' },
   { url: '/news/', priority: 0.85, changefreq: 'weekly' },
   { url: '/news/weekly-event-tracker/', priority: 0.76, changefreq: 'weekly' },
-  // /tier-list/ is intentionally not listed here: it links to the quarantined
-  // /wiki/pokemon/ entries (the planning index is built on unverified site
-  // database fields), so the indexing link boundary check rejects it.
+  { url: '/guides/', priority: 0.84, changefreq: 'weekly' },
+  // /tier-list/ is built on the source-checked Pokédex and links only to
+  // /pokedex, /official, and /features destinations, so it can be indexed.
+  { url: '/tier-list/', priority: 0.8, changefreq: 'weekly', lastModified: POKEDEX_REVIEWED_AT },
   { url: '/features/', priority: 0.65, changefreq: 'monthly' },
   { url: '/features/pokopia-animal-crossing/', priority: 0.72, changefreq: 'monthly' },
   { url: '/features/pokopia-guide-app/', priority: 0.72, changefreq: 'monthly' },
   { url: '/features/friendship-requests-tracker/', priority: 0.7, changefreq: 'monthly' },
   { url: '/features/creative-play-ideas/', priority: 0.68, changefreq: 'monthly' },
   { url: '/features/meta-analysis/', priority: 0.7, changefreq: 'monthly' },
-  { url: '/tags/', priority: 0.6, changefreq: 'weekly' },
+  { url: '/tags/', priority: 0.7, changefreq: 'weekly' },
   { url: '/about/', priority: 0.35, changefreq: 'yearly' },
   { url: '/contact/', priority: 0.35, changefreq: 'yearly' },
   { url: '/editorial-policy/', priority: 0.42, changefreq: 'yearly' },
@@ -104,6 +106,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: POKEDEX_REVIEWED_AT,
       changeFrequency: 'monthly',
       priority: 0.7,
+    })
+  })
+
+  // Type and specialty groups built from the same reviewed Pokédex records.
+  publishedTagGroups.forEach((group) => {
+    addEntry({
+      url: `${BASE_URL}/tags/${group.key}/`,
+      lastModified: POKEDEX_REVIEWED_AT,
+      changeFrequency: 'weekly',
+      priority: 0.66,
     })
   })
 

@@ -39,8 +39,8 @@ Core tables require structured data as AI generation depends on it:
 
 ```
 /                  - Portal homepage (Hero, Latest News, Trending, Events, Tier List)
-/news              - News articles (fast-moving, SEO lifecycle短)
-/guides            -攻略 (SEO core, one question per page)
+/news              - News articles (fast-moving, short SEO lifecycle)
+/guides            - Guides (SEO core, one question per page)
 /wiki/pokemon/:id  - Pokemon database pages
 /wiki/habitat/:id  - Habitat database pages
 /wiki/recipe/:id   - Recipe database pages
@@ -73,6 +73,36 @@ AI generates: Pokémon intros, Best Builds, Farming suggestions, Guide drafts, P
 - Scale: 100 → 1000 → 10000 pages
 - One question per guide page (GameWith model)
 - All pages must have Related Content sections
+
+### Read the SEO playbook before writing content
+
+`docs/SEO_PLAYBOOK.md` is the working manual: the diagnosis behind the current
+index state, the six-step method for taking a page from question to publish,
+the field-by-field reference for `src/data/guides.json`, the gate reference
+with the fix for each failure, and the order to work through the backlog in.
+`docs/CONTENT_VERIFICATION_WORKFLOW.md` holds the evidence rules that every
+release must satisfy. `docs/CODEX_TASKS.md` holds ready-to-run task packets:
+pick the next work, release one guide, release one database page, build a
+cluster, triage a gate failure, audit only, retire URLs, publish news, deploy.
+
+Non-negotiables:
+
+1. One question per page, one long-tail `seo_keyword` per page. A keyword
+   shared by 5+ guides is a CRITICAL finding.
+2. Evidence first. Fetch and read every source, publish what it does not say
+   in `editorial_limits`, and never cite a URL that was not read.
+3. The reader-facing label follows `verification_status`. A community-sourced
+   guide is never presented as an official baseline.
+4. An indexable guide links the verified Pokédex (`related_pokedex`), never a
+   quarantined `pkm###` record, and every sitemap page needs an inbound link.
+5. Release through the gates, not around them:
+
+```bash
+node scripts/check-guide-editorial.js --slug=<slug>
+node scripts/check-guide-provenance.js
+npm run validate:evidence
+npm run build        # runs check:prebuild and check:postbuild
+```
 
 ---
 

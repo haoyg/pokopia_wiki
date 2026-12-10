@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Pokemon Pokopia Ancient Items Guide: Fossils, CDs, and Excavation">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#123a5c"/>
+      <stop offset="55%" stop-color="#1c6b7a"/>
+      <stop offset="100%" stop-color="#2f9e8f"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="380" fill="url(#glow)"/>
+  <g fill="#ffffff" opacity="0.08">
+    <circle cx="1040" cy="150" r="120"/>
+    <circle cx="1120" cy="520" r="180"/>
+    <circle cx="180" cy="600" r="140"/>
+  </g>
+  <rect x="80" y="120" width="92" height="8" rx="4" fill="#ffd166"/>
+  <text x="80" y="104" class="kicker">POKOPIA PORTAL GUIDE</text>
+  <text x="80" y="232" class="title">Pokemon Pokopia Ancient</text>
+    <text x="80" y="300" class="title">Items Guide: Fossils, CDs,</text>
+    <text x="80" y="368" class="title">and Excavation</text>
+  <text x="80" y="520" class="meta">Community source guide · guide</text>
+  <text x="80" y="566" class="meta">Community source guide · pokopia.cloud</text>
+  <style>
+    .kicker { font: 700 26px 'Segoe UI', system-ui, sans-serif; fill: #ffd166; letter-spacing: 4px; }
+    .title { font: 800 58px 'Segoe UI', system-ui, sans-serif; fill: #ffffff; }
+    .meta { font: 600 26px 'Segoe UI', system-ui, sans-serif; fill: #d8f3ef; }
+  </style>
+</svg>

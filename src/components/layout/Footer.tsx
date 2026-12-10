@@ -7,6 +7,9 @@ const footerGroups = [
     links: [
       { href: '/', label: 'Home' },
       { href: '/pokedex', label: 'Verified Pokédex' },
+      { href: '/guides', label: 'Guides' },
+      { href: '/tags', label: 'Types and Specialties' },
+      { href: '/tier-list', label: 'Priority Index' },
       { href: '/official', label: 'Official Source Roundups' },
       { href: '/news', label: 'News Hub' },
       { href: '/official/gameplay-overview', label: 'Gameplay Overview' },
@@ -31,6 +34,7 @@ const footerGroups = [
       { href: '/features/creative-play-ideas', label: 'Creative Play' },
       { href: '/features/friendship-requests-tracker', label: 'Friendship Requests' },
       { href: '/features/meta-analysis', label: 'Systems Analysis' },
+      { href: '/features/pokopia-guide-app', label: 'Guide App' },
     ],
   },
   {

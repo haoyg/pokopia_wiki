@@ -3,6 +3,7 @@ import guidesData from '@/data/guides.json'
 import habitatsData from '@/data/habitats.json'
 import pokemonData from '@/data/pokemon.json'
 import recipesData from '@/data/recipes.json'
+import verifiedPokedex from '@/data/pokedex-verified.json'
 import { ArticleJsonLd, BreadcrumbJsonLd, FAQJsonLd, HowToJsonLd } from '@/components/seo/JsonLd'
 import { canonicalUrl } from '@/lib/site'
 import { cleanDescription, cleanTitle } from '@/lib/seoText'
@@ -14,10 +15,36 @@ import { isIndexableGuide, noIndexMetadata } from '@/lib/indexing'
 import { hasClearedMediaRights } from '@/lib/mediaRights'
 import { guideImage, pokemonImage, habitatImage, recipeImage } from '@/lib/localImages'
 import { guideVerification } from '@/lib/guideVerification'
+import { publishedPokedexDetailSlugs } from '@/lib/pokedexPublishing'
 import { AdsterraSlot } from '@/components/ads/AdsterraSlot'
 
 interface Props {
   params: Promise<{ slug: string }>
+}
+
+// Words that appear in nearly every guide and say nothing about what a guide
+// is about. They are left out of the topical overlap used to rank sibling
+// guides.
+const GUIDE_STOPWORDS = new Set([
+  'pokemon', 'pokopia', 'how', 'the', 'and', 'for', 'with', 'your', 'you',
+  'guide', 'that', 'this', 'from', 'are', 'was', 'have', 'not', 'but', 'can',
+  'when', 'what', 'where', 'which', 'one', 'two', 'all', 'any', 'more', 'than',
+  'then', 'they', 'them', 'their', 'there', 'into', 'use', 'using', 'used',
+  'make', 'also', 'just', 'like', 'way', 'even', 'still', 'back', 'each',
+  'some', 'most', 'other', 'such', 'only', 'same', 'very', 'here', 'know',
+  'take', 'give', 'need', 'want', 'because', 'while', 'after', 'before',
+  'first', 'last', 'next', 'new', 'old', 'good', 'best', 'complete', 'ultimate',
+  'com', 'www', 'https', 'http', 'guide', 'guides',
+])
+
+function guideTermCounts(text: string) {
+  const counts = new Map<string, number>()
+  const words = String(text || '').toLowerCase().match(/[a-z]{4,}/g) || []
+  for (const word of words) {
+    if (GUIDE_STOPWORDS.has(word)) continue
+    counts.set(word, (counts.get(word) || 0) + 1)
+  }
+  return counts
 }
 
 export async function generateStaticParams() {
@@ -82,10 +109,68 @@ export default async function GuideDetailPage({ params }: Props) {
     source_notes?: string[]
     confirmed_context?: string[]
     editorial_limits?: string[]
-    sources?: Array<{ label: string; url: string }>
+    related_pokedex?: string[]
+    sources?: Array<{ label: string; url: string; type?: string }>
   }
   const verification = guideVerification(guide.slug)
   const guideIsIndexable = isIndexableGuide(guide)
+
+  // A published guide links to the verified Pokédex, never to the pkm### planning
+  // index: those records are still editorial placeholders.
+  const pokedexBySlug = new Map(verifiedPokedex.pokemon.map((entry) => [entry.slug, entry]))
+  const relatedPokedex = (enrichedGuide.related_pokedex || [])
+    .map((slug) => pokedexBySlug.get(slug))
+    .filter((entry): entry is (typeof verifiedPokedex.pokemon)[number] => Boolean(entry))
+
+  // Sibling guides that rest on the same official pages are the most useful
+  // next click on a guide page.
+  const publishedGuides = guidesData.filter(isIndexableGuide)
+  // A community-sourced guide must not be presented as an official one. Nintendo
+  // does not publish material tables or quest walkthroughs, so the wording on
+  // the page has to match the kind of evidence behind it.
+  const guideSources = (enrichedGuide.sources || []) as Array<{ label: string; url: string; type?: string }>
+  const hasOfficialSource = guideSources.some((source) => source.type === 'official')
+  // The reader-facing framing follows the guide's own evidence label. A
+  // community-confirmed guide that also cites one official page is still a
+  // community guide, so it must not be presented as an official baseline.
+  const isOfficialConfirmed = guide.verification_status === 'official-confirmed'
+  const allSourcesOfficial = guideSources.length > 0 && guideSources.every((source) => source.type === 'official')
+  const guideSourceUrls = new Set((enrichedGuide.sources || []).map((source) => source.url))
+  // Many guides cite the same official pages, so the shared-source score alone
+  // ties. The topical overlap breaks the tie, which keeps the most closely
+  // related guide at the top of the list instead of whichever one happens to
+  // sit earlier in the data file.
+  const guideTerms = guideTermCounts(
+    `${guide.title} ${guide.seo_keyword} ${guide.answer} ${guide.content}`,
+  )
+  const relatedGuides = publishedGuides
+    .filter((entry) => entry.slug !== guide.slug)
+    .map((entry) => {
+      const enriched = entry as typeof entry & {
+        sources?: Array<{ url: string }>
+        title?: string
+        seo_keyword?: string
+        answer?: string
+        content?: string
+      }
+      const shared = (enriched.sources || []).filter((source) => guideSourceUrls.has(source.url)).length
+      const entryTerms = guideTermCounts(
+        `${enriched.title || ''} ${enriched.seo_keyword || ''} ${enriched.answer || ''} ${enriched.content || ''}`,
+      )
+      let overlap = 0
+      guideTerms.forEach((count, word) => {
+        overlap += Math.min(count, entryTerms.get(word) || 0)
+      })
+      return {
+        entry,
+        score: shared * 2 + (entry.category === guide.category ? 1 : 0),
+        overlap,
+      }
+    })
+    .filter((candidate) => candidate.score > 0)
+    .sort((a, b) => b.score - a.score || b.overlap - a.overlap)
+    .slice(0, 4)
+    .map((candidate) => candidate.entry)
 
   return (
     <>
@@ -128,8 +213,17 @@ export default async function GuideDetailPage({ params }: Props) {
                 showPolicyLink
               />
               <OfficialContext
-                title="Official Baseline for This Guide"
-                description="This page contains unverified editorial planning claims. Its credited promotional image does not verify those claims; use the official-source pages for confirmed Pokémon Pokopia systems."
+                title={guideIsIndexable && isOfficialConfirmed ? 'Official Baseline for This Guide' : 'Source Baseline for This Guide'}
+                label={guideIsIndexable && isOfficialConfirmed ? 'Official Source Roundup' : 'Source Roundup'}
+                description={
+                  !guideIsIndexable
+                    ? 'This page contains unverified editorial planning claims. Its credited promotional image does not verify those claims; use the official-source pages for confirmed Pokémon Pokopia systems.'
+                    : isOfficialConfirmed
+                      ? 'This guide restates what the cited official pages say and then adds practical route advice on top. Follow the source links below for the exact official wording, and check in game where the two differ.'
+                      : hasOfficialSource
+                        ? 'The official pages listed here cover only the parts Nintendo publishes. The rest of the mechanics come from community guides that were read and checked on the date shown, and they are labelled as such below. Follow the source links for the original wording, and check in game before you rely on a detail.'
+                        : 'Nintendo does not publish the mechanics on this page, so they come from community guides that were read and checked on the date shown. Follow the source links for the original wording, and check in game before you rely on a detail.'
+                }
               />
             </div>
             {guideIsIndexable ? (
@@ -159,11 +253,11 @@ export default async function GuideDetailPage({ params }: Props) {
               ) : null}
               {enrichedGuide.sources?.length ? (
                 <>
-                  <h3>Official sources</h3>
+                  <h3>{allSourcesOfficial ? 'Official sources' : 'Sources'}</h3>
                   <ul>
                     {enrichedGuide.sources.map((source) => (
                       <li key={source.url}>
-                        <a href={source.url} target="_blank" rel="noreferrer">{source.label}</a>
+                        <a href={source.url} target="_blank" rel="nofollow noopener noreferrer">{source.label}</a>
                       </li>
                     ))}
                   </ul>
@@ -270,6 +364,45 @@ export default async function GuideDetailPage({ params }: Props) {
             </div>
             <a href="/guides">All guides</a>
           </div>
+          {guideIsIndexable && relatedGuides.length > 0 && (
+            <>
+              <h3 className="related-content-subhead">Related source-backed guides</h3>
+              <div className="related-content-grid">
+                {relatedGuides.map((entry) => (
+                  <a key={entry.id} href={`/guides/${entry.slug}`} className="related-content-card related-content-card--text">
+                    <div>
+                      <span style={{ fontSize: 'var(--font-size-xs)', color: 'var(--color-secondary)', fontWeight: 800, textTransform: 'uppercase' }}>Guide</span>
+                      <strong>{entry.title}</strong>
+                      <p>{entry.answer}</p>
+                    </div>
+                  </a>
+                ))}
+              </div>
+            </>
+          )}
+          {guideIsIndexable && relatedPokedex.length > 0 && (
+            <>
+              <h3 className="related-content-subhead">Pokémon in the verified Pokédex</h3>
+              <div className="related-content-grid">
+                {relatedPokedex.map((entry) => (
+                  <a
+                    key={entry.slug}
+                    href={publishedPokedexDetailSlugs.has(entry.slug) ? `/pokedex/${entry.slug}` : `/pokedex#${entry.slug}`}
+                    className="related-content-card"
+                  >
+                    <div style={{ width: 48, height: 48, borderRadius: 'var(--radius-md)', overflow: 'hidden', flexShrink: 0, background: 'var(--color-bg-alt)' }}>
+                      <img src={`/images/pokedex/${entry.slug}.webp`} alt={entry.name} loading="lazy" width={48} height={48} style={{ width: '100%', height: '100%', objectFit: 'contain' }} />
+                    </div>
+                    <div>
+                      <span style={{ fontSize: 'var(--font-size-xs)', color: 'var(--color-secondary)', fontWeight: 800, textTransform: 'uppercase' }}>Pokédex</span>
+                      <strong>{entry.name}</strong>
+                      <p>{entry.types.join(' / ')} · {entry.specialties.join(' / ')}</p>
+                    </div>
+                  </a>
+                ))}
+              </div>
+            </>
+          )}
           <div className="related-content-grid">
             {relatedPokemon.map((p) => (
               <a key={p.id} href={`/wiki/pokemon/${p.id}`} className="related-content-card">

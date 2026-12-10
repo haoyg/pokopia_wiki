@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T11:38:55.867Z",
+  "generatedAt": "2026-12-10T23:54:50.999Z",
   "policy": "Do not issue a 301 without an evidence-backed equivalent. Use 410 only after manual review confirms no replacement.",
   "urls": [
     {
@@ -1018,13 +1018,6 @@
       "reason": "References quarantined Pokemon IDs."
     },
     {
-      "from": "/guides/how-to-get-legendary-pokemon",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "References quarantined Pokemon IDs."
-    },
-    {
       "from": "/guides/best-habitat-type-pokopia",
       "currentAction": "NOINDEX",
       "proposedAction": "MANUAL_REVIEW",
@@ -1319,258 +1312,6 @@
       "reason": "References quarantined Pokemon IDs."
     },
     {
-      "from": "/guides/how-to-build-first-house",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "from": "/guides/ditto-home-fast-travel-guide",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "from": "/guides/pokemon-center-pc-daily-routine",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "from": "/guides/storage-and-crafting-guide",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "from": "/guides/pokedex-and-habitat-dex-guide",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "from": "/guides/food-powered-moves-guide",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "from": "/guides/strength-decoration-guide",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "from": "/guides/item-customization-guide",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "from": "/guides/town-visit-multiplayer-guide",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "from": "/guides/palette-town-gameshare-guide",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "from": "/guides/cloud-island-virtual-mode-guide",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "from": "/guides/dive-unlock-requirements-guide",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "from": "/guides/bubbly-basin-expansion-access-guide",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "References quarantined Pokemon IDs."
-    },
-    {
-      "from": "/guides/expansion-pass-bonus-claim-guide",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "from": "/guides/pokemon-request-planning-guide",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "from": "/guides/materials-crops-cooking-guide",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "from": "/guides/comfortable-pokemon-spaces-guide",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "from": "/guides/movement-and-terrain-moves-guide",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "from": "/guides/dj-rotom-music-guide",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "from": "/guides/official-pokopia-characters-guide",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "from": "/guides/ancient-items-guide",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "References quarantined Pokemon IDs."
-    },
-    {
-      "from": "/guides/block-float-underwater-building-guide",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "References quarantined Pokemon IDs."
-    },
-    {
-      "from": "/guides/how-to-craft-all-recipes",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "References quarantined Pokemon IDs."
-    },
-    {
-      "from": "/guides/how-to-get-all-pokemon",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "References quarantined Pokemon IDs."
-    },
-    {
-      "from": "/guides/multiplayer-guide",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "from": "/guides/mystery-gift-codes",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "References quarantined Pokemon IDs."
-    },
-    {
-      "from": "/guides/pokopia-dlc-faq",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "References quarantined Pokemon IDs."
-    },
-    {
-      "from": "/guides/smoothie-guide",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "References quarantined Pokemon IDs."
-    },
-    {
-      "from": "/guides/story-donyori",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "from": "/guides/story-gotsugotsu",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "References quarantined Pokemon IDs."
-    },
-    {
-      "from": "/guides/story-pasapasa",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "References quarantined Pokemon IDs."
-    },
-    {
-      "from": "/guides/underwater-farming-guide",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "References quarantined Pokemon IDs."
-    },
-    {
-      "from": "/guides/update-history",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "References quarantined Pokemon IDs."
-    },
-    {
-      "from": "/guides/how-to-get-copper-ore",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "References quarantined Pokemon IDs."
-    },
-    {
-      "from": "/guides/how-to-get-ice",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "from": "/guides/how-to-make-concrete",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
       "from": "/guides/bubbly-basin-how-to-get-ocean-doors",
       "currentAction": "NOINDEX",
       "proposedAction": "MANUAL_REVIEW",
@@ -1599,13 +1340,6 @@
       "reason": "Fails guide status or review-date gate."
     },
     {
-      "from": "/guides/co-op-palette-town-trading",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
       "from": "/guides/cooking-guide",
       "currentAction": "NOINDEX",
       "proposedAction": "MANUAL_REVIEW",
@@ -1614,20 +1348,6 @@
     },
     {
       "from": "/guides/daily-activities-guide",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "from": "/guides/dlc-wave-1-bubbly-basin-release-date",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "References quarantined Pokemon IDs."
-    },
-    {
-      "from": "/guides/dream-islands-guide",
       "currentAction": "NOINDEX",
       "proposedAction": "MANUAL_REVIEW",
       "redirectTo": null,
@@ -1690,34 +1410,6 @@
       "reason": "Fails guide status or review-date gate."
     },
     {
-      "from": "/guides/how-to-befriend-mew-and-mewtwo",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "from": "/guides/how-to-befriend-the-kanto-legendary-birds",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "from": "/guides/how-to-befriend-with-ho-oh-and-lugia",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "from": "/guides/how-to-befriend-with-raikou-entei-and-suicune",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
       "from": "/guides/how-to-find-the-windup-inkay",
       "currentAction": "NOINDEX",
       "proposedAction": "MANUAL_REVIEW",
@@ -1737,13 +1429,6 @@
       "proposedAction": "MANUAL_REVIEW",
       "redirectTo": null,
       "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "from": "/guides/how-to-get-glass",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "References quarantined Pokemon IDs."
     },
     {
       "from": "/guides/how-to-get-gold-teeth",
@@ -1768,20 +1453,6 @@
     },
     {
       "from": "/guides/how-to-get-inflatable-sudowoodo",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "from": "/guides/how-to-get-lumber",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "from": "/guides/how-to-get-paint",
       "currentAction": "NOINDEX",
       "proposedAction": "MANUAL_REVIEW",
       "redirectTo": null,
@@ -1828,13 +1499,6 @@
       "proposedAction": "MANUAL_REVIEW",
       "redirectTo": null,
       "reason": "References quarantined Pokemon IDs."
-    },
-    {
-      "from": "/guides/how-to-learn-suck-and-move-water",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
     },
     {
       "from": "/guides/how-to-make-a-bubbly-basin-habitat-warmer",
@@ -1914,13 +1578,6 @@
       "reason": "Fails guide status or review-date gate."
     },
     {
-      "from": "/guides/lumber-farming",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
       "from": "/guides/mosslax-location-wake-up-guide",
       "currentAction": "NOINDEX",
       "proposedAction": "MANUAL_REVIEW",
@@ -1964,20 +1621,6 @@
     },
     {
       "from": "/guides/stardust-guide",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "from": "/guides/team-initiation-challenge",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "from": "/guides/team-initiation-guide",
       "currentAction": "NOINDEX",
       "proposedAction": "MANUAL_REVIEW",
       "redirectTo": null,

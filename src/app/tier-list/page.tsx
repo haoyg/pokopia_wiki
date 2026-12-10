@@ -1,131 +1,55 @@
 import { Metadata } from 'next'
 import Link from 'next/link'
-import Image from 'next/image'
-import pokemonData from '@/data/pokemon.json'
 import { canonicalUrl } from '@/lib/site'
 import { DataStatus } from '@/components/content/DataStatus'
 import { OfficialContext } from '@/components/content/OfficialContext'
 import { BreadcrumbJsonLd, ItemListJsonLd } from '@/components/seo/JsonLd'
+import { pokedexRecords, publishedPokedexDetailSlugs } from '@/lib/pokedexPublishing'
 
-const typeIcons: Record<string, string> = {
-  'Fire': '/icons/fire.svg', 'Water': '/icons/water.svg', 'Grass': '/icons/grass.svg',
-  'Electric': '/icons/electric.svg', 'Ice': '/icons/ice.svg', 'Ghost': '/icons/ghost.svg',
-  'Dark': '/icons/dark.svg', 'Dragon': '/icons/dragon.svg', 'Steel': '/icons/steel.svg',
-  'Rock': '/icons/rock.svg', 'Ground': '/icons/ground.svg', 'Flying': '/icons/flying.svg',
-  'Normal': '/icons/normal.svg', 'Poison': '/icons/poison.svg', 'Fairy': '/icons/fairy.svg',
-  'Crystal': '/icons/crystal.svg',
+const POKEDEX_REVIEWED_AT = 'November 5, 2026'
+
+const pokedex = pokedexRecords
+
+const allTypes = [...new Set(pokedex.flatMap((entry) => entry.types))].sort()
+const allSpecialties = [...new Set(pokedex.flatMap((entry) => entry.specialties))].sort()
+
+function pokedexHref(slug: string) {
+  return publishedPokedexDetailSlugs.has(slug) ? `/pokedex/${slug}` : `/pokedex#${slug}`
 }
 
-const rarityOrder: Record<string, number> = {
-  legendary: 0,
-  rare: 1,
-  uncommon: 2,
-  common: 3,
-}
-
-function getTypeIcon(type: string): string {
-  for (const key of Object.keys(typeIcons)) {
-    if (type.toLowerCase().includes(key.toLowerCase())) return typeIcons[key]
-  }
-  return typeIcons['Normal']
-}
-
-// Database sorting logic for the current editorial index.
-function getTierRank(pokemon: typeof pokemonData[0]): number {
-  let score = 0
-
-  // Legendary = highest priority
-  if (pokemon.rarity === 'legendary') score += 100
-  else if (pokemon.rarity === 'rare') score += 50
-  else if (pokemon.rarity === 'uncommon') score += 20
-
-  // Specialty weight
-  const specialtyWeights: Record<string, number> = {
-    Tank: 30, Attacker: 25, Assassin: 25, Speedster: 20, Support: 15, Defender: 15,
-  }
-  score += specialtyWeights[pokemon.specialty] || 10
-
-  return score
-}
-
-const sortedByTier = [...pokemonData].sort((a, b) => getTierRank(b) - getTierRank(a))
-
-const priorityPicks = sortedByTier.slice(0, 10)
-
-// By rarity
-const legendary = pokemonData.filter((p) => p.rarity === 'legendary')
-const rare = pokemonData.filter((p) => p.rarity === 'rare')
-const uncommon = pokemonData.filter((p) => p.rarity === 'uncommon')
-const common = pokemonData.filter((p) => p.rarity === 'common')
-
-// By specialty role
-const byRole = ['Tank', 'Attacker', 'Assassin', 'Speedster', 'Support', 'Defender'].map((role) => ({
-  role,
-  pokemon: pokemonData.filter((p) => p.specialty === role),
+const byType = allTypes.map((type) => ({
+  label: type,
+  entries: pokedex.filter((entry) => entry.types.includes(type)),
 }))
 
-const indexNotes = [
-  {
-    title: 'What this page is',
-    text: 'A planning index that helps readers find Pokemon pages by rarity and role. It is not an official strength ranking or competitive tier list.',
-  },
-  {
-    title: 'How picks are sorted',
-    text: 'The current order uses site database fields: rarity first, then specialty. That makes rare planning targets easier to find without claiming verified power.',
-  },
-  {
-    title: 'What to check next',
-    text: 'Open the Pokemon page, confirm habitat and weather, then use Team Builder or Recipe Calculator before spending rare resources.',
-  },
-]
-
-const routePriorityGroups = [
-  {
-    title: 'Progression planning',
-    text: 'Start here when the goal is safer unlocks, stable roles, and fewer failed early routes.',
-    ids: ['pkm002', 'pkm004', 'pkm010'],
-  },
-  {
-    title: 'Rare target scouting',
-    text: 'Use these entries when the route is about spawn windows, favorite food, and repeat checks.',
-    ids: ['pkm001', 'pkm006', 'pkm009'],
-  },
-  {
-    title: 'Hard route support',
-    text: 'Use these pages when a route needs durability, burst damage, or a clearer survival plan.',
-    ids: ['pkm007', 'pkm012', 'pkm030'],
-  },
-]
-
-const rarityHeadings = [
-  { label: 'Legendary', pokemon: legendary, className: 'legendary' },
-  { label: 'Rare', pokemon: rare, className: 'rare' },
-  { label: 'Uncommon', pokemon: uncommon, className: 'uncommon' },
-  { label: 'Common', pokemon: common, className: 'common' },
-]
+const bySpecialty = allSpecialties.map((specialty) => ({
+  label: specialty,
+  entries: pokedex.filter((entry) => entry.specialties.includes(specialty)),
+}))
 
 export const metadata: Metadata = {
-  title: 'Pokopia Pokemon Tier List & Priority Index',
-  description: 'Browse the Pokopia Pokemon tier list and priority index. See which Pokemon are best for each role: Tank, Attacker, Assassin, Speedster, Support, and Defender.',
+  title: 'Pokopia Pokemon Tier List: Types and Specialties From the Verified Pokédex',
+  description:
+    'Pokopia has no official competitive tier list. This index groups every source-checked Pokémon by type and specialty, with links to the verified Pokédex instead of invented rankings.',
   keywords: [
-    'Pokopia tier list',
-    'Pokopia best Pokemon',
-    'Pokopia strongest Pokemon',
-    'Pokopia priority index',
-    'Pokopia Pokemon ranking',
-    'Pokopia meta Pokemon',
-    'Pokopia top Pokemon',
-    'Pokopia Pokemon tier',
+    'pokopia tier list',
+    'pokopia best pokemon',
+    'pokopia strongest pokemon',
+    'pokopia priority index',
+    'pokopia pokemon ranking',
+    'pokopia pokemon types',
+    'pokopia pokemon specialties',
+    'pokopia meta pokemon',
   ],
   openGraph: {
-    title: 'Pokopia Pokemon Tier List & Priority Index',
-    description: 'See which Pokopia Pokemon rank highest for each role. Priority index based on rarity and specialty.',
+    title: 'Pokopia Pokemon Tier List: Types and Specialties From the Verified Pokédex',
+    description: 'Every source-checked Pokémon grouped by type and specialty, without inventing a strength ranking.',
     images: ['/og-tier-list.svg'],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Pokopia Pokemon Tier List',
-    description: 'See which Pokopia Pokemon rank highest for each role. Priority index based on rarity and specialty.',
+    title: 'Pokopia Pokemon Tier List: Types and Specialties From the Verified Pokédex',
+    description: 'Every source-checked Pokémon grouped by type and specialty, without inventing a strength ranking.',
     images: ['/og-tier-list.svg'],
   },
   alternates: {
@@ -134,8 +58,6 @@ export const metadata: Metadata = {
 }
 
 export default function TierListPage() {
-  const findPokemon = (id: string) => pokemonData.find((pokemon) => pokemon.id === id)
-
   return (
     <main className="page-shell">
       <BreadcrumbJsonLd
@@ -145,29 +67,33 @@ export default function TierListPage() {
         ]}
       />
       <ItemListJsonLd
-        name="Pokemon Priority Index"
-        description="Editorial Pokemon planning index based on current site database fields such as rarity and role."
+        name="Pokopia Pokemon Priority Index"
+        description="Every source-checked Pokopia Pokémon grouped by type and specialty, linked to the verified Pokédex."
         url="/tier-list"
-        items={priorityPicks.map((pokemon) => ({
-          name: pokemon.name,
-          url: `/wiki/pokemon/${pokemon.id}`,
+        items={pokedex.slice(0, 100).map((entry) => ({
+          name: entry.name,
+          url: pokedexHref(entry.slug),
         }))}
       />
       <section className="page-hero">
-        <h1>Pokemon Priority Index</h1>
-        <p>Editorial sorting based on Pokopia Portal database fields, not official competitive data.</p>
+        <h1>Pokopia Pokemon Tier List: What the Sources Actually Support</h1>
+        <p>
+          Pokopia has no official competitive tier list, and this page does not invent one. What the published
+          sources do support is a Pokédex index: which Pokémon exist, what type each one is, what specialty it
+          has, and where it lives. That index is below.
+        </p>
       </section>
 
       <DataStatus
-        status="Unverified editorial database index"
-        note="This page sorts unverified Pokopia Portal planning data. It is not an official tier list, live ranking, confirmed Pokémon roster, numeric strength table, or verified results claim."
-        updatedAt="2026-07-21"
+        status="Verified Pokédex index"
+        note="Every entry on this page comes from the source-checked Pokédex, where each name, type, specialty, and habitat was cross-checked against cited references. There is no strength ranking here, because no official or verified source publishes one."
+        updatedAt={POKEDEX_REVIEWED_AT}
         showPolicyLink
       />
 
       <OfficialContext
         title="Check Confirmed Systems First"
-        description="Official sources explain the confirmed gameplay loop, moves, food, multiplayer, and beginner systems. This index is a planning aid built on site data."
+        description="Official sources explain the confirmed gameplay loop, moves, food, multiplayer, and beginner systems. This index is a planning aid built on verified Pokédex records."
         links={[
           { href: '/official/gameplay-overview', label: 'Gameplay overview' },
           { href: '/official/official-beginner-tips', label: 'Beginner tips' },
@@ -179,133 +105,95 @@ export default function TierListPage() {
         <div className="section-title-row">
           <div>
             <span className="panel-kicker">Reading Guide</span>
-            <h2>Use This as a Planning Index</h2>
+            <h2>How to Use This Index</h2>
           </div>
-          <Link href="/tools/team-builder">Open Team Builder</Link>
+          <Link href="/pokedex">Open the verified Pokédex</Link>
         </div>
         <div className="index-guide-grid">
-          {indexNotes.map((note) => (
-            <div key={note.title} className="index-guide-card">
-              <strong>{note.title}</strong>
-              <p>{note.text}</p>
-            </div>
-          ))}
+          <div className="index-guide-card">
+            <strong>What this page is</strong>
+            <p>
+              A complete index of the {pokedex.length} Pokémon in the source-checked Pokédex, grouped by type and by
+              specialty so you can narrow the list to the Pokémon you actually need.
+            </p>
+          </div>
+          <div className="index-guide-card">
+            <strong>What this page is not</strong>
+            <p>
+              It is not a strength ranking, a win rate table, a competitive recommendation, or a rarity tier list.
+              No official source publishes those numbers, so the page does not print them.
+            </p>
+          </div>
+          <div className="index-guide-card">
+            <strong>How the groups are built</strong>
+            <p>
+              Types and specialties come from the Pokédex records themselves, where each field was cross-checked
+              against multiple community references before publication.
+            </p>
+          </div>
         </div>
       </section>
 
       <section className="tier-section">
         <div className="section-title-row">
           <div>
-            <span className="panel-kicker">Priority Picks</span>
-            <h2>Priority Picks from Current Database</h2>
-          </div>
-        </div>
-        <div className="tier-priority-list">
-          {priorityPicks.map((pokemon, index) => (
-            <Link
-              key={pokemon.id}
-              href={`/wiki/pokemon/${pokemon.id}`}
-              className="tier-priority-card"
-            >
-              <span className={`tier-rank ${index < 3 ? 'top' : ''}`}>
-                {index + 1}
-              </span>
-              <Image src={getTypeIcon(pokemon.type)} alt={pokemon.type} width={32} height={32} />
-              <div>
-                <strong>{pokemon.name}</strong>
-                <small>
-                  {pokemon.type} • {pokemon.specialty}
-                </small>
-              </div>
-              <span className={`rarity ${pokemon.rarity}`}>{pokemon.rarity}</span>
-            </Link>
-          ))}
-        </div>
-      </section>
-
-      <section className="index-guide-panel">
-        <div className="section-title-row">
-          <div>
-            <span className="panel-kicker">Route-Based Reading</span>
-            <h2>Do Not Use One Ranking for Every Route</h2>
-          </div>
-          <Link href="/wiki/pokemon">Open Pokemon database</Link>
-        </div>
-        <div className="index-guide-grid">
-          {routePriorityGroups.map((group) => (
-            <div key={group.title} className="index-guide-card">
-              <strong>{group.title}</strong>
-              <p>{group.text}</p>
-              <div>
-                {group.ids.map((id) => {
-                  const pokemon = findPokemon(id)
-                  if (!pokemon) return null
-                  return (
-                    <Link key={id} href={`/wiki/pokemon/${pokemon.id}`}>
-                      {pokemon.name} · {pokemon.specialty}
-                    </Link>
-                  )
-                })}
-              </div>
-            </div>
-          ))}
-        </div>
-      </section>
-
-      <section className="tier-section">
-        <div className="section-title-row">
-          <div>
-            <span className="panel-kicker">Rarity Groups</span>
-            <h2>By Rarity</h2>
-          </div>
-        </div>
-        <div className="tier-rarity-grid">
-          {rarityHeadings.map((group) => (
-            <div key={group.label} className={`tier-rarity-group ${group.className}`}>
-              <h3>
-                {group.label} ({group.pokemon.length})
-              </h3>
-              <div>
-              {group.pokemon.map((p) => (
-                <Link
-                  key={p.id}
-                  href={`/wiki/pokemon/${p.id}`}
-                >
-                  <Image src={getTypeIcon(p.type)} alt={p.type} width={24} height={24} />
-                  <span>{p.name}</span>
-                </Link>
-              ))}
-              </div>
-            </div>
-          ))}
-        </div>
-      </section>
-
-      <section className="tier-section">
-        <div className="section-title-row">
-          <div>
-            <span className="panel-kicker">Role Groups</span>
-            <h2>By Role</h2>
+            <span className="panel-kicker">By Type</span>
+            <h2>Every Pokémon by Type</h2>
           </div>
         </div>
         <div className="tier-role-grid">
-          {byRole.map(({ role, pokemon }) => (
-            <div key={role}>
+          {byType.map((group) => (
+            <div key={group.label}>
               <h3>
-                {role} ({pokemon.length})
+                {group.label} ({group.entries.length})
               </h3>
               <div>
-                {pokemon
-                  .sort((a, b) => rarityOrder[a.rarity] - rarityOrder[b.rarity])
-                  .map((p) => (
-                    <Link
-                      key={p.id}
-                      href={`/wiki/pokemon/${p.id}`}
-                    >
-                      <Image src={getTypeIcon(p.type)} alt={p.type} width={24} height={24} />
-                      <span>{p.name}</span>
-                    </Link>
-                  ))}
+                {group.entries.map((entry) => (
+                  <Link key={entry.slug} href={pokedexHref(entry.slug)}>
+                    <img
+                      src={`/images/pokedex/${entry.slug}.webp`}
+                      alt={entry.name}
+                      width={24}
+                      height={24}
+                      loading="lazy"
+                      decoding="async"
+                    />
+                    <span>{entry.name}</span>
+                  </Link>
+                ))}
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section className="tier-section">
+        <div className="section-title-row">
+          <div>
+            <span className="panel-kicker">By Specialty</span>
+            <h2>Every Pokémon by Specialty</h2>
+          </div>
+        </div>
+        <div className="tier-role-grid">
+          {bySpecialty.map((group) => (
+            <div key={group.label}>
+              <h3>
+                {group.label} ({group.entries.length})
+              </h3>
+              <div>
+                {group.entries.map((entry) => (
+                  <Link key={entry.slug} href={pokedexHref(entry.slug)}>
+                    <img
+                      src={`/images/pokedex/${entry.slug}.webp`}
+                      alt={entry.name}
+                      width={24}
+                      height={24}
+                      loading="lazy"
+                      decoding="async"
+                    />
+                    <span>{entry.name}</span>
+                  </Link>
+                ))}
               </div>
             </div>
           ))}
@@ -315,10 +203,22 @@ export default function TierListPage() {
       <aside className="tier-note-panel">
         <h2>How to Read This Page</h2>
         <ul>
-          <li><strong>Rarity</strong> raises a Pokemon in this index because rare entries usually need more planning.</li>
-          <li><strong>Specialty</strong> is used as an editorial organizing field, not as proof of official strength.</li>
-          <li><strong>Role groups</strong> help readers jump to Pokemon pages and compare habitats, drops, and recipes.</li>
-          <li><strong>Ranking changes</strong> should replace this simple index only when official data or verified player testing supports a stronger model.</li>
+          <li>
+            <strong>Type</strong> is a published Pokémon attribute, recorded in the Pokédex after cross-checking
+            several references.
+          </li>
+          <li>
+            <strong>Specialty</strong> is the official Pokopia specialty recorded for each Pokémon, not an
+            editorial role assignment.
+          </li>
+          <li>
+            <strong>Links</strong> open the matching Pokédex entry, where the habitat requirements and source notes
+            are listed.
+          </li>
+          <li>
+            <strong>Ranking</strong> is deliberately absent. It will only appear here if an official source or
+            documented playtesting supports it.
+          </li>
         </ul>
       </aside>
     </main>

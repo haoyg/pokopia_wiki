@@ -1,103 +1,67 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import pokemonData from '@/data/pokemon.json'
-import habitatsData from '@/data/habitats.json'
+import { notFound } from 'next/navigation'
 import { canonicalUrl } from '@/lib/site'
-import { noIndexMetadata } from '@/lib/indexing'
-import { BreadcrumbJsonLd } from '@/components/seo/JsonLd'
-import { MediaReviewPlaceholder } from '@/components/media/MediaReviewPlaceholder'
+import { BreadcrumbJsonLd, ItemListJsonLd } from '@/components/seo/JsonLd'
 import { DataStatus } from '@/components/content/DataStatus'
+import { publishedPokedexDetailSlugs } from '@/lib/pokedexPublishing'
+import { findTagGroup, publishedTagGroups } from '@/lib/pokedexTags'
 
-const ALL_TYPES = ['Bug', 'Crystal', 'Dark', 'Dragon', 'Electric', 'Fairy', 'Fighting', 'Fire', 'Flying', 'Ghost', 'Grass', 'Ground', 'Ice', 'Normal', 'Poison', 'Psychic', 'Rock', 'Steel', 'Water']
-const ALL_SPECIALTIES = ['Assassin', 'Attacker', 'Defender', 'Speedster', 'Support', 'Tank']
-const ALL_RARITIES = ['common', 'uncommon', 'rare', 'legendary']
-
-const ALL_TAGS = [...ALL_TYPES, ...ALL_SPECIALTIES, ...ALL_RARITIES]
-
-const habitatNames = Object.fromEntries(habitatsData.map((h) => [h.id, h.name]))
-
-function shortText(text: string, length = 135) {
-  if (text.length <= length) return text
-  return `${text.slice(0, length).trim()}...`
-}
+const POKEDEX_REVIEWED_AT = 'November 5, 2026'
 
 type PageProps = {
   params: Promise<{ tag: string }>
 }
 
 export async function generateStaticParams() {
-  return ALL_TAGS.map((tag) => ({ tag }))
+  // Only the lowercase group keys are published. The old capitalized tag URLs
+  // ("/tags/Fire") are not exported: on a case-insensitive filesystem they
+  // collide with the canonical slug and overwrite each other.
+  return publishedTagGroups.map((group) => ({ tag: group.key }))
 }
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { tag } = await params
-  const title = `Pokopia ${tag} Pokemon – Complete ${tag} Type/Rarity/Role List | Pokopia Cloud`
-  const description = `Browse all Pokopia ${tag} Pokemon with this complete reference. Filter by habitat, rarity, and specialty role.`
-  const keywords = [tag, `pokopia ${tag}`, `pokopia ${tag.toLowerCase()} pokemon`]
+  const group = findTagGroup(tag)
+  if (!group) return { title: 'Pokemon Group Not Found' }
+
+  const title = `Pokopia ${group.label} ${group.category} Pokemon: Full List From the Verified Pokédex`
+  const description = `Every ${group.label} ${group.category.toLowerCase()} Pokemon in the source-checked Pokopia Pokédex, with types, specialties, and habitat requirements for all ${group.entries.length} entries.`
 
   return {
     title,
     description,
-    keywords,
-    alternates: { canonical: canonicalUrl(`/tags/${tag}`) },
-    robots: noIndexMetadata,
+    keywords: [
+      `pokopia ${group.label.toLowerCase()} pokemon`,
+      `pokopia ${group.category.toLowerCase()} list`,
+      `pokopia ${group.label.toLowerCase()}`,
+      'pokopia pokedex',
+    ],
+    openGraph: {
+      title,
+      description,
+      images: ['/og-image.svg'],
+      type: 'website',
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title,
+      description,
+      images: ['/og-image.svg'],
+    },
+    alternates: { canonical: canonicalUrl(`/tags/${group.key}`) },
   }
-}
-
-function filterPokemonByTag(tag: string) {
-  if (ALL_TYPES.includes(tag)) {
-    return pokemonData.filter((p) => p.type.split('/').includes(tag))
-  }
-  if (ALL_SPECIALTIES.includes(tag)) {
-    return pokemonData.filter((p) => p.specialty === tag)
-  }
-  if (ALL_RARITIES.includes(tag)) {
-    return pokemonData.filter((p) => p.rarity === tag)
-  }
-  return []
-}
-
-function getTagCategory(tag: string): string {
-  if (ALL_TYPES.includes(tag)) return 'Type'
-  if (ALL_SPECIALTIES.includes(tag)) return 'Specialty'
-  if (ALL_RARITIES.includes(tag)) return 'Rarity'
-  return 'Tag'
-}
-
-function getRelatedTags(tag: string) {
-  const related: { tag: string; category: string }[] = []
-  if (ALL_TYPES.includes(tag)) {
-    ALL_TYPES.forEach((t) => { if (t !== tag) related.push({ tag: t, category: 'Type' }) })
-  } else if (ALL_SPECIALTIES.includes(tag)) {
-    ALL_SPECIALTIES.forEach((s) => { if (s !== tag) related.push({ tag: s, category: 'Specialty' }) })
-  } else if (ALL_RARITIES.includes(tag)) {
-    ALL_RARITIES.forEach((r) => { if (r !== tag) related.push({ tag: r, category: 'Rarity' }) })
-  }
-  return related.slice(0, 12)
 }
 
 export default async function TagPage({ params }: PageProps) {
   const { tag } = await params
-  const filtered = filterPokemonByTag(tag)
-  const category = getTagCategory(tag)
-  const relatedTags = getRelatedTags(tag)
+  const group = findTagGroup(tag)
+  if (!group) notFound()
 
-  const validTag = ALL_TAGS.includes(tag)
-
-  if (!validTag) {
-    return (
-      <main className="page-shell">
-        <section className="page-hero">
-          <h1>Tag Not Found</h1>
-          <p>The tag "{tag}" is not a valid type, specialty, or rarity.</p>
-          <div style={{ marginTop: '1.5rem', display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
-            <Link href="/wiki/pokemon">Browse all Pokemon</Link>
-            <Link href="/tags">Browse all tags</Link>
-          </div>
-        </section>
-      </main>
-    )
-  }
+  const categoryWord = group.category.toLowerCase()
+  const relatedGroups = publishedTagGroups
+    .filter((entry) => entry.category === group.category && entry.key !== group.key)
+    .slice(0, 18)
 
   return (
     <main className="page-shell">
@@ -105,92 +69,106 @@ export default async function TagPage({ params }: PageProps) {
         items={[
           { name: 'Home', url: '/' },
           { name: 'Tags', url: '/tags' },
-          { name: tag, url: `/tags/${tag}` },
+          { name: `${group.label} ${group.category}`, url: `/tags/${group.key}` },
         ]}
+      />
+      <ItemListJsonLd
+        name={`Pokopia ${group.label} ${group.category} Pokemon`}
+        description={`Every ${group.label} ${categoryWord} Pokemon in the source-checked Pokopia Pokédex.`}
+        url={`/tags/${group.key}`}
+        items={group.entries.map((entry) => ({
+          name: entry.name,
+          url: publishedPokedexDetailSlugs.has(entry.slug) ? `/pokedex/${entry.slug}` : `/pokedex#${entry.slug}`,
+        }))}
       />
 
       <section className="page-hero">
-        <h1>Pokopia {tag} Pokemon</h1>
+        <h1>Pokopia {group.label} {group.category} Pokemon</h1>
         <p>
-          {filtered.length === 0
-            ? `No Pokemon found for ${tag}.`
-            : `Showing ${filtered.length} ${category.toLowerCase()} ${filtered.length === 1 ? 'Pokemon' : 'Pokemon'} tagged "${tag}" — browse by ${category.toLowerCase()}, filter by habitat, or explore related ${category.toLowerCase()} tags below.`}
+          {group.category === 'Type'
+            ? `This list holds every Pokemon in the source-checked Pokédex that carries the ${group.label} type: ${group.entries.length} entries, with the other type, specialty, and habitat fields recorded for each one.`
+            : `This list holds every Pokemon in the source-checked Pokédex whose official specialty is ${group.label}: ${group.entries.length} entries, with the other type, specialty, and habitat fields recorded for each one.`}{' '}
+          The counts come from the reviewed Pokédex records, not from an editorial role chart.
         </p>
       </section>
 
       <DataStatus
-        status="Unverified editorial database"
-        note="These entries are editorial planning data, not official or confirmed Pokemon records. Credited promotional images identify their media sources only and do not depict or verify the named entries or their gameplay claims."
-        updatedAt="July 21, 2026"
+        status="Verified Pokédex index"
+        note="Every Pokemon on this page comes from the source-checked Pokédex, where the name, type, specialty, and habitat fields were cross-checked against cited references before publication."
+        updatedAt={POKEDEX_REVIEWED_AT}
         showPolicyLink
       />
 
-      {filtered.length === 0 ? (
-        <div style={{ textAlign: 'center', padding: '3rem 1rem' }}>
-          <p style={{ fontSize: '1.1rem', marginBottom: '1.5rem' }}>
-            No Pokemon match the tag <strong>{tag}</strong>. This may be a placeholder tag in the database.
-          </p>
-          <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
-            <Link href="/wiki/pokemon">Browse all Pokemon</Link>
-            <Link href="/tools/spawn-tracker">Open Spawn Tracker</Link>
-            <Link href="/tags">Browse all tags</Link>
-          </div>
-        </div>
-      ) : (
+      <section style={{ marginBottom: '3rem' }}>
+        <h2 style={{ fontSize: '1.5rem', marginBottom: '1rem' }}>
+          All {group.label} {categoryWord} Pokemon ({group.entries.length})
+        </h2>
         <div className="pokemon-grid">
-          {filtered.map((p) => (
-            <Link key={p.id} href={`/wiki/pokemon/${p.id}`} className="card">
-              <MediaReviewPlaceholder label="Pokémon media pending review" />
-              <h3 className="index-card-title index-card-title-center">{p.name}</h3>
-              <p className="index-card-meta">{p.type}</p>
-              <p className="index-card-submeta">{p.specialty} · {habitatNames[p.habitat] || p.habitat}</p>
-              <p className="index-card-summary">{shortText(p.overview, 135)}</p>
-              <dl className="index-card-facts">
-                <div>
-                  <dt>Food</dt>
-                  <dd>{p.favorite_food}</dd>
-                </div>
-                <div>
-                  <dt>Window</dt>
-                  <dd>{p.spawn_time} / {p.weather}</dd>
-                </div>
-                <div>
-                  <dt>Drops</dt>
-                  <dd>{p.drops}</dd>
-                </div>
-              </dl>
-              <div className="index-card-badges index-card-badges-center">
-                <span className={`rarity ${p.rarity}`}>{p.rarity}</span>
+          {group.entries.map((entry) => (
+            <Link
+              key={entry.slug}
+              href={publishedPokedexDetailSlugs.has(entry.slug) ? `/pokedex/${entry.slug}` : `/pokedex#${entry.slug}`}
+              className="card"
+            >
+              <div style={{ width: 64, height: 64, margin: '0 auto', background: 'var(--color-bg-alt)', borderRadius: 'var(--radius-md)', overflow: 'hidden' }}>
+                <img
+                  src={`/images/pokedex/${entry.slug}.webp`}
+                  alt={entry.name}
+                  width={64}
+                  height={64}
+                  loading="lazy"
+                  decoding="async"
+                  style={{ width: '100%', height: '100%', objectFit: 'contain' }}
+                />
               </div>
+              <h3 className="index-card-title index-card-title-center">{entry.name}</h3>
+              <p className="index-card-meta">{entry.types.join(' / ')}</p>
+              <p className="index-card-submeta">Specialty: {entry.specialties.join(' / ')}</p>
+              <p className="index-card-submeta">Habitat: {entry.habitats.join(' / ')}</p>
             </Link>
           ))}
         </div>
-      )}
+      </section>
 
-      {relatedTags.length > 0 && (
-        <section style={{ marginTop: '3rem', paddingTop: '2rem', borderTop: '1px solid #eee' }}>
-          <h2 style={{ fontSize: '1.25rem', marginBottom: '1rem' }}>Related {category} Tags</h2>
-          <div style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap' }}>
-            {relatedTags.map((rt) => (
-              <Link
-                key={rt.tag}
-                href={`/tags/${rt.tag}`}
-                style={{
-                  display: 'inline-block',
-                  padding: '0.35rem 0.85rem',
-                  background: '#f0f4f8',
-                  borderRadius: '4px',
-                  color: '#333',
-                  textDecoration: 'none',
-                  fontSize: '0.9rem',
-                }}
-              >
-                {rt.tag}
-              </Link>
-            ))}
-          </div>
-        </section>
-      )}
+      <section style={{ marginBottom: '3rem' }}>
+        <h2 style={{ fontSize: '1.5rem', marginBottom: '1rem' }}>
+          More {categoryWord} groups
+        </h2>
+        <p style={{ marginTop: 0 }}>
+          Compare this {group.label} {categoryWord} list with the other {categoryWord} groups built from the same
+          reviewed Pokédex records.
+        </p>
+        <div style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap' }}>
+          {relatedGroups.map((entry) => (
+            <Link
+              key={entry.key}
+              href={`/tags/${entry.key}`}
+              style={{
+                display: 'inline-block',
+                padding: '0.35rem 0.85rem',
+                background: 'var(--color-bg-alt)',
+                borderRadius: '4px',
+                color: 'var(--color-text)',
+                textDecoration: 'none',
+                fontSize: '0.9rem',
+              }}
+            >
+              {entry.label} ({entry.entries.length})
+            </Link>
+          ))}
+        </div>
+      </section>
+
+      <section style={{ marginBottom: '3rem' }}>
+        <h2 style={{ fontSize: '1.5rem', marginBottom: '1rem' }}>Read the source notes</h2>
+        <p style={{ marginTop: 0 }}>
+          The {group.label} {categoryWord} list is a view over the Pokédex, not a separate database. Each Pokemon opens
+          its reviewed record, and the index page lists the references the records were checked against.
+        </p>
+        <Link href="/pokedex" style={{ display: 'inline-block', marginTop: '0.5rem' }}>
+          Open the verified Pokédex
+        </Link>
+      </section>
     </main>
   )
 }

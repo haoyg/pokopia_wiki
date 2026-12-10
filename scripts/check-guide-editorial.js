@@ -19,6 +19,7 @@
 
 const fs = require('fs')
 const path = require('path')
+const { isIndexableGuide } = require('./lib/indexing')
 
 const root = path.join(__dirname, '..')
 
@@ -48,6 +49,22 @@ const habitats = readJson('src/data/habitats.json')
 const recipes = readJson('src/data/recipes.json')
 const items = readJson('src/data/items.json')
 const materials = readJson('src/data/materials.json')
+const verifiedPokedex = readJson('src/data/pokedex-verified.json')
+
+const verifiedPokedexSlugs = new Set(verifiedPokedex.pokemon.map((entry) => entry.slug))
+
+// A published guide is linked from its siblings when they cite the same
+// official pages, because the guide template renders "Related source-backed
+// guides" from that shared source list.
+function hasSharedSourceSibling(guide) {
+  const guideSources = new Set((guide.sources || []).map((source) => source.url).filter(Boolean))
+  if (guideSources.size === 0) return false
+  return guides.some((other) => {
+    if (other.slug === guide.slug) return false
+    if (!isIndexableGuide(other)) return false
+    return (other.sources || []).some((source) => guideSources.has(source.url))
+  })
+}
 
 const pokemonIds = new Set(pokemon.map((entry) => entry.id))
 const habitatIds = new Set(habitats.map((entry) => entry.id))
@@ -130,7 +147,14 @@ function isIndexable(guide) {
   return hasGuideStatus && hasValidDate && !isExplicitlyNoindex(guide)
 }
 
-const KNOWN_STATUSES = ['source-backed guide', 'reference guide', 'unverified editorial guide']
+const KNOWN_STATUSES = [
+  'source-backed guide',
+  'community source guide',
+  'reference guide',
+  'unverified editorial guide',
+  'community guide copy',
+  'editorial planning guide',
+]
 
 function auditProvenance(guide) {
   const status = String(guide.data_status || '').trim().toLowerCase()
@@ -405,15 +429,47 @@ function auditInternalLinks(guide) {
     related_items: { values: ids(guide.related_items), known: recipeIds, label: 'recipe' },
   }
 
-  const populated = Object.values(related).filter((entry) => entry.values.length > 0).length
+  // An indexable guide cannot link the quarantined pkm### planning records, so
+  // its Pokémon links come from the verified Pokédex instead. The guide template
+  // renders those as "Pokémon in the verified Pokédex" cards.
+  const relatedPokedex = ids(guide.related_pokedex).filter((slug) => verifiedPokedexSlugs.has(slug))
+
+  // An indexable guide may only link the verified Pokédex: the pkm### records
+  // are quarantined, and so are the /wiki habitat and recipe pages. Counting
+  // populated *fields* would therefore report every published guide as
+  // under-linked, so for those guides the check counts the entity links the
+  // page actually renders.
+  const indexable = isIndexable(guide)
+  const populated = indexable
+    ? relatedPokedex.length
+    : [
+      ...Object.values(related).filter((entry) => entry.values.length > 0).map(() => true),
+      relatedPokedex.length > 0,
+    ].filter(Boolean).length
+
   if (populated === 0) {
-    report('high', 'Internal links', guide, 'no related pokemon, habitats, or items',
-      'The internal linking rule is the site’s main SEO mechanism; an unlinked guide is a dead end for both crawlers and readers.',
-      'Link every entity the guide actually names.')
-  } else if (populated < 2) {
-    report('medium', 'Internal links', guide, `only ${populated} of 3 related-entity fields populated`,
-      'Sparse linking limits how much authority flows between the guide and the wiki entries it depends on.',
-      'Add the other entity types the guide references.')
+    // A guide with no entity links is still linked from its sibling guides when
+    // they share a source URL, because the template renders those as related
+    // source-backed guides.
+    const sharedSource = hasSharedSourceSibling(guide)
+    if (sharedSource) {
+      report('low', 'Internal links', guide, 'no related pokemon, habitats, items, or Pokédex entries',
+        'The page is not orphaned because sibling guides with the same sources link to it, but it sends no link equity of its own.',
+        'Name the entities the guide actually discusses and add them to related_pokedex.')
+    } else {
+      report('high', 'Internal links', guide, 'no related pokemon, habitats, items, or Pokédex entries',
+        'The internal linking rule is the site’s main SEO mechanism; an unlinked guide is a dead end for both crawlers and readers.',
+        'Link every entity the guide actually names.')
+    }
+  } else if (indexable ? populated < 2 : populated < 2) {
+    report('medium', 'Internal links', guide,
+      indexable
+        ? `only ${populated} verified Pokédex link(s)`
+        : `only ${populated} related-entity field(s) populated`,
+      'Sparse linking limits how much authority flows between the guide and the entries it depends on.',
+      indexable
+        ? 'Name the Pokémon the guide actually discusses and add them to related_pokedex.'
+        : 'Add the other entity types the guide references.')
   }
 
   for (const [field, entry] of Object.entries(related)) {
@@ -434,13 +490,13 @@ function auditInternalLinks(guide) {
   }
 
   const prose = guideProse(guide)
-  const namedPokemon = pokemon.filter((entry) => entry.name && occurrences(prose, entry.name) > 0)
-  const linkedPokemon = new Set(ids(guide.related_pokemon))
-  const unlinked = namedPokemon.filter((entry) => !linkedPokemon.has(entry.id))
+  const namedPokemon = verifiedPokedex.pokemon.filter((entry) => entry.name && occurrences(prose, entry.name) > 0)
+  const linkedPokemon = new Set(relatedPokedex)
+  const unlinked = namedPokemon.filter((entry) => !linkedPokemon.has(entry.slug))
   if (unlinked.length > 2) {
     report('medium', 'Internal links', guide, `names ${unlinked.length} unlinked pokemon: ${unlinked.slice(0, 6).map((entry) => entry.name).join(', ')}`,
-      'Entities mentioned in the body but missing from related_pokemon lose the link that would carry the reader to the wiki entry.',
-      'Add the mentioned pokemon to related_pokemon, or drop the passing mention.')
+      'Entities mentioned in the body but missing from the verified Pokédex links lose the link that would carry the reader to the entry.',
+      'Add the mentioned pokemon to related_pokedex, or drop the passing mention.')
   }
 }
 
@@ -483,7 +539,11 @@ function auditProse(guide) {
   const isListingPage = proseSentences.length > 80 && medianSentence < 10
   if (isListingPage) return
 
-  const openings = proseSentences.map((sentence) => words(sentence).slice(0, 2).join(' ').toLowerCase()).filter(Boolean)
+  // Version strings such as "ver. 3.0.0" are not sentence openings, so they
+  // are stripped before the first two words are compared.
+  const openings = proseSentences
+    .map((sentence) => words(sentence.replace(/\b\d+\.\d+(?:\.\d+)?\b/g, ' ')).slice(0, 2).join(' ').toLowerCase())
+    .filter(Boolean)
   const openingCounts = openings.reduce((accumulator, opening) => {
     accumulator[opening] = (accumulator[opening] || 0) + 1
     return accumulator

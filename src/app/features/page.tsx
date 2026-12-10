@@ -38,6 +38,13 @@ const featuredTopics = [
     readTime: '6 min',
   },
   {
+    href: '/features/pokopia-guide-app',
+    title: 'Pokopia Guide App — Pokopia Wiki and Planning Tools',
+    excerpt: 'Pokopia Portal is a structured free guide app for Pokopia players: the verified Pokédex, source-backed guides, type lists, and planning tools in any browser.',
+    category: 'Site Guide',
+    readTime: '4 min',
+  },
+  {
     href: '/official/gameplay-overview',
     title: 'Official Gameplay Overview',
     excerpt: 'Confirmed gameplay details from Nintendo and Pokémon sources, separated from editorial route advice.',

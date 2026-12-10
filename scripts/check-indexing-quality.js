@@ -5,6 +5,7 @@ const {
   isIndexableDatabaseEntry,
   isIndexableGuide,
 } = require('./lib/indexing')
+const { isFutureDate } = require('./lib/dates')
 
 const root = path.join(__dirname, '..')
 const issues = []
@@ -122,7 +123,7 @@ if (fs.existsSync(sitemapPath)) {
       sitemapLastModified.set(pagePath, lastModified)
       const normalizedDate = new Date(lastModified)
       assert(!Number.isNaN(normalizedDate.getTime()), `sitemap contains invalid lastmod for ${pagePath}: ${lastModified}`)
-      assert(normalizedDate <= new Date(), `sitemap contains future lastmod for ${pagePath}: ${lastModified}`)
+      assert(!isFutureDate(lastModified), `sitemap contains future lastmod for ${pagePath}: ${lastModified}`)
     }
     assert(!seen.has(url), `sitemap contains duplicate URL: ${url}`)
     seen.add(url)

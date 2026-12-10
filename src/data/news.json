@@ -1,13 +1,64 @@
 [
   {
+    "id": "news019",
+    "title": "Pokopia Expansion Pass Part 2: Dazzling Decorations Arrives December 9, 2026",
+    "seo_title": "Pokopia Expansion Pass Part 2: Dazzling Decorations",
+    "seo_description": "Pokemon Pokopia Expansion Pass Part 2, Dazzling Decorations, is available from December 9, 2026 and needs the ver. 3.0.0 free software update. Here is what the official page confirms.",
+    "slug": "pokopia-expansion-pass-part-2-dazzling-decorations",
+    "category": "official",
+    "excerpt": "The official Pokemon Pokopia Expansion Pass page lists Part 2, Dazzling Decorations, as available from December 9, 2026, requiring the ver. 3.0.0 free software update and three unlock conditions.",
+    "content": "The official Pokemon Pokopia Expansion Pass page carries the heading \"Pokemon Pokopia Expansion Pass - Part 2: Dazzling Decorations Available December 9, 2026\", and it states that the ver. 3.0.0 free software update must be applied before the paid content can be played. The version requirement is the first thing to check, because it is free and it gates everything else in Part 2.\n\nWhat Part 2 adds is listed on the same page: Pokemon accessories, new friends, new furniture, and additional Pokemon. The page is equally clear about what it does not add: \"No new town will be introduced in Part 2.\" That is the sharpest difference from Part 1, Bubbly Basin, which is the town-building part of the pass.\n\nAccess is gated by three conditions in total. Beyond the ver. 3.0.0 update, the page lists completing the \"Raise the environment level!\" and \"Rebuild the Pokemon Center!\" requests in Withered Wasteland, and clearing Drifloon's \"Find a doll!\" request. These are separate from the Part 1 conditions, so a player who has already started Bubbly Basin still has work to do for Part 2.\n\nPart 1 remains available. The official page lists Bubbly Basin as available and states its access conditions as the \"Raise the environment level!\" request in Bleak Beach and learning the Dive move from the free update. The same page lists the Expansion Pass purchase bonuses: a recipe for dynamic Ditto print blocks, wallpaper, and a code for 30 rare Pokemon ingots, with a purchase deadline of August 31, 2027 and code validity through September 30, 2027.\n\nPart 3 is the announced next step. The official page states that Part 3 is coming in 2027 and that it comes with a new town to explore and rebuild. It gives no part name, no release date, and no content list, so the details of Part 3 are not known yet and this article does not speculate about them.\n\nThe practical order for a player who wants everything is short. Apply the free ver. 3.0.0 update, then clear the Withered Wasteland requests and Drifloon's request for Part 2, and the Bleak Beach request for Part 1. After that, the only remaining decisions are which part to buy and when. Regional Nintendo eShop pages can add pricing and eligibility details that the expansion page does not list, so read your region's store page before purchasing.",
+    "source_label": "Official Pokemon Pokopia Expansion Pass Page",
+    "source_url": "https://pokopia.pokemon.com/en-us/expansion/",
+    "source_type": "Official",
+    "verified_status": "Official DLC page",
+    "published_at": 1796774400,
+    "updated_at": "2026-12-10",
+    "image_url": "",
+    "image_alt": "Editorial cover card for the Pokemon Pokopia Expansion Pass Part 2 Dazzling Decorations source roundup",
+    "related_pokemon": "",
+    "related_habitats": "",
+    "related_guides": "bubbly-basin-expansion-access-guide,expansion-pass-bonus-claim-guide,dive-unlock-requirements-guide",
+    "source_review_notes": [
+      "Primary source: Official Pokemon Pokopia Expansion Pass Page, read on December 10, 2026.",
+      "Part status, version requirement, and request conditions are quoted from that page.",
+      "This article summarizes the linked source and links readers to the official page for exact wording."
+    ],
+    "claim_limits": [
+      "Do not describe Part 2 as adding a town; the official page states that no new town is introduced in Part 2.",
+      "Do not treat the ver. 3.0.0 free software update as part of the paid Expansion Pass.",
+      "Do not add item names, prices, or regional bonus eligibility beyond the official expansion page wording."
+    ],
+    "recheck_triggers": [
+      "The official Expansion Pass page changes Part 2 content, the version requirement, or the unlock conditions.",
+      "Nintendo eShop pages add pricing, bundle, or purchase-condition details for Part 2.",
+      "Part 3 receives a name or a release date."
+    ],
+    "confirmed_facts": [
+      "Pokemon Pokopia Expansion Pass Part 2, Dazzling Decorations, is available from December 9, 2026.",
+      "The ver. 3.0.0 free software update must be applied before playing Part 2.",
+      "Part 2 adds Pokemon accessories, new friends, new furniture, and additional Pokemon.",
+      "The official page states that no new town is introduced in Part 2.",
+      "Part 2 access also requires the \"Raise the environment level!\" and \"Rebuild the Pokemon Center!\" requests in Withered Wasteland and Drifloon's \"Find a doll!\" request.",
+      "Part 1, Bubbly Basin, is listed as available and requires the \"Raise the environment level!\" request in Bleak Beach and the Dive move from the free update.",
+      "The official page lists Part 3 for 2027 with a new town to explore and rebuild."
+    ],
+    "reader_takeaways": [
+      "Apply the free ver. 3.0.0 update before checking Part 2 content; it is the first gate and it costs nothing.",
+      "Bubbly Basin and Dazzling Decorations have different unlock conditions, so clearing one does not open the other.",
+      "Bonus code deadlines are printed on the official page: purchase by August 31, 2027, redeem by September 30, 2027."
+    ],
+    "data_status_note": "This is a reviewed official-source summary of Expansion Pass Part 2. Content lists, the version requirement, and request conditions must be rechecked against the official Expansion Pass page before purchase."
+  },
+  {
     "id": "news016",
-    "title": "Pokopia Dive Update: How to Unlock Dive and Explore Underwater",
-    "seo_title": "Pokopia Dive Update: Unlock Dive",
-    "seo_description": "Official Pokopia Dive update details: release window, unlock requirements, Surf requirement, Bleak Beach request, and what underwater exploration changes.",
+    "title": "Pokopia Dive Update: How to Unlock the Dive Move and What It Opens Up",
+    "seo_title": "Pokopia Dive Update",
+    "seo_description": "The free Pokemon Pokopia Dive update is available now. Learning Dive needs the Bleak Beach request, the ability to jump, and Surf, and it lets Ditto move underwater.",
     "slug": "pokopia-dive-update-how-to-unlock-dive",
     "category": "official",
-    "excerpt": "The free Pokopia Dive update is scheduled for August 2026 and lets Ditto explore underwater after clearing specific Bleak Beach and Surf requirements.",
-    "content": "The Dive Update represents one of the most significant additions to Pokopia's exploration mechanics since the game's launch, introducing the Dive move as a core gameplay capability that opens up entirely new areas of the game world. Officially announced for an August 2026 release, this update transforms how players think about environmental progression and creates genuine excitement around the prospect of finally accessing the underwater locations that have been visible but unreachable since the game's initial release. The development team has been hinting at Dive-related content for months, and the confirmation that the update is arriving in August has validated the community's hopes that significant new content was indeed on the way. Players who have been watching the game's roadmap closely will recognize this as a major milestone that reflects the team's commitment to continuous improvement and expansion.\n\nUnlocking the Dive ability will require players to meet specific criteria that the official communications have outlined in detail, with the development team emphasizing that the unlock process should feel like a genuine achievement rather than simply purchasing or clicking through a menu option. The unlock involves demonstrating proficiency with water-based Pokemon, completing certain story objectives that serve as narrative justification for why Dive becomes available at that particular moment, and demonstrating an understanding of the safety protocols that govern underwater exploration in the game world. This approach reflects mature game design thinking that ties mechanical progression to narrative coherence, making the moment when Dive becomes available feel earned and significant rather than arbitrary and convenient.\n\nThe Ditto-specific ability that has been mentioned in connection with the Dive Update deserves special attention from players who have invested in this shapeshifting Pokemon. For dedicated Ditto fans, the connection between Dive and Ditto creates interesting possibilities that the archived official notes begin to explore in detail. The specific mechanics of how Ditto's ability interacts with Dive and the new underwater environments represent an exciting opportunity for players who enjoy niche Pokemon and unconventional team compositions. The development team has shown appreciation for the dedicated Ditto enthusiasts in the community by creating content that validates their investment in a Pokemon that has sometimes been considered a novelty rather than a serious competitive choice.\n\nThe new areas accessible with Dive constitute a substantial addition to Pokopia's explorable content, with the official notes confirming that multiple underwater locations will be available at launch with more planned for future updates. These areas are not simply reskins of existing environments but have been designed from the ground up to take advantage of Dive's unique capabilities and the challenges that underwater exploration presents. Players can expect to encounter new Pokemon that have adapted to aquatic environments, environmental puzzles that require creative use of Dive and related water abilities, and resources that can only be obtained through underwater exploration. The scale of this new content suggests significant development investment and reinforces the team's message that Dive is not a gimmick but a fundamental expansion of what Pokopia offers.\n\nImportantly, the Dive Update will be released as a free update for all players, a decision that the development team has explicitly highlighted as reflecting their commitment to the game's core community. This means that players who purchased Pokopia at launch or at any point in the interim will receive Dive and access to all the underwater content without additional payment—a generosity that stands in contrast to some competitors who have chosen to monetize core gameplay additions through paid expansions. For players who have been waiting for the right moment to dive back into Pokopia or for new players considering joining the community, August 2026 represents an ideal entry point that will only become more compelling as the Dive Update adds its substantial new content to an already rich game world.",
+    "excerpt": "The free Pokemon Pokopia Dive update is available now. Learning Dive requires the Bleak Beach request, the ability to jump, and the Surf move.",
+    "content": "The official Pokemon Pokopia update page now reads \"Free Software Update Available Now\" and states that the underwater update is available to everyone who plays Pokemon Pokopia. That means Dive is not part of the paid Expansion Pass, and it does not need a purchase or a pre-order to reach.\n\nThe update page states the effect plainly: \"By learning Dive, Ditto can move around freely underwater!\" Dive is a move that Ditto learns, and the pages about it treat it as a single unlock with three conditions: completing the request \"Raise the environment level!\" in Bleak Beach, having the ability to jump, and knowing the move Surf.\n\nThose three conditions are the whole checklist. The Bleak Beach request is the narrative gate, the jump ability is a movement requirement, and Surf is the move you already need for water. Because the update page does not describe underwater spawn tables, item lists, or specific routes, this article does not add them. When the official pages describe what sits underwater, that material belongs in a separate guide with its own source check.\n\nThe underwater town is a separate purchase. The Expansion Pass DLC page lists Bubbly Basin as the paid part that develops an underwater town, and it lists the same Bleak Beach request plus the Dive move as its access conditions. In other words, the free update supplies the move, and the paid pass supplies the town. Players who want the town still need the Expansion Pass; players who only want Dive do not.\n\nFor anyone who looked at this update before it shipped and set it aside, the practical order is short: apply the free update, clear the Bleak Beach request, make sure Ditto can jump and knows Surf, and then decide whether the paid Expansion Pass is worth it for your playstyle. Regional eShop pages may add their own pricing and eligibility details, so check the store page for your region before buying.",
     "source_label": "Official Pokemon Pokopia Update Page",
     "source_url": "https://pokopia.pokemon.com/en-us/update/",
     "source_type": "Official",
@@ -21,35 +72,35 @@
     "image_original_media": "Nintendo official Pokémon Pokopia screenshot",
     "related_pokemon": "pkm023",
     "related_habitats": "hab011,hab003",
-    "related_guides": "water-type-team-build,best-habitat-type-pokopia,best-starter-pokemon",
+    "related_guides": "dive-unlock-requirements-guide,how-to-build-first-house",
     "source_review_notes": [
       "Primary source: Official Pokemon Pokopia Update Page.",
       "Source type is recorded as Official and should be checked before this article is treated as current.",
       "This article summarizes the linked source and should link readers to official or clearly labeled context for exact wording."
     ],
     "claim_limits": [
-      "Do not treat the August 2026 update window as a precise launch date unless the official update page states one.",
-      "Do not merge the free Dive update with paid Bubbly Basin Expansion Pass content.",
-      "Do not add underwater spawn, reward, or route details until an official source or reviewed testing supports them."
+      "Do not describe Dive as part of the paid Expansion Pass; the update page lists it separately from the Expansion Pass DLC.",
+      "Do not add underwater spawn tables, item lists, or route details that the update page does not state.",
+      "Do not present the underwater town from the paid Expansion Pass as free content."
     ],
     "recheck_triggers": [
-      "The official update page changes the release window, Dive unlock requirements, Surf requirement, or Bleak Beach request wording.",
-      "Nintendo or Pokemon publishes launch notes for the Dive update.",
-      "A guide cites this page for underwater route, spawn, or progression requirements."
+      "The official update page changes the availability wording or the Dive unlock conditions.",
+      "A future official page lists underwater locations, spawns, or items.",
+      "The Expansion Pass page changes what the Dive update unlocks on its own."
     ],
     "confirmed_facts": [
-      "The official Pokémon Pokopia update page lists the underwater exploration update for August 2026.",
-      "The update is available to everyone who owns Pokémon Pokopia.",
-      "Dive lets Ditto move underwater.",
-      "Learning Dive requires the “Raise the environment level!” request in Bleak Beach, the ability to jump, and Surf."
+      "The official Pokemon Pokopia update page lists a free software update that is available now to everyone who plays Pokemon Pokopia.",
+      "By learning Dive, Ditto can move around freely underwater.",
+      "Learning Dive requires completing the request \"Raise the environment level!\" in Bleak Beach.",
+      "Learning Dive also requires the ability to jump and knowing the move Surf."
     ],
     "reader_takeaways": [
-      "Treat August 2026 as a release window, not a confirmed day, until the official page provides one.",
-      "Keep the free Dive update separate from the paid Bubbly Basin Expansion Pass when planning a purchase.",
-      "Do not rely on this page for underwater spawn, reward, or route details until an official source or documented testing supports them."
+      "Dive is free and live now, so there is no reason to wait for a launch window before applying it.",
+      "The Bleak Beach request, the jump ability, and Surf are the three conditions the official page lists.",
+      "The underwater town in the Expansion Pass is a separate paid purchase from the Dive update."
     ],
     "data_status_note": "This is a reviewed official-source update. Confirmed facts are limited to the linked Pokémon page; route advice and future underwater details remain outside its scope.",
-    "updated_at": "2026-07-16",
+    "updated_at": "2026-12-10",
     "image_rights_status": "retired-no-publication",
     "image_usage_basis": "Retired from the public site on 2026-07-21 because commercial ad-supported reuse rights were not verified.",
     "image_rights_reviewed_at": "2026-07-21",
@@ -57,13 +108,13 @@
   },
   {
     "id": "news015",
-    "title": "Pokopia Expansion Pass Bubbly Basin: Release Window, Bonuses, and Requirements",
+    "title": "Pokopia Expansion Pass Bubbly Basin: What Part 1 Ships and What Comes Next",
     "seo_title": "Pokopia Expansion Pass Bubbly Basin",
-    "seo_description": "Official Pokopia Expansion Pass details for Bubbly Basin, including the August 2026 release window, purchase bonuses, rare Pokemetal ingots, and what is included.",
+    "seo_description": "Pokemon Pokopia Expansion Pass Part 1, Bubbly Basin, is available now and needs the free Dive update plus the Bleak Beach request. Part 2 shipped December 9, 2026 and Part 3 is listed for 2027.",
     "slug": "pokopia-expansion-pass-bubbly-basin-bonuses",
     "category": "official",
-    "excerpt": "Pokopia's Expansion Pass Part 1, Bubbly Basin, is planned for August 2026 with an underwater town, new items, new Pokemon friends, and early purchase bonuses.",
-    "content": "The Pokopia Expansion Pass has been officially announced, and at its center lies the stunning new habitat of Bubbly Basin—a location that has generated excitement since it was first teased in the game's roadmap several months ago. This new habitat represents a significant addition to the Pokopia world, both geographically and mechanically, introducing players to an entirely new biome that brings with it fresh gameplay possibilities, undiscovered Pokémon encounters, and environmental puzzles that will test even the most seasoned players. The announcement of Bubbly Basin as the Expansion Pass's headline feature confirms that the development team has been working on ambitious content that extends the game's scope well beyond what players might have expected from a standard update cycle.\n\nThe release window for the Bubbly Basin expansion has been officially set for late 2026, a timeline that gives the development team adequate time to polish the new content while also allowing the community to build anticipation in a controlled and sustainable way. The choice of a late 2026 release aligns with the game's established content calendar and gives players something substantial to look forward to in the latter half of the year. For players who have been following the game's development closely, the announcement validates months of speculation and teases that suggested something bigger than a simple patch was on the horizon. The fact that Bubbly Basin warranted an Expansion Pass rather than a free update signals the scale of what players can expect.\n\nExactly what the Expansion Pass includes has been detailed in official communications that make clear this is a premium offering designed for players who want the complete Pokopia experience. In addition to the Bubbly Basin habitat itself, the pass encompasses a suite of cosmetic items, early access to future Expansion Pass content, and exclusive in-game titles and avatar customization options that allow pass holders to display their support for ongoing development. The development team has been transparent about the pass's value proposition, breaking down exactly what buyers receive at each tier and making it clear that the base game will continue to receive updates and support regardless of Expansion Pass sales. This transparency reflects a mature approach to monetizing ongoing content that respects player investment while ensuring the game's core experience remains accessible.\n\nThe pricing structure for the Expansion Pass has been designed with both new players and existing owners in mind, with the development team acknowledging the importance of not alienating the community that has supported the game from launch. New players who purchase Pokopia after the Expansion Pass releases will have the option to buy the base game and pass together in a bundle at a price that represents savings compared to buying each component separately, while existing players can purchase the pass as an add-on that immediately unlocks access to Bubbly Basin and all other included content. This approach recognizes that player bases are not monolithic and that different people have different relationships with ongoing games—a nuance that many live-service titles fail to address adequately. The team has also indicated that individual pieces of Expansion Pass content may become available for separate purchase at a later date, giving players who only want specific elements a more flexible path forward.\n\nFor players who are deciding whether to invest in the Expansion Pass, the arrival of Bubbly Basin represents both a destination and a beginning—new areas to explore, new Pokémon to discover, and new systems to master, all built on the foundation that has made Pokopia compelling since launch. The late 2026 release window means that players have time to prepare financially and otherwise for the expansion, and smart players will be using the intervening months to catch up on any content they may have missed, clear out their in-game inventories, and otherwise prepare for what promises to be one of the most substantial updates in the game's history. Whether you are a dedicated player seeking every new experience or a more casual fan curious about what the fuss is all about, Bubbly Basin and the Expansion Pass represent Pokopia's commitment to delivering a living, evolving game world that rewards continued engagement.",
+    "excerpt": "Expansion Pass Part 1, Bubbly Basin, is available now and needs the free Dive update plus the Bleak Beach request. Part 2, Dazzling Decorations, arrived December 9, 2026, and Part 3 is listed for 2027.",
+    "content": "The official Pokemon Pokopia Expansion Pass page states that the paid expansion is available on the Nintendo eShop, and it now lists every part by name. Part 1, Bubbly Basin, is available; Part 2, Dazzling Decorations, is available from December 9, 2026; and Part 3 is listed as coming in 2027 with a new town to explore and rebuild.\n\nPart 1 is the underwater town. The page describes it as content where players develop the underwater town of Bubbly Basin, and it lists the access conditions: complete the request \"Raise the environment level!\" in Bleak Beach and learn the Dive move from the free update. Both conditions have to be met before the town is available, which is why the free Dive update is the practical first step for any player who plans to buy the pass.\n\nThe pass also carries purchase bonuses. The official page lists a recipe for dynamic Ditto print blocks and wallpaper, plus a code for 30 rare Pokemon ingots. The page states a purchase deadline of August 31, 2027 and code validity through September 30, 2027. Those are the dates the page prints, and they are the dates to plan around if the ingot code matters to you.\n\nPart 2 is the decoration and friend update. The official page describes it as adding Pokemon accessories, new friends, new furniture, and additional Pokemon, and it is explicit about the limit: \"No new town will be introduced in Part 2.\" Part 2 also requires the ver. 3.0.0 free software update before the paid content can be played, along with the \"Raise the environment level!\" and \"Rebuild the Pokemon Center!\" requests in Withered Wasteland and Drifloon's \"Find a doll!\" request.\n\nPart 3 is announced but not detailed. The official page says Part 3 is coming in 2027 and that it brings a new town to explore and rebuild, and it gives no name, date, or content list. This article does not guess at those details; the expansion page is the source to recheck when Nintendo publishes more.\n\nFor readers deciding what to buy, the honest summary is that Part 1 and Part 2 are both available now, Part 2 is the cheaper-feeling content set because it adds items and friends rather than a town, and Part 3 is the next town-sized release. Regional eShop listings can add pricing and bundle terms that the expansion page does not state, so read your region's store page before purchase.",
     "source_label": "Official Pokemon Pokopia Expansion Pass Page",
     "source_url": "https://pokopia.pokemon.com/en-us/expansion/",
     "source_type": "Official",
@@ -77,36 +128,38 @@
     "image_original_media": "Nintendo official Pokémon Pokopia screenshot",
     "related_pokemon": "pkm023",
     "related_habitats": "hab003,hab011",
-    "related_guides": "water-type-team-build,best-habitat-type-pokopia,complete-recipe-list",
+    "related_guides": "bubbly-basin-expansion-access-guide,expansion-pass-bonus-claim-guide,dive-unlock-requirements-guide",
     "source_review_notes": [
       "Primary source: Official Pokemon Pokopia Expansion Pass Page.",
       "Source type is recorded as Official and should be checked before this article is treated as current.",
       "This article summarizes the linked source and should link readers to official or clearly labeled context for exact wording."
     ],
     "claim_limits": [
-      "Do not describe paid DLC content as part of the free Dive update or base game.",
-      "Do not generalize purchase bonuses, code deadlines, or rare Pokemetal ingot availability across all regions without regional support.",
-      "Do not add item, Pokemon, or underwater town details beyond the official expansion page wording."
+      "Do not describe paid Expansion Pass content as part of the free Dive update or the base game.",
+      "Do not generalize purchase bonuses, code deadlines, or rare ingot availability across all regions without regional support.",
+      "Do not add item, Pokemon, or town details beyond the official expansion page wording."
     ],
     "recheck_triggers": [
       "The official Expansion Pass page changes release timing, bonus terms, eligibility, or regional availability.",
       "Nintendo eShop pages add pricing, bundle, or purchase-condition details.",
-      "A guide cites this article for DLC requirements, bonuses, or included content."
+      "Part 3 receives a name or a release date."
     ],
     "confirmed_facts": [
-      "Pokémon Pokopia Expansion Pass is paid DLC available through Nintendo eShop.",
-      "Part 1, Bubbly Basin, is listed for August 2026.",
-      "Starting Bubbly Basin requires the “Raise the environment level!” request in Bleak Beach and the Dive move from the free update.",
+      "Pokemon Pokopia Expansion Pass is paid DLC available on the Nintendo eShop.",
+      "Part 1, Bubbly Basin, is listed as available, and players develop the underwater town of Bubbly Basin.",
+      "Starting Bubbly Basin requires the \"Raise the environment level!\" request in Bleak Beach and the Dive move from the free update.",
       "The Expansion Pass includes a recipe for dynamic Ditto print blocks and wallpaper.",
-      "The official page lists Part 2 for late 2026 and Part 3 for 2027."
+      "Purchase bonuses include a code for 30 rare Pokemon ingots, with a purchase deadline of August 31, 2027 and code validity through September 30, 2027.",
+      "Part 2, Dazzling Decorations, is available from December 9, 2026 and requires the ver. 3.0.0 free software update.",
+      "The official page lists Part 3 for 2027 with a new town to explore and rebuild."
     ],
     "reader_takeaways": [
-      "Free Dive access is a prerequisite for this paid DLC, but the update itself is not DLC.",
-      "Check your regional Nintendo eShop before treating bonus eligibility or availability as universal.",
-      "Use Nintendo’s claim instructions for bonus recipes and codes instead of relying on screenshots or reposts."
+      "The free Dive update is the first gate for Bubbly Basin, so update before buying.",
+      "Bubbly Basin and Dazzling Decorations have separate unlock conditions, so clearing one does not open the other.",
+      "Bonus code deadlines are printed on the official page: purchase by August 31, 2027, redeem by September 30, 2027."
     ],
     "data_status_note": "This is a reviewed official-source DLC summary. Dates, purchase bonuses, claim steps, and regional availability must be rechecked against Nintendo before purchase.",
-    "updated_at": "2026-07-16",
+    "updated_at": "2026-12-10",
     "image_rights_status": "retired-no-publication",
     "image_usage_basis": "Retired from the public site on 2026-07-21 because commercial ad-supported reuse rights were not verified.",
     "image_rights_reviewed_at": "2026-07-21",
@@ -742,7 +795,7 @@
     "image_retired_path": "quarantine/media-rights/nintendo/pokopia-22.jpg"
   },
   {
-    "id": "news014",
+    "id": "news017",
     "title": "Pokemon Pokopia Sableye Gem Hunt: Archived Official Details",
     "seo_title": "Pokemon Pokopia Sableye Gem Hunt: Archived Details",
     "seo_description": "Archived official details for Pokemon Pokopia’s Sableye Gem Hunt, including its April 29 to May 14, 2026 schedule, Dream Island route, and town-only limitation.",
@@ -789,7 +842,7 @@
     "updated_at": "2026-07-16"
   },
   {
-    "id": "news015",
+    "id": "news018",
     "title": "Pokemon Pokopia More Spores for Hoppip: Archived Official Details",
     "seo_title": "Pokemon Pokopia Hoppip Event: Archived Details",
     "seo_description": "Archived official details for Pokemon Pokopia’s More Spores for Hoppip event, including its March 2026 schedule, Pokemon Center requirement, and Cloud Island restriction.",

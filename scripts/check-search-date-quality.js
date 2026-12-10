@@ -1,5 +1,6 @@
 const fs = require('node:fs')
 const path = require('node:path')
+const { localDateString } = require('./lib/dates')
 
 const root = path.join(__dirname, '..')
 const index = JSON.parse(fs.readFileSync(path.join(root, 'src', 'data', 'search-index.json'), 'utf8'))
@@ -20,7 +21,7 @@ const expectedUndatedIds = new Set([
   'corrections',
 ])
 const failures = []
-const today = new Date().toISOString().slice(0, 10)
+const today = localDateString()
 
 for (const item of index) {
   if (expectedUndatedIds.has(item.id)) {

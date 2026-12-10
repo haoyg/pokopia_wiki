@@ -5,7 +5,7 @@ import { ArticleJsonLd, BreadcrumbJsonLd } from '@/components/seo/JsonLd'
 import { BASE_URL, canonicalUrl } from '@/lib/site'
 
 const pageUrl = '/source-policy'
-const reviewedAt = '2026-07-21'
+const reviewedAt = '2026-12-10'
 
 export const metadata: Metadata = {
   title: 'Source Policy',
@@ -54,7 +54,7 @@ export default function SourcePolicyPage() {
       <DataStatus
         status="Source standards page"
         note="Source priority affects page labels, sitemap inclusion, search index inclusion, and how strongly a page can state a gameplay claim."
-        updatedAt="July 21, 2026"
+        updatedAt="December 10, 2026"
       />
 
       <section className="guide-content-section">
@@ -68,6 +68,22 @@ export default function SourcePolicyPage() {
         <h2>Unconfirmed Information</h2>
         <p>
           Rumors, leaks, unattributed reposts, forum speculation, and unsupported social posts are not used as confirmed facts. If a topic is useful but uncertain, the page must label the uncertainty and avoid presenting it as official gameplay data.
+        </p>
+      </section>
+
+      <section className="guide-content-section">
+        <h2>Verification Labels</h2>
+        <p>
+          Every published guide carries one of three labels, and the label is set by the evidence behind the page rather than by how the page reads.
+        </p>
+        <p>
+          <strong>Official-confirmed</strong> means the claims on the page are supported by Nintendo pages - the official game site, the Nintendo Store listing, Nintendo News, or Nintendo Support - that were read and checked on the date the page records. Where two official pages disagree, the page states both and says which one it follows.
+        </p>
+        <p>
+          <strong>Community-confirmed</strong> means the mechanics come from community guides that were read and checked on that date, and that Nintendo does not publish. Nintendo has no official material table, habitat recipe list, or quest walkthrough, so a page covering those subjects cannot honestly be called official. Community-confirmed pages name the community source, say that it is a community source, and list the limits of what that source states.
+        </p>
+        <p>
+          <strong>Quarantined</strong> means the page is not in the sitemap and is marked noindex. Pages stay here when the body text is a near-verbatim copy of a third-party article, when the sources cannot be verified, or when the page is still a planning draft. Quarantined pages are not linked from indexed pages.
         </p>
       </section>
 

@@ -5,6 +5,7 @@ interface OfficialContextLink {
 
 interface OfficialContextProps {
   title?: string
+  label?: string
   description?: string
   links?: OfficialContextLink[]
 }
@@ -17,13 +18,14 @@ const defaultLinks: OfficialContextLink[] = [
 
 export function OfficialContext({
   title = 'Official Context',
+  label = 'Official Source Roundup',
   description = 'Use these official-source pages to separate confirmed Pokémon Pokopia information from editorial route advice and database notes.',
   links = defaultLinks,
 }: OfficialContextProps) {
   return (
     <aside className="official-context" aria-label="Official Pokopia context">
       <div>
-        <span className="official-context-label">Official Source Roundup</span>
+        <span className="official-context-label">{label}</span>
         <h2>{title}</h2>
         <p>{description}</p>
       </div>

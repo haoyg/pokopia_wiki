@@ -4,7 +4,8 @@ import { canonicalUrl } from '@/lib/site'
 import { CreditedImage } from '@/components/media/CreditedImage'
 import { OfficialContext } from '@/components/content/OfficialContext'
 import { BreadcrumbJsonLd, ItemListJsonLd } from '@/components/seo/JsonLd'
-import { isIndexableGuide, noIndexMetadata } from '@/lib/indexing'
+import { isIndexableGuide } from '@/lib/indexing'
+import { DataStatus } from '@/components/content/DataStatus'
 import { guideImage } from '@/lib/localImages'
 
 const categoryLabels: Record<string, string> = {
@@ -26,8 +27,8 @@ const guideTracks = [
     links: [],
   },
   {
-    title: 'Planning Tools',
-    text: 'Use tools for database-driven planning, then check each page’s source or editorial status before acting on a recommendation.',
+    title: 'Verified Pokédex',
+    text: 'Check the source-checked Pokédex for the Pokémon, types, specialties, and habitats each guide refers to.',
     links: [],
   },
 ]
@@ -39,9 +40,8 @@ function shortText(text: string | undefined, length = 145) {
 }
 
 export const metadata: Metadata = {
-  robots: noIndexMetadata,
   title: 'Pokopia Guides: Walkthroughs and Routes',
-  description: 'Find source-backed Pokopia route guides, official context, and planning tools separated from broader editorial guide drafts.',
+  description: 'Source-backed Pokopia route guides built on cited Nintendo and Pokemon official pages, with every guide listing the sources it rests on.',
   keywords: [
     'Pokopia guides',
     'Pokopia route guide',
@@ -92,8 +92,15 @@ export default function GuidesPage() {
       />
       <section className="page-hero">
         <h1>Pokopia Guides</h1>
-        <p>Official-source guides and editorial planning pages are labeled separately, so you can see what is confirmed before using route advice.</p>
+        <p>Every guide listed here is written for this site and rests on cited Nintendo or Pokemon source pages. Each page separates what the source confirms from the route advice added on top.</p>
       </section>
+
+      <DataStatus
+        status="Source-backed guides"
+        note="Only guides whose body text was written for Pokopia Portal and whose claims were checked against a cited source page are published here. Guides still awaiting a rewrite or a source check stay out of the index."
+        updatedAt="December 10, 2026"
+        showPolicyLink
+      />
 
       <OfficialContext
         title="Check Confirmed Systems First"
@@ -185,10 +192,10 @@ export default function GuidesPage() {
                         <a href="/official/official-beginner-tips">Official beginner tips</a>
                       </>
                     )}
-                    {track.title === 'Planning Tools' && (
+                    {track.title === 'Verified Pokédex' && (
                       <>
-                        <a href="/tools/habitat-planner">Habitat Planner</a>
-                        <a href="/tools/recipe-calculator">Recipe Calculator</a>
+                        <a href="/pokedex">Browse the verified Pokédex</a>
+                        <a href="/pokedex?type=Water">Pokémon by type</a>
                       </>
                     )}
                   </>

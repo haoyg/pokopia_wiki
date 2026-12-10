@@ -10,9 +10,12 @@ import { HeroBackground } from '@/components/HeroBackground'
 import { ResponsiveImage } from '@/components/media/ResponsiveImage'
 import { isIndexableDatabaseEntry } from '@/lib/indexing'
 import { publishedPokedexDetailSlugs } from '@/lib/pokedexPublishing'
+import guidesData from '@/data/guides.json'
+import { isIndexableGuide } from '@/lib/indexing'
 
 const verifiedHabitats = habitatData.filter(isIndexableDatabaseEntry)
 const verifiedRecipes = recipeData.filter(isIndexableDatabaseEntry)
+const publishedGuides = guidesData.filter(isIndexableGuide)
 
 const pokedexImageBySlug = new Map(
   pokedexImageManifest.images.map((image) => [image.slug, image]),
@@ -82,18 +85,18 @@ const portalSections = [
     tagHrefs: ['/pokedex', '/source-policy'],
   },
   {
-    href: '/wiki/habitat',
-    label: 'Habitat Routes',
-    description: 'Habitat records are quarantined until unlocks, encounters, weather, and route claims are verified.',
-    tags: ['Verification status', 'Source policy'],
-    tagHrefs: ['/wiki/habitat', '/source-policy'],
+    href: '/guides',
+    label: 'Source-Backed Guides',
+    description: 'Route guides written for this site, each one listing the Nintendo or Pokemon source page it rests on.',
+    tags: ['Published guides', 'Editorial policy'],
+    tagHrefs: ['/guides', '/editorial-policy'],
   },
   {
-    href: '/wiki/recipe',
-    label: 'Recipe Crafting',
-    description: 'Recipe records are quarantined until ingredients, effects, duration, and availability are verified.',
-    tags: ['Verification status', 'Corrections'],
-    tagHrefs: ['/wiki/recipe', '/corrections'],
+    href: '/tags',
+    label: 'Types and Specialties',
+    description: 'Browse the Pokédex by type or by specialty, using the counts from the reviewed records instead of invented rarity tiers.',
+    tags: ['Type lists', 'Specialty lists'],
+    tagHrefs: ['/tags', '/tier-list'],
   },
 ]
 
@@ -154,6 +157,9 @@ const tools: Array<{ href: string; label: string; description: string; tags: str
 const quickLinks = [
   { href: '/official/official-beginner-tips', label: 'New to Pokopia? Start here' },
   { href: '/official/gameplay-overview', label: 'Review confirmed gameplay' },
+  { href: '/guides', label: 'Read source-backed guides' },
+  { href: '/tags', label: 'Browse Pokemon by type and specialty' },
+  { href: '/tier-list', label: 'Open the priority index' },
   { href: '/official/release-date-platform-price', label: 'Check release information' },
   { href: '/official/multiplayer-gameshare-cloud-island', label: 'Understand multiplayer' },
   { href: '/source-policy', label: 'How claims are verified' },
@@ -219,6 +225,30 @@ export default function HomePage() {
           ))}
         </div>
       </section>
+
+      {/* Published guides strip */}
+      {publishedGuides.length > 0 ? (
+        <section className="home-section-inner" style={{ padding: 'var(--space-6) 0' }}>
+          <div className="home-section-heading">
+            <div>
+              <p>Guides</p>
+              <h2>Source-Backed Guides</h2>
+            </div>
+            <a href="/guides">Browse all {publishedGuides.length} guides →</a>
+          </div>
+          <div className="home-pokedex-grid">
+            {publishedGuides.slice(0, 6).map((guide) => (
+              <a key={guide.id} href={`/guides/${guide.slug}`} className="home-pokemon-card">
+                <span className="home-pokemon-copy">
+                  <small>{guide.data_status}</small>
+                  <strong>{guide.title}</strong>
+                  <span>{guide.answer}</span>
+                </span>
+              </a>
+            ))}
+          </div>
+        </section>
+      ) : null}
 
       {/* Featured Pokemon strip */}
       <section className="home-pokedex-showcase">

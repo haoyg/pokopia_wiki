@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-07T11:38:55.866Z",
+  "generatedAt": "2026-12-10T23:54:50.997Z",
   "summary": {
-    "total": 287,
+    "total": 280,
     "byType": {
       "pokemon": 56,
       "habitat": 69,
       "recipe": 15,
-      "guide": 147
+      "guide": 140
     },
-    "NOINDEX": 286,
-    "KEEP_INDEXED": 1
+    "NOINDEX": 235,
+    "KEEP_INDEXED": 45
   },
   "rows": [
     {
@@ -1321,10 +1321,10 @@
       "url": "/guides/how-to-get-legendary-pokemon",
       "type": "guide",
       "id": "guid006",
-      "title": "How to Get Legendary Pokemon",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "References quarantined Pokemon IDs."
+      "title": "How to Befriend Legendary Pokemon in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/best-habitat-type-pokopia",
@@ -1709,324 +1709,324 @@
       "type": "guide",
       "id": "guid049",
       "title": "How to Build Your First House in Pokemon Pokopia",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/ditto-home-fast-travel-guide",
       "type": "guide",
       "id": "guid050",
       "title": "How to Use Fast Travel with Your Ditto Home in Pokemon Pokopia",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/pokemon-center-pc-daily-routine",
       "type": "guide",
       "id": "guid051",
       "title": "Pokemon Center PC Daily Routine in Pokemon Pokopia",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/storage-and-crafting-guide",
       "type": "guide",
       "id": "guid052",
       "title": "How to Organize Storage and Craft Faster in Pokemon Pokopia",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/pokedex-and-habitat-dex-guide",
       "type": "guide",
       "id": "guid053",
       "title": "How to Find Pokemon with the Pokedex and Habitat Dex in Pokemon Pokopia",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/food-powered-moves-guide",
       "type": "guide",
       "id": "guid054",
       "title": "How to Power Up Ditto Moves with Food in Pokemon Pokopia",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/strength-decoration-guide",
       "type": "guide",
       "id": "guid055",
       "title": "How to Use Strength for Decoration in Pokemon Pokopia",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/item-customization-guide",
       "type": "guide",
       "id": "guid056",
       "title": "How to Customize Items with Berries, Crush, and Smearguru in Pokemon Pokopia",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/town-visit-multiplayer-guide",
       "type": "guide",
       "id": "guid057",
       "title": "How to Invite Friends to Visit Your Town in Pokemon Pokopia",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/palette-town-gameshare-guide",
       "type": "guide",
       "id": "guid058",
       "title": "Palette Town and GameShare Guide for Pokemon Pokopia",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/cloud-island-virtual-mode-guide",
       "type": "guide",
       "id": "guid059",
       "title": "Cloud Island and Virtual Mode Guide for Pokemon Pokopia",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/dive-unlock-requirements-guide",
       "type": "guide",
       "id": "guid060",
-      "title": "How to Prepare to Unlock Dive in Pokemon Pokopia",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "title": "How to Unlock Dive in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/bubbly-basin-expansion-access-guide",
       "type": "guide",
       "id": "guid061",
       "title": "Bubbly Basin Expansion Pass Access Guide for Pokemon Pokopia",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "References quarantined Pokemon IDs."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/expansion-pass-bonus-claim-guide",
       "type": "guide",
       "id": "guid062",
       "title": "Pokemon Pokopia Expansion Pass Bonus Claim Guide",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/pokemon-request-planning-guide",
       "type": "guide",
       "id": "guid063",
       "title": "Pokemon Request Planning Guide for Pokemon Pokopia",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/materials-crops-cooking-guide",
       "type": "guide",
       "id": "guid064",
       "title": "Materials, Crops, and Cooking Loop Guide for Pokemon Pokopia",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/comfortable-pokemon-spaces-guide",
       "type": "guide",
       "id": "guid065",
       "title": "How to Build Comfortable Pokemon Spaces in Pokemon Pokopia",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/movement-and-terrain-moves-guide",
       "type": "guide",
       "id": "guid066",
       "title": "Pokemon Pokopia Movement and Terrain Moves Guide",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/dj-rotom-music-guide",
       "type": "guide",
       "id": "guid067",
-      "title": "DJ Rotom Music Guide for Pokemon Pokopia",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "title": "Pokemon Pokopia DJ Rotom Music Guide: CDs and the CD Player",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/official-pokopia-characters-guide",
       "type": "guide",
       "id": "guid068",
       "title": "Official Pokemon Pokopia Characters Guide",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/ancient-items-guide",
       "type": "guide",
       "id": "guid100",
-      "title": "All 148 Excavation Collectibles — Fossils &amp; CDs Guide Guide",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "References quarantined Pokemon IDs."
+      "title": "Pokemon Pokopia Ancient Items Guide: Fossils, CDs, and Excavation",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/block-float-underwater-building-guide",
       "type": "guide",
       "id": "guid101",
-      "title": "Pokémon Pokopia Guide: Block Float Underwater Building",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "References quarantined Pokemon IDs."
+      "title": "Pokemon Pokopia Block Float Guide: Building Underwater",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/how-to-craft-all-recipes",
       "type": "guide",
       "id": "guid102",
-      "title": "Pokemon Pokopia Guide: How to Craft All Recipes",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "References quarantined Pokemon IDs."
+      "title": "How to Craft Every Item in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/how-to-get-all-pokemon",
       "type": "guide",
       "id": "guid103",
-      "title": "Pokémon Pokopia Complete Pokemon Collection Guide",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "References quarantined Pokemon IDs."
+      "title": "How to Find and Befriend Every Pokemon in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/multiplayer-guide",
       "type": "guide",
       "id": "guid104",
-      "title": "Pokémon Pokopia Multiplayer Guide",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "title": "Pokemon Pokopia Multiplayer Guide: Player Counts, Visiting, and GameShare",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/mystery-gift-codes",
       "type": "guide",
       "id": "guid105",
-      "title": "Pokémon Pokopia Mystery Gift Codes Guide",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "References quarantined Pokemon IDs."
+      "title": "Pokemon Pokopia Mystery Gift: How to Claim the Ditto Rug and Bonus Items",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/pokopia-dlc-faq",
       "type": "guide",
       "id": "guid106",
-      "title": "Pokopia DLC FAQ: Bubbly Basin, Dive &amp; Expansion Pass Guide",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "References quarantined Pokemon IDs."
+      "title": "Pokemon Pokopia DLC FAQ: Free Update, Expansion Pass, and Bonus Codes",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/smoothie-guide",
       "type": "guide",
       "id": "guid107",
-      "title": "Pokémon Pokopia Smoothie Guide",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "References quarantined Pokemon IDs."
+      "title": "Pokemon Pokopia Smoothie Guide: Mixer, Recipes, and Underwater Surf",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
-      "url": "/guides/story-donyori",
+      "url": "/guides/bleak-beach-town-walkthrough",
       "type": "guide",
       "id": "guid108",
-      "title": "Pokémon Pokopia Donyori Walkthrough Guide",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "title": "Pokemon Pokopia Bleak Beach Town Walkthrough",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
-      "url": "/guides/story-gotsugotsu",
+      "url": "/guides/rocky-ridges-town-walkthrough",
       "type": "guide",
       "id": "guid109",
-      "title": "Pokémon Pokopia Gotsugotsu Walkthrough Guide",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "References quarantined Pokemon IDs."
+      "title": "Pokemon Pokopia Rocky Ridges Town Walkthrough",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
-      "url": "/guides/story-pasapasa",
+      "url": "/guides/withered-wastelands-town-walkthrough",
       "type": "guide",
       "id": "guid110",
-      "title": "Pokémon Pokopia Pasapasa Walkthrough Guide",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "References quarantined Pokemon IDs."
+      "title": "Pokemon Pokopia Withered Wastelands Town Walkthrough",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/underwater-farming-guide",
       "type": "guide",
       "id": "guid111",
-      "title": "Pokémon Pokopia Underwater Farming Guide",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "References quarantined Pokemon IDs."
+      "title": "Pokemon Pokopia Underwater Farming: Growing Crops with Bubbles",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/update-history",
       "type": "guide",
       "id": "guid112",
-      "title": "Pokémon Pokopia Update History Guide",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "References quarantined Pokemon IDs."
+      "title": "Pokemon Pokopia Update History: Every Version Nintendo Has Confirmed",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/how-to-get-copper-ore",
       "type": "guide",
       "id": "guid113",
-      "title": "Pokémon Pokopia Copper Ore Location Guide",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "References quarantined Pokemon IDs."
+      "title": "How to Get Copper Ore in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/how-to-get-ice",
       "type": "guide",
       "id": "guid114",
-      "title": "Pokémon Pokopia Ice Location Guide",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "title": "How to Get Ice in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/how-to-make-concrete",
       "type": "guide",
       "id": "guid115",
-      "title": "Pokémon Pokopia Concrete Location Guide",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "title": "How to Make Concrete in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/bubbly-basin-how-to-get-ocean-doors",
@@ -2068,10 +2068,10 @@
       "url": "/guides/co-op-palette-town-trading",
       "type": "guide",
       "id": "guid120",
-      "title": "Pokémon Pokopia Guide: Co-op Palette Town Trading",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "title": "Pokemon Pokopia Co-op in Palette Town: What Players Can Do Together",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/cooking-guide",
@@ -2095,19 +2095,10 @@
       "url": "/guides/dlc-wave-1-bubbly-basin-release-date",
       "type": "guide",
       "id": "guid123",
-      "title": "Pokémon Pokopia DLC Wave 1 Bubbly Basin Exact Release Date &amp; Start Times",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "References quarantined Pokemon IDs."
-    },
-    {
-      "url": "/guides/dream-islands-guide",
-      "type": "guide",
-      "id": "guid124",
-      "title": "Pokémon Pokopia Dream Islands Complete Guide",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "title": "Pokemon Pokopia Expansion Pass Release Dates: All Three Parts",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/dry-flavors-guide",
@@ -2182,46 +2173,10 @@
       "reason": "Fails guide status or review-date gate."
     },
     {
-      "url": "/guides/how-to-befriend-mew-and-mewtwo",
-      "type": "guide",
-      "id": "guid133",
-      "title": "Pokemon Pokopia Guide: Mew and Mewtwo Befriending Guide",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "url": "/guides/how-to-befriend-the-kanto-legendary-birds",
-      "type": "guide",
-      "id": "guid134",
-      "title": "Pokemon Pokopia Guide: Kanto Legendary Birds Befriending Guide",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "url": "/guides/how-to-befriend-with-ho-oh-and-lugia",
-      "type": "guide",
-      "id": "guid135",
-      "title": "Pokémon Pokopia Guide: How to Befriend with Ho-Oh &amp; Lugia",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "url": "/guides/how-to-befriend-with-raikou-entei-and-suicune",
-      "type": "guide",
-      "id": "guid136",
-      "title": "Pokemon Pokopia Guide: Raikou Entei Suicune Befriending Guide",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
       "url": "/guides/how-to-break-and-move-large-boulder-rocks",
       "type": "guide",
       "id": "guid137",
-      "title": "How to Break or Move Large Boulder Rocks in Pokémon Pokopia",
+      "title": "How to Break and Move Large Boulders in Pokemon Pokopia",
       "currentAction": "KEEP_INDEXED",
       "nextAction": "MONITOR",
       "reason": "Passes current guide publishing gate."
@@ -2257,10 +2212,10 @@
       "url": "/guides/how-to-get-glass",
       "type": "guide",
       "id": "guid141",
-      "title": "Pokémon Pokopia Guide: How to Get Glass",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "References quarantined Pokemon IDs."
+      "title": "How to Make Glass in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/how-to-get-gold-teeth",
@@ -2302,19 +2257,19 @@
       "url": "/guides/how-to-get-lumber",
       "type": "guide",
       "id": "guid147",
-      "title": "Pokémon Pokopia Guide: How to Get Lumber",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "title": "How to Get Lumber in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/how-to-get-paint",
       "type": "guide",
       "id": "guid148",
-      "title": "Pokémon Pokopia Paint Location Guide",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "title": "How to Get Paint Colors in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/how-to-get-paper",
@@ -2374,10 +2329,10 @@
       "url": "/guides/how-to-learn-suck-and-move-water",
       "type": "guide",
       "id": "guid155",
-      "title": "Pokémon Pokopia Guide: How to Learn Suck and Move Water",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "title": "How to Learn Surf, Leafage, and Glide in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/how-to-make-a-bubbly-basin-habitat-warmer",
@@ -2479,15 +2434,6 @@
       "reason": "Fails guide status or review-date gate."
     },
     {
-      "url": "/guides/lumber-farming",
-      "type": "guide",
-      "id": "guid167",
-      "title": "How to Get Lumber Fast in Pokopia (Complete Guide)",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
       "url": "/guides/mosslax-location-wake-up-guide",
       "type": "guide",
       "id": "guid168",
@@ -2554,19 +2500,10 @@
       "url": "/guides/team-initiation-challenge",
       "type": "guide",
       "id": "guid175",
-      "title": "Team Initiation Challenge Guide - All Beach Building Requests &amp; Deliveries",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "url": "/guides/team-initiation-guide",
-      "type": "guide",
-      "id": "guid176",
-      "title": "Pokémon Pokopia: Team Initiation Challenge Complete Walkthrough",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "title": "How to Complete the Team Initiation Challenge in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/version-2-0-0-patch-notes",

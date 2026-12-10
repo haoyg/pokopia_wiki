@@ -80,8 +80,10 @@ const pokemon = readJson('src/data/pokemon.json')
 const recipes = readJson('src/data/recipes.json')
 const official = readJson('src/data/official.json')
 const verifiedPokedex = readJson('src/data/pokedex-verified.json')
+const pokedexTags = readJson('src/data/pokedex-tags.json')
 
 const habitatById = new Map(habitats.map((item) => [item.id, item]))
+const pokedexBySlug = new Map(verifiedPokedex.pokemon.map((item) => [item.slug, item]))
 const publishedPokedexDetails = verifiedPokedex.pokemon.filter((item) => item.acquisition || item.variants?.length)
 const redirectedNewsSlugs = new Set([
   'pokemon-pokopia-multiplayer-gameshare-details',
@@ -220,13 +222,25 @@ const staticEntries = [
   entry({
     id: 'tags-hub',
     type: 'Pokemon',
-    title: 'Browse Pokemon by Type, Rarity, and Role',
+    title: 'Browse Pokemon by Type and Specialty',
     href: '/tags',
-    description: 'Browse all Pokopia Pokemon filtered by type, rarity tier, and specialty role. Use these tag pages to find Pokemon by Fire type, Support role, legendary rarity, and more.',
-    meta: 'Pokemon filters',
-    status: 'Source-aware index',
+    description: 'Browse Pokopia Pokemon by type and by specialty, using the source-checked Pokédex. Every list links to verified entries instead of invented rarity tiers or editorial roles.',
+    meta: 'Verified Pokédex filters',
+    status: 'Verified Pokédex index',
     priority: 82,
-    keywords: 'type rarity role tags filter fire water grass legendary rare uncommon common tank attacker assassin speedster support defender',
+    keywords: 'type specialty tags filter fire water grass trade burn trade grow gather search',
+  }),
+  entry({
+    id: 'tier-list',
+    type: 'Pokemon',
+    title: 'Pokopia Pokemon Tier List: Types and Specialties From the Verified Pokédex',
+    href: '/tier-list',
+    description: 'Pokopia has no official competitive tier list. This index groups every source-checked Pokémon by type and specialty, with links to the verified Pokédex instead of invented rankings.',
+    meta: 'Verified Pokédex index',
+    status: 'Verified Pokédex index',
+    updatedAt: verifiedPokedex.reviewed_at,
+    priority: 82,
+    keywords: 'tier list ranking types specialties priority index pokedex',
   }),
   ...[
     ['editorial-policy', 'Editorial Policy', '/editorial-policy', 'How Pokopia Portal reviews source-backed pages, guide advice, AI drafts, and corrections.'],
@@ -279,6 +293,25 @@ const index = [
       item.variants?.map((variant) => `${variant.name} ${variant.specialties.join(' ')} ${variant.habitats.join(' ')}`).join(' '),
     ].flat().filter(Boolean).join(' '),
   })),
+  ...pokedexTags.groups
+    .filter((group) => group.count >= pokedexTags.min_tag_group_size)
+    .map((group) => entry({
+      id: `pokedex-tag-${group.key}`,
+      type: 'Pokemon',
+      title: `Pokopia ${group.label} ${group.category} Pokemon: Full List From the Verified Pokédex`,
+      href: `/tags/${group.key}`,
+      description: `Every ${group.label} ${group.category.toLowerCase()} Pokemon in the source-checked Pokopia Pokédex, with types, specialties, and habitat requirements for all ${group.count} entries.`,
+      meta: `${group.category} group`,
+      status: 'Verified Pokédex index',
+      source: verifiedPokedex.sources.map((source) => source.name).join('; '),
+      updatedAt: verifiedPokedex.reviewed_at,
+      priority: 78,
+      keywords: [
+        group.label,
+        group.category,
+        group.slugs.map((slug) => pokedexBySlug.get(slug)?.name).filter(Boolean).join(' '),
+      ].join(' '),
+    })),
   ...news.filter((item) => !redirectedNewsSlugs.has(item.slug)).map((item) => entry({
     id: item.id,
     type: 'News',

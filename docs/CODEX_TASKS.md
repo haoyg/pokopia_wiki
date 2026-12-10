@@ -1,0 +1,371 @@
+# Codex Task Packets
+
+Copy-paste prompts for the recurring jobs on Pokopia Portal. Each packet is
+self-contained: paste the block, let the agent work, then check the result
+against the definition of done.
+
+**Read first:** `docs/SEO_PLAYBOOK.md` (method, field reference, gate table) and
+`docs/CONTENT_VERIFICATION_WORKFLOW.md` (evidence and indexing rules).
+
+**Standing constraint, in every packet:** the release decision must rest on
+real, verifiable evidence. No fabricated sources, no invented item/drop/spawn
+data, and no status label that the evidence does not support. A gate failure is
+a defect in the page, not a gate to be relaxed.
+
+---
+
+## Packet 0 - Pick the next work
+
+```text
+You are working in the pokopia_wiki repository (Next.js static export on
+Cloudflare Pages). Read docs/SEO_PLAYBOOK.md and
+docs/CONTENT_VERIFICATION_WORKFLOW.md first.
+
+Task: decide which page to release next, and report the choice with reasons.
+
+Steps:
+1. Run `npm run audit:content` and read reports/content-inventory.json
+   (280 URLs: 45 indexed, 235 noindex) and reports/guide-originality.json
+   (48 guides classified as near-verbatim-copy, 92 as original).
+2. The backlog is: 48 guides whose body text is a near-verbatim copy of an
+   article in scraped_data/, and 47 records whose data_status is
+   "Editorial planning guide". The /wiki/pokemon, /wiki/habitat and
+   /wiki/recipe pages are quarantined as well.
+3. Propose the next 5 pages to work on, ordered by (a) search demand for the
+   question, (b) whether a reachable official or community source exists to
+   verify the claims, (c) how many other pages could link to it.
+4. For each proposal give: slug, the exact question the page answers, the
+   candidate source URLs you would verify, the seo_keyword you would target,
+   and the pages that would link to it.
+5. Do not write or edit any content in this task. Report only.
+
+Output: a ranked list of 5 proposals plus the reasoning for the top choice.
+```
+
+**Definition of done:** a ranked list with sources, keywords and link paths.
+No files changed.
+
+---
+
+## Packet A - Release one guide from a copy or a planning draft
+
+This is the main production packet. It is how the 48 copies and the 47
+planning drafts turn into indexable pages.
+
+```text
+You are working in the pokopia_wiki repository (Next.js static export on
+Cloudflare Pages). Read docs/SEO_PLAYBOOK.md and
+docs/CONTENT_VERIFICATION_WORKFLOW.md before you start.
+
+Task: release the guide "<SLUG>" as an indexable page.
+
+Step 1 - Evidence.
+  Fetch and read every source you intend to cite, with WebFetch. Use:
+  - official: https://pokopia.pokemon.com/en-us/{update,expansion,create,discover}/
+  - official: https://www.nintendo.com/us/whatsnew/... (launch and tips articles)
+  - official: https://en-americas-support.nintendo.com/app/answers/detail/a_id/71348/...
+    and .../a_id/71681/... (update history and DLC support)
+  - community: pokopiaguide.com pages, each one you must read in full.
+  You may not cite a URL you have not read. Do not paraphrase
+  scraped_data/guides_pokopiawiki.json or scraped_data/guides_pokopiaguide.json:
+  those files are the near-verbatim copies the provenance gate rejects, and
+  they are not a source. Write the page from the pages you fetched.
+  Note what each source does NOT publish; that belongs in editorial_limits.
+
+Step 2 - Write the page.
+  - One question per page. Title answers that question.
+  - seo_keyword: one long-tail query, ASCII "Pokemon Pokopia", unique across
+    src/data/guides.json (check first: no other guide may use it).
+  - seo_title <= 70 chars with the keyword head inside.
+  - seo_description 55-160 chars.
+  - answer 30-80 words that resolves the question in the first sentence.
+  - content 250+ words in original prose.
+  - steps 3+ for procedural pages. faqs 3+ with 10+ word answers.
+  - confirmed_context: what the sources confirm, in the source's scope.
+  - editorial_limits: what no source publishes, and what is editorial advice.
+  - source_notes: how the evidence was gathered and on what date.
+  - sources[]: { label, url, type: "official" | "community" } for each page you
+    actually read.
+  - verification_status: "official-confirmed" only if every claim is supported
+    by Nintendo pages. Otherwise "community-confirmed".
+  - data_status: "Source-backed guide" or "Community source guide".
+  - data_status_note: 60+ characters, honest about what the page rests on.
+  - game_version: the version the claims come from.
+  - updated_at and verified_at: today's calendar date, YYYY-MM-DD.
+  - related_pokedex: at least 2 slugs from src/data/pokedex-verified.json that
+    the body actually names. Leave related_pokemon empty (pkm### records are
+    quarantined).
+  - Keep the numeric and date claims traceable to a cited source.
+
+Step 3 - Release through the gates. Do not edit the gate scripts.
+  node scripts/check-guide-editorial.js --slug=<SLUG>
+  node scripts/check-guide-provenance.js
+  npm run validate:evidence
+  npm run build
+  Fix the page until every gate passes. If the editorial audit reports a
+  finding, its "fix" field says what to change.
+
+Step 4 - Report what you changed, the sources you read, every claim you
+  deliberately did not make, and the final gate output.
+```
+
+**Definition of done**
+
+- `npm run build` is green (that includes `check:prebuild`, `check:postbuild`,
+  `validate:evidence`, the provenance gate, the orphan check and the link
+  boundary check).
+- `node scripts/check-guide-editorial.js --slug=<SLUG>` reports no findings.
+- The guide appears in `out/sitemap.xml` and has at least one inbound link
+  from an exported page.
+- The rendered page shows the wording that matches `verification_status`:
+  "Official Baseline for This Guide" only for `official-confirmed`, "Sources"
+  (not "Official sources") unless every source is official.
+
+---
+
+## Packet B - Release one database page
+
+```text
+You are working in the pokopia_wiki repository. Read docs/SEO_PLAYBOOK.md and
+docs/CONTENT_VERIFICATION_WORKFLOW.md first.
+
+Task: make the "<TYPE> <ID>" page indexable (for example pkm123 in
+src/data/pokemon.json, hab012 in src/data/habitats.json, rec007 in
+src/data/recipes.json).
+
+Rules:
+- The record needs verification_status "official-confirmed" or
+  "community-confirmed", a valid verified_at and review date, a non-empty
+  game_version, and at least one typed external HTTP(S) source that you
+  fetched and read.
+- Official facts that are not enough to populate a full page go to
+  src/data/verified-intake.json. Never infer favorite food, spawn window,
+  drops, rarity, habitat or encounter availability from a trailer, a
+  screenshot or an incidental mention.
+- If the record cannot be filled honestly, leave it quarantined and say so in
+  the report. A missing page is acceptable; a wrong page is not.
+- When it does pass, check that the page is listed in out/sitemap.xml, that it
+  has an inbound link, that it links nothing quarantined, and that the hub
+  pages (/pokedex/, /tags/, /guides/) link to it.
+
+Run: npm run validate:evidence && npm run build, then report the evidence you
+verified and what you still could not confirm.
+```
+
+**Definition of done:** the record passes the shared indexing gate, appears in
+the sitemap, is reachable from an exported page, and every populated field
+traces to a cited source - or the record stays quarantined with a written
+reason.
+
+---
+
+## Packet C - Build a cluster
+
+A cluster is a hub page plus member pages that link to each other. The type
+and specialty hubs under `/tags/` are the current example.
+
+```text
+You are working in the pokopia_wiki repository. Read docs/SEO_PLAYBOOK.md
+first.
+
+Task: build the "<CLUSTER>" cluster - the hub page and the member pages for
+one topic, for example all guides and Pokédex entries about requests, or
+about building and decorating.
+
+Steps:
+1. List the existing pages that already answer a question in this cluster,
+   and list the questions in it that have no page yet.
+2. For every new page, follow Packet A: evidence first, one question, one
+   long-tail keyword, the standard field set.
+3. Wire the cluster: the hub links down to every member; members link up to
+   the hub; members link to each other by sharing a source URL, which is how
+   the "Related source-backed guides" block is built.
+4. Never link a quarantined route (/wiki/pokemon/pkm### and friends) from an
+   indexable page.
+5. Run npm run build. The orphan check must pass for every new page.
+
+Report: the cluster map, the pages created, the keyword set (all unique), and
+the link paths that make each member reachable.
+```
+
+**Definition of done:** every member is in the sitemap, reachable from the hub
+and from at least one sibling, and no keyword is shared inside the cluster.
+
+---
+
+## Packet D - Triage a gate failure
+
+```text
+You are working in the pokopia_wiki repository.
+
+Task: fix the failing build gate reported below.
+
+Failure: <PASTE THE GATE OUTPUT>
+
+Rules:
+- The gate is right; the page is wrong. Do not relax, skip or edit the gate
+  script, and do not add a page to an allowlist to silence it.
+- Read the finding's "why" and "fix" fields in scripts/check-guide-editorial.js,
+  or the gate script's own assertion message, and apply that fix.
+- Keep every claim on the page traceable to a cited source. If a finding can
+  only be resolved by removing an unsourced claim, remove the claim and record
+  the limit in editorial_limits.
+- Review dates are calendar days, not instants: scripts/lib/dates.js compares
+  them in the local frame. Do not move a date into the past to silence a date
+  error; fix the record it belongs to.
+
+Run the failing gate again, then npm run build, and report what you changed
+and why.
+```
+
+**Definition of done:** the failing gate passes, the full build is green, and
+the report explains the fix in terms of the page, not the tooling.
+
+---
+
+## Packet E - Audit only, change nothing
+
+```text
+You are working in the pokopia_wiki repository.
+
+Task: produce a status report on the site's index health. Do not edit any
+file and do not run any release script.
+
+Collect:
+- npm run audit:content, then reports/content-inventory.json (indexed vs
+  noindex, by type).
+- npm run audit:guide-originality, then reports/guide-originality.json: how
+  many guides are near-verbatim copies, which scraped source each one came
+  from, and the similarity score.
+- reports/url-migration-manifest.json and reports/url-redirect-map.json: what
+  is retired, what has a 301, what is pending a 410 review.
+- From src/data/guides.json: the seo_keyword list, with any keyword used by
+  more than one page, and any page whose verification_status does not match
+  its data_status.
+
+Report as a short table: what is published, what is blocked and why, the
+largest remaining clusters of work by count, and the three highest-impact
+next actions with their expected effect on index coverage.
+```
+
+**Definition of done:** a report with numbers that come from the report
+files, and no file modified.
+
+---
+
+## Packet F - URL retirement (301 / 410)
+
+```text
+You are working in the pokopia_wiki repository. Read
+docs/CONTENT_VERIFICATION_WORKFLOW.md first.
+
+Task: review retired URLs and apply the redirect policy.
+
+Rules:
+- A 301 needs an evidence-backed equivalent page. Check that the replacement
+  exists, is indexable, and answers the same question.
+- A 410 is only allowed after manual review confirms there is no replacement
+  and the subject is fictional or invalid. 410 cannot go in public/_redirects;
+  retired URLs are answered by functions/[[path]].js, and
+  functions/_routes.json keeps the Worker to those paths only.
+- Never redirect an unrelated removed page to the homepage.
+- records go in reports/url-redirect-map.json: "redirect" entries in
+  public/_redirects, "gone" entries in the Function, "unclear" entries stay
+  404 until an editor decides.
+- Do not decide from URL counts alone. Join the Bing Webmaster Tools examples
+  to the migration manifest and prioritize URLs the search engines already
+  crawl.
+
+After the change: npm run build, then run `npm run notify:bing:removed` for
+retirements and `npm run notify:bing` for anything else that changed.
+```
+
+**Definition of done:** every changed URL is either in `_redirects`, in the
+Function, or explicitly listed as unclear; the build is green; the map file
+records the decision.
+
+---
+
+## Packet G - Publish a news item
+
+```text
+You are working in the pokopia_wiki repository.
+
+Task: publish the news item about "<EVENT>".
+
+Rules:
+- A news item needs a source you read (an official announcement, a Nintendo
+  Support article, a dated post). Record it in sources[] with its type.
+- Keep the item short-lived and dated: news pages have a short SEO lifecycle,
+  and they carry an updated_at that the sitemap and the search index read.
+- An event that has ended stays as an archive. Say plainly that it has ended,
+  and do not promise a rerun.
+- Do not present community information as official. If a mechanic comes from
+  a community guide, label it that way in the body.
+- Do not quote a source you have not read, and do not summarise a Nintendo
+  announcement from memory.
+
+Run npm run build, then report the source, the date, and what the page
+deliberately does not claim.
+```
+
+**Definition of done:** the item is in `out/sitemap.xml`, the build is green,
+and every factual sentence maps to a cited source.
+
+---
+
+## Packet H - Deploy and notify
+
+```text
+You are working in the pokopia_wiki repository.
+
+Task: release the current build.
+
+Steps:
+1. npm run build - it must be green, including check:prebuild and
+   check:postbuild.
+2. npm run deploy - builds, uploads the Cloudflare Pages deployment and then
+   notifies Bing.
+3. If URLs were added, changed or retired in this task, run
+   `npm run notify:bing` (and `npm run notify:bing:removed` for retirements)
+   rather than waiting for the next crawl.
+4. Report the deployment URL, the sitemap URL count, and the URLs pushed to
+   Bing.
+
+Do not enable ad code. Ads stay disabled until
+config/adsense-account-readiness.json says the account is ready.
+```
+
+**Definition of done:** the deployment succeeded, the sitemap count matches
+`out/sitemap.xml`, and the IndexNow push ran for every changed URL.
+
+---
+
+## Appendix - Writing a new release script
+
+When a batch of pages ships together, put the changes in a re-runnable script
+under `scripts/` instead of editing `src/data/guides.json` by hand, so the
+evidence trail can be re-checked at any time. The existing examples are
+`scripts/rewrite-guides-batch-official.js`,
+`scripts/rewrite-guides-batch-community.js`,
+`scripts/rewrite-guides-batch-official-update.js`,
+`scripts/rewrite-guides-batch-legendary.js`,
+`scripts/rewrite-guides-batch-materials.js`,
+`scripts/rewrite-guides-batch-paint.js`,
+`scripts/rewrite-guides-batch-team-initiation.js`, `expand-thin-guides.js` and
+`expand-thin-guides-part2.js`.
+
+A release script must:
+
+1. declare the source constants (label, url, type) and the review date in one
+   block at the top, with a comment stating that every source was fetched and
+   read on that date,
+2. apply only the fields it owns, and leave everything else alone,
+3. validate its own output before writing - word counts, field presence,
+   keyword uniqueness, slugs that exist in `src/data/pokedex-verified.json` -
+   and abort with a list of problems if anything fails,
+4. print what it changed, one line per guide.
+
+After running it: `node scripts/check-guide-provenance.js`, then
+`node scripts/check-guide-editorial.js --slug=<slug>` per guide, then
+`npm run build`.
