@@ -1530,16 +1530,16 @@
     {
       "id": "guid149",
       "slug": "how-to-get-paper",
-      "title": "Pokémon Pokopia Guide: How to Get Paper",
-      "data_status": "Community guide copy",
-      "similarity": 0.994,
-      "shingle_jaccard": 0.994,
-      "longest_common_substring_words": 1,
-      "longest_common_substring_ratio": 0.001,
+      "title": "How to Get Paper in Pokemon Pokopia",
+      "data_status": "Community source guide",
+      "similarity": 0.028,
+      "shingle_jaccard": 0.001,
+      "longest_common_substring_words": 15,
+      "longest_common_substring_ratio": 0.028,
       "matched_source": "guides_pokopiawiki.json",
-      "matched_source_slug": "how-to-get-paper",
-      "has_sources": false,
-      "classification": "near-verbatim-copy"
+      "matched_source_slug": "all-new-habitats-and-pokemon-spawns",
+      "has_sources": true,
+      "classification": "original"
     },
     {
       "id": "guid150",
@@ -1558,16 +1558,16 @@
     {
       "id": "guid151",
       "slug": "how-to-get-pokemetal",
-      "title": "Pokémon Pokopia Pokémetal Farming Guide",
-      "data_status": "Community guide copy",
-      "similarity": 0.994,
-      "shingle_jaccard": 0.994,
-      "longest_common_substring_words": 1,
-      "longest_common_substring_ratio": 0.001,
+      "title": "How to Get Pokemetal in Pokemon Pokopia",
+      "data_status": "Community source guide",
+      "similarity": 0.035,
+      "shingle_jaccard": 0,
+      "longest_common_substring_words": 20,
+      "longest_common_substring_ratio": 0.035,
       "matched_source": "guides_pokopiawiki.json",
-      "matched_source_slug": "how-to-get-pokemetal",
-      "has_sources": false,
-      "classification": "near-verbatim-copy"
+      "matched_source_slug": "all-hidden-furniture-guide",
+      "has_sources": true,
+      "classification": "original"
     },
     {
       "id": "guid152",
@@ -1810,16 +1810,16 @@
     {
       "id": "guid173",
       "slug": "squishy-clay",
-      "title": "Squishy Clay Guide: How to Get and Use Bricks",
-      "data_status": "Community guide copy",
-      "similarity": 0.916,
-      "shingle_jaccard": 0.916,
-      "longest_common_substring_words": 1,
-      "longest_common_substring_ratio": 0.002,
+      "title": "How to Get Squishy Clay and Make Bricks in Pokemon Pokopia",
+      "data_status": "Community source guide",
+      "similarity": 0.035,
+      "shingle_jaccard": 0.001,
+      "longest_common_substring_words": 18,
+      "longest_common_substring_ratio": 0.035,
       "matched_source": "guides_pokopiawiki.json",
-      "matched_source_slug": "squishy-clay",
-      "has_sources": false,
-      "classification": "near-verbatim-copy"
+      "matched_source_slug": "expansion-pass-price",
+      "has_sources": true,
+      "classification": "original"
     },
     {
       "id": "guid174",

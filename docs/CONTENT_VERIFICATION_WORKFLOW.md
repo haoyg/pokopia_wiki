@@ -160,6 +160,14 @@ JSON, so the evidence trail can be re-checked at any time:
   the two entries that mention the move, because Nintendo publishes no unlock
   condition, and says plainly that the steps inside Magnemite's request are
   not published anywhere.
+- `scripts/rewrite-guides-batch-paper-clay-pokemetal.js` - the Paper,
+  Squishy Clay and Pokemetal guides, written from the pokopiaguide.com
+  materials guide and the Paper, Concrete and Control Unit guide, both read on
+  December 11, 2026. Each page answers one sourcing question, so they do not
+  repeat each other or the published Concrete, Glass, Lumber, Copper Ore and
+  Ice guides. Two claims from the retired copies are recorded as unconfirmed
+  rather than repeated: that Rollout can break clay blocks, and that Pokemetal
+  can be bought from the Pokemon Center shop.
 - `scripts/retire-duplicate-guides-batch-1.js` - six copies retired with 301s
   and map entries: `how-to-get-concrete`, `how-to-unlock-dive-ability`,
   `rocky-ridges-guide`, `version-2-0-0-patch-notes`,

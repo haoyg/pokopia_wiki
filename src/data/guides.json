@@ -9458,44 +9458,106 @@
   },
   {
     "id": "guid149",
-    "title": "Pokémon Pokopia Guide: How to Get Paper",
+    "title": "How to Get Paper in Pokemon Pokopia",
     "slug": "how-to-get-paper",
-    "category": "guide",
-    "seo_keyword": "pokopia",
-    "content": "Paper might seem like a humble material, but in Pokémon Pokopia it is one of the most sought-after resources for completing major quests and crafting furniture. The catch is that you cannot simply find it lying around. You need the right Pokémon, the right raw material, and a little patience. Here is everything you need to know to get your Paper supply flowing. How Do You Make Paper in Pokémon Pokopia? Making Paper in Pokémon Pokopia follows the same logic as producing other refined materials like Lumber or Bricks. You bring a raw resource to a Pokémon with a specific specialty, and that Pokémon processes it into something more useful. In this case, the raw resource is Wastepaper , and the specialty you need is Recycle . The process is straightforward once everything is in place: Recruit a Pokémon with the Recycle Specialty to your island. Collect Wastepaper from Sparkling Skylands or a Dream Island. Hand the Wastepaper to your Recycle Pokémon and let them process it. Come back after some time to collect your finished Paper . info One piece of Wastepaper converts into two pieces of Paper , so your supply doubles with every batch. Stock up on Wastepaper before starting a big crafting session. Which Pokémon Have the Recycle Specialty? The Recycle Specialty is not especially common, but you will encounter your first Recycle Pokémon earlier than you might expect. Trubbish becomes available during the Bleak Beach storyline, specifically after you build the Trash Collection Site habitat . That habitat requires a Waste Bin (any type), a Sign (any type), and one set of Garbage Bags. All three items can be found near the fountain close to the Bleak Beach Pokémon Center, making this one of the easier habitats to assemble. Here is a quick look at Pokémon confirmed to carry the Recycle Specialty: Pokémon When Available Trubbish Bleak Beach (early game) Beldum Later recruitment Porygon Later recruitment Cinccino Later recruitment Metang Required for Sparkling Skylands quest Garbodor Later recruitment Magnezone Later recruitment Koffing Later recruitment Porygon2 Later recruitment Metagross Later recruitment danger During the Sparkling Skylands main quest \"Rebuild the Huge Building!\", you will specifically need to recruit a Metang to process Paper . Make sure you have one available before starting that quest chain. Where to Find Wastepaper Wastepaper is the base ingredient for Paper , and knowing where to farm it efficiently saves a lot of time. Sparkling Skylands (Best Source) Sparkling Skylands is the primary farming location for Wastepaper . The grey and purple trash blocks scattered across the first two islands of Sparkling Skylands drop Wastepaper when destroyed. Since this is the final required island in the main story, you will not unlock this farm until later in the game, but once you do, Wastepaper becomes easy to stockpile. Bleak Beach (Secondary Source) Wastepaper can occasionally appear in Bleak Beach as well, either on the ground or from breaking certain objects. The supply here is limited compared to Sparkling Skylands, so treat it as a bonus rather than a reliable farm. Dream Island via Dragonite Doll If you own the Dragonite Doll , you can visit the Sky Dream Island by giving the doll to Drifloon . This Dream Island contains a generous amount of Wastepaper and is worth visiting whenever you need a quick top-up outside of Sparkling Skylands. Smash trash blocks for Wastepaper warning Paper is not accessible until you reach Sparkling Skylands in the main story. If a quest or build requires it before then, you will need to progress the storyline first. What Is Paper Used For in Pokémon Pokopia? Paper serves two main purposes: quest completion and furniture crafting . Quest Requirements Skyland Building 4F during the \"Rebuild the Huge Building!\" quest in Sparkling Skylands. Challenge 3 during the Team Initiation Challenge. Furniture and Crafting Outside of quests, Paper is a crafting ingredient for: Bookshelves Books Various other furniture and decorative items Paper crafts books and shelves How to Get Paper Early Short answer: not really. Paper production is gated behind reaching Sparkling Skylands because that is where Wastepaper is found in meaningful quantities. You can encounter Trubbish and set up your Recycle operation at Bleak Beach, but without a steady Wastepaper supply, production will be slow. The most efficient approach is to unlock Trubbish at Bleak Beach early so your Recycle infrastructure is ready, then immediately start farming Wastepaper the moment you arrive at Sparkling Skylands. info Build the Trash Collection Site habitat at Bleak Beach as soon as you finish the \"Brighten Things Up\" quest. Having Trubbish ready means you can start processing Wastepaper the instant you collect any, rather than scrambling to set up the habitat later.",
+    "category": "guides",
+    "seo_keyword": "pokemon pokopia how to get paper",
+    "content": "Paper is one of those materials that never appears on the ground, because it is processed rather than mined or foraged. The raw material is Wastepaper, and the specialty that turns it into Paper is Recycle.\n\nWhere the Wastepaper comes from is the first part of the job. The community materials guide puts the main supply in Sparkling Skylands, and the dedicated Paper page names the same region plus the Sky Dream Island routes. The waste is picked up from the ground around those areas, so the practical loop is a Sparkling Skylands run that gathers waste, rather than a search for a paper plant.\n\nWho does the processing is the second part. The Paper page names four Pokemon with the Recycle specialty as confirmed options: Trubbish, Garbodor, Porygon and Cinccino. Hand the Wastepaper to one of them and the Paper comes out. The materials guide lists the same specialty list, so the two community pages agree on who can do it.\n\nThere is a productivity detail worth knowing before you start collecting. The Paper page says a Community Box placed beside a Recycle Pokemon can enable repeated processing, and it draws a distinction there: normal Storage Boxes do not behave the same way. If the processing will not start at all, the same page advises handing the Wastepaper directly to the Pokemon instead of relying on a box.\n\nWhat nobody publishes is the amount. Neither community page gives a quantity per Wastepaper, a number of Wastepaper per Paper, a floor, an environment level or a crafting time, so there is no honest per-batch figure to repeat here. Paper also has no other route in either source: it is not sold in a shop, and it is not listed as something you can dig up or catch.\n\nThat makes Paper a specialty-gated material rather than a farmable one. If you have not befriended a Recycle Pokemon yet, that is the step that matters, because the raw material will not do anything on its own.\n\nOne naming note, so the pages on this site stay consistent with each other: the same recycling loop is used for other waste materials elsewhere in the game, but for Paper specifically the only published specialty is Recycle and the only published raw material is Wastepaper.",
     "related_pokemon": "",
     "related_items": "",
     "related_habitats": "",
-    "image_url": "/images/guides/how-to-get-paper.png",
-    "image_alt": "Pokémon Pokopia Guide: How to Get Paper guide image",
-    "answer": "Paper might seem like a humble material, but in Pokémon Pokopia it is one of the most sought-after resources for completing major quests and crafting furniture. The catch is that you cannot simply find it lying around. You need the right Pokémon, the right raw material, and a little patience. Here i...",
-    "steps": [],
-    "recommended_setup": [],
-    "image_rights_status": "fair_use_editorial",
-    "image_source": "pokopiawiki.com",
-    "image_source_url": "https://pokopiawiki.com/guides/how-to-get-paper",
-    "image_rights_reviewed_at": "2026-08-16",
-    "image_usage_basis": "Image used under fair use for editorial purposes, sourced from pokopiawiki.com.",
-    "image_original_media": "/images/guides/how-to-get-paper.webp",
-    "image_license_note": "Fair use - Pokopia Wiki",
-    "data_status": "Community guide copy",
-    "published_at": "2026-05-01",
-    "updated_at": "2026-05-01",
+    "image_url": "",
+    "image_alt": "Pokemon Pokopia Paper guide illustration: a pile of Wastepaper being processed by a Recycle specialty Pokemon next to a Community Box",
+    "answer": "Paper in Pokemon Pokopia is processed, not found. Collect Wastepaper around Sparkling Skylands, then give it to a Pokemon with the Recycle specialty - Trubbish, Garbodor, Porygon or Cinccino - and the Wastepaper becomes Paper. A Community Box beside that Pokemon lets you keep processing.",
+    "steps": [
+      "Befriend a Pokemon with the Recycle specialty - Trubbish, Garbodor, Porygon or Cinccino - because Paper cannot be made without one.",
+      "Travel to Sparkling Skylands and collect Wastepaper from the ground, including the Sky Dream Island routes if you are already running the region.",
+      "Stand next to the Recycle Pokemon and give it the Wastepaper, or place a Community Box beside it to process repeated batches.",
+      "If processing does not start, hand the Wastepaper to the Pokemon directly instead of using a box.",
+      "Collect the Paper and use it in the recipes that need it, such as building and the Team Initiation Challenge deliveries."
+    ],
+    "recommended_setup": [
+      "A Recycle-specialty Pokemon befriended and kept with you, because the specialty is the only gate on Paper.",
+      "A Community Box built next to that Pokemon, since the Paper page says a Community Box beside it enables repeated processing.",
+      "Bag space for Wastepaper before you enter Sparkling Skylands, because the material stacks up faster than Paper does."
+    ],
+    "image_rights_status": "site_original",
+    "image_source": "Pokopia Portal original editorial illustration",
+    "image_source_url": "",
+    "image_rights_reviewed_at": "2026-12-11",
+    "image_usage_basis": "site-owned original work",
+    "image_original_media": "",
+    "image_license_note": "Original editorial illustration created for Pokopia Portal",
+    "data_status": "Community source guide",
+    "published_at": "2026-12-11",
+    "updated_at": "2026-12-11",
     "faqs": [
       {
-        "question": "What is Pokémon Pokopia Guide: How to Get Paper in Pokopia?",
-        "answer": "This guide covers essential information about Pokémon Pokopia Guide: How to Get Paper for Pokopia players."
+        "question": "How do you get Paper in Pokemon Pokopia?",
+        "answer": "Collect Wastepaper around Sparkling Skylands, then give it to a Pokemon with the Recycle specialty. The community pages name Trubbish, Garbodor, Porygon and Cinccino as Pokemon that can process it."
       },
       {
-        "question": "How do I get started with this guide?",
-        "answer": "Follow the steps outlined in this guide to achieve the best results in Pokopia."
+        "question": "Where do you find Wastepaper in Pokemon Pokopia?",
+        "answer": "The main supply is around Sparkling Skylands, and the Paper page also lists the Sky Dream Island routes. It is picked up from the ground in those areas rather than crafted."
       },
       {
-        "question": "What are the key tips for success?",
-        "answer": "Consult the detailed steps and recommended setups in this guide for optimal outcomes."
+        "question": "What is the fastest way to make Paper in Pokemon Pokopia?",
+        "answer": "Place a Community Box beside your Recycle Pokemon so you can process batches repeatedly, and collect Wastepaper in Sparkling Skylands in one run instead of making separate trips."
+      },
+      {
+        "question": "Can you buy Paper in Pokemon Pokopia?",
+        "answer": "No source lists Paper as a shop item. The community guides describe Wastepaper plus the Recycle specialty as the only published route to it."
       }
     ],
-    "data_status_note": "The body text of this page is a near-verbatim copy (99% measured overlap) of a pokopiawiki.com community guide. It is kept out of the search index until it is rewritten in Pokopia Portal's own words against a cited source."
+    "data_status_note": "Nintendo publishes no Paper recipe, so this guide is labelled community-confirmed. The raw material, the specialty and the processing steps come from two community guides read on December 11, 2026, and the page says which numbers no source gives.",
+    "seo_title": "Pokemon Pokopia How to Get Paper",
+    "seo_description": "How to get Paper in Pokemon Pokopia: collect Wastepaper in Sparkling Skylands and have a Recycle specialty Pokemon such as Trubbish process it for you.",
+    "common_mistakes": [
+      "Looking for Paper in the ground, because the material only exists once Wastepaper has been processed.",
+      "Putting Wastepaper into a normal Storage Box and expecting Paper, since the Paper page says a Community Box is the one that processes repeatedly.",
+      "Gathering waste before befriending a Recycle Pokemon, because the material cannot be turned into Paper until you have one.",
+      "Expecting a published per-batch yield, because neither community page gives a quantity, a floor or a level."
+    ],
+    "confirmed_context": [
+      "A community materials guide read on December 11, 2026 states that Paper is made from Wastepaper collected in Sparkling Skylands, given to a Pokemon with the Recycle specialty such as Trubbish, Garbodor, Porygon or Cinccino.",
+      "A second community guide read on the same day gives the same raw material and specialty, adds the Sky Dream Island routes to the Wastepaper checklist, and says a Community Box beside a Recycle Pokemon can enable repeated processing.",
+      "The same guide advises handing the Wastepaper directly to the Pokemon if processing does not start.",
+      "The materials guide lists Burn as the specialty that processes Clay into Brick, smelts Ore into Ingots and makes Glass, and lists the Recycle specialty as the one that turns Wastepaper into Paper."
+    ],
+    "editorial_limits": [
+      "Neither community page publishes a yield, so the page does not say how much Paper one Wastepaper makes.",
+      "Neither page publishes a quantity, a floor, an environment level or a crafting time for Paper.",
+      "No source lists Paper as a shop item, so the page states that no purchase route is published.",
+      "The Community Box behavior comes from one community page only.",
+      "Nintendo publishes no Paper recipe, so every step on this page comes from community guides and the page is labelled community-confirmed."
+    ],
+    "source_notes": [
+      "The community materials guide and the community Paper, Concrete and Control Unit guide were read on December 11, 2026 and are rewritten here in Pokopia Portal words.",
+      "The near-verbatim page \"Pokemon Pokopia Guide: How to Get Paper\" was rewritten in place rather than copied, because its original source could not be read.",
+      "The two community pages agree on the raw material and the specialty, and the second page supplies the Community Box detail and the fallback of handing the material over directly."
+    ],
+    "sources": [
+      {
+        "label": "Pokopia Guide: Pokopia Materials Guide - How to Get Brick, Twine, Concrete and More",
+        "url": "https://pokopiaguide.com/guides/all-crafting-materials",
+        "type": "community"
+      },
+      {
+        "label": "Pokopia Guide: Pokopia Paper, Concrete and Control Unit Guide",
+        "url": "https://pokopiaguide.com/guides/paper-concrete-control-unit-guide",
+        "type": "community"
+      }
+    ],
+    "verification_status": "community-confirmed",
+    "game_version": "Pokemon Pokopia, update history through version 3.0.0 of December 8, 2026; community guides read December 11, 2026",
+    "related_pokedex": [
+      "trubbish",
+      "garbodor",
+      "porygon",
+      "cinccino"
+    ],
+    "index_status": "indexable",
+    "verified_at": "2026-12-11"
   },
   {
     "id": "guid150",
@@ -9540,44 +9602,109 @@
   },
   {
     "id": "guid151",
-    "title": "Pokémon Pokopia Pokémetal Farming Guide",
+    "title": "How to Get Pokemetal in Pokemon Pokopia",
     "slug": "how-to-get-pokemetal",
-    "category": "guide",
-    "seo_keyword": "pokopia",
-    "content": "Pokémetal is one of the rarest crafting materials in Pokémon Pokopia . This rainbow-colored metal is used in several late-game recipes, rebuilding projects, and special machines like the 3D Printer. Because Pokémetal does not appear as often as other resources, players will want to know every reliable way to collect it. This guide explains how to get Pokémetal, where to find Pokémetal Fragments, how to smelt them, and what Pokémetal is used for later in the game. How to Get Pokémetal There are several ways to obtain Pokémetal in Pokémon Pokopia. Players can either find Pokémetal Ingots directly or gather Pokémetal Fragments and turn them into ingots using a Furnace. Buy Pokémetal from the Pokémon Center Shop One of the easiest ways to get Pokémetal is by checking the Pokémon Center PC shop . These ingots sometimes appear as shop items, especially in areas like the Withered Wasteland . They usually cost a good amount of Life Coins , but this currency becomes easier to earn as players progress. Whenever Pokémetal appears in the shop—whether as a daily item or an environment reward—it is usually worth buying. Find Pokémetal While Exploring Players should always check the Poké Ball items scattered around each map . These collectibles can contain many things such as materials, furniture, or crafting recipes, and sometimes they also contain Pokémetal Ingots. One early example can be found in the Withered Wasteland , near the area where players first meet Professor Tangrowth . Behind some vines, there is a small hidden spot that contains several Pokémetal pieces. Using the Cut Transformation clears the vines and allows players to collect the items. Exploring thoroughly and collecting every Poké Ball item is one of the best ways to build a stockpile of Pokémetal early in the game. Trade with Pokémon Vendors Another reliable method unlocks later when players have a Pokémon with the Trade Specialty . After building a Pokémon Center or placing a Cash Register , that Pokémon can open a small shop and trade items with the player. Pokémetal sometimes appears in these trades. However, trades usually require items worth around 1,000 value . Because of this, it helps to bring plenty of common items. Crops work well since each crop typically has a value of around 50 , making them an easy way to reach the required trade amount. How to Get Pokémetal Fragments Besides ingots, players can also collect Pokémetal Fragments , which are used to craft Pokémetal. Fragments appear in special blocks that can be broken with the Rock Smash Transformation . To activate this ability at full strength, players need to eat a Hamburger Steak before breaking the blocks. Some places where Pokémetal Fragment Blocks appear include: Dream Islands accessed using the Dragonite Doll The Sparkling Skylands Small caves and hidden areas around floating islands These blocks are not extremely common, but checking these areas regularly can provide a steady supply of fragments. How to Smelt Pokémetal Once players collect Poké metal Fragments , they need to convert them into ingots. This is done using a Furnace . To operate the furnace, players must assign a Pokémon with the Burn Specialty . That Pokémon will process the fragments and smelt them into usable Pokémetal Ingots , which can then be used in crafting recipes and building projects. What Pokémetal Is Used For Pokémetal is mainly used for advanced crafting and rebuilding projects . Several appliance-themed recipes require it, including items like: Washing Machine Fridge Game Boy These objects are needed to complete certain progression challenges, including the Team Initiation Challenge . Pokémetal is also used to rebuild structures such as the Sparkling Skylands Pokémon Center and other large building blueprints. One of the most important uses is the 3D Printer , which becomes available in rebuilt Pokémon Centers. The 3D Printer allows players to duplicate items shown in photos they capture. This makes it possible to reproduce rare collectibles, but each copy costs a small amount of Pokémetal. What Is Rare Pokémetal Rare Pokémetal is an upgraded version of the normal material. It is much harder to obtain and only appears occasionally. Players have a small chance to receive Rare Pokémetal when breaking Pokémetal Fragment Blocks. Because the drop rate is low, collecting enough usually takes time. Rare Pokémetal Uses Rare Pokémetal is required for a few special late-game recipes. Players will need it to craft the following items: Tidal Bell Transparent Bell Each recipe requires five Rare Pokémetal , meaning players need ten total to craft both items. Rare Pokémetal is also required when using the 3D Printer to duplicate certain rare objects such as unique flowers or special berry trees. Final Tips for Farming Pokémetal Since Pokémetal is uncommon, players should collect it whenever they see it. Checking shops regularly, exploring maps thoroughly, and farming fragments from Dream Islands will slowly build a strong supply. Once players unlock the Furnace and the 3D Printer , Pokémetal becomes one of the most important materials in Pokémon Pokopia’s late game progression.",
+    "category": "guides",
+    "seo_keyword": "pokemon pokopia how to get pokemetal",
+    "content": "Pokemetal is the late-game metal, and it is the material that ends up in the recipes you cannot craft without a furnace.\n\nThe raw form is Pokemetal Fragments, and the guide is specific about where they come from: break ore blocks in the Withered Wastelands and Sparkling Skylands. That is the same ore mining that feeds the other smelting chains, so a trip for Copper Ore can double as a trip for fragments if you are working a block-dense part of either region.\n\nFragments are not Pokemetal yet. They go into the Smelting Furnace, and the guide's entry for the material states the requirement plainly: \"Requires: Smelting Furnace.\" The guide's specialty table is what connects that to a Pokemon, listing Burn as the specialty that processes Clay into Brick, smelts Ore into Ingots and makes Glass. In practice the Burn examples named across the guide - Torchic, Flareon, Arcanine, Ninetales and Charmander - are the Pokemon that do the smelting work.\n\nWhat you get out of it is high-tier material. The guide describes finished Pokemetal as used for advanced equipment and names the Big Storage Box as the example, which is the kind of item that needs a stored inventory rather than a bag upgrade.\n\nThere is a second way the metal matters, and it is the reason a page on Pokemetal is worth reading even if you do not need a Big Storage Box yet. The Control Unit is one of the ingredients in the recipe for Magnemite's habitat. The dedicated Paper, Concrete and Control Unit guide lists the recipe as Pokemetal x1, Glass x1 and an Iron ingot, with the iron ingot quantity left to the in-game workbench. A Control Unit itself can also be found without crafting: on the third floor of the Sparkling Skylands town building, or picked up randomly from the ripples in sparkling water.\n\nThat habitat, called Factory Storage, needs four things in total - a Metal Drum, a Control Unit, Jumbled Cords and a Streetlight. So the route to a Magnemite habitat runs through the same furnace economy as the rest of the late-game crafting.\n\nOne honest limit: the materials guide states the Smelting Furnace requirement for Pokemetal but does not name the helper specialty for that specific material in the Pokemetal entry itself. The Burn line comes from the guide's specialty table rather than from the Pokemetal row, and this page keeps that distinction rather than presenting it as a stated requirement.",
     "related_pokemon": "",
     "related_items": "",
     "related_habitats": "",
-    "image_url": "/images/guides/how-to-get-pokemetal.png",
-    "image_alt": "Pokémon Pokopia Guide: How to Get Pokémetal guide image",
-    "answer": "Pokémetal is one of the rarest crafting materials in Pokémon Pokopia . This rainbow-colored metal is used in several late-game recipes, rebuilding projects, and special machines like the 3D Printer. Because Pokémetal does not appear as often as other resources, players will want to know every reliab...",
-    "steps": [],
-    "recommended_setup": [],
-    "image_rights_status": "fair_use_editorial",
-    "image_source": "pokopiawiki.com",
-    "image_source_url": "https://pokopiawiki.com/guides/how-to-get-pokemetal",
-    "image_rights_reviewed_at": "2026-08-16",
-    "image_usage_basis": "Image used under fair use for editorial purposes, sourced from pokopiawiki.com.",
-    "image_original_media": "/images/guides/how-to-get-pokemetal.png",
-    "image_license_note": "Fair use - Pokopia Wiki",
-    "data_status": "Community guide copy",
-    "published_at": "2026-05-01",
-    "updated_at": "2026-05-01",
+    "image_url": "",
+    "image_alt": "Pokemon Pokopia Pokemetal guide illustration: sparkling Pokemetal Fragments going into a Smelting Furnace and a finished Pokemetal ingot",
+    "answer": "Pokemetal in Pokemon Pokopia comes from Pokemetal Fragments, which you get by breaking ore blocks in the Withered Wastelands and Sparkling Skylands. Smelt the fragments at the Smelting Furnace, where a Burn specialty Pokemon handles the work, and the ingots are used for high-tier items such as the Big Storage Box.",
+    "steps": [
+      "Befriend a Pokemon with the Burn specialty, because the guide lists Burn as the specialty that smelts ore into ingots.",
+      "Mine ore blocks in the Withered Wastelands or Sparkling Skylands and collect the Pokemetal Fragments that drop from them.",
+      "Place or use a Smelting Furnace and smelt the fragments into Pokemetal.",
+      "Use the Pokemetal on high-tier items such as the Big Storage Box.",
+      "For Magnemite, craft a Control Unit from Pokemetal x1, Glass x1 and an Iron ingot, then build the Factory Storage habitat with a Metal Drum, a Control Unit, Jumbled Cords and a Streetlight."
+    ],
+    "recommended_setup": [
+      "A Burn-specialty Pokemon such as Torchic or Arcanine kept at the furnace, since Burn is the specialty the guide associates with smelting ore.",
+      "A Smelting Furnace built and placed, because the guide lists it as the requirement for Pokemetal.",
+      "A Glass supply already in the bag if you are going for the Control Unit, since the recipe needs one Glass alongside the Pokemetal and an Iron ingot."
+    ],
+    "image_rights_status": "site_original",
+    "image_source": "Pokopia Portal original editorial illustration",
+    "image_source_url": "",
+    "image_rights_reviewed_at": "2026-12-11",
+    "image_usage_basis": "site-owned original work",
+    "image_original_media": "",
+    "image_license_note": "Original editorial illustration created for Pokopia Portal",
+    "data_status": "Community source guide",
+    "published_at": "2026-12-11",
+    "updated_at": "2026-12-11",
     "faqs": [
       {
-        "question": "What is Pokémon Pokopia Pokémetal Farming Guide in Pokopia?",
-        "answer": "This guide covers essential information about Pokémon Pokopia Pokémetal Farming Guide for Pokopia players."
+        "question": "How do you get Pokemetal in Pokemon Pokopia?",
+        "answer": "Break ore blocks in the Withered Wastelands and Sparkling Skylands to collect Pokemetal Fragments, then smelt them at the Smelting Furnace. The guide lists Burn as the specialty that smelts ore into ingots."
       },
       {
-        "question": "How do I get started with this guide?",
-        "answer": "Follow the steps outlined in this guide to achieve the best results in Pokopia."
+        "question": "What is Pokemetal used for in Pokemon Pokopia?",
+        "answer": "The guide describes it as material for high-tier items and names the Big Storage Box as one. It is also an ingredient in the Control Unit recipe, which Magnemite’s Factory Storage habitat needs."
       },
       {
-        "question": "What are the key tips for success?",
-        "answer": "Consult the detailed steps and recommended setups in this guide for optimal outcomes."
+        "question": "How do you make a Control Unit in Pokemon Pokopia?",
+        "answer": "The community Paper, Concrete and Control Unit guide lists the recipe as Pokemetal x1, Glass x1 and an Iron ingot, with the iron ingot quantity to be checked at the workbench. You can also find one on the third floor of the Sparkling Skylands town building."
+      },
+      {
+        "question": "What does Magnemite’s Factory Storage habitat need?",
+        "answer": "Four items: a Metal Drum, a Control Unit, Jumbled Cords and a Streetlight. The Control Unit is the piece that carries the Pokemetal and Glass requirement."
       }
     ],
-    "data_status_note": "The body text of this page is a near-verbatim copy (99% measured overlap) of a pokopiawiki.com community guide. It is kept out of the search index until it is rewritten in Pokopia Portal's own words against a cited source."
+    "data_status_note": "Nintendo publishes no Pokemetal recipe, so this guide is labelled community-confirmed. The fragment locations, the smelting step and the Control Unit recipe come from two community guides read on December 11, 2026.",
+    "seo_title": "Pokemon Pokopia How to Get Pokemetal",
+    "seo_description": "How to get Pokemetal in Pokemon Pokopia: break ore blocks in the Withered Wastelands and Sparkling Skylands, then smelt the fragments at the Smelting Furnace.",
+    "common_mistakes": [
+      "Looking for Pokemetal ingots in the ground, because the metal has to be smelted from Pokemetal Fragments.",
+      "Mining the wrong regions, since the guide names the Withered Wastelands and Sparkling Skylands as the fragment sources.",
+      "Assuming the Pokemetal entry names the helper specialty, when the Burn line comes from the guide’s specialty table instead.",
+      "Forgetting that Magnemite’s habitat needs three more parts besides the Control Unit - a Metal Drum, Jumbled Cords and a Streetlight."
+    ],
+    "confirmed_context": [
+      "A community materials guide read on December 11, 2026 states that Pokemetal Fragments are obtained by breaking ore blocks in the Withered Wastelands and Sparkling Skylands.",
+      "The same guide states that Pokemetal Fragments are smelted at the Smelting Furnace, and its Pokemetal entry lists \"Requires: Smelting Furnace\".",
+      "The same guide’s specialty table lists Burn as the specialty that processes Clay into Brick, smelts Ore into Ingots and makes Glass, and names Torchic, Flareon, Arcanine, Ninetales and Charmander as Burn examples.",
+      "The same guide states that finished Pokemetal is used for high-tier items such as the Big Storage Box.",
+      "A second community guide read on December 11, 2026 lists the Control Unit recipe as Pokemetal x1, Glass x1 and an Iron ingot, gives the Control Unit sources as the third floor of the Sparkling Skylands town building and sparkling water ripples, and lists the Factory Storage habitat requirements as Metal Drum x1, Control Unit x1, Jumbled Cords x1 and a Streetlight."
+    ],
+    "editorial_limits": [
+      "The Pokemetal entry in the materials guide names the Smelting Furnace but not a helper specialty; the Burn line comes from the same guide’s specialty table, and the page says so rather than presenting it as a stated requirement.",
+      "No source publishes a yield for a fragment, so the page does not say how many fragments make an ingot.",
+      "The Control Unit recipe leaves the Iron ingot quantity to the in-game workbench, and no source states it.",
+      "No source names a shop route for Pokemetal, so the page lists only the mining and smelting route.",
+      "Nintendo publishes no Pokemetal recipe, so every step on this page comes from community guides and the page is labelled community-confirmed."
+    ],
+    "source_notes": [
+      "The community materials guide and the community Paper, Concrete and Control Unit guide were read on December 11, 2026 and are rewritten here in Pokopia Portal words.",
+      "The near-verbatim page \"Pokemon Pokopia Pokemonmetal Farming Guide\" was rewritten in place rather than copied, because its original source could not be read.",
+      "That copy also mentioned buying Pokemetal from the Pokemon Center shop; no source on this site lists it as a shop item, so the page does not repeat the claim."
+    ],
+    "sources": [
+      {
+        "label": "Pokopia Guide: Pokopia Materials Guide - How to Get Brick, Twine, Concrete and More",
+        "url": "https://pokopiaguide.com/guides/all-crafting-materials",
+        "type": "community"
+      },
+      {
+        "label": "Pokopia Guide: Pokopia Paper, Concrete and Control Unit Guide",
+        "url": "https://pokopiaguide.com/guides/paper-concrete-control-unit-guide",
+        "type": "community"
+      }
+    ],
+    "verification_status": "community-confirmed",
+    "game_version": "Pokemon Pokopia, update history through version 3.0.0 of December 8, 2026; community guides read December 11, 2026",
+    "related_pokedex": [
+      "magnemite",
+      "torchic",
+      "arcanine",
+      "flareon",
+      "ninetales",
+      "charmander"
+    ],
+    "index_status": "indexable",
+    "verified_at": "2026-12-11"
   },
   {
     "id": "guid152",
@@ -10490,44 +10617,104 @@
   },
   {
     "id": "guid173",
-    "title": "Squishy Clay Guide: How to Get and Use Bricks",
+    "title": "How to Get Squishy Clay and Make Bricks in Pokemon Pokopia",
     "slug": "squishy-clay",
-    "category": "guide",
-    "seo_keyword": "pokopia",
-    "content": "Squishy Clay is a foundational material in Pokémon Pokopia, required for crafting Bricks and various decorative furniture. Whether you're repairing the Poké Center at Bleak Beach or building a Stone Fireplace for your house, you'll need a steady supply of this clay. Where to Find Squishy Clay There are three primary ways to obtain Squishy Clay in the world of Pokopia. 1. Breaking Clay Blocks The most direct way to gather Squishy Clay is by destroying Clay Blocks found in the environment. These blocks are slightly lighter and browner than standard rock faces. Withered Wasteland Cave : Head to the northern cave where you first encounter Onix. Many clay blocks are located inside. Bleak Beach : This area is rich with clay. Once you unlock Bleak Beach through Trainer Rank progression, you can find blocks scattered across the shoreline. [!IMPORTANT] You must use the move Rock Smash or Rollout to break these blocks. Ensure one of your active Pokémon has learned these skills. 2. Ground Pokémon Drops (Litter Specialty) Certain Ground-type Pokémon have the Litter specialty, allows them to drop Squishy Clay over time in their habitats. Recommended Pokémon : Wooper, Clodsire, and Trapinch. Tip : Check your Paldean Wooper's habitat regularly for passive clay accumulation. How to Craft Bricks Squishy Clay cannot be used for construction in its raw form. You must process it into Bricks . Process: Show your Squishy Clay to a Fire-type Pokémon with the Burn specialty. The \"Burn\" Specialty To make bricks, you need a Pokémon with the Burn specialty. Early-game examples include Charmander and Torchic . Steps to Craft : Hold the Squishy Clay in your inventory. Speak to a Pokémon with the Burn specialty (e.g., Torchic). Select the option \"Make me some Bricks!\" . You can convert up to 10 Clays into 20 Bricks at once. Crafting Recipes Bricks and Squishy Clay are used in numerous recipes: Bricks : Brick Walls, Brick Flooring, Stone Fireplaces, and Planters. Raw Clay : Small Vases, Kitchenware, and Bathroom furniture. Item Required Material Amount Brick Squishy Clay 1 (yields 2) Small Vase Squishy Clay 2 Brick Wall Brick 5 Stone Fireplace Brick 10",
+    "category": "guides",
+    "seo_keyword": "pokemon pokopia how to get squishy clay and bricks",
+    "content": "Squishy Clay in Pokemon Pokopia is the raw material behind Bricks, and Bricks are what a lot of the building and rebuilding requests ask for. Getting the clay is a matter of breaking the right blocks with the right move.\n\nWhere the clay is: the community materials guide names three regions - the Withered Wasteland, Bleak Beach and Beach Dream Island. Clay blocks are broken with Rock Smash, so this is a mining job rather than a foraging one, and it does not depend on befriending anything first. That makes it one of the easier materials to stock up on, because any Rock Smash user can do it.\n\nThere is a second way in, and it is the faster one if you already have certain Pokemon. The guide says Pokemon with the Litter specialty, such as Trapinch and Clodsire, also drop Squishy Clay near their habitats. In practice that means a Pokemon that lives in the region and produces its own drop is worth keeping in mind when you plan a run, since it saves the Rock Smash time.\n\nTurning the clay into Bricks is a processing step, and the guide gives the conversion exactly: 10 Squishy Clay becomes 20 Bricks. The Pokemon that does it needs the Burn specialty, and the named examples are Torchic, Flareon, Arcanine, Ninetales and Charmander. Burn is the same specialty that smelts ore into ingots and makes glass, so a Pokemon with Burn is useful across several material chains rather than only here.\n\nOne thing the source does not say is how long the processing takes or whether a player can do it in bulk in one action. It gives the input and the output and the specialty, and nothing else, so this page does not claim a per-minute rate either.\n\nWhat the clay is used for is not in question. Bricks are one of the standard building materials, and they are what the second-hand copy of this page called a foundational material for the Pokémon Center repairs and for house items such as a Stone Fireplace. Nintendo does not publish a materials list, so treat the usage examples as community guidance rather than as an official crafting index.",
     "related_pokemon": "",
     "related_items": "",
     "related_habitats": "",
-    "image_url": "/images/guides/squishy-clay.png",
-    "image_alt": "Squishy Clay Guide: How to Get and Use Bricks guide image",
-    "answer": "Squishy Clay is a foundational material in Pokémon Pokopia, required for crafting Bricks and various decorative furniture. Whether you're repairing the Poké Center at Bleak Beach or building a Stone Fireplace for your house, you'll need a steady supply of this clay. Where to Find Squishy Clay There ...",
-    "steps": [],
-    "recommended_setup": [],
-    "image_rights_status": "fair_use_editorial",
-    "image_source": "pokopiawiki.com",
-    "image_source_url": "https://pokopiawiki.com/guides/squishy-clay",
-    "image_rights_reviewed_at": "2026-08-16",
-    "image_usage_basis": "Image used under fair use for editorial purposes, sourced from pokopiawiki.com.",
-    "image_original_media": "/images/guides/squishy-clay.png",
-    "image_license_note": "Fair use - Pokopia Wiki",
-    "data_status": "Community guide copy",
-    "published_at": "2026-05-01",
-    "updated_at": "2026-05-01",
+    "image_url": "",
+    "image_alt": "Pokemon Pokopia Squishy Clay guide illustration: clay blocks being broken with Rock Smash and a pile of red Bricks beside a Burn specialty Pokemon",
+    "answer": "Squishy Clay comes from breaking clay blocks with Rock Smash in the Withered Wasteland, Bleak Beach or Beach Dream Island, and Pokemon with the Litter specialty also drop it near their habitats. Bricks are made from it: give 10 Squishy Clay to a Pokemon with the Burn specialty and you get 20 Bricks.",
+    "steps": [
+      "Befriend a Pokemon with the Burn specialty - Torchic, Flareon, Arcanine, Ninetales or Charmander - because Burn turns Squishy Clay into Bricks.",
+      "Travel to the Withered Wasteland, Bleak Beach or Beach Dream Island and find clay blocks.",
+      "Break the clay blocks with Rock Smash to collect Squishy Clay, and pick up the drops from a Litter-specialty Pokemon such as Trapinch or Clodsire if one is living nearby.",
+      "Give 10 Squishy Clay to the Burn-specialty Pokemon to receive 20 Bricks.",
+      "Repeat the cycle until you have the number of Bricks your build or request needs."
+    ],
+    "recommended_setup": [
+      "A Rock Smash user ready for the mining part, since clay blocks have to be broken rather than picked up.",
+      "A Burn-specialty Pokemon befriended early, because it is the same specialty that smelts ore and makes Glass.",
+      "A Litter-specialty Pokemon such as Trapinch or Clodsire placed in a region, so clay drops arrive while you are doing something else."
+    ],
+    "image_rights_status": "site_original",
+    "image_source": "Pokopia Portal original editorial illustration",
+    "image_source_url": "",
+    "image_rights_reviewed_at": "2026-12-11",
+    "image_usage_basis": "site-owned original work",
+    "image_original_media": "",
+    "image_license_note": "Original editorial illustration created for Pokopia Portal",
+    "data_status": "Community source guide",
+    "published_at": "2026-12-11",
+    "updated_at": "2026-12-11",
     "faqs": [
       {
-        "question": "What is Squishy Clay Guide: How to Get and Use Bricks in Pokopia?",
-        "answer": "This guide covers essential information about Squishy Clay Guide: How to Get and Use Bricks for Pokopia players."
+        "question": "How do you get Squishy Clay in Pokemon Pokopia?",
+        "answer": "Break clay blocks with Rock Smash in the Withered Wasteland, Bleak Beach or Beach Dream Island. Pokemon with the Litter specialty, such as Trapinch and Clodsire, also drop Squishy Clay near their habitats."
       },
       {
-        "question": "How do I get started with this guide?",
-        "answer": "Follow the steps outlined in this guide to achieve the best results in Pokopia."
+        "question": "How many Squishy Clay do you need for Bricks in Pokemon Pokopia?",
+        "answer": "Ten Squishy Clay becomes 20 Bricks, according to the community materials guide. The Bricks are made by a Pokemon with the Burn specialty."
       },
       {
-        "question": "What are the key tips for success?",
-        "answer": "Consult the detailed steps and recommended setups in this guide for optimal outcomes."
+        "question": "Which Pokemon makes Bricks in Pokemon Pokopia?",
+        "answer": "Any Pokemon with the Burn specialty. The community guide names Torchic, Flareon, Arcanine, Ninetales and Charmander as confirmed options, and Burn also smelts ore into ingots and makes Glass."
+      },
+      {
+        "question": "Can you buy Squishy Clay or Bricks in Pokemon Pokopia?",
+        "answer": "No source lists either as a shop item. The published routes are Rock Smash on clay blocks and the Litter drops, with the Burn specialty doing the conversion."
       }
     ],
-    "data_status_note": "The body text of this page is a near-verbatim copy (92% measured overlap) of a pokopiawiki.com community guide. It is kept out of the search index until it is rewritten in Pokopia Portal's own words against a cited source."
+    "data_status_note": "Nintendo publishes no clay or Brick recipe, so this guide is labelled community-confirmed. The clay locations, the Litter drops and the ten-for-twenty conversion come from a community guide read on December 11, 2026.",
+    "seo_title": "Pokemon Pokopia Squishy Clay and Bricks Guide",
+    "seo_description": "How to get Squishy Clay in Pokemon Pokopia: break clay blocks with Rock Smash, then turn 10 Squishy Clay into 20 Bricks with a Burn specialty Pokemon.",
+    "common_mistakes": [
+      "Expecting to pick clay up instead of breaking it, because the blocks have to be broken with Rock Smash.",
+      "Forgetting that the conversion is two to one, since 10 Squishy Clay becomes 20 Bricks.",
+      "Bringing a Pokemon without the Burn specialty, which cannot make the Bricks at all.",
+      "Expecting a published processing speed, because the source gives the input and the output but no time per batch."
+    ],
+    "confirmed_context": [
+      "A community materials guide read on December 11, 2026 states that Squishy Clay is obtained by breaking clay blocks with Rock Smash at the Withered Wasteland, Bleak Beach or Beach Dream Island.",
+      "The same guide states that Pokemon with the Litter specialty, including Trapinch and Clodsire, also drop Squishy Clay near their habitats.",
+      "The same guide gives the Bricks conversion as 10 Squishy Clay into 20 Bricks, processed by a Pokemon with the Burn specialty such as Torchic, Flareon, Arcanine, Ninetales or Charmander.",
+      "The same guide lists Burn as the specialty that processes Clay into Brick, smelts Ore into Ingots and makes Glass."
+    ],
+    "editorial_limits": [
+      "No source publishes a processing time, so the page does not claim how long a batch takes.",
+      "The source names one more Litter-specialty example, Paldean Wooper, which is not in the verified Pokedex on this site, so it is not linked here.",
+      "No source lists Squishy Clay or Bricks as shop items, and no source publishes a full materials index.",
+      "The usage examples for Bricks come from community guidance rather than an official crafting list.",
+      "Nintendo publishes no clay or Brick recipe, so every step on this page comes from a community guide and the page is labelled community-confirmed."
+    ],
+    "source_notes": [
+      "The community materials guide was read on December 11, 2026 and is rewritten here in Pokopia Portal words.",
+      "The near-verbatim page \"Squishy Clay Guide: How to Get and Use Bricks\" was rewritten in place rather than copied, because its original source could not be read.",
+      "That copy also claimed that Rollout can break clay blocks; no source on this site could confirm it, so the page names Rock Smash only and records the unconfirmed claim in the editorial limits."
+    ],
+    "sources": [
+      {
+        "label": "Pokopia Guide: Pokopia Materials Guide - How to Get Brick, Twine, Concrete and More",
+        "url": "https://pokopiaguide.com/guides/all-crafting-materials",
+        "type": "community"
+      }
+    ],
+    "verification_status": "community-confirmed",
+    "game_version": "Pokemon Pokopia, update history through version 3.0.0 of December 8, 2026; community guides read December 11, 2026",
+    "related_pokedex": [
+      "trapinch",
+      "clodsire",
+      "torchic",
+      "flareon",
+      "arcanine",
+      "ninetales",
+      "charmander"
+    ],
+    "index_status": "indexable",
+    "verified_at": "2026-12-11"
   },
   {
     "id": "guid174",

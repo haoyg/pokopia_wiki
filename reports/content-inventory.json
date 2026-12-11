@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T00:12:35.807Z",
+  "generatedAt": "2026-12-11T02:10:22.164Z",
   "summary": {
     "total": 274,
     "byType": {
@@ -8,8 +8,8 @@
       "recipe": 15,
       "guide": 134
     },
-    "NOINDEX": 227,
-    "KEEP_INDEXED": 47
+    "NOINDEX": 224,
+    "KEEP_INDEXED": 50
   },
   "rows": [
     {
@@ -2257,10 +2257,10 @@
       "url": "/guides/how-to-get-paper",
       "type": "guide",
       "id": "guid149",
-      "title": "Pokémon Pokopia Guide: How to Get Paper",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "title": "How to Get Paper in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/how-to-get-phione",
@@ -2275,10 +2275,10 @@
       "url": "/guides/how-to-get-pokemetal",
       "type": "guide",
       "id": "guid151",
-      "title": "Pokémon Pokopia Pokémetal Farming Guide",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "title": "How to Get Pokemetal in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/how-to-get-portal-pods",
@@ -2437,10 +2437,10 @@
       "url": "/guides/squishy-clay",
       "type": "guide",
       "id": "guid173",
-      "title": "Squishy Clay Guide: How to Get and Use Bricks",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "title": "How to Get Squishy Clay and Make Bricks in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/stardust-guide",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T00:12:35.809Z",
+  "generatedAt": "2026-12-11T02:10:22.165Z",
   "policy": "Do not issue a 301 without an evidence-backed equivalent. Use 410 only after manual review confirms no replacement.",
   "urls": [
     {
@@ -1445,25 +1445,11 @@
       "reason": "Fails guide status or review-date gate."
     },
     {
-      "from": "/guides/how-to-get-paper",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
       "from": "/guides/how-to-get-phione",
       "currentAction": "NOINDEX",
       "proposedAction": "MANUAL_REVIEW",
       "redirectTo": null,
       "reason": "References quarantined Pokemon IDs."
-    },
-    {
-      "from": "/guides/how-to-get-pokemetal",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
     },
     {
       "from": "/guides/how-to-get-portal-pods",
@@ -1562,13 +1548,6 @@
       "proposedAction": "MANUAL_REVIEW",
       "redirectTo": null,
       "reason": "References quarantined Pokemon IDs."
-    },
-    {
-      "from": "/guides/squishy-clay",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
     },
     {
       "from": "/guides/stardust-guide",
