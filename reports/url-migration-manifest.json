@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T03:14:11.178Z",
+  "generatedAt": "2026-12-11T03:40:55.020Z",
   "policy": "Do not issue a 301 without an evidence-backed equivalent. Use 410 only after manual review confirms no replacement.",
   "urls": [
     {
@@ -1340,13 +1340,6 @@
       "reason": "Fails guide status or review-date gate."
     },
     {
-      "from": "/guides/dry-flavors-guide",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
       "from": "/guides/how-to-find-the-windup-inkay",
       "currentAction": "NOINDEX",
       "proposedAction": "MANUAL_REVIEW",
@@ -1368,28 +1361,7 @@
       "reason": "Fails guide status or review-date gate."
     },
     {
-      "from": "/guides/how-to-get-gyarados",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "from": "/guides/how-to-get-inflatable-sudowoodo",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
       "from": "/guides/how-to-get-portal-pods",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "from": "/guides/how-to-get-porygon",
       "currentAction": "NOINDEX",
       "proposedAction": "MANUAL_REVIEW",
       "redirectTo": null,
@@ -1417,39 +1389,11 @@
       "reason": "Fails guide status or review-date gate."
     },
     {
-      "from": "/guides/how-to-win-hide-and-sneak",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
       "from": "/guides/shiny-hunting",
       "currentAction": "NOINDEX",
       "proposedAction": "MANUAL_REVIEW",
       "redirectTo": null,
       "reason": "References quarantined Pokemon IDs."
-    },
-    {
-      "from": "/guides/stardust-guide",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "from": "/guides/where-to-find-cotton-spores",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "from": "/guides/zorua-hide-and-sneak-contest-guide",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
     }
   ]
 }

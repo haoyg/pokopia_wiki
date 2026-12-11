@@ -233,6 +233,32 @@ JSON, so the evidence trail can be re-checked at any time:
   question was retired with a 301, so the unverified hour figures are dropped
   with the page rather than carried forward.
 
+- `scripts/rewrite-guides-batch-gyarados-event-porygon.js` - seven pages,
+  written from the pokopiaguide.com pages for the Illuminated waterfall
+  habitat, the Gyarados, Magikarp, Porygon, Porygon2 and Zorua Pokedex
+  entries, the water absorb and building techniques guides, the April Fools
+  Day and Zorua Hide-and-Sneak event pages, the favorites guide, the Star
+  Piece and Dream Island guides, the More Spores for Hoppip event page, the
+  limited-time workaround guide and the Mosslax guide, all read on
+  December 11, 2026. The Gyarados page separates the Waterfall habitat item
+  from the Waterfall move, because the building guide lists the move as a
+  separate requirement for a gliding platform. The Dry Flavors page lists
+  the seven Dry foods and the Mosslax buff effect and does not name a
+  Pokemon for the category, because the favorites guide names no species.
+  The Stardust page gives the 99-Stardust Star Piece cost, the one-island
+  -per-day limit and the Souvenir mechanic, and no drop rate.
+- `scripts/retire-duplicate-guides-batch-4.js` - `how-to-win-hide-and-sneak`
+  retired with a 301 to the rewritten Zorua contest guide. The retired copy
+  was a near-verbatim copy of an article that could not be read, so its
+  tactics and reward claims could not be verified.
+- `scripts/update-hoppip-guide-event-dates.js` - the published Hoppip guide
+  updated with the event window, the Cloud Island exclusion and the 30-minute
+  prerequisite from the community event page, read on December 11, 2026.
+  The first release of that page stated that no source gave the event dates;
+  the event page does give them, so the earlier sentence was replaced rather
+  than left in place, and the two community sources now sit side by side in
+  the record.
+
 Review dates are calendar days, not instants. `verified_at` and `updated_at`
 are written as `YYYY-MM-DD`, and `scripts/lib/dates.js` compares them in the
 reviewer's local frame, so a review dated today is not rejected because UTC

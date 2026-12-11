@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-11T03:14:11.176Z",
+  "generatedAt": "2026-12-11T03:40:55.019Z",
   "summary": {
-    "total": 270,
+    "total": 269,
     "byType": {
       "pokemon": 56,
       "habitat": 69,
       "recipe": 15,
-      "guide": 130
+      "guide": 129
     },
-    "NOINDEX": 207,
-    "KEEP_INDEXED": 63
+    "NOINDEX": 199,
+    "KEEP_INDEXED": 70
   },
   "rows": [
     {
@@ -2104,10 +2104,10 @@
       "url": "/guides/dry-flavors-guide",
       "type": "guide",
       "id": "guid125",
-      "title": "Pokopia Dry Flavors Guide (2026): Flavor System, Pokemon Preferences, and Habitat Strategy",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "title": "Dry Flavors in Pokemon Pokopia: Which Foods Count",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/game-length",
@@ -2185,10 +2185,10 @@
       "url": "/guides/how-to-get-gyarados",
       "type": "guide",
       "id": "guid143",
-      "title": "Ultimate Pokémon Pokopia Guide: How to Get Gyarados",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "title": "Illuminated Waterfall Habitat for Gyarados in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/how-to-get-hoppip-skiploom-and-jumpluff",
@@ -2203,10 +2203,10 @@
       "url": "/guides/how-to-get-inflatable-sudowoodo",
       "type": "guide",
       "id": "guid146",
-      "title": "Pokémon Pokopia Inflatable Sudowoodo Guide",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "title": "Inflatable Sudowoodo in Pokemon Pokopia: The April Fools Reward",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/how-to-get-lumber",
@@ -2266,10 +2266,10 @@
       "url": "/guides/how-to-get-porygon",
       "type": "guide",
       "id": "guid153",
-      "title": "Pokémon Pokopia Guide: How to Get Porygon",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "title": "Researcher's Desk Habitat for Porygon in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/how-to-get-shiny-pearls-in-bubbly-basin",
@@ -2353,15 +2353,6 @@
       "reason": "Fails guide status or review-date gate."
     },
     {
-      "url": "/guides/how-to-win-hide-and-sneak",
-      "type": "guide",
-      "id": "guid165",
-      "title": "Pokémon Pokopia Guide: How to Win Hide-and-Sneak",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
       "url": "/guides/mosslax-location-wake-up-guide",
       "type": "guide",
       "id": "guid168",
@@ -2410,10 +2401,10 @@
       "url": "/guides/stardust-guide",
       "type": "guide",
       "id": "guid174",
-      "title": "Pokémon Pokopia Stardust Guide: How to Find and Use It",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "title": "Stardust and Star Piece in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/team-initiation-challenge",
@@ -2428,19 +2419,19 @@
       "url": "/guides/where-to-find-cotton-spores",
       "type": "guide",
       "id": "guid178",
-      "title": "Pokémon Pokopia Guide: Where to Find Cotton Spores",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "title": "Cotton Spores in Pokemon Pokopia: Where They Came From",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/zorua-hide-and-sneak-contest-guide",
       "type": "guide",
       "id": "guid180",
-      "title": "Pokémon Pokopia Zorua Hide-and-Sneak Contest Guide",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "title": "Zorua Hide-and-Sneak Contest in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     }
   ]
 }

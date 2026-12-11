@@ -600,6 +600,19 @@
       "target_title": "How to Get Hoppip, Skiploom and Jumpluff in Pokemon Pokopia",
       "confidence": "high",
       "rationale": "The retired page was a near-verbatim copy of an article that could not be read at its origin, so its premium-layout framing and its claim that filling all four slots of a 2x2 grid significantly increases the spawn rate could not be verified. The target is indexable and publishes the Dandelion Lunchtime furniture list - Dandy Flowers, a Flower Cushion, a Flowery Table Setting and a Lunch Box - as one of three documented habitats, with no rate claim attached to it."
+    },
+    {
+      "url": "/guides/how-to-win-hide-and-sneak/",
+      "kind": "guide",
+      "old_title": "Pokémon Pokopia Guide: How to Win Hide-and-Sneak",
+      "old_summary": "A guide to winning the Zorua Hide-and-Sneak Contest, with tactics for the timed minigame and a description of the rewards.",
+      "found_in_history": true,
+      "old_data_status": "Community guide copy",
+      "recommendation": "redirect",
+      "target": "/guides/zorua-hide-and-sneak-contest-guide/",
+      "target_title": "Zorua Hide-and-Sneak Contest in Pokemon Pokopia",
+      "confidence": "high",
+      "rationale": "The retired page was a near-verbatim copy of an article that could not be read at its origin, so its tactics and its reward claims could not be verified. The target is indexable, was rewritten from the community Zorua Hide-and-Sneak event page, and publishes the event window, the entry steps - complete the Bleak Beach request, then talk to Zorua outside a Pokemon Center - the speed-based scoring, the multiplayer rules and the Zorua habitat, and states plainly that the event has ended."
     }
   ]
 }

@@ -95,3 +95,7 @@
 # answers, and their figures could not be verified.
 /guides/hoppip-event/ /guides/how-to-get-hoppip-skiploom-and-jumpluff/ 301
 /guides/jumpluff-habitat/ /guides/how-to-get-hoppip-skiploom-and-jumpluff/ 301
+
+# These pages answered a question that a published guide already
+# answers, and their figures could not be verified.
+/guides/how-to-win-hide-and-sneak/ /guides/zorua-hide-and-sneak-contest-guide/ 301

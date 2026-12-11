@@ -8581,50 +8581,105 @@
   },
   {
     "id": "guid125",
-    "title": "Pokopia Dry Flavors Guide (2026): Flavor System, Pokemon Preferences, and Habitat Strategy",
+    "title": "Dry Flavors in Pokemon Pokopia: Which Foods Count",
     "slug": "dry-flavors-guide",
-    "category": "guide",
-    "seo_keyword": "pokopia",
-    "content": "In Pokémon Pokopia , food is not just a PP restorer - it's a social currency. Every Pokémon in your habitat has a favorite flavor, and matching that preference is the fastest way to build Comfort and unlock special habitat perks. Dry flavor stands out as one of the most valuable comfort boosters for mid-game progression, especially if you're building teams around Ground, Steel, or Rock-type Pokémon. This guide breaks down dry-flavored foods, which Pokemon love them, and how to weave dry flavor strategy into your habitat plan. TL;DR Dry flavor is favored by Rock, Ground, and Steel-type Pokémon, making it essential for mountain and mining-focused habitats. Prioritize cooking mushroom-based dishes (Mushroom Soup, Mushroom Hamburger Steak) early since mushrooms are abundant and dry flavor has the broadest meta-game application in mid-to-late game. Match dry foods to requesting Pokémon for quick Comfort gains, and stock at least 5-10 dry dishes before committing to a specialized habitat build. What Are Flavors in Pokémon Pokopia? Every cooked dish and many raw ingredients in Pokopia carry one of five flavors: Sweet, Spicy, Dry, Bitter, or Sour. When you gift a food item to a Pokémon, the flavor influences the Comfort boost they receive. Flavor Match : Gifting a food that matches a Pokémon's preferred flavor grants a significant Comfort boost (roughly 1.5x multiplier). Flavor Mismatch : Gifting a mismatched flavor still grants some Comfort, but at a reduced rate. Habitat Perks : Once a habitat reaches certain Comfort thresholds, you unlock production bonuses and visitor bonuses tied to the Pokemon types housed there. While all food restores PP, Dry foods are the preferred choice for Rock , Ground , and Steel-type Pokémon. Gifting a dry-flavored item to these Pokémon provides a significantly higher boost to their Comfort Level than generic or mismatched flavors. If you are building a habitat in Rocky Ridges or Withered Wastelands , stocking up on dry ingredients is essential. Natural Dry Ingredients These ingredients can be found directly in the overworld or harvested from trees and gardens. Dry Berries Chesto Berry : A rock-hard berry with a distinctively dry taste. - Where to find : Found naturally in Withered Wastelands . You can also find them on various Dream Islands (Pikachu, Eevee, Clefairy, Arcanine, or Dragonite Doll islands). Dry Vegetables Cave Mushrooms : These thrive in dark, damp environments. - Where to find : Found in Rocky Ridges and caves. They also appear on the Clefairy and Dragonite Doll Dream Islands. Wheat : An edible raw grain that provides a dry flavor base for many recipes. - Where to find : Native to Rocky Ridges and Sparkling Skylands . Strategy: Building a Dry-First Habitat If you are constructing a mountain or mining-focused habitat around Rock and Ground types, here's a practical dry-flavor build strategy: Early Stock (Days 1-3): Cook 3-5 Mushroom Soups from readily available ingredients. Gift these to your first Ground-type Pokémon to kick-start Comfort. Mid Build (Days 4-10): Transition to Mushroom Hamburger Steaks once you've gathered enough mushrooms and beans. The dual Rock Smash boost accelerates ore farming. Habitat Lock (Day 10+): Once your mountain habitat reaches 50+ Comfort, dry-flavored perks activate. From here, rotate in new dry-flavored Pokémon and maintain stock with batch cooking. Common Mistakes with Dry Flavor Assuming all Rock types want Dry : Some Rock-type Pokémon prefer Bitter or even Sweet. Always cross-check the Pokédex. Waiting too long to farm mushrooms : Early game mushrooms are free if you know where to look. Delay costs you habitat momentum. Overcommitting to dry too early : Dry is valuable for specialized habitats, not every build. Spread your flavor investment across teams. Related Guides and Specialties Pokopia Best Builds Guide Pokopia Habitats Building Guide Pokopia Cooking Guide (All Recipes) FAQ How do I know if a Pokémon prefers dry flavor? Check the Pokémon's Pokédex entry—it lists the preferred flavor. If it says \"Dry,\" that Pokémon will receive a larger Comfort boost from dry dishes. Can I change a Pokémon's flavor preference? No, flavor preference is set per Pokémon. You cannot change it, but you can rotate your team to include more dry-preferring types. Is dry flavor worth hoarding early game? For specialized builds (mountain habitats), yes. For general progression, prioritize the flavor of your core team first, then expand. What's the most efficient dry-flavored recipe? Mushroom Soup is most efficient for early stocking (quick, cheap materials). Mushroom Hamburger Steak scales better mid-game because it combines comfort and ore-gathering utility. Processed Dry Foods & Drinks Cooking these recipes or purchasing these drinks is the most efficient way to maintain a large supply of dry-flavored treats. Item Type Components / Source Soda Pop Drink Purchase from Vending Machines or the PC Shop. Mushroom Soup Soup Fresh Water + Cave Mushrooms . Mushroom Hamburger Steak Steak Bean + Cave Mushrooms . Crushed-Berry Salad Salad Leaf + Chesto Berry (Requires Crush ). Advanced Strategy: Building a \"Dry\" Habitat If you are aiming to recruit high-level Pokémon like Onix , Conkeldurr , or Magnemite , follow these tips: The Mushroom Farm : Place several Cave Mushrooms in your habitat. Not only do they provide a natural source of food, but they also contribute to the environmental score of Rocky habitats. Vending Machine Placement : Ensure you have at least one Vending Machine powered by a generator to provide a steady stream of Soda Pop . The Crushing Specialty : Keep a Pokémon with the Crush specialty (like Heracross ) near your cooking station to efficiently turn Chesto Berries into high-quality salads. By mastering the use of Dry flavors, you'll ensure your toughest Pokémon are always at their most comfortable.",
+    "category": "guides",
+    "seo_keyword": "pokemon pokopia dry flavors foods list",
+    "content": "Every Pokemon in Pokemon Pokopia has a set of favorites - the guide puts it as likes that influence its mood and the bond you build together - and the community favorites guide lists all 48 of them, grouped into 7 categories, with the matching items in each.\n\nThe Dry Flavors row is short and specific: Pokemon that like Dry Flavors respond to Wheat, Cave mushrooms, Chesto Berry, Roserade Tea, Mushroom Hamburger Steak, Mushroom Soup and Crushed-Berry Salad. Those seven items are the Dry list, and a food you cook from any of them carries the Dry flavor. The guide also makes the point that a flavor, a move boost and an offering effect are separate properties of a dish, so you should open a dish for its ingredients and cooking tool rather than assume every bread or salad tastes the same.\n\nThe guide does not map a species to a category. It says so itself: check each Pokemon profile in the Pokedex to see which flavor it likes, and the category rows list items rather than Pokemon, although some item names carry a Pokemon name, such as the dolls in the Fabric row or the Horsea fountain in the Lots of Water row. So this page lists the items and leaves each species to its own Pokedex entry.\n\nThe neighbouring categories are worth a look for the same reason. Lots of Fire is answered by things like a Stone fireplace, a Campfire, a Torch, a Slender candle, an Eerie Candle, a Wall-Mounted Torch, a Firepit, a Bonfire, a Bread oven and two furnaces, while Lots of Water is answered by a Sink, a Modern sink, a Shower, a Bathtub, a Water basin, a Canoe, an Inflatable boat, a Fishing rod, a Fire hydrant, a Sprinkler and a Mini floodgate. Those lists are examples the guide itself calls non-exhaustive.\n\nWhere the Dry flavor has a documented effect in the game is the Mosslax offering. The community Mosslax guide maps the six flavor types to six buffs, and the Dry one makes Ho-Oh and Lugia somewhat more likely to appear on a moderate offering and much more likely to appear on a strong one. Its recommendation for that buff is a Ground Salad as the top choice, with Mushroom Soup and Mushroom Hamburger Steak as moderate alternatives - and two of those three sit on the Dry list above.\n\nThe offering is once a day and it locks in: you put one food on the plate in front of Mosslax and the buff lasts until 5:00 AM the following day, with no second choice and no way to change it. So the practical question is which flavor you need today, not which food you like best. The guide own routine is to check your goal first, cook the matching dish, offer it, then play the rest of the day.\n\nTwo limits are worth stating. No source publishes a percentage for any buff or a definition of what a moderate and a strong offering are, and no source on this site names which Pokemon like Dry Flavors, so the page gives neither.",
     "related_pokemon": "",
     "related_items": "",
     "related_habitats": "",
-    "image_url": "/images/guides/dry-flavors-guide.png",
-    "image_alt": "Pokopia Dry Flavors Guide (2026): Flavor System, Pokemon Preferences, and Habitat Strategy guide image",
-    "answer": "In Pokémon Pokopia , food is not just a PP restorer - it's a social currency. Every Pokémon in your habitat has a favorite flavor, and matching that preference is the fastest way to build Comfort and unlock special habitat perks. Dry flavor stands out as one of the most valuable comfort boosters for...",
-    "steps": [],
-    "recommended_setup": [],
-    "image_rights_status": "fair_use_editorial",
-    "image_source": "pokopiawiki.com",
-    "image_source_url": "https://pokopiawiki.com/guides/dry-flavors-guide",
-    "image_rights_reviewed_at": "2026-08-16",
-    "image_usage_basis": "Image used under fair use for editorial purposes, sourced from pokopiawiki.com.",
-    "image_original_media": "/images/guides/dry-flavors-guide.png",
-    "image_license_note": "Fair use - Pokopia Wiki",
-    "data_status": "Community guide copy",
-    "published_at": "2026-05-01",
-    "updated_at": "2026-05-01",
+    "image_url": "",
+    "image_alt": "Pokemon Pokopia dry flavors guide illustration: the seven dry-flavor foods on a table with a plate of food ready for Mosslax",
+    "answer": "The Dry flavor foods in Pokemon Pokopia are Wheat, Cave mushrooms, Chesto Berry, Roserade Tea, Mushroom Hamburger Steak, Mushroom Soup and Crushed-Berry Salad. A Dry-flavored food is also the offering that makes Ho-Oh and Lugia more likely to appear when you give it to Mosslax.",
+    "steps": [
+      "Pick your food from the Dry list - Wheat, Cave mushrooms, Chesto Berry, Roserade Tea, Mushroom Hamburger Steak, Mushroom Soup or Crushed-Berry Salad - if you want a Dry-flavored offering.",
+      "Check what the flavor does before you cook: Dry makes Ho-Oh and Lugia more likely to appear, and the community Mosslax guide names a Ground Salad as the top Dry offering for that.",
+      "Offer it to Mosslax once, before you start your day - the buff lasts until 5:00 AM and cannot be changed afterwards.",
+      "Keep the other categories in mind for the Pokemon you actually want: the favorites guide lists all 48 favorites in 7 categories, from Lots of Fire and Lots of Water to the Dry Flavors row."
+    ],
+    "recommended_setup": [
+      "A Ground Salad for the Dry offering, which the community Mosslax guide names as the top recommendation for Ho-Oh and Lugia appearances.",
+      "Mushroom Soup or Mushroom Hamburger Steak as moderate alternatives, and both are on the Dry list.",
+      "A view of the town clock, because the offering is once a day and the buff ends at 5:00 AM."
+    ],
+    "image_rights_status": "site_original",
+    "image_source": "Pokopia Portal original editorial illustration",
+    "image_source_url": "",
+    "image_rights_reviewed_at": "2026-12-11",
+    "image_usage_basis": "site-owned original work",
+    "image_original_media": "",
+    "image_license_note": "Original editorial illustration created for Pokopia Portal",
+    "data_status": "Community source guide",
+    "published_at": "2026-12-11",
+    "updated_at": "2026-12-11",
     "faqs": [
       {
-        "question": "What is Pokopia Dry Flavors Guide (2026): Flavor System, Pokemon Preferences, and Habitat Strategy in Pokopia?",
-        "answer": "This guide covers essential information about Pokopia Dry Flavors Guide (2026): Flavor System, Pokemon Preferences, and Habitat Strategy for Pokopia players."
+        "question": "Which foods are Dry Flavors in Pokemon Pokopia?",
+        "answer": "The community favorites guide lists Wheat, Cave mushrooms, Chesto Berry, Roserade Tea, Mushroom Hamburger Steak, Mushroom Soup and Crushed-Berry Salad as the items Pokemon that like Dry Flavors respond to."
       },
       {
-        "question": "How do I get started with this guide?",
-        "answer": "Follow the steps outlined in this guide to achieve the best results in Pokopia."
+        "question": "What does the Dry flavor do in Pokemon Pokopia?",
+        "answer": "According to the community Mosslax guide, a Dry offering makes Ho-Oh and Lugia somewhat or much more likely to appear, and it names a Ground Salad as the top food for that."
       },
       {
-        "question": "What are the key tips for success?",
-        "answer": "Consult the detailed steps and recommended setups in this guide for optimal outcomes."
+        "question": "Which Pokemon like Dry Flavors in Pokemon Pokopia?",
+        "answer": "No source this site could read names them. The community favorites guide lists all 48 favorites in 7 categories with their matching items and directs readers to each Pokemon own Pokedex profile."
+      },
+      {
+        "question": "How long does a Dry offering last?",
+        "answer": "Until 5:00 AM the following day. The offering is once per day and the buff cannot be changed once the food is on the plate in front of Mosslax."
       }
     ],
-    "data_status_note": "The body text of this page is a near-verbatim copy (92% measured overlap) of a pokopiawiki.com community guide. It is kept out of the search index until it is rewritten in Pokopia Portal's own words against a cited source.",
+    "data_status_note": "Nintendo publishes no favorites list in this form, so this guide is labelled community-confirmed. The Dry item list comes from the community favorites guide and the Dry buff effect from the community Mosslax guide, both read on December 11, 2026.",
     "sources": [
       {
-        "url": "https://pokopia.pokemon.com/en-us/discover/",
-        "label": "Pokemon Pokopia: Discover - A Few Friendly Faces"
+        "label": "Pokopia Guide: Pokemon Favorites and Flavor Guide",
+        "url": "https://pokopiaguide.com/guides/pokemon-favorites-guide",
+        "type": "community"
+      },
+      {
+        "label": "Pokopia Guide: Pokopia Mosslax Guide - Offering Buffs and Best Food",
+        "url": "https://pokopiaguide.com/guides/mosslax-guide",
+        "type": "community"
       }
-    ]
+    ],
+    "seo_title": "Dry Flavors in Pokemon Pokopia: Which Foods Count",
+    "seo_description": "The Dry flavor foods in Pokemon Pokopia are Wheat, Cave mushrooms, Chesto Berry, Roserade Tea, Mushroom Hamburger Steak, Mushroom Soup and Crushed-Berry Salad.",
+    "common_mistakes": [
+      "Looking for a named Pokemon on the Dry row, because the community favorites guide lists the items and sends readers to each Pokemon own profile.",
+      "Offering a Dry food on a day you wanted a spawn-rate buff instead, because the flavor is what decides the buff.",
+      "Expecting to change the offering later, because the buff cannot be changed once the food is on the plate.",
+      "Reading the six flavor categories as six separate reward tracks, because each offering gives one buff and it lasts until 5:00 AM.",
+      "Expecting a published percentage for a buff, because no source gives one."
+    ],
+    "confirmed_context": [
+      "A community favorites guide, read on December 11, 2026, states that every Pokemon in Pokopia has a set of favorites - likes that influence its mood and the bond you build together - and lists all 48 favorites grouped into 7 categories with the matching items in each.",
+      "The same guide gives the Dry Flavors row as: Pokemon that like Dry Flavors respond to Wheat, Cave mushrooms, Chesto Berry, Roserade Tea, Mushroom Hamburger Steak, Mushroom Soup and Crushed-Berry Salad.",
+      "The same guide gives the Lots of Fire row as Stone fireplace, Campfire, Torch, Slender candle, Eerie Candle, Wall-Mounted Torch, Firepit, Bonfire, Bread oven, Smelting furnace and Metallic smelting furnace, and the Lots of Water row as Resort table, Waterproof seat, Deck chair, Beach chair, Sink, Modern sink, Bath Set, Shower, Bathtub, Bouncy blue bathtub, Hot-spring spout, Water basin, Canoe, Inflatable boat, Horsea fountain, Fishing rod, Fire hydrant, Sprinkler and Mini floodgate.",
+      "The same guide states that a flavor, a move boost and an offering effect are separate properties of a food, and directs readers to check each Pokemon profile in the Pokedex to see which flavor it likes.",
+      "A community Mosslax guide, read on the same day, states that there are 6 flavor types, gives Dry as somewhat more likely to see Ho-Oh and Lugia on a moderate offering and much more likely on a strong one, recommends a Ground Salad as the best Dry choice with Mushroom Soup or Mushroom Hamburger Steak for a moderate boost, and states that the offering is once per in-game day, lasts until 5:00 AM and cannot be changed afterwards."
+    ],
+    "editorial_limits": [
+      "No source names the Pokemon that like Dry Flavors, so the page lists the items and does not attach a species to the category.",
+      "No source publishes a percentage for any Mosslax buff or defines a moderate and a strong offering numerically.",
+      "The favorites guide gives 48 favorites in 7 categories but no ranking, no weighting and no effect size for any of them, and calls its own item lists examples rather than exhaustive.",
+      "The buff duration is given only as the 5:00 AM reset, not in hours.",
+      "Nintendo publishes no favorites list in this form, so the page is labelled community-confirmed."
+    ],
+    "source_notes": [
+      "The community favorites guide and the community Mosslax guide were read on December 11, 2026 and are rewritten here in Pokopia Portal words.",
+      "The near-verbatim copy \"Pokopia Dry Flavors Guide (2026): Flavor System, Pokemon Preferences, and Habitat Strategy\" was rewritten in place rather than copied, because its original source could not be read.",
+      "That copy named Pokemon for each flavor; no readable source does, so the naming is dropped and recorded here instead."
+    ],
+    "verification_status": "community-confirmed",
+    "game_version": "Pokemon Pokopia, update history through version 3.0.0 of December 8, 2026; community pages read December 11, 2026",
+    "related_pokedex": [
+      "ho-oh",
+      "lugia"
+    ],
+    "index_status": "indexable",
+    "verified_at": "2026-12-11"
   },
   {
     "id": "guid127",
@@ -9310,44 +9365,122 @@
   },
   {
     "id": "guid143",
-    "title": "Ultimate Pokémon Pokopia Guide: How to Get Gyarados",
+    "title": "Illuminated Waterfall Habitat for Gyarados in Pokemon Pokopia",
     "slug": "how-to-get-gyarados",
-    "category": "guide",
-    "seo_keyword": "pokopia",
-    "content": "In Pokémon Pokopia , Gyarados represents raw power and majesty. It is not just a formidable ally but the key to unlocking the island's most vertical secrets. Core Habitat: Illuminated Waterfall Attracting Gyarados requires constructing the Illuminated Waterfall habitat. Unlike many Pokémon, Gyarados has strict environmental standards. 1. Site Selection & Water Type (Critical) Recommended Area : The Sparkling Skylands is the most frequent natural spawn for Gyarados. Water Type : It MUST be Fresh Water . Setting up near a saltwater waterfall (common in parts of Bleak Beach ) will fail to attract Gyarados. Ensure there are at least three squares of fresh water at the base of your chosen waterfall. 2. Habitat Recipe & Lighting Mechanics You must place specific items along the path beside the waterfall: Required Items Quantity How to Get Stepping Stones 3 Shop purchase or wood crafting Torches 2 Dive into Sparkling Water to find recipes Fresh Water 3 Natural spawn or irrigation [!IMPORTANT] Burn Specialty Synergy : Simply placing torches is not enough. You must have a Pokémon with the Burn specialty (like Charmander ) following you. As you approach the habitat, your partner will light the torches, activating the location. Gyarados Specialties & Utility Core Specialties Water Specialty : Pairs with a Water Basin to enable automatic farm irrigation. Waterfall : Once befriended, it teaches you the \"Waterfall\" move, allowing Ditto to surge up massive cliffs and explore sky-high zones. Best Gifts Boost your friendship rapidly with these favorites: Food : Spicy flavors, specifically Carrots and Carrot Bread . Decor : Gyarados loves \"slender\" objects. Gifts like Vases , Lamp Posts , or Metal Pipes provide bonus friendship points. The Ultimate Secret: 300 Pokedex Reward Official records indicate that once you complete your Pokédex (300 Pokémon), you should return to the island where you first encountered Gyarados. A hidden cave will reveal itself. Hidden Mission : Scanning a complete Pokédex activates Area Gate content. Crafting Reward : You will unlock recipes for the Printer and Card Reader , allowing you to create and place your own teleportation gates across Pokopia. For more professional Pokémon guides, visit: Guide Center",
+    "category": "guides",
+    "seo_keyword": "pokemon pokopia illuminated waterfall habitat gyarados",
+    "content": "The Illuminated Waterfall is the habitat behind Gyarados, and the community habitat page gives the recipe in full: \"Stepping stones x 3\", \"Torch x 2\", \"Water x 3\" and \"Waterfall x 1\". Gyarados is listed as Common in it, and there is a second route to the same Pokemon.\n\nThat second route is in the community Pokedex entry for Gyarados, which lists \"Also obtainable by talking to it in Sparkling Skylands\". So a Gyarados can join your town either because the habitat is right or because you walked up to one and asked.\n\nThe entry also describes what Gyarados wants. Its types are Water and Flying, its specialty is Water, and its favourites are \"Lots of Water\", \"Ocean Vibes\", \"Nice Breezes\", \"Cleanliness\", \"Slender Objects\" and \"Spicy Flavors\". The preferred environment is given as Moist, and the entry shows Gyarados as available at dawn, during the day, at dusk and at night, in sunny, cloudy and rainy weather alike. In other words, the habitat is the constraint, not the clock.\n\nWater is the ingredient to plan around, and how the water behaves is documented separately from the recipe. The water guide states that \"Liquid follows elevation\" and that it \"spreads across nearby tiles according to the terrain height and available space\", and its fix for a spill is to \"add temporary blocks to contain it, place the source, and then remove the blocks once the desired area is filled\". The same guide explains that a source placed above a drop creates a waterfall, and that after learning Waterfall from Gyarados you can ride the falling water upward as a fast route between elevations.\n\nTwo different things are called a waterfall here, and the distinction matters. The habitat recipe counts a Waterfall as a buildable piece of the habitat, while the Waterfall in the quote above is a move that Gyarados teaches. The building guide makes the same split: a gliding platform needs the moves Water Absorb, Glide and Waterfall, and it is built by stacking blocks and pouring water from the top, whereas the habitat recipe for Gyarados needs a Waterfall item placed in the layout.\n\nMagikarp is worth mentioning here because it shares the water habit. Its community Pokedex entry gives the same Water type and the same Water specialty, lists it as Common in the Ocean fishing spot habitat, and gives its own favourites: \"Lots of Water\", \"Ocean Vibes\", \"Group Activities\", \"Rides\", \"Wobbly Stuff\" and \"Sweet Flavors\". That entry also gives it a second route, \"Also obtainable by talking to it in Withered Wasteland\". Both Pokemon want the same conditions, so one good water feature serves them both.\n\nNo source on this site publishes a spawn rate, a spawn time or a probability for this habitat, and none gives the comfort value the waterfall adds to a town, so this page gives neither.",
     "related_pokemon": "",
     "related_items": "",
     "related_habitats": "",
-    "image_url": "/images/guides/how-to-get-gyarados.png",
-    "image_alt": "Ultimate Pokémon Pokopia Guide: How to Get Gyarados guide image",
-    "answer": "In Pokémon Pokopia , Gyarados represents raw power and majesty. It is not just a formidable ally but the key to unlocking the island's most vertical secrets. Core Habitat: Illuminated Waterfall Attracting Gyarados requires constructing the Illuminated Waterfall habitat. Unlike many Pokémon, Gyarados...",
-    "steps": [],
-    "recommended_setup": [],
-    "image_rights_status": "fair_use_editorial",
-    "image_source": "pokopiawiki.com",
-    "image_source_url": "https://pokopiawiki.com/guides/how-to-get-gyarados",
-    "image_rights_reviewed_at": "2026-08-16",
-    "image_usage_basis": "Image used under fair use for editorial purposes, sourced from pokopiawiki.com.",
-    "image_original_media": "/images/guides/how-to-get-gyarados.png",
-    "image_license_note": "Fair use - Pokopia Wiki",
-    "data_status": "Community guide copy",
-    "published_at": "2026-05-01",
-    "updated_at": "2026-05-01",
+    "image_url": "",
+    "image_alt": "Pokemon Pokopia Gyarados guide illustration: a lit waterfall with stepping stones and torches, with Gyarados rising from the water",
+    "answer": "Gyarados lives in the Illuminated Waterfall habitat in Pokemon Pokopia, and that habitat takes three Stepping stones, two Torches, three Water and a Waterfall. Gyarados is listed as Common there, and the community Pokedex adds that it can also be obtained by talking to it in Sparkling Skylands.",
+    "steps": [
+      "Build the habitat frame and place three Stepping stones, two Torches, three Water and a Waterfall.",
+      "Make sure the water runs where the habitat needs it - liquid follows elevation, so contain it with temporary blocks if it spreads the wrong way.",
+      "Complete the habitat and check for Gyarados, which the community habitat list marks as Common.",
+      "Look for the second route: the community Pokedex says Gyarados can also be obtained by talking to it in Sparkling Skylands.",
+      "Decorate for the favourites - Lots of Water, Ocean Vibes, Nice Breezes, Cleanliness, Slender Objects and Spicy Flavors all raise the mood."
+    ],
+    "recommended_setup": [
+      "Three Stepping stones, two Torches, three Water and a Waterfall, which is the published recipe.",
+      "A source of water you can place high enough to run downhill, since liquid follows elevation.",
+      "Temporary blocks to contain the water while you fill the area, and then to remove afterwards.",
+      "Water-loving furniture for the favourites, and Spicy-flavored food if you want to raise its mood further."
+    ],
+    "image_rights_status": "site_original",
+    "image_source": "Pokopia Portal original editorial illustration",
+    "image_source_url": "",
+    "image_rights_reviewed_at": "2026-12-11",
+    "image_usage_basis": "site-owned original work",
+    "image_original_media": "",
+    "image_license_note": "Original editorial illustration created for Pokopia Portal",
+    "data_status": "Community source guide",
+    "published_at": "2026-12-11",
+    "updated_at": "2026-12-11",
     "faqs": [
       {
-        "question": "What is Ultimate Pokémon Pokopia Guide: How to Get Gyarados in Pokopia?",
-        "answer": "This guide covers essential information about Ultimate Pokémon Pokopia Guide: How to Get Gyarados for Pokopia players."
+        "question": "How do I get Gyarados in Pokemon Pokopia?",
+        "answer": "Build the Illuminated Waterfall habitat - three Stepping stones, two Torches, three Water and a Waterfall - where the community habitat list marks Gyarados as Common, or talk to a Gyarados in Sparkling Skylands."
       },
       {
-        "question": "How do I get started with this guide?",
-        "answer": "Follow the steps outlined in this guide to achieve the best results in Pokopia."
+        "question": "What does the Illuminated Waterfall habitat need?",
+        "answer": "The habitat page lists Stepping stones by three, Torch by two, Water by three and Waterfall by one, and lists Gyarados as the Pokemon it attracts."
       },
       {
-        "question": "What are the key tips for success?",
-        "answer": "Consult the detailed steps and recommended setups in this guide for optimal outcomes."
+        "question": "What does Gyarados like in Pokemon Pokopia?",
+        "answer": "The Pokedex entry lists Lots of Water, Ocean Vibes, Nice Breezes, Cleanliness, Slender Objects and Spicy Flavors as its favourites, with a Moist preferred environment."
+      },
+      {
+        "question": "When is Gyarados available in Pokemon Pokopia?",
+        "answer": "The Pokedex entry shows Gyarados at dawn, during the day, at dusk and at night, in sunny, cloudy and rainy weather, so the habitat is the constraint rather than the time of day."
       }
     ],
-    "data_status_note": "The body text of this page is a near-verbatim copy (96% measured overlap) of a pokopiawiki.com community guide. It is kept out of the search index until it is rewritten in Pokopia Portal's own words against a cited source."
+    "data_status_note": "Nintendo publishes no habitat recipes or Pokedex entries, so this guide is labelled community-confirmed. The recipe, the favorites and the second route to Gyarados come from community pages read on December 11, 2026.",
+    "seo_title": "Illuminated Waterfall Habitat for Gyarados in Pokopia",
+    "seo_description": "The Illuminated Waterfall habitat in Pokemon Pokopia takes three stepping stones, two torches, three Water and a Waterfall, and it is where Gyarados appears.",
+    "common_mistakes": [
+      "Using fewer than three Water, because the recipe asks for three and the waterfall needs the flow.",
+      "Expecting a spawn rate or a spawn time, because the community pages give neither for this habitat.",
+      "Leaving out the Torch, which is part of the recipe rather than an optional decoration.",
+      "Forgetting the Sparkling Skylands route, because talking to a Gyarados there is a second way to get one.",
+      "Confusing the Waterfall item in the recipe with the Waterfall move, because the community building guide lists the move as a separate requirement for a gliding platform."
+    ],
+    "confirmed_context": [
+      "A community habitat page, read on December 11, 2026, lists the Illuminated waterfall recipe as \"Stepping stones x 3\", \"Torch x 2\", \"Water x 3\" and \"Waterfall x 1\", and lists Gyarados as Common.",
+      "A community Pokedex entry for Gyarados, read on the same day, gives its types as Water and Flying, its specialty as Water, its favourites as \"Lots of Water\", \"Ocean Vibes\", \"Nice Breezes\", \"Cleanliness\", \"Slender Objects\" and \"Spicy Flavors\", its preferred environment as Moist, its availability across all four times of day and all three weather types, its habitat as \"Illuminated waterfall\" with Common rarity, and states that it is also obtainable by talking to it in Sparkling Skylands.",
+      "A community Pokedex entry for Magikarp, read on the same day, gives its type as Water, its specialty as Water, its habitat as \"Ocean fishing spot\" with Common rarity, its preferred environment as Moist, its favourites as \"Lots of Water\", \"Ocean Vibes\", \"Group Activities\", \"Rides\", \"Wobbly Stuff\" and \"Sweet Flavors\", and states that it is also obtainable by talking to it in Withered Wasteland.",
+      "A community water guide, read on the same day, states that \"Liquid follows elevation\", that it \"spreads across nearby tiles according to the terrain height and available space\", that temporary blocks can contain it while the source is placed, that a source placed above a drop creates a waterfall, and that after learning Waterfall from Gyarados you can ride the falling water upward.",
+      "A community building techniques guide, read on the same day, states that a gliding platform requires the moves Water Absorb, Glide and Waterfall, and is built by stacking blocks and pouring water from the top."
+    ],
+    "editorial_limits": [
+      "No source publishes a spawn rate, a spawn time or a probability for this habitat, so the page gives none.",
+      "The community Pokedex entry for Gyarados does not state an evolution line, so the page does not claim that Magikarp evolves into it.",
+      "No source gives the comfort or environment level value of the waterfall habitat.",
+      "The retired copy of this page claimed that the habitat must be built with fresh water and that the Sparkling Skylands is the most frequent natural spawn; no readable source supports either claim, so neither is repeated.",
+      "Nintendo publishes no habitat recipes or Pokedex entries, so the page is labelled community-confirmed."
+    ],
+    "source_notes": [
+      "The community habitat, Pokedex, water and building pages were read on December 11, 2026 and are rewritten here in Pokopia Portal words.",
+      "The near-verbatim copy \"Ultimate Pokemon Pokopia Guide: How to Get Gyarados\" was rewritten in place rather than copied, because its original source could not be read.",
+      "The published habitat building guide on this site covers the frame, so this page covers the items and the Pokemon that come with them."
+    ],
+    "sources": [
+      {
+        "label": "Pokopia Guide: Illuminated waterfall habitat",
+        "url": "https://pokopiaguide.com/habitat/illuminated-waterfall",
+        "type": "community"
+      },
+      {
+        "label": "Pokopia Guide: Gyarados Pokedex entry",
+        "url": "https://pokopiaguide.com/pokedex/gyarados",
+        "type": "community"
+      },
+      {
+        "label": "Pokopia Guide: Magikarp Pokedex entry",
+        "url": "https://pokopiaguide.com/pokedex/magikarp",
+        "type": "community"
+      },
+      {
+        "label": "Pokopia Guide: Pokemon Pokopia Water Absorb Guide",
+        "url": "https://pokopiaguide.com/guides/water-absorb-guide",
+        "type": "community"
+      },
+      {
+        "label": "Pokopia Guide: Pokemon Pokopia Building Techniques Guide",
+        "url": "https://pokopiaguide.com/guides/building-techniques",
+        "type": "community"
+      }
+    ],
+    "verification_status": "community-confirmed",
+    "game_version": "Pokemon Pokopia, update history through version 3.0.0 of December 8, 2026; community pages read December 11, 2026",
+    "related_pokedex": [
+      "gyarados",
+      "magikarp"
+    ],
+    "index_status": "indexable",
+    "verified_at": "2026-12-11"
   },
   {
     "id": "guid144",
@@ -9355,13 +9488,13 @@
     "slug": "how-to-get-hoppip-skiploom-and-jumpluff",
     "category": "guides",
     "seo_keyword": "pokemon pokopia how to get hoppip skiploom jumpluff",
-    "content": "Hoppip, Skiploom and Jumpluff were the event Pokemon of the \"More Spores for Hoppip\" event, and the event period is over. Nintendo does not publish the event dates and the community source does not give them either, so this page does not claim a start or an end date for it. What the source does give is the thing that still works: the habitat that attracted the Pokemon can be rebuilt, and that is what the workaround is for.\n\nThree habitats are documented for this event, and each one is a short furniture list.\n\nThe first is \"Yellow Carpet\", and it takes four Dandy Flowers placed in a two-by-two square. The second is \"Field-Trip Friends\", which uses a Flower Backpack, a Lunch Box and a Hoppip Water Bottle. The third is \"Dandelion Lunchtime\", which uses Dandy Flowers together with a Flower Cushion, a Flowery Table Setting and a Lunch Box. Those three names are the habitats the source associates with the event Pokemon, and each one is built from furniture you can photograph and print.\n\nBuilding them is the workaround itself, and it takes several steps. You rebuild the Pokemon Center and obtain the 3D Printer. You reach Environment Level 3 in the Withered Wastelands and buy the Mysterious Goggles. You enter the community Cloud Island address \"6DXL PD6F\" in Virtual Mode. You photograph each required piece of furniture in Object Mode. You print the photographs locally with Pokemetal or Rare Pokemetal. You arrange the printed furniture into the precise habitat layout - the Jirachi Lamp in the \"Surrounded by Starry Sky\" habitat also needs electricity. Then you leave briefly, or visit another town and return, and the Pokemon may spawn.\n\nThe important limitation is what this does not do. It does not restart the event; it only recreates a habitat that can attract the event Pokemon after the event period. The quest itself, the conversations and the exchange shops stay gone, and event currency cannot be copied. The source lists what cannot be recovered at all: Cotton Spores, Red Crystal Fragments, Sparkly Wish Strips and Prism Scales, the non-photographable trophies such as the Bulbasaur Jump Rope Trophy, and the Zorua contest records and trophy rewards.\n\nTwo other events work the same way, which is why the workaround is written as a general method rather than a single guide. Sableye's event used the \"Treasure-Hunting Set\" habitat, built from an Adventure Kit, a Map and Compass and a Treasure, and the source notes that there are multiple community reports of Sableye spawning after that event ended. Jirachi's event used \"Surrounded by Starry Sky\", with a Star Closet, a Starry Sky Bed, a Cloud Table and a powered Jirachi Lamp. The Feebas event is the counter-example: it ended on August 28, 2026 at 04:59 local time, and building its habitats does not bring the collection quest or the exchange shop back.\n\nOne more caution belongs with the method. An island address may no longer contain the furniture it used to hold, so the source treats the Cloud Island address as a place to check rather than a guarantee, and every habitat built this way is a \"may spawn\" rather than a spawn.",
+    "content": "Hoppip, Skiploom and Jumpluff were the event Pokemon of the \"More Spores for Hoppip\" event, and that event ran from March 9 to March 24, 2026. It gives the window as \"2026-03-09 ~ 2026-03-24\", starting March 9 at 1:00 PM PDT and ending March 24 at 12:59 PM PDT. The event is over, and it was not available on Cloud Islands.\n\nWhat the sources do give is the thing that still works: the habitat that attracted the Pokemon can be rebuilt, and that is what the workaround is for.\n\nThree habitats are documented for this event, and each one is a short furniture list. The first is \"Yellow Carpet\", and it takes four Dandy Flowers placed in a two-by-two square. The second is \"Field-Trip Friends\", which uses a Flower Backpack, a Lunch Box and a Hoppip Water Bottle. The third is \"Dandelion Lunchtime\", which uses Dandy Flowers together with a Flower Cushion, a Flowery Table Setting and a Lunch Box. It also lists the same three layouts and says which Pokemon each one draws - the Flower Backpack, Lunch Box and Hoppip Water Bottle for Skiploom, the Dandy Flowers, Flower Cushion, Flowery Table Setting and Lunch Box for Jumpluff, and four Dandy Flowers for all three - so the two community sources agree on the furniture.\n\nBuilding them is the workaround itself, and it takes several steps. You rebuild the Pokemon Center and obtain the 3D Printer. You reach Environment Level 3 in the Withered Wastelands and buy the Mysterious Goggles. You enter the community Cloud Island address \"6DXL PD6F\" in Virtual Mode. You photograph each required piece of furniture in Object Mode. You print the photographs locally with Pokemetal or Rare Pokemetal. You arrange the printed furniture into the precise habitat layout - the Jirachi Lamp in the \"Surrounded by Starry Sky\" habitat also needs electricity. Then you leave briefly, or visit another town and return, and the Pokemon may spawn.\n\nThe event itself had one prerequisite of its own. The requirements are \"Must have rebuilt a Pokemon Center in your town\" and says you need approximately 30 minutes of gameplay before the event content becomes accessible. From there the steps were: look for the notice that a Pokemon is the talk of the town, head to the Pokemon Center decorated with flowers during the event, talk to Hoppip and be asked to collect cotton spores, gather them on a Dream Island by giving any doll to Drifloon, and return to the Pokemon Center to trade the spores for picnic-themed furniture.\n\nThe important limitation is what the workaround does not do. It does not restart the event; it only recreates a habitat that can attract the event Pokemon after the event period. The quest itself, the conversations and the exchange shops stay gone, and event currency cannot be copied. The source lists what cannot be recovered at all: Cotton Spores, Red Crystal Fragments, Sparkly Wish Strips and Prism Scales, the non-photographable trophies such as the Bulbasaur Jump Rope Trophy, and the Zorua contest records and trophy rewards.\n\nTwo other events work the same way, which is why the workaround is written as a general method rather than a single guide. Sableye's event used the \"Treasure-Hunting Set\" habitat, built from an Adventure Kit, a Map and Compass and a Treasure, and the source notes that there are multiple community reports of Sableye spawning after that event ended. Jirachi's event used \"Surrounded by Starry Sky\", with a Star Closet, a Starry Sky Bed, a Cloud Table and a powered Jirachi Lamp. The Feebas event is the counter-example: it ended on August 28, 2026 at 04:59 local time, and building its habitats does not bring the collection quest or the exchange shop back.\n\nOne more caution belongs with the method. An island address may no longer contain the furniture it used to hold, so the source treats the Cloud Island address as a place to check rather than a guarantee, and every habitat built this way is a \"may spawn\" rather than a spawn.",
     "related_pokemon": "",
     "related_items": "",
     "related_habitats": "",
     "image_url": "",
     "image_alt": "Pokemon Pokopia Hoppip event guide illustration: three habitat layouts built from Dandy Flowers, a Lunch Box and printed furniture beside a 3D Printer",
-    "answer": "Hoppip, Skiploom and Jumpluff were event Pokemon in Pokemon Pokopia, and the \"More Spores for Hoppip\" event has ended. The community workaround shows you can still attract them by rebuilding the three event habitats exactly - Yellow Carpet, Field-Trip Friends and Dandelion Lunchtime - from furniture you photograph and print yourself.",
+    "answer": "Hoppip, Skiploom and Jumpluff were event Pokemon in Pokemon Pokopia, and the \"More Spores for Hoppip\" event ran from March 9 to March 24, 2026. The workaround shows you can still attract them by rebuilding the three event habitats exactly - Yellow Carpet, Field-Trip Friends and Dandelion Lunchtime - from furniture you photograph and print yourself.",
     "steps": [
       "Rebuild the Pokemon Center so the 3D Printer is available, and note that the printer sits inside the rebuilt building from the start.",
       "Reach Environment Level 3 in the Withered Wastelands and buy the Mysterious Goggles, which the workaround needs for Object Mode.",
@@ -9391,6 +9524,10 @@
         "answer": "They were event Pokemon, and the source documents three habitats that attract them - Yellow Carpet, Field-Trip Friends and Dandelion Lunchtime. Rebuilding one of those habitats from photographed furniture is what still works after the event period."
       },
       {
+        "question": "When did the More Spores for Hoppip event run?",
+        "answer": "From March 9 to March 24, 2026, starting March 9 at 1:00 PM PDT and ending March 24 at 12:59 PM PDT, according to the community event page. It was not available on Cloud Islands."
+      },
+      {
         "question": "Can you still spawn event Pokemon after the event ends?",
         "answer": "Some of them, yes. The workaround recreates the habitat rather than the event, so a Pokemon such as Sableye may spawn after its event has ended, while the quest, the conversations and the exchange shops stay gone."
       },
@@ -9403,9 +9540,9 @@
         "answer": "The workaround gives the community address \"6DXL PD6F\" for Virtual Mode. The source warns that an island address may no longer contain the necessary furniture, so check it before you plan a print run around it."
       }
     ],
-    "data_status_note": "Nintendo publishes no event roster or event dates for this Pokemon, so this guide is labelled community-confirmed. The habitat lists, the workaround steps and the recovery limits all come from a community guide read on December 11, 2026.",
+    "data_status_note": "Nintendo publishes no event roster for this Pokemon, so this guide is labelled community-confirmed. The habitat lists and the recovery limits come from a community workaround guide, and the event window comes from a community event page, both read on December 11, 2026.",
     "seo_title": "How to Get Hoppip, Skiploom and Jumpluff in Pokopia",
-    "seo_description": "The Hoppip event is over, but the community workaround rebuilds its three event habitats - Yellow Carpet, Field-Trip Friends and Dandelion Lunchtime.",
+    "seo_description": "The Hoppip event ran March 9 to March 24, 2026. The workaround rebuilds its three event habitats - Yellow Carpet, Field-Trip Friends and Dandelion Lunchtime.",
     "common_mistakes": [
       "Expecting the event itself to come back, when the workaround only recreates the habitat that attracts the Pokemon.",
       "Expecting the event currency back, because Cotton Spores, Red Crystal Fragments, Sparkly Wish Strips and Prism Scales are not recoverable this way.",
@@ -9422,24 +9559,34 @@
       "The same guide lists what the workaround cannot recover at all: Cotton Spores, Red Crystal Fragments, Sparkly Wish Strips and Prism Scales, non-photographable trophies including the Bulbasaur Jump Rope Trophy, Zorua contest records and trophy rewards, and prefabricated event buildings such as the Sableye event Tent Kit.",
       "The same guide states that the Feebas event ended on August 28, 2026 at 04:59 local time, and that building the Feebas and Milotic habitats does not restore the collection quest or the exchange shop.",
       "The same guide notes that the Sableye event used the \"Treasure-Hunting Set\" habitat with an Adventure Kit, a Map and Compass and a Treasure, and that community reports exist of Sableye spawning after its event ended.",
-      "The same guide cautions that an island address may no longer contain the necessary furniture and that event currency cannot be copied."
+      "The same guide cautions that an island address may no longer contain the necessary furniture and that event currency cannot be copied.",
+      "A community event page, read on the same day, gives the event period as \"2026-03-09 ~ 2026-03-24\", with a start of March 9, 2026 at 1:00 PM PDT and an end of March 24, 2026 at 12:59 PM PDT, and states that the event is not available on Cloud Islands.",
+      "The same page states the requirement \"Must have rebuilt a Pokemon Center in your town\", that you need approximately 30 minutes of gameplay before the event content becomes accessible, and describes the notice that \"A Pokemon is the talk of the town\" and the Pokemon Center decorated with flowers during the event.",
+      "The same page states that you talk to Hoppip and it asks you to collect cotton spores, that \"Cotton spores spawn exclusively on Dream Islands during the event\", that you visit a Dream Island by giving any doll to Drifloon, and that you return to the Pokemon Center to trade the cotton spores for picnic-themed furniture items.",
+      "The same page lists the three habitat layouts for the event Pokemon - Flower Backpack, Lunch Box and Hoppip Water Bottle for Skiploom, Dandy Flowers, Flower Cushion, Flowery Table Setting and Lunch Box for Jumpluff, and four Dandy Flowers for all three."
     ],
     "editorial_limits": [
-      "No source gives the Hoppip event dates, so the page publishes none rather than estimating a window.",
-      "The three habitat names and their furniture lists come from one community guide and are not confirmed by a second source.",
+      "The Hoppip event window comes from one community event page and is not published by Nintendo; the workaround guide, which is the other source here, gives no dates at all.",
+      "The three habitat names and their furniture lists come from the workaround guide, and the community event page lists the same layouts without the names.",
       "The spawn is a possibility, not a guarantee: the source says the Pokemon may spawn once the habitat is recognized.",
       "No source gives the number of visits needed, so the page gives none.",
       "Nintendo publishes no event roster for Hoppip, so the page is labelled community-confirmed."
     ],
     "source_notes": [
-      "The community workaround guide was read on December 11, 2026 and is rewritten here in Pokopia Portal words.",
+      "The community workaround guide and the community event page were read on December 11, 2026 and are rewritten here in Pokopia Portal words.",
       "The near-verbatim copies \"More Spores for Hoppip Event Guide\" and \"Dandelion Lunchtime: Jumpluff Habitat and Recruitment Guide\" answered the same question from the same article, so they were retired with a 301 to this page.",
-      "The Bulbasaur Jump Rope Trophy and the Zorua contest records are named in the source only as things the workaround cannot recover, which is why those two Pokemon appear here at all."
+      "The Bulbasaur Jump Rope Trophy and the Zorua contest records are named in the source only as things the workaround cannot recover, which is why those two Pokemon appear here at all.",
+      "The first release of this page stated that no source gave the event dates. The community event page does give them, so the window was added on December 11, 2026 and the earlier sentence was replaced rather than left in place."
     ],
     "sources": [
       {
         "label": "Pokopia Guide: Pokemon Pokopia Limited-Time Pokemon Workaround",
         "url": "https://pokopiaguide.com/guides/limited-time-pokemon-workaround",
+        "type": "community"
+      },
+      {
+        "label": "Pokopia Guide: Pokemon Pokopia More Spores for Hoppip event",
+        "url": "https://pokopiaguide.com/events/more-spores-for-hoppip",
         "type": "community"
       }
     ],
@@ -9447,51 +9594,127 @@
     "game_version": "Pokemon Pokopia, update history through version 3.0.0 of December 8, 2026; community guides read December 11, 2026",
     "related_pokedex": [
       "bulbasaur",
-      "zorua"
+      "zorua",
+      "drifloon"
     ],
     "index_status": "indexable",
     "verified_at": "2026-12-11"
   },
   {
     "id": "guid146",
-    "title": "Pokémon Pokopia Inflatable Sudowoodo Guide",
+    "title": "Inflatable Sudowoodo in Pokemon Pokopia: The April Fools Reward",
     "slug": "how-to-get-inflatable-sudowoodo",
-    "category": "guide",
-    "seo_keyword": "pokopia",
-    "content": "Pokémon Pokopia is running a one-day April Fools' event on April 1, 2026, and the reward is exactly as absurd as it should be: a dancing Inflatable Sudowoodo decoration for your town. The whole thing takes about two minutes to complete, but there are a couple of prerequisites worth knowing before you log in. What is the April Fools' event in Pokémon Pokopia? The April Fools' Day event is a limited, single-day celebration tied to April 1. The main reward is the Inflatable Sudowoodo , a balloon-style outdoor decoration that stands up and sways around, mimicking the Rock-type Pokémon it's based on. The choice of Sudowoodo is a neat fit: the Pokémon's Japanese name literally translates to \"lie\" (うそ), and it famously pretends to be a tree to avoid confrontation. An inflatable fake tree for April Fools' Day tracks perfectly. Beyond the decoration, there's a fun town-wide Easter egg running on the same day. Your resident Pokémon will pretend to be other Pokémon throughout April 1, so don't panic if your usual crew looks a little unfamiliar. Inflatable Sudowoodo decoration What do you need before you can participate? There's one hard requirement: you must have rebuilt a Pokémon Center in your town. This is the same prerequisite for every other event in Pokopia , so if you've been playing for any length of time, you almost certainly already have it. The event is not available on Cloud Island, so make sure you're in your main town. danger If you haven't rebuilt your Pokémon Center yet, do that first. Without it, you can't access the PC or the Challenges menu where events live. Here's a quick summary of everything relevant to the event: Detail Info Event name April Fools' Day Date April 1, 2026 (one day only) Reward Inflatable Sudowoodo decoration Requirement Pokémon Center rebuilt in your town Cloud Island Not available Missable? Yes, but recoverable via time travel How do you claim the Inflatable Sudowoodo? Unlike standard event claims, the Inflatable Sudowoodo is earned by participating in a series of \"Pokémon Impersonation Quizzes.\" Check the PC : Head to your Pokémon Center and interact with the PC to activate the April Fools' challenge. Find Impersonators : Look for Pokémon in your town with \"...\" in speech bubbles above their heads. Correctly Identify 3 Pokémon : Talk to them and guess which Pokémon they are imitating. Pro Tip : Pokémon will only imitate other species that live in their specific region (e.g., Withered Wasteland residents only copy other Withered Wasteland dwellers). Claim Reward : Once you have answered three quizzes correctly, return to the PC Challenges menu to claim your Inflatable Sudowoodo . Can you get more? Yes. Once you've unlocked the initial decoration, you can use the 3D Printer in any Pokémon Center to create duplicates. Each additional Inflatable Sudowoodo costs 2 Rare Pokémetals . What if you missed the event? Missing a one-day event feels rough, but Pokopia runs on your Nintendo Switch 2's system clock, which means you can time travel back to April 1 and claim the item retroactively. Here's how: Save your game and close Pokopia Open System Settings on your Nintendo Switch 2 Go to the Date & Time tab Turn off \"Synchronize Clock via Internet\" Manually set the date to April 1, 2026 Relaunch Pokémon Pokopia and claim the Inflatable Sudowoodo from the Pokémon Center PC Time traveling in Pokopia doesn't affect your save progress, and you can move forward or backward as needed. Once you've claimed the item, you can re-enable internet clock sync and return to the current date. warning Make sure you save before adjusting the system clock. While time travel is generally safe in Pokopia , saving first is a good habit before any system-level change. Is the Inflatable worth getting? For a free decoration that takes under two minutes to claim, yes. The Inflatable Sudowoodo is the only item in the April Fools' event category, so completing the event means you've got the full set by definition. It's a limited decoration that won't come around again outside of time travel, and the Sudowoodo reference is genuinely clever given the Pokémon's identity as Pokopia 's resident prankster. If you want to stay on top of future limited-time events like this one, you can browse more guides and event coverage to make sure nothing slips past you.",
+    "category": "guides",
+    "seo_keyword": "pokemon pokopia inflatable sudowoodo april fools event",
+    "content": "The Inflatable Sudowoodo is a decoration rather than a Pokemon, and it was the reward for a one-day event. The community event page gives the period as 2026-04-01 to 2026-04-01 and describes it as \"April 1, 2026 (one day only)\".\n\nJoining it took three steps and one prerequisite. You had to have rebuilt a Pokemon Center in your town, you logged in on April 1, and then you visited the Pokemon Center and used its PC to claim the gift. The page states the requirement plainly: \"Must have rebuilt a Pokemon Center in your town\". There was no quest to finish and no spore to collect - the page puts it as \"That's it - no quests, no spore collecting, just log in and grab your reward.\"\n\nThe reward itself is a single item, and the page lists nothing else beside it. The Inflatable Sudowoodo is described as \"a fun outdoor decoration shaped like a Sudowoodo balloon\" that \"stands up and dances around, mimicking a real Sudowoodo\". It was also unavailable on Cloud Island, which the page lists as \"Not available\".\n\nThe joke ran through the town as well. The page notes that on April 1 Pokemon in your town will pretend to be other Pokemon as an April Fools' joke, and warns not to be alarmed if the residents look different. Sudowoodo is the featured Pokemon of the event because it is a Rock-type Pokemon that pretends to be a tree, and its name means \"pseudo-wood\".\n\nWhat the page does not say is which residents changed or how the disguise worked. The one Pokemon the community pages document as actually transforming is Ditto: the Zorua Hide-and-Sneak event page states that \"Mimic lets Ditto transform into nearby objects\", and the community favorites guide lists a Ditto doll and a Ditto Flag among the items in the game. Those are separate pages and the April Fools page does not connect the two, so treat the Ditto detail as the documented answer to how a Pokemon changes shape in this game rather than as a claim about the event.\n\nOne thing to know if you missed it: the page says you can change the Nintendo Switch 2 system clock to April 1 to claim the item retroactively. That is the community's own advice rather than an official Nintendo method, and it is worth remembering what a changed clock does to the rest of the game - the daily request loop, the daily shop and the daily island reset all follow the system clock, so a clock set a few months back resets them too.\n\nFor the wider picture, the community workaround guide covers what an ended event does and does not leave behind: it does not restart the event, it only recreates the habitats that can still attract the event Pokemon. That is the difference between an event reward, which is gone, and an event habitat, which can be rebuilt.",
     "related_pokemon": "",
     "related_items": "",
     "related_habitats": "",
-    "image_url": "/images/guides/how-to-get-inflatable-sudowoodo.png",
-    "image_alt": "Pokémon Pokopia Guide: How to Get Inflatable Sudowoodo guide image",
-    "answer": "Pokémon Pokopia is running a one-day April Fools' event on April 1, 2026, and the reward is exactly as absurd as it should be: a dancing Inflatable Sudowoodo decoration for your town. The whole thing takes about two minutes to complete, but there are a couple of prerequisites worth knowing before yo...",
-    "steps": [],
-    "recommended_setup": [],
-    "image_rights_status": "fair_use_editorial",
-    "image_source": "pokopiawiki.com",
-    "image_source_url": "https://pokopiawiki.com/guides/how-to-get-inflatable-sudowoodo",
-    "image_rights_reviewed_at": "2026-08-16",
-    "image_usage_basis": "Image used under fair use for editorial purposes, sourced from pokopiawiki.com.",
-    "image_original_media": "/images/guides/how-to-get-inflatable-sudowoodo.webp",
-    "image_license_note": "Fair use - Pokopia Wiki",
-    "data_status": "Community guide copy",
-    "published_at": "2026-05-01",
-    "updated_at": "2026-05-01",
+    "image_url": "",
+    "image_alt": "Pokemon Pokopia April Fools guide illustration: an inflatable balloon Sudowoodo dancing outside a rebuilt Pokemon Center",
+    "answer": "The Inflatable Sudowoodo in Pokemon Pokopia was the reward for the April Fools Day event, which ran for one day on April 1, 2026. You claimed it from the PC in a rebuilt Pokemon Center, and no quests or spore collecting were needed.",
+    "steps": [
+      "Rebuild the Pokemon Center in your town first, because the event page lists that as the only requirement.",
+      "Log in on April 1, which the community page gives as the only day the event ran.",
+      "Visit the Pokemon Center, use the PC and open the event or gift section to claim the Inflatable Sudowoodo.",
+      "Place the decoration outdoors - it is a balloon-like figure that stands up and dances around, mimicking a real Sudowoodo.",
+      "If you missed the event, the community page advises changing the Nintendo Switch 2 clock to April 1, remembering that the daily loop follows the same clock."
+    ],
+    "recommended_setup": [
+      "A rebuilt Pokemon Center, which is the one stated requirement for the event.",
+      "A free outdoor space in your town, because the reward is an outdoor decoration that dances.",
+      "A rebuilt town in general, since the event also had residents pretending to be other Pokemon."
+    ],
+    "image_rights_status": "site_original",
+    "image_source": "Pokopia Portal original editorial illustration",
+    "image_source_url": "",
+    "image_rights_reviewed_at": "2026-12-11",
+    "image_usage_basis": "site-owned original work",
+    "image_original_media": "",
+    "image_license_note": "Original editorial illustration created for Pokopia Portal",
+    "data_status": "Community source guide",
+    "published_at": "2026-12-11",
+    "updated_at": "2026-12-11",
     "faqs": [
       {
-        "question": "What is Pokémon Pokopia Inflatable Sudowoodo Guide in Pokopia?",
-        "answer": "This guide covers essential information about Pokémon Pokopia Inflatable Sudowoodo Guide for Pokopia players."
+        "question": "How do you get the Inflatable Sudowoodo in Pokemon Pokopia?",
+        "answer": "It was the reward for the April Fools Day event on April 1, 2026, claimed from the PC of a rebuilt Pokemon Center with no quest to finish."
       },
       {
-        "question": "How do I get started with this guide?",
-        "answer": "Follow the steps outlined in this guide to achieve the best results in Pokopia."
+        "question": "Is the Inflatable Sudowoodo a Pokemon or a decoration?",
+        "answer": "A decoration. The community event page describes it as an outdoor balloon-like figure that stands up and dances around, mimicking a real Sudowoodo."
       },
       {
-        "question": "What are the key tips for success?",
-        "answer": "Consult the detailed steps and recommended setups in this guide for optimal outcomes."
+        "question": "Can you still get the Inflatable Sudowoodo?",
+        "answer": "The community page says you can change the Nintendo Switch 2 system clock to April 1 to claim the item retroactively. The daily request loop follows the same clock, so the rest of the game resets with it."
+      },
+      {
+        "question": "What was the April Fools Day event period?",
+        "answer": "One day: the community event page gives the period as 2026-04-01 to 2026-04-01 and describes it as a one-day event."
       }
     ],
-    "data_status_note": "The body text of this page is a near-verbatim copy (73% measured overlap) of a pokopiawiki.com community guide. It is kept out of the search index until it is rewritten in Pokopia Portal's own words against a cited source."
+    "data_status_note": "Nintendo publishes no April Fools event, so this guide is labelled community-confirmed. The event period, the claim steps and the reward description come from a community event page read on December 11, 2026.",
+    "seo_title": "Inflatable Sudowoodo in Pokemon Pokopia: April Fools Reward",
+    "seo_description": "The Inflatable Sudowoodo in Pokemon Pokopia was the April Fools Day event reward on April 1, 2026, claimed from the Pokemon Center PC once you had rebuilt it.",
+    "common_mistakes": [
+      "Expecting a quest or an exchange, because the event reward was claimed directly from the PC.",
+      "Looking for the reward on a Cloud Island, because the event page says it was not available there.",
+      "Forgetting the Pokemon Center rebuild, which the page lists as the condition for taking part.",
+      "Changing the system clock without checking the daily loop, because the requests, shop and island reset all follow the same clock.",
+      "Expecting more than one item, because the event page lists the Inflatable Sudowoodo as the only reward."
+    ],
+    "confirmed_context": [
+      "A community event page, read on December 11, 2026, gives the event period as \"2026-04-01 ~ 2026-04-01\" and describes it as \"April 1, 2026 (one day only)\".",
+      "The same page states the requirement \"Must have rebuilt a Pokemon Center in your town\", lists Cloud Island as \"Not available\", and gives the participation steps: log in on April 1, visit the Pokemon Center and access the PC, and claim the Inflatable Sudowoodo from the event/gift section.",
+      "The same page states that \"That's it - no quests, no spore collecting, just log in and grab your reward\", and that the Inflatable Sudowoodo is a fun outdoor decoration shaped like a Sudowoodo balloon that stands up and dances around, mimicking a real Sudowoodo.",
+      "The same page states that on April 1 Pokemon in your town will pretend to be other Pokemon as an April Fools' joke, and that Sudowoodo is a Rock-type Pokemon that pretends to be a tree.",
+      "The same page states that you can change the Nintendo Switch 2 system clock to April 1 to claim the item retroactively, and that labels use the device clock.",
+      "A community Zorua event page, read on the same day, states that \"Mimic lets Ditto transform into nearby objects\".",
+      "A community favorites guide, read on the same day, lists a Ditto doll and a Ditto Flag among the items in the game.",
+      "A community workaround guide, read on the same day, states that this does not restart the event and only recreates habitats that can attract the event Pokemon after the event period."
+    ],
+    "editorial_limits": [
+      "The event dates come from one community event page and are not published by Nintendo.",
+      "The April Fools page does not name which residents changed or how the disguise worked, so the Ditto detail is presented as a separate documented mechanic rather than as part of the event.",
+      "The system clock method is the community guide own advice, not an official Nintendo method, and it affects the daily loop because the daily requests, shop and island reset follow the same clock.",
+      "No source gives the full April Fools item list beyond the single decoration this page names.",
+      "Nintendo publishes no April Fools event, so the page is labelled community-confirmed."
+    ],
+    "source_notes": [
+      "The community event page, favorites guide and workaround guide were read on December 11, 2026 and are rewritten here in Pokopia Portal words.",
+      "The near-verbatim copy \"Pokemon Pokopia Inflatable Sudowoodo Guide\" was rewritten in place rather than copied, because its original source could not be read.",
+      "The copy already gave the April 1, 2026 date, and the community event page confirms it, so the page keeps it."
+    ],
+    "sources": [
+      {
+        "label": "Pokopia Guide: Pokemon Pokopia April Fools Day event",
+        "url": "https://pokopiaguide.com/events/april-fools-day",
+        "type": "community"
+      },
+      {
+        "label": "Pokopia Guide: Pokemon Pokopia Zorua Hide-and-Sneak event",
+        "url": "https://pokopiaguide.com/events/zorua-hide-and-sneak-event",
+        "type": "community"
+      },
+      {
+        "label": "Pokopia Guide: Pokemon Favorites and Flavor Guide",
+        "url": "https://pokopiaguide.com/guides/pokemon-favorites-guide",
+        "type": "community"
+      },
+      {
+        "label": "Pokopia Guide: Pokemon Pokopia Limited-Time Pokemon Workaround",
+        "url": "https://pokopiaguide.com/guides/limited-time-pokemon-workaround",
+        "type": "community"
+      }
+    ],
+    "verification_status": "community-confirmed",
+    "game_version": "Pokemon Pokopia, update history through version 3.0.0 of December 8, 2026; community pages read December 11, 2026",
+    "related_pokedex": [
+      "sudowoodo",
+      "ditto"
+    ],
+    "index_status": "indexable",
+    "verified_at": "2026-12-11"
   },
   {
     "id": "guid147",
@@ -10085,44 +10308,110 @@
   },
   {
     "id": "guid153",
-    "title": "Pokémon Pokopia Guide: How to Get Porygon",
+    "title": "Researcher's Desk Habitat for Porygon in Pokemon Pokopia",
     "slug": "how-to-get-porygon",
-    "category": "guide",
-    "seo_keyword": "pokopia",
-    "content": "In the post-apocalyptic world of Pokémon Pokopia , the Porygon family stands as a symbol of digital rebirth. They are not just sleek collectibles but the heart of your island's resource cycle. Core Mechanic: The Recycle Specialty Porygon is indispensable due to its unique Recycle ability. Electronic Waste Processing : When clearing ruins or upgrading gear, you generate Electronic Parts and Scrap . Porygon automatically converts these low-tier resources into valuable raw materials. Yielding Core Materials : Porygon is the primary non-purchase source for Control Unit . By having Porygon process high-tier scrap, you have a chance to obtain this expensive part for free. Family Habitat Construction Guide As man-made Pokémon, the Porygon family demands a professional \"office atmosphere.\" 1. Porygon Habitat : Researcher's Desk Requirements : 2x Office Desk , 1x Powered Computer , 1x Science Experiment . 2. Porygon2 Habitat : Modern Work Desk Requirements : 1x Office Desk , 1x Laptop , 1x Mug , 1x Office Chair . 3. Porygon-Z Habitat : Game Corner Zone Requirements : 2x Arcade Machine (Powered) , 2x Folding Chair . Comfort & Preferences Best Gifts The Porygon series values logic and digital aesthetics: Flavor : Consistently feeding Bitter food will skyrocket your friendship. Gift Items : They love Blocky and Bright objects. Colorful Rugs or Glowing Displays are particularly effective. Decoration Style: Cyber Heritage We recommend placing Porygon habitats near industrial zones or high-tech labs in Palette Town . Use Cable Bundles and Wall Monitors to boost their activity and happiness on your island. For more man-made Pokémon guides, visit: Guide Center",
+    "category": "guides",
+    "seo_keyword": "pokemon pokopia researchers desk habitat porygon",
+    "content": "Porygon sits at a desk, which is why its habitat is called the Researcher's Desk. That entry gives the habitat as \"Researcher's desk\" and the rarity as Common, with the obtain method given as \"Found in Habitat\" and no further unlock condition.\n\nThe entry describes a Pokemon with a very particular taste. Its type is Normal, its specialty is Recycle, its preferred environment is Bright, and its favourites are Soft Stuff, Strange Stuff, Blocky Stuff, Construction, Colorful Stuff and Bitter Flavors. Availability is wide - dawn, daytime, dusk and nighttime, in sunny, cloudy and rainy weather - so the desk and the decor around it are what decide whether it turns up.\n\nA second entry completes the picture for anyone chasing the line. Porygon2 is listed in the Work desk habitat at Rare rarity, with the same Normal type and the same Recycle specialty, the same Bright preferred environment, and its own favourites: Soft Stuff, Strange Stuff, Round Stuff, Construction, Colorful Stuff and Sour Flavors. Construction and Blocky Stuff are the two favourites the two entries share, which is the most direct hint about what to put in the habitat.\n\nThe favorites guide on this site covers the item side of those preferences. Its Blocky Stuff row runs from storage boxes and office cabinets through appliances and electronics to a laptop, a television and a Control unit, which is a useful shopping list if you want to match the shared preferences without hunting item by item.\n\nOne claim from the copy this page replaces is not repeated here. That copy said Porygon's Recycle specialty converts electronic waste into Control Units, and named it as the primary non-purchase source for that item. No source this site could read says that, and the community Pokedex entry says nothing about the specialty producing an item, so the page gives the specialty and the habitat and leaves the crafting claim out.\n\nThe same is true of the environment detail. The entry says the preferred environment is Bright, which is a comfort condition rather than a location, and no source gives a comfort value for it, so the page does not attach a number to it.",
     "related_pokemon": "",
     "related_items": "",
-    "related_habitats": "hab016",
-    "image_url": "/images/guides/how-to-get-porygon.png",
-    "image_alt": "Pokémon Pokopia Guide: Porygon Family &amp; Recycle System Mastery guide image",
-    "answer": "In the post-apocalyptic world of Pokémon Pokopia , the Porygon family stands as a symbol of digital rebirth. They are not just sleek collectibles but the heart of your island's resource cycle. Core Mechanic: The Recycle Specialty Porygon is indispensable due to its unique Recycle ability. Electronic...",
-    "steps": [],
-    "recommended_setup": [],
-    "image_rights_status": "fair_use_editorial",
-    "image_source": "pokopiawiki.com",
-    "image_source_url": "https://pokopiawiki.com/guides/how-to-get-porygon",
-    "image_rights_reviewed_at": "2026-08-16",
-    "image_usage_basis": "Image used under fair use for editorial purposes, sourced from pokopiawiki.com.",
-    "image_original_media": "/images/guides/how-to-get-porygon.png",
-    "image_license_note": "Fair use - Pokopia Wiki",
-    "data_status": "Community guide copy",
-    "published_at": "2026-05-01",
-    "updated_at": "2026-05-01",
+    "related_habitats": "",
+    "image_url": "",
+    "image_alt": "Pokemon Pokopia Porygon guide illustration: a researcher's desk covered in blocky construction items with Porygon working beside it",
+    "answer": "Porygon lives in the Researcher's Desk habitat in Pokemon Pokopia, and the community Pokedex lists it there as Common. Its specialty is Recycle, its preferred environment is Bright, and its favourites include Construction and Blocky Stuff.",
+    "steps": [
+      "Build the Researcher's Desk habitat - the community Pokedex lists Porygon there as Common, with no extra unlock condition.",
+      "Fill the room with the favourites it names: Soft Stuff, Strange Stuff, Blocky Stuff, Construction, Colorful Stuff and Bitter Flavors.",
+      "Keep the preferred environment Bright, since that is the comfort condition the entry gives.",
+      "Set the habitat decor for Construction and Blocky Stuff in particular, because those are the favourites Porygon and Porygon2 have in common.",
+      "Look for Porygon2 as well - the community entry lists it in the Work desk habitat at Rare."
+    ],
+    "recommended_setup": [
+      "Construction and Blocky furniture, which are the two favourites Porygon and Porygon2 share.",
+      "Colorful Stuff and Soft Stuff, which are the remaining named favourites.",
+      "Bitter-flavored food, since Bitter Flavors is on the list and the food route is the easiest to line up.",
+      "A bright room, since Bright is the preferred environment the entry gives."
+    ],
+    "image_rights_status": "site_original",
+    "image_source": "Pokopia Portal original editorial illustration",
+    "image_source_url": "",
+    "image_rights_reviewed_at": "2026-12-11",
+    "image_usage_basis": "site-owned original work",
+    "image_original_media": "",
+    "image_license_note": "Original editorial illustration created for Pokopia Portal",
+    "data_status": "Community source guide",
+    "published_at": "2026-12-11",
+    "updated_at": "2026-12-11",
     "faqs": [
       {
-        "question": "What is Pokémon Pokopia Guide: How to Get Porygon in Pokopia?",
-        "answer": "This guide covers essential information about Pokémon Pokopia Guide: How to Get Porygon for Pokopia players."
+        "question": "How do I get Porygon in Pokemon Pokopia?",
+        "answer": "Porygon is listed in the Researcher's Desk habitat with Common rarity and gives the obtain method as found in the habitat, with no further unlock condition."
       },
       {
-        "question": "How do I get started with this guide?",
-        "answer": "Follow the steps outlined in this guide to achieve the best results in Pokopia."
+        "question": "What does Porygon like in Pokemon Pokopia?",
+        "answer": "Soft Stuff, Strange Stuff, Blocky Stuff, Construction, Colorful Stuff and Bitter Flavors, with a Bright preferred environment, according to the community Pokedex entry."
       },
       {
-        "question": "What are the key tips for success?",
-        "answer": "Consult the detailed steps and recommended setups in this guide for optimal outcomes."
+        "question": "Where does Porygon2 live in Pokemon Pokopia?",
+        "answer": "Porygon2 is listed in the Work desk habitat at Rare rarity, with the same Normal type and Recycle specialty."
+      },
+      {
+        "question": "Does Porygon make Control Units in Pokemon Pokopia?",
+        "answer": "No source this site could read says so. Neither entry mentions the specialty producing an item but says nothing about the specialty producing an item, so the page does not repeat the claim."
       }
     ],
-    "data_status_note": "The body text of this page is a near-verbatim copy (92% measured overlap) of a pokopiawiki.com community guide. It is kept out of the search index until it is rewritten in Pokopia Portal's own words against a cited source."
+    "data_status_note": "Nintendo publishes no Pokedex entries, so this guide is labelled community-confirmed. The habitat, the rarity, the specialty and the favourites come from community Pokedex pages read on December 11, 2026.",
+    "seo_title": "Researcher's Desk Habitat for Porygon in Pokopia",
+    "seo_description": "Porygon lives in the Researcher's Desk habitat in Pokemon Pokopia, where it is listed as common, with the Recycle specialty and a bright preferred environment.",
+    "common_mistakes": [
+      "Expecting a special unlock, because the entry gives \"Found in Habitat\" and no condition beyond the habitat.",
+      "Believing Porygon converts electronic waste into Control Units, which no source this site could read supports.",
+      "Assuming Porygon and Porygon2 share a habitat, because the entries list them in different ones - the Researcher's Desk and the Work desk.",
+      "Reading Bright as a place rather than a comfort condition.",
+      "Expecting a spawn rate, because the entry gives a rarity and no percentage."
+    ],
+    "confirmed_context": [
+      "A community Pokedex entry for Porygon, read on December 11, 2026, gives its type as Normal, its specialty as Recycle, its habitat as \"Researcher's desk\" with Common rarity, its preferred environment as Bright, its favourites as \"Soft Stuff\", \"Strange Stuff\", \"Blocky Stuff\", \"Construction\", \"Colorful Stuff\" and \"Bitter Flavors\", its availability across all four times of day and all three weather types, and its obtain method as \"Found in Habitat\" with no further unlock condition.",
+      "A community Pokedex entry for Porygon2, read on the same day, gives its type as Normal, its specialty as Recycle, its habitat as \"Work desk\" with Rare rarity, its preferred environment as Bright, its availability across all four times of day and all three weather types, and its favourites as \"Soft Stuff\", \"Strange Stuff\", \"Round Stuff\", \"Construction\", \"Colorful Stuff\" and \"Sour Flavors\".",
+      "A community favorites guide, read on the same day, lists the Blocky Stuff row as including storage boxes, office cabinets, a gaming fridge, a laptop, a television and a Control unit, among other items."
+    ],
+    "editorial_limits": [
+      "No source publishes a spawn rate, so the page gives only the Common and Rare labels.",
+      "No source gives the comfort value of a Bright environment or of the habitat itself.",
+      "No source on this site could be read says that the Recycle specialty produces Control Units, so the page does not repeat that claim.",
+      "The community Pokedex entries do not state an evolution line, so the page does not claim one.",
+      "Nintendo publishes no Pokedex entries, so the page is labelled community-confirmed."
+    ],
+    "source_notes": [
+      "The community Pokedex and favorites pages were read on December 11, 2026 and are rewritten here in Pokopia Portal words.",
+      "The near-verbatim copy \"Pokemon Pokopia Guide: How to Get Porygon\" was rewritten in place rather than copied, because its original source could not be read.",
+      "That copy claimed Porygon converts electronic waste into Control Units; nothing readable supports it, so the claim is recorded as unsupported rather than repeated."
+    ],
+    "sources": [
+      {
+        "label": "Pokopia Guide: Porygon Pokedex entry",
+        "url": "https://pokopiaguide.com/pokedex/porygon",
+        "type": "community"
+      },
+      {
+        "label": "Pokopia Guide: Porygon2 Pokedex entry",
+        "url": "https://pokopiaguide.com/pokedex/porygon2",
+        "type": "community"
+      },
+      {
+        "label": "Pokopia Guide: Pokemon Favorites and Flavor Guide",
+        "url": "https://pokopiaguide.com/guides/pokemon-favorites-guide",
+        "type": "community"
+      }
+    ],
+    "verification_status": "community-confirmed",
+    "game_version": "Pokemon Pokopia, update history through version 3.0.0 of December 8, 2026; community pages read December 11, 2026",
+    "related_pokedex": [
+      "porygon",
+      "porygon2"
+    ],
+    "index_status": "indexable",
+    "verified_at": "2026-12-11"
   },
   {
     "id": "guid154",
@@ -10932,47 +11221,6 @@
     ]
   },
   {
-    "id": "guid165",
-    "title": "Pokémon Pokopia Guide: How to Win Hide-and-Sneak",
-    "slug": "how-to-win-hide-and-sneak",
-    "category": "guide",
-    "seo_keyword": "pokopia",
-    "content": "Hide-and-Sneak is one of the most tense minigames in Pokémon Pokopia , and it can feel punishing until you understand exactly what you're up against. You have 3 minutes to reach the PC inside the nearby Pokémon Center without getting caught by a group of hunters. Sounds simple. Isn't. Here's everything you need to know to stop losing and start winning consistently. How does Hide-and-Sneak work? The objective is straightforward: touch the PC at the Pokémon Center before the 3-minute timer expires. The obstacle is a group of hunter Pokémon patrolling the area around that same building. Get spotted and caught by any of them, and the round ends. The hunters' positions, patrol directions, and your own starting point shift each round, which means no two attempts play out identically. Zorua is always one of the hunters. The rest are drawn from a random pool each round, so you can't memorize a fixed set of threats from game to game. Spot hunters by their speech bubbles What's the fastest way to reach the PC undetected? The back route is your best friend. Hunters tend to cluster near the front entrance of the Pokémon Center, which makes a direct approach the riskiest path. Circling around to the rear of the building cuts through far less patrolled space and puts you at the PC with much less exposure. Before you move at all, use the Camouflage ability on yourself. Moving through the area in your regular form makes you significantly easier for hunters to spot. Camouflaging immediately after the round begins is one of the highest-impact actions you can take, so don't skip it in the rush to move. tip Camouflage first, move second. Skipping this step is the single most common reason players get caught early. Back route cuts hunter exposure How do you identify which Pokémon are hunters? Hunter Pokémon have speech bubbles floating above their heads. Any Pokémon without a speech bubble is safe to walk past freely. Scan the area in the first few seconds of each round and lock in who's hunting before you commit to a route. Moving without knowing where the hunters are is the fastest way to walk straight into one. Once you've identified the hunters, track their patrol directions as you move. They don't stand still, so a clear path can close off quickly if you're not watching. warning Don't assume last round's hunter positions carry over. The random selection resets every game, so always re-identify hunters from scratch. What should you do when a hunter spots you? When a hunter notices you, a question mark appears above their head and a heartbeat sound plays. The moment either of those signals hits, stop moving completely. Don't take another step. Stay frozen until the hunter turns away and resumes their patrol. Moving even slightly while that question mark is active will confirm their suspicion and end the round. This freeze mechanic is the most reliable escape tool in the game, and it works consistently as long as you react fast enough. Freeze the moment you see this Does placing furniture actually help? Yes, and it's underused. Any furniture or items you place in the playing area before a round starts can serve as cover to hide behind while navigating toward the PC. More objects in the environment means more options to break line of sight with hunters and more surfaces to use as Camouflage anchor points. If you're hitting a wall on a particularly rough run of attempts, stepping back and placing additional items around the field is a legitimate strategy reset. Check out the hidden furniture guide for a full breakdown of every item that can work in your favor here. tip Furniture placement is permanent between rounds, so you only need to set it up once. Arrange it before your first attempt and every subsequent run benefits automatically. Why does luck matter so much? Your starting position and the initial patrol directions of every hunter are randomized at the start of each round. Some configurations are genuinely harder than others, and there's no way to force a favorable layout. The good news is that applying the strategies above makes even difficult configurations manageable, and easier layouts will occasionally just hand you a clean run. The Camouflage approach, back-route preference, and freeze response cover the skill side of the equation. The rest is variance, and variance evens out over enough attempts. What comes after winning Hide-and-Sneak? Once you've secured a win, there's plenty more to dig into. The event tied to this minigame runs until July 27, so time is short if you're chasing the trophy and event rewards. For everything else Pokopia has to offer, the full Pokémon Pokopia strategy guides collection covers every major mechanic and challenge in the game.",
-    "related_pokemon": "",
-    "related_items": "",
-    "related_habitats": "",
-    "image_url": "/images/guides/how-to-win-hide-and-sneak.png",
-    "image_alt": "Pokémon Pokopia Guide: How to Win Hide-and-Sneak guide image",
-    "answer": "Hide-and-Sneak is one of the most tense minigames in Pokémon Pokopia , and it can feel punishing until you understand exactly what you're up against. You have 3 minutes to reach the PC inside the nearby Pokémon Center without getting caught by a group of hunters. Sounds simple. Isn't. Here's everyth...",
-    "steps": [],
-    "recommended_setup": [],
-    "image_rights_status": "fair_use_editorial",
-    "image_source": "pokopiawiki.com",
-    "image_source_url": "https://pokopiawiki.com/guides/how-to-win-hide-and-sneak",
-    "image_rights_reviewed_at": "2026-08-16",
-    "image_usage_basis": "Image used under fair use for editorial purposes, sourced from pokopiawiki.com.",
-    "image_original_media": "/images/guides/how-to-win-hide-and-sneak.png",
-    "image_license_note": "Fair use - Pokopia Wiki",
-    "data_status": "Community guide copy",
-    "published_at": "2026-05-01",
-    "updated_at": "2026-05-01",
-    "faqs": [
-      {
-        "question": "What is Pokémon Pokopia Guide: How to Win Hide-and-Sneak in Pokopia?",
-        "answer": "This guide covers essential information about Pokémon Pokopia Guide: How to Win Hide-and-Sneak for Pokopia players."
-      },
-      {
-        "question": "How do I get started with this guide?",
-        "answer": "Follow the steps outlined in this guide to achieve the best results in Pokopia."
-      },
-      {
-        "question": "What are the key tips for success?",
-        "answer": "Consult the detailed steps and recommended setups in this guide for optimal outcomes."
-      }
-    ],
-    "data_status_note": "The body text of this page is a near-verbatim copy (81% measured overlap) of a pokopiawiki.com community guide. It is kept out of the search index until it is rewritten in Pokopia Portal's own words against a cited source."
-  },
-  {
     "id": "guid168",
     "title": "Mosslax in Pokemon Pokopia: Daily Buffs and What to Offer",
     "slug": "mosslax-location-wake-up-guide",
@@ -11434,44 +11682,113 @@
   },
   {
     "id": "guid174",
-    "title": "Pokémon Pokopia Stardust Guide: How to Find and Use It",
+    "title": "Stardust and Star Piece in Pokemon Pokopia",
     "slug": "stardust-guide",
-    "category": "guide",
-    "seo_keyword": "pokopia",
-    "content": "Stardust works very differently in Pokémon Pokopia than it does in earlier entries in the series. Forget selling it for quick Poké Dollars, this blocky island adventure puts Stardust to much more interesting work. It feeds into a crafting chain that can expand your Pokédex and unlock some of the rarest materials in the game. Here's everything you need to know about finding it, crafting with it, and spending it wisely. Where to Find Stardust in Pokémon Pokopia Dream Islands Are Your Only Source Stardust has exactly one origin in Pokémon Pokopia : Dream Islands . Every Dream Island you visit contains a generous spread of Stardust scattered across its terrain, and the material appears consistently across all of them. When searching each island, pay close attention to coastal areas and sandy spots , as these are the most reliable spawn zones. That said, don't skip the caves and interior locations either, since Stardust can appear in less obvious corners of the island too. info Visit a Dream Island every single day. Stardust respawns with each new daily cycle, so consistent visits are the fastest way to build up a large stockpile without any extra effort. Because you need 99 Stardust to craft a single Star Piece, daily collection habits matter a lot. According to Nintendo Life's guide, picking up every piece of Stardust on a Dream Island means it takes roughly two visits to surpass the 99-unit threshold. How to Craft Star Pieces Unlocking the Recipe The moment you pick up your very first Stardust , the game automatically unlocks the Star Piece recipe for you. There's nothing extra to do — the recipe appears immediately in your crafting options. What You Need The recipe is straightforward but material-heavy: Item Required Quantity Where to Craft Stardust 99 Crafting Bench (Other tab) Once you've gathered at least 99 Stardust , head to any crafting bench and find the Star Piece recipe under the Other tab. Craft it there and you're done. danger The Star Piece recipe sits specifically in the Other tab of the workbench, not in the general materials section. If you're having trouble finding it, make sure you've scrolled to that tab. What to Do With Star Pieces Star Pieces have two distinct uses in Pokémon Pokopia , and both of them are genuinely valuable. Neither use is casual — each one feeds directly into either Pokédex completion or high-tier crafting. How to Use Star Pieces to Expand Your Pokédex When you visit a friend's island through Link Play (online multiplayer), you can interact with their Pokémon. If you give a Star Piece to a Pokémon that isn't currently in your Pokédex, that Pokémon will offer you a Souvenir in return. Bring that Souvenir back to your own island and use it, and it will cause that specific Pokémon to spawn in your town — making it permanently yours to add to your collection. Gifting Star Piece to friend's Pokémon This is one of the most efficient methods for filling out your Pokédex with Pokémon you haven't encountered naturally yet. info You can only receive a Souvenir this way if the Pokémon you're gifting the Star Piece to is one you don't already have registered in your Pokédex. Gifting to a Pokémon you already own won't produce a useful result. How to Use Star Pieces With the Rarify Specialty The second use for Star Pieces involves Pokémon with the Rarify Specialty . Porygon2 is a confirmed example of a Pokémon that carries this skill. When you hand a Star Piece to a Rarify Pokémon, it converts that single Star Piece into a Rare Pokémetal . Rare Pokémetal is a high-tier crafting material with serious applications, including the ability to craft bells used to summon specific Legendary Pokémon . Porygon2 converts Star Pieces Tips for Efficient Stardust Farming Log in daily and head straight to a Dream Island to collect all available Stardust before doing anything else. Sweep the entire island , including caves and non-sandy areas, to make sure you don't leave any Stardust behind. Stockpile before crafting, having a buffer beyond 99 units means you can craft multiple Star Pieces in one session when you're ready. Decide your priority between Pokédex completion and Rare Pokémetal production before spending Star Pieces, since each use consumes the item entirely.",
+    "category": "guides",
+    "seo_keyword": "pokemon pokopia stardust star piece",
+    "content": "Stardust has a single origin in Pokemon Pokopia, and the community Star Piece guide is blunt about it: \"The best long-term source is Dream Island.\" The same guide says \"Stardust can appear across all Dream Island types\", especially along coastlines, main paths and open ground near the middle of the island, and that \"Dream Island resources refresh daily, so Stardust naturally becomes a background farm if you visit consistently\". The Dream Island guide says the same in one line: all Dream Islands contain Stardust scattered along coastlines and paths.\n\nThat is a route rather than a farm, because the islands are daily objects. You reach an island the ordinary way, by showing a doll to Drifloon, and the Dream Island guide is strict about the limit: \"You can only visit one Dream Island per day\", resources respawn daily, and the reset is at 5:00 AM.\n\nWhat Stardust is for is a crafting chain. The Star Piece recipe is one Star Piece for 99 Stardust, and the guide says \"One Star Piece costs 99 Stardust.\" The recipe appears the moment you find your first Stardust, so there is no separate unlock to hunt for; the repeatable route is farming Stardust and crafting Star Pieces when you need them.\n\nThe reason to craft them is multiplayer. The main use of a Star Piece is gifting it to a visiting Pokemon, and the guide says the main use of a Star Piece is multiplayer gifting, that giving a visiting Pokemon a Star Piece can reward a Souvenir, and that opening that Souvenir in an empty habitat can make a Pokemon of the same species appear. That is what makes the item worth 99 units of Stardust to someone missing a species.\n\nThe guide is also honest about who should bother. A Star Piece is high value if you actually use multiplayer and closer to a reserve item if you mostly play solo, and the advice is to stockpile Stardust during island runs and turn them into Star Pieces when you know you will use them.\n\nThere is a shortcut, and it is a limited one. During the Bulbasaur Jump Rope event, one Star Piece is awarded at 11 jumps. The guide treats it as a one-time convenience - useful if you need your first Star Piece right away or have not built an island routine yet - and says plainly that the event reward is a shortcut for your first copy and that it only saves one craft.\n\nTwo more things are worth pairing with Stardust hunting. The guide recommends stacking the run with a hunt for Suicune, Entei, Raikou or Mewtwo, since those are the legendaries that spawn in the underground caves of the island types, and picking the island type you already need means one visit serves two purposes. And the practical advice on the route itself is to clear the coastline first, sweep the main road and cave entrances, and pick up every visible Stardust before checking optional side spots.\n\nNothing on this page rests on an official Nintendo statement, because Nintendo does not publish Stardust or the Star Piece recipe in that form.",
     "related_pokemon": "",
     "related_items": "",
     "related_habitats": "",
-    "image_url": "/images/guides/stardust-guide.png",
-    "image_alt": "Pokémon Pokopia Stardust Guide: How to Find and Use It guide image",
-    "answer": "Stardust works very differently in Pokémon Pokopia than it does in earlier entries in the series. Forget selling it for quick Poké Dollars, this blocky island adventure puts Stardust to much more interesting work. It feeds into a crafting chain that can expand your Pokédex and unlock some of the rar...",
-    "steps": [],
-    "recommended_setup": [],
-    "image_rights_status": "fair_use_editorial",
-    "image_source": "pokopiawiki.com",
-    "image_source_url": "https://pokopiawiki.com/guides/stardust-guide",
-    "image_rights_reviewed_at": "2026-08-16",
-    "image_usage_basis": "Image used under fair use for editorial purposes, sourced from pokopiawiki.com.",
-    "image_original_media": "/images/guides/stardust-guide.webp",
-    "image_license_note": "Fair use - Pokopia Wiki",
-    "data_status": "Community guide copy",
-    "published_at": "2026-05-01",
-    "updated_at": "2026-05-01",
+    "image_url": "",
+    "image_alt": "Pokemon Pokopia Stardust guide illustration: sparkling Stardust on a Dream Island shoreline with a Star Piece and a Souvenir box",
+    "answer": "Stardust in Pokemon Pokopia has one source: Dream Islands. It appears across all island types, refreshes with the daily island reset, and 99 Stardust makes one Star Piece - an item used to give visiting Pokemon a gift that can turn into a Souvenir.",
+    "steps": [
+      "Show a doll to Drifloon to reach a Dream Island - Stardust appears across all island types, near coastlines, main paths and open ground.",
+      "Clear the coastline first, then sweep the main road and the cave entrances, picking up visible Stardust before checking optional side spots.",
+      "Remember the daily rules: one island visit per day, resources respawn daily, and the reset is at 5:00 AM.",
+      "Craft at 99 Stardust for one Star Piece, and hold the pieces rather than crafting a batch you do not need.",
+      "Give a Star Piece to a visiting Pokemon for a Souvenir, then open that Souvenir in an empty habitat to attract a Pokemon of the same species."
+    ],
+    "recommended_setup": [
+      "A doll for the island type you need, since Drifloon takes you to the island you show.",
+      "A storage plan for Stardust, because the guide recommends stockpiling rather than crafting after every trip.",
+      "The island species you are missing, so a Souvenir can be spent where it is needed.",
+      "A multiplayer partner if you want Souvenirs, because the Star Piece has its main use in multiplayer gifting."
+    ],
+    "image_rights_status": "site_original",
+    "image_source": "Pokopia Portal original editorial illustration",
+    "image_source_url": "",
+    "image_rights_reviewed_at": "2026-12-11",
+    "image_usage_basis": "site-owned original work",
+    "image_original_media": "",
+    "image_license_note": "Original editorial illustration created for Pokopia Portal",
+    "data_status": "Community source guide",
+    "published_at": "2026-12-11",
+    "updated_at": "2026-12-11",
     "faqs": [
       {
-        "question": "What is Pokémon Pokopia Stardust Guide: How to Find and Use It in Pokopia?",
-        "answer": "This guide covers essential information about Pokémon Pokopia Stardust Guide: How to Find and Use It for Pokopia players."
+        "question": "Where do you find Stardust in Pokemon Pokopia?",
+        "answer": "On Dream Islands. The community guide says the best long-term source is Dream Island, that Stardust can appear across all island types along coastlines, main paths and open ground, and that resources refresh daily."
       },
       {
-        "question": "How do I get started with this guide?",
-        "answer": "Follow the steps outlined in this guide to achieve the best results in Pokopia."
+        "question": "How many Stardust do I need for a Star Piece?",
+        "answer": "99. The community Star Piece guide gives the recipe as one Star Piece for 99 Stardust, and says the recipe appears as soon as you obtain Stardust for the first time."
       },
       {
-        "question": "What are the key tips for success?",
-        "answer": "Consult the detailed steps and recommended setups in this guide for optimal outcomes."
+        "question": "What is a Star Piece used for in Pokemon Pokopia?",
+        "answer": "Multiplayer gifting. Giving a visiting Pokemon a Star Piece can reward a Souvenir, and opening that Souvenir in an empty habitat can make a Pokemon of the same species appear."
+      },
+      {
+        "question": "Can I get Stardust anywhere other than Dream Islands?",
+        "answer": "Not according to the sources. The community guide names Dream Island as the source, and Stardust appears across all the island types rather than in any one of them."
       }
     ],
-    "data_status_note": "The body text of this page is a near-verbatim copy (81% measured overlap) of a pokopiawiki.com community guide. It is kept out of the search index until it is rewritten in Pokopia Portal's own words against a cited source."
+    "data_status_note": "Nintendo publishes no Stardust or Star Piece page, so this guide is labelled community-confirmed. The source, the recipe cost and the Souvenir mechanic come from community guides read on December 11, 2026.",
+    "seo_title": "Stardust and Star Piece in Pokemon Pokopia",
+    "seo_description": "Stardust in Pokemon Pokopia comes from Dream Islands, and 99 of it makes one Star Piece, the item used for multiplayer gifts and Souvenirs.",
+    "common_mistakes": [
+      "Expecting Stardust to drop in the field, because the community guide says Dream Islands are the source.",
+      "Crafting a Star Piece for every Stardust you find, when 99 units make one and the guide recommends saving the material.",
+      "Counting on the Jump Rope reward as a supply, because it is a single item from a limited event.",
+      "Planning around more than one island a day, because you can only visit one Dream Island per day.",
+      "Skipping the surface sweep and checking only the caves, because most of the easy Stardust pickups are on the open routes."
+    ],
+    "confirmed_context": [
+      "A community Star Piece guide, read on December 11, 2026, states that the best long-term source of Stardust is Dream Island, that \"Stardust can appear across all Dream Island types\", especially along coastlines, main paths and open ground near the middle of the island, and that \"Dream Island resources refresh daily\".",
+      "The same guide states that you reach the islands by showing a doll to Drifloon, and describes the efficient route as clearing the coastline first, sweeping the main road and cave entrances, and picking up every visible Stardust before checking optional side spots.",
+      "The same guide states that the Star Piece recipe is \"Star Piece x Stardust x 99\", that \"One Star Piece costs 99 Stardust\", and that the recipe appears as soon as Stardust is obtained for the first time.",
+      "The same guide states that the main use of a Star Piece is multiplayer gifting, that giving a visiting Pokemon a Star Piece can reward a Souvenir, and that opening that Souvenir in an empty habitat can make a Pokemon of the same species appear.",
+      "The same guide states that one Star Piece is awarded at 11 jumps in the Bulbasaur Jump Rope event, treats it as a shortcut for a first copy, and says the event reward only saves one craft.",
+      "The same guide recommends combining Stardust gathering with hunts for Suicune, Entei, Raikou and Mewtwo and says a Star Piece is high value for multiplayer players and closer to a reserve item for solo players.",
+      "A community Dream Island guide, read on the same day, states that you can only visit one Dream Island per day, that resources respawn daily, that the reset is at 5:00 AM, that all Dream Islands contain Stardust scattered along coastlines and paths, and that the legendaries Suicune, Entei, Raikou and Mewtwo spawn in the underground caves of the island types."
+    ],
+    "editorial_limits": [
+      "No source gives a Stardust drop rate or how many pieces a single island holds, so the page gives none.",
+      "No source publishes a full Souvenir list, so the page describes the mechanic without enumerating what a Souvenir can be.",
+      "The Jump Rope event reward is described but its event dates are not given by the source, so the page gives none.",
+      "No source ranks island types by how much Stardust they hold, so the page does not rank them.",
+      "Nintendo publishes no Stardust or Star Piece page in this form, so the page is labelled community-confirmed."
+    ],
+    "source_notes": [
+      "The community Star Piece guide and the community Dream Island guide were read on December 11, 2026 and are rewritten here in Pokopia Portal words.",
+      "The near-verbatim copy \"Pokemon Pokopia Stardust Guide: How to Find and Use It\" was rewritten in place rather than copied, because its original source could not be read.",
+      "The copy this page replaces claimed that Stardust feeds a chain that expands the Pokedex and unlocks rare materials; the readable source ties Stardust to the Star Piece, the multiplayer gift and the Souvenir instead, so the page follows the source."
+    ],
+    "sources": [
+      {
+        "label": "Pokopia Guide: How to Get Star Piece in Pokopia",
+        "url": "https://pokopiaguide.com/guides/how-to-get-star-piece",
+        "type": "community"
+      },
+      {
+        "label": "Pokopia Guide: Dream Island Guide - All Dolls and Legendaries",
+        "url": "https://pokopiaguide.com/guides/dream-island-guide",
+        "type": "community"
+      }
+    ],
+    "verification_status": "community-confirmed",
+    "game_version": "Pokemon Pokopia, update history through version 3.0.0 of December 8, 2026; community pages read December 11, 2026",
+    "related_pokedex": [
+      "drifloon",
+      "bulbasaur",
+      "suicune",
+      "entei",
+      "raikou",
+      "mewtwo"
+    ],
+    "index_status": "indexable",
+    "verified_at": "2026-12-11"
   },
   {
     "id": "guid175",
@@ -11595,84 +11912,226 @@
   },
   {
     "id": "guid178",
-    "title": "Pokémon Pokopia Guide: Where to Find Cotton Spores",
+    "title": "Cotton Spores in Pokemon Pokopia: Where They Came From",
     "slug": "where-to-find-cotton-spores",
-    "category": "guide",
-    "seo_keyword": "pokopia",
-    "content": "Cotton Spores are a limited-time event material in Pokémon Pokopia tied to the More Spores for Hoppip event running during March 2026. Players mainly use this resource to buy special decorative items from Hoppip ’s shop located in the Withered Wasteland Pokémon Center . These items are not just collectibles. Many of them are required to build themed Habitats that attract event Pokémon like Hoppip, Skiploom, and Jumpluff . Because of that, gathering Cotton Spores consistently during the event is important if players want to complete the full event collection. This guide explains where to find Cotton Spores , how to farm them efficiently, and what they are used for in Pokémon Pokopia. How to Get Cotton Spores Cotton Spores are found on Dream Islands , which players can visit using Dolls. Once inside a Dream Island, the material appears as floating clusters scattered across the map . To collect them, players only need to walk up to the cluster and press Y to pick them up, similar to other gathering materials in the game. Pokémon Pokopia Guide: Where to Find Cotton Spores The spores can spawn anywhere around the island, so exploration is key. A simple route that works well is starting around the outer edges of the island , then gradually moving toward the center. After that, checking both the lowest and highest areas of the island helps catch any clusters that might have spawned on slopes or elevated sections. Most Dream Island runs typically reward around 40 to 75 Cotton Spores per visit , depending on how thoroughly the island is searched. Because Dream Islands refresh regularly, players can repeat this process throughout the event to build up a large stockpile. How to Use Cotton Spores Cotton Spores are mainly used at Hoppip ’s event shop in the Withered Wasteland Pokémon Center during the More Spores for Hoppip event. The shop sells themed decorations that help players build specific Habitats designed to attract the event Pokémon line. Some items are purely decorative, while others are required pieces for Habitat setups tied to Hoppip , Skiploom , and Jumpluff encounters. Here are the items available in Hoppip ’s shop and their Cotton Spore costs: Item Name Cost ( Cotton Spores ) Needed For Dandy Flower Clusters 5 Yellow Carpet Habitat, Dandelion Lunchtime Habitat Juice Trio 5 N/A Flower Garland 5 N/A Lunch Box 5 Field-trip Friends Habitat, Dandelion Lunchtime Habitat Hoppip Water Bottle 5 Field-trip Friends Habitat Flower Backpack 5 Field-trip Friends Habitat Flower Table 10 N/A Flower Cushion 10 Dandelion Lunchtime Habitat Flowery Table Setting 10 Dandelion Lunchtime Habitat Picnic Blanket 15 N/A Because several Habitat recipes require multiple decorations, players will likely need a large number of Cotton Spores to unlock everything during the event. Quick Farming Tips Players who want to gather Cotton Spores faster should keep a few things in mind: Always explore the entire Dream Island , including cliffs and lower paths. Follow a consistent search route from the edge toward the center. Visit Dream Islands daily to take advantage of resource respawns. With regular Dream Island runs, it becomes easy to gather enough Cotton Spores to purchase every item in Hoppip ’s event shop before the event ends.",
-    "related_pokemon": "",
-    "related_items": "",
-    "related_habitats": "hab040",
-    "image_url": "/images/guides/where-to-find-cotton-spores.png",
-    "image_alt": "Pokémon Pokopia Guide: Where to Find Cotton Spores guide image",
-    "answer": "Cotton Spores are a limited-time event material in Pokémon Pokopia tied to the More Spores for Hoppip event running during March 2026. Players mainly use this resource to buy special decorative items from Hoppip ’s shop located in the Withered Wasteland Pokémon Center . These items are not just coll...",
-    "steps": [],
-    "recommended_setup": [],
-    "image_rights_status": "fair_use_editorial",
-    "image_source": "pokopiawiki.com",
-    "image_source_url": "https://pokopiawiki.com/guides/where-to-find-cotton-spores",
-    "image_rights_reviewed_at": "2026-08-16",
-    "image_usage_basis": "Image used under fair use for editorial purposes, sourced from pokopiawiki.com.",
-    "image_original_media": "/images/guides/where-to-find-cotton-spores.png",
-    "image_license_note": "Fair use - Pokopia Wiki",
-    "data_status": "Community guide copy",
-    "published_at": "2026-05-01",
-    "updated_at": "2026-05-01",
-    "faqs": [
-      {
-        "question": "What is Pokémon Pokopia Guide: Where to Find Cotton Spores in Pokopia?",
-        "answer": "This guide covers essential information about Pokémon Pokopia Guide: Where to Find Cotton Spores for Pokopia players."
-      },
-      {
-        "question": "How do I get started with this guide?",
-        "answer": "Follow the steps outlined in this guide to achieve the best results in Pokopia."
-      },
-      {
-        "question": "What are the key tips for success?",
-        "answer": "Consult the detailed steps and recommended setups in this guide for optimal outcomes."
-      }
-    ],
-    "data_status_note": "The body text of this page is a near-verbatim copy (99% measured overlap) of a pokopiawiki.com community guide. It is kept out of the search index until it is rewritten in Pokopia Portal's own words against a cited source."
-  },
-  {
-    "id": "guid180",
-    "title": "Pokémon Pokopia Zorua Hide-and-Sneak Contest Guide",
-    "slug": "zorua-hide-and-sneak-contest-guide",
-    "category": "guide",
-    "seo_keyword": "pokopia",
-    "content": "Zorua 's Hide-and-Sneak contest is one of the more skill-testing limited-time events in Pokémon Pokopia , and the reward table is generous enough that it's worth grinding your personal best all week. The event runs until 4:59 a.m. local time on Monday, July 27, so there's still time to earn everything from basic crafting materials up to 50 Rare Pokémetal if you're fast enough. How does 's Hide-and-Sneak contest work? The setup is straightforward: sneak from your starting position to the PC terminal on the left side of the Pokémon Center entrance without being spotted by three seeking Pokémon. Your best completion time across all attempts determines which rewards you unlock, and each reward tier is earned once. To access the contest, you first need to have completed Zorua 's request in Bleak Beach and unlocked the hide-and-sneak ability. Once that's done and the event is live, logging in during the event period triggers a pop-up announcing that \"a Pokémon is the talk of the town.\" Head to your nearest rebuilt Pokémon Center and Zorua will be wandering nearby. Talk to Zorua once to hear the rules, then talk again and select \"is a Hide-and-Sneak contest going on right now?\" to launch the minigame. important The event requires Ver. 1.1.1 of the game. Open the Options menu from the HOME Menu and confirm your software version before trying to start. Your system also needs to be connected to the internet the first time you play. Zorua contest rules screen What's the fastest way to complete the contest? The seeking Pokémon don't spot you the instant they notice movement. There's a brief suspicion window before you're actually caught, and that gap is the key to fast times. Using the camouflage move is the most reliable approach for beginners. When a seeker suspects you, stand completely still and they'll lose interest. For players pushing for faster times, you can actually keep sprinting for a split second after a Pokémon raises suspicion, and if you're close enough to the PC, just commit to the dash. The consistently fastest method comes down to location. Choose a Pokémon Center with minimal clutter around the back of the building. Start the minigame, use the building itself as cover on the approach, camouflage next to the closest object to the PC, then sprint the final stretch. After testing this approach across multiple attempts, completion times under 10 seconds are achievable, with a best of around 6 seconds using this exact method. tip If your current town has a lot of decorations and furniture near the Pokémon Center, the seeking Pokémon have more positions to patrol from. A cleaner environment around the building means fewer obstacles between you and the PC. Long grass cover near the PC Pokémon Pokopia 's Hide-and-Sneak contest rewards Every reward tier requires a new personal best time. Once you've claimed a reward, hitting that same time bracket again won't give you a second copy. The table below covers every tier from the most casual completion time down to the ultra-fast brackets that pay out Rare Pokémetal. Loading table... The Hide-and-Sneak Trophy at 1 minute 30 seconds is the only collectible unique to this event. Rainbow Feathers and Silver Feathers are valuable for players building out their Pokédex, but those can appear through other means. If you're purely optimizing for materials, clearing every tier under 20 seconds nets 50 Rare Pokémetal total, which is a solid haul from a single event. warning Each reward is granted once per player. Replaying the contest after claiming a tier won't duplicate the reward, so focus on improving your time rather than repeating the same run. Record set celebration screen How does multiplayer work for the Hide-and-Sneak contest? The contest supports two multiplayer formats, and the rules differ between them. Playing in another player's world: Both the host and any guests can participate together. The fastest time among all players becomes that town's best record, but only the host receives prizes. Spectator mode is not available. Playing on a Cloud Island: All players on the island can join the contest. The fastest time among all participants becomes the island's best record. Only the player who actually set that best time receives prizes. If you want to run the event from your own town in multiplayer using Link Play, use Palette Town. Before starting multiplayer, speak to Zorua first and receive the event details, otherwise the contest won't trigger for your session. tip The event also works on Cloud Islands outside of the standard multiplayer setup. If you're coordinating with friends to chase fast times together, a Cloud Island run lets everyone compete simultaneously. What else should you do before the event ends? If you haven't unlocked Zorua yet, that means Bleak Beach is still ahead of you. Keep progressing through the main requests until Zorua 's quest becomes available. The hide-and-sneak ability unlocked through that quest is the prerequisite for the entire event. For players who have already completed the Zorua quest and are working through the rest of Pokopia's content, the Zorua Hide & Seek event release date and start time guide has additional timing details worth checking before the July 27 deadline. This event pairs well with other ongoing collection goals. The hidden furniture guide is worth reading alongside this one if you're working toward photo ops and comfy boosts, since some of the materials earned here feed directly into habitat builds. The Bulbasaur Jump Rope Contest guide covers a similar timed minigame format if you want to compare strategies across both events. For everything else the game has to offer, the full Pokémon Pokopia strategy guides collection covers requests, habitat builds, item locations, and every other limited-time event.",
+    "category": "guides",
+    "seo_keyword": "pokemon pokopia cotton spores where to find",
+    "content": "Cotton spores are not a normal pickup, and the reason is that they belonged to an event. The More Spores for Hoppip event page states that \"Cotton spores spawn exclusively on Dream Islands during the event\", and that the event ran from March 9 to March 24, 2026, starting March 9 at 1:00 PM PDT and ending March 24 at 12:59 PM PDT.\n\nThe route to them was short. You needed a rebuilt Pokemon Center, the page lists \"Must have rebuilt a Pokemon Center in your town\", and about 30 minutes of gameplay before the content opened. After waking in your town you looked for the notification that a Pokemon is the talk of the town, spoke with Hoppip, who asked you to collect cotton spores, and then went to a Dream Island - \"give any doll to Drifloon\" - to gather them.\n\nWhat they were worth is the other half of the story. At the decorated Pokemon Center you could trade your cotton spores for picnic-themed furniture items, which is what made the currency worth collecting. The Ditto Rug from the early-purchase bonus is a separate item and the same page says it is still available via Mystery Gifts until January 31, 2027.\n\nThe catch is that none of it comes back. The workaround guide lists cotton spores among the things the method cannot recover, alongside Red Crystal Fragments, Sparkly Wish Strips and Prism Scales, and it is explicit that the workaround does not restart an event - it only recreates a habitat that can attract the event Pokemon afterwards. So the habitats can be rebuilt and the Pokemon can be met, while the currency and the exchange stay in the past.\n\nThat is the honest answer to where cotton spores are now: they were an event currency, they came from Dream Islands while the event was live, and no source gives a farm route for them afterwards.",
     "related_pokemon": "",
     "related_items": "",
     "related_habitats": "",
-    "image_url": "/images/guides/zorua-hide-and-sneak-contest-guide.png",
-    "image_alt": "Pokémon Pokopia Zorua Hide-and-Sneak Contest Guide guide image",
-    "answer": "Zorua 's Hide-and-Sneak contest is one of the more skill-testing limited-time events in Pokémon Pokopia , and the reward table is generous enough that it's worth grinding your personal best all week. The event runs until 4:59 a.m. local time on Monday, July 27, so there's still time to earn everythi...",
-    "steps": [],
-    "recommended_setup": [],
-    "image_rights_status": "fair_use_editorial",
-    "image_source": "pokopiawiki.com",
-    "image_source_url": "https://pokopiawiki.com/guides/zorua-hide-and-sneak-contest-guide",
-    "image_rights_reviewed_at": "2026-08-16",
-    "image_usage_basis": "Image used under fair use for editorial purposes, sourced from pokopiawiki.com.",
-    "image_original_media": "/images/guides/zorua-hide-and-sneak-contest-guide.png",
-    "image_license_note": "Fair use - Pokopia Wiki",
-    "data_status": "Community guide copy",
-    "published_at": "2026-05-01",
-    "updated_at": "2026-05-01",
+    "image_url": "",
+    "image_alt": "Pokemon Pokopia cotton spores guide illustration: white cotton spores on a Dream Island path beside a decorated Pokemon Center stall",
+    "answer": "Cotton spores in Pokemon Pokopia were the currency of the More Spores for Hoppip event. The event page says they spawned exclusively on Dream Islands while the event was running, and that you traded them at a decorated Pokemon Center for picnic-themed furniture.",
+    "steps": [
+      "Have a rebuilt Pokemon Center in your town - the event page lists that as the requirement for the event content.",
+      "During the event period, wake in your town and look for the notification that a Pokemon is the talk of the town.",
+      "Speak with Hoppip, who asks you to collect cotton spores.",
+      "Give any doll to Drifloon and gather cotton spores on the Dream Island, where they spawned exclusively during the event.",
+      "Trade the cotton spores at the decorated Pokemon Center for picnic-themed furniture items."
+    ],
+    "recommended_setup": [
+      "A rebuilt Pokemon Center, the stated requirement for the event.",
+      "Any doll, because the event page says to give any doll to Drifloon.",
+      "About 30 minutes of gameplay, which the event page gives as the time before the content opens.",
+      "A calendar note for the event window, March 9 to March 24, 2026, if you are reading this for the record."
+    ],
+    "image_rights_status": "site_original",
+    "image_source": "Pokopia Portal original editorial illustration",
+    "image_source_url": "",
+    "image_rights_reviewed_at": "2026-12-11",
+    "image_usage_basis": "site-owned original work",
+    "image_original_media": "",
+    "image_license_note": "Original editorial illustration created for Pokopia Portal",
+    "data_status": "Community source guide",
+    "published_at": "2026-12-11",
+    "updated_at": "2026-12-11",
     "faqs": [
       {
-        "question": "What is Pokémon Pokopia Zorua Hide-and-Sneak Contest Guide in Pokopia?",
-        "answer": "This guide covers essential information about Pokémon Pokopia Zorua Hide-and-Sneak Contest Guide for Pokopia players."
+        "question": "Where do you find Cotton Spores in Pokemon Pokopia?",
+        "answer": "On Dream Islands, and only while the More Spores for Hoppip event was running - the community event page says cotton spores spawned exclusively on Dream Islands during the event."
       },
       {
-        "question": "How do I get started with this guide?",
-        "answer": "Follow the steps outlined in this guide to achieve the best results in Pokopia."
+        "question": "What are cotton spores used for in Pokemon Pokopia?",
+        "answer": "They were the event currency. The event page says you could trade cotton spores at the decorated Pokemon Center for picnic-themed furniture items."
       },
       {
-        "question": "What are the key tips for success?",
-        "answer": "Consult the detailed steps and recommended setups in this guide for optimal outcomes."
+        "question": "Can I still get cotton spores in Pokemon Pokopia?",
+        "answer": "Not through the event. The workaround guide lists cotton spores among the things its method cannot recover, along with Red Crystal Fragments, Sparkly Wish Strips and Prism Scales, and says it does not restart the event."
+      },
+      {
+        "question": "When did the More Spores for Hoppip event run?",
+        "answer": "From March 9 to March 24, 2026, starting at 1:00 PM PDT on March 9 and ending at 12:59 PM PDT on March 24, according to the community event page."
       }
     ],
-    "data_status_note": "The body text of this page is a near-verbatim copy (79% measured overlap) of a pokopiawiki.com community guide. It is kept out of the search index until it is rewritten in Pokopia Portal's own words against a cited source."
+    "data_status_note": "Nintendo publishes no cotton spore page, so this guide is labelled community-confirmed. The event window, the spawn rule and the exchange come from a community event page read on December 11, 2026.",
+    "seo_title": "Cotton Spores in Pokemon Pokopia: Where They Came From",
+    "seo_description": "Cotton spores in Pokemon Pokopia were the currency of the More Spores for Hoppip event, spawning only on Dream Islands and exchanged for picnic furniture.",
+    "common_mistakes": [
+      "Looking for cotton spores in the field, because the event page says they spawned exclusively on Dream Islands during the event.",
+      "Assuming the exchange shop is still open, because the workaround guide says event quests and exchange shops cannot be recovered.",
+      "Expecting the event currency to be farmable, because the workaround lists cotton spores among the items it cannot restore.",
+      "Forgetting the Pokemon Center rebuild, which the event page names as the condition for the content."
+    ],
+    "confirmed_context": [
+      "A community event page, read on December 11, 2026, gives the More Spores for Hoppip event period as March 9 to March 24, 2026, with a start of March 9, 2026 at 1:00 PM PDT and an end of March 24, 2026 at 12:59 PM PDT, and states that the event is not available on Cloud Islands.",
+      "The same page states the requirement \"Must have rebuilt a Pokemon Center in your town\", that you need approximately 30 minutes of gameplay before the event content becomes accessible, and describes the notification that a Pokemon is the talk of the town upon waking in a town with a rebuilt Pokemon Center.",
+      "The same page states that you will find Hoppip nearby, that talking to it asks you to collect cotton spores, and that \"To visit a Dream Island, give any doll to Drifloon\".",
+      "The same page states that \"Cotton spores spawn exclusively on Dream Islands during the event\" and that you can trade your cotton spores for picnic-themed furniture items at the decorated Pokemon Center.",
+      "The same page states that the early-purchase bonus Ditto Rug is still available via Mystery Gifts until January 31, 2027.",
+      "A community workaround guide, read on the same day, lists cotton spores among the items the method cannot recover, alongside Red Crystal Fragments, Sparkly Wish Strips and Prism Scales, and states that this does not restart the event and only recreates habitats that can attract the event Pokemon after the event period."
+    ],
+    "editorial_limits": [
+      "No source publishes a spawn rate, a drop rate or a per-island count for cotton spores.",
+      "No source gives the full list of the picnic-themed furniture items the currency bought.",
+      "The event window comes from one community event page and is not published by Nintendo.",
+      "No source describes a way to obtain cotton spores after the event ended, so the page does not claim one.",
+      "Nintendo publishes no cotton spore page in this form, so the page is labelled community-confirmed."
+    ],
+    "source_notes": [
+      "The community event page and the community workaround guide were read on December 11, 2026 and are rewritten here in Pokopia Portal words.",
+      "The near-verbatim copy \"Pokemon Pokopia Guide: Where to Find Cotton Spores\" was rewritten in place rather than copied, because its original source could not be read.",
+      "The published Hoppip guide on this site covers the habitats that can still be rebuilt; this page covers the currency that came with the event itself."
+    ],
+    "sources": [
+      {
+        "label": "Pokopia Guide: Pokemon Pokopia More Spores for Hoppip event",
+        "url": "https://pokopiaguide.com/events/more-spores-for-hoppip",
+        "type": "community"
+      },
+      {
+        "label": "Pokopia Guide: Pokemon Pokopia Limited-Time Pokemon Workaround",
+        "url": "https://pokopiaguide.com/guides/limited-time-pokemon-workaround",
+        "type": "community"
+      }
+    ],
+    "verification_status": "community-confirmed",
+    "game_version": "Pokemon Pokopia, update history through version 3.0.0 of December 8, 2026; community pages read December 11, 2026",
+    "related_pokedex": [
+      "drifloon",
+      "ditto"
+    ],
+    "index_status": "indexable",
+    "verified_at": "2026-12-11"
+  },
+  {
+    "id": "guid180",
+    "title": "Zorua Hide-and-Sneak Contest in Pokemon Pokopia",
+    "slug": "zorua-hide-and-sneak-contest-guide",
+    "category": "guides",
+    "seo_keyword": "pokemon pokopia zorua hide and sneak contest",
+    "content": "The Zorua Hide-and-Sneak Contest was a timed minigame rather than a habitat event, and the community event page is explicit that it has ended. The period ran from July 19 to July 27, 2026, starting at 5:00 AM local time and ending on July 27 at 4:59 AM local time. Playing it needed version 1.1.1, an internet connection, and a system clock matching real-world time.\n\nThe entry requirements are short. First you complete Zorua request in Bleak Beach, which is what unlocks hide-and-sneak. Then, during the event, you speak to Zorua outside a Pokemon Center - the page puts it as \"Talk to Zorua outside a Pokemon Center to enter the challenge\". After that it is a race against the clock: \"Finish hide-and-sneak as quickly as possible\", and replaying the challenge lets you improve your recorded time.\n\nScoring was speed. There was no currency to collect and no habitat to build - the page states that the core objective was speed rather than collecting event currency or building a habitat, and that \"Your best recorded time determined your reward tier, including a trophy reward\". It names a trophy but lists no other prize items and no tier thresholds, so no reward table is reproduced here.\n\nMultiplayer worked in two ways, and the rules differ between them. In another player town, the host and the guests could play, the fastest time set by any participant became that town best record, and \"Only the host received prizes\" for that record. Spectators were not allowed - \"Spectator mode could not be used for the event\". On a Cloud Island, all players on the island could take part, the quickest participant set the island record, and only the player who set that fastest time received prizes. When hosting a multiplayer game from your own town, the official instructions specified Palette Town and required the host to speak to Zorua and receive the event details before starting.\n\nDitto is the other Pokemon named, and its role is the trick of the minigame. The event page states that \"Mimic lets Ditto transform into nearby objects, which is the key movement tool for avoiding detection during hide-and-sneak\".\n\nThere is a second way to meet Zorua, outside the contest. The community habitat page for the Breezy flower bed gives the recipe as \"Seashore flowers x 4\", and lists Zorua as Common there, Zoroark as Rare and Pawmi as Common. The community Pokedex entry adds that Zorua is a Dark type with the Trade specialty, a Dark preferred environment, and favourites including Shiny Stuff, Luxury, Glass Stuff, Cute Stuff, Group Activities and Sour Flavors.\n\nTwo things this page does not claim. The contest is over, and the community event page says plainly that it is not playable through the official event flow, because Nintendo stated it only occurred while the system date fell inside the official period and matched real-world time. And the workaround that can rebuild event habitats does not bring this back either: the community workaround guide lists the Zorua Hide-and-Sneak Contest records and trophy rewards among the things it cannot recover.",
+    "related_pokemon": "",
+    "related_items": "",
+    "related_habitats": "",
+    "image_url": "",
+    "image_alt": "Pokemon Pokopia Zorua contest guide illustration: Zorua outside a Pokemon Center with a clock and a trophy beside a Ditto disguised as a chair",
+    "answer": "The Zorua Hide-and-Sneak Contest in Pokemon Pokopia ran from July 19 to July 27, 2026 and is over. You unlocked the minigame by completing Zorua request in Bleak Beach, entered by talking to Zorua outside a Pokemon Center, and your fastest time decided your reward tier.",
+    "steps": [
+      "Complete Zorua request in Bleak Beach, which is the step that unlocks hide-and-sneak.",
+      "Talk to Zorua outside a Pokemon Center during the event period to enter the challenge.",
+      "Finish the run as fast as you can and replay it, because your best recorded time is what sets your reward tier.",
+      "For multiplayer, host from Palette Town and speak with Zorua for the event details first - the fastest participant sets the town or island record.",
+      "Outside the contest, build the Breezy flower bed with four Seashore flowers to attract Zorua, which is listed as Common there."
+    ],
+    "recommended_setup": [
+      "A rebuilt Pokemon Center in your own town, because the event page makes that the condition for the reward.",
+      "Version 1.1.1 and an internet connection, both listed as requirements for the event.",
+      "A system clock set to real-world time, since the page lists that as a requirement.",
+      "Four Seashore flowers, if your goal is Zorua itself rather than the contest - the Breezy flower bed needs exactly that."
+    ],
+    "image_rights_status": "site_original",
+    "image_source": "Pokopia Portal original editorial illustration",
+    "image_source_url": "",
+    "image_rights_reviewed_at": "2026-12-11",
+    "image_usage_basis": "site-owned original work",
+    "image_original_media": "",
+    "image_license_note": "Original editorial illustration created for Pokopia Portal",
+    "data_status": "Community source guide",
+    "published_at": "2026-12-11",
+    "updated_at": "2026-12-11",
+    "faqs": [
+      {
+        "question": "When did the Zorua Hide-and-Sneak Contest run?",
+        "answer": "From July 19 to July 27, 2026, starting at 5:00 AM local time and ending on July 27 at 4:59 AM local time. The event page states that the event has ended."
+      },
+      {
+        "question": "How do you unlock hide-and-sneak in Pokemon Pokopia?",
+        "answer": "Complete the request Zorua gives in Bleak Beach. During the event you then talked to Zorua outside a Pokemon Center to enter the challenge itself."
+      },
+      {
+        "question": "How was the Zorua contest reward decided?",
+        "answer": "By speed. Your best recorded time determined the reward tier, and the reward included a trophy. The page lists no other prize items and no tier thresholds."
+      },
+      {
+        "question": "Can I still get Zorua in Pokemon Pokopia?",
+        "answer": "Outside the contest, yes: the community habitat list puts Zorua in the Breezy flower bed at Common rarity, which takes four Seashore flowers."
+      }
+    ],
+    "data_status_note": "Nintendo publishes no contest details, so this guide is labelled community-confirmed. The dates, the entry steps, the scoring and the multiplayer rules come from a community event page read on December 11, 2026.",
+    "seo_title": "Zorua Hide-and-Sneak Contest in Pokemon Pokopia",
+    "seo_description": "The Zorua Hide-and-Sneak Contest in Pokemon Pokopia ran from July 19 to July 27, 2026, with a fastest-time reward tier and a trophy.",
+    "common_mistakes": [
+      "Waiting for the contest to be playable, because the event page states plainly that this event has ended.",
+      "Expecting to be paid in currency or a habitat, because the reward tier came from your fastest time.",
+      "Bringing spectators, because spectator mode could not be used for the event.",
+      "Expecting guests to receive the town record prize, because only the host received prizes for it.",
+      "Hosting from any town, because the official instructions specified Palette Town."
+    ],
+    "confirmed_context": [
+      "A community event page, read on December 11, 2026, gives the Zorua Hide-and-Sneak Contest period as July 19 to July 27, 2026, starting at 5:00 AM local time and ending July 27 at 4:59 AM local time, and states \"This event has ended\".",
+      "The same page lists the game version as Ver. 1.1.1, the prerequisite as completing Zorua request in Bleak Beach and unlocking hide-and-sneak, and where to start as talking to Zorua outside a Pokemon Center.",
+      "The same page states that during the event period the game had to be launched while connected to the internet and using the real-world system date and time.",
+      "The same page states that the goal is to finish hide-and-sneak as quickly as possible, that replaying the challenge improved the personal best, that the core objective was speed rather than collecting event currency or building a habitat, and that the best recorded time determined the reward tier, including a trophy reward.",
+      "The same page states that in another player town the fastest time set by any participant became that town best record and only the host received prizes, that spectator mode could not be used for the event, that on a Cloud Island all players could participate and only the player who set the fastest time received prizes, and that multiplayer from your own town was specified to Palette Town after the host spoke to Zorua and received the event details.",
+      "The same page states that \"Mimic lets Ditto transform into nearby objects, which is the key movement tool for avoiding detection during hide-and-sneak\", and that the contest is not playable through the official event flow because Nintendo stated it only occurred while the system date was within the official period and matched real-world time.",
+      "A community habitat page, read on the same day, lists the Breezy flower bed recipe as \"Seashore flowers x 4\" and lists Zorua as Common, Zoroark as Rare and Pawmi as Common.",
+      "A community Pokedex entry for Zorua, read on the same day, gives its type as Dark, its specialty as Trade, its habitat as \"Breezy flower bed\" with Common rarity, its preferred environment as Dark, and its favourites as \"Shiny Stuff\", \"Luxury\", \"Glass Stuff\", \"Cute Stuff\", \"Group Activities\" and \"Sour Flavors\".",
+      "A community workaround guide, read on the same day, lists Zorua Hide-and-Sneak Contest records and trophy rewards among the things the method cannot recover."
+    ],
+    "editorial_limits": [
+      "No source gives the reward tier thresholds or names the prize items, so the page names only the trophy.",
+      "No source publishes a spawn rate for Zorua, so the page gives the Common and Rare labels only.",
+      "The event dates and the rules come from one community event page and are not published by Nintendo.",
+      "No source gives the record times or the difficulty of the minigame, so the page does not estimate one.",
+      "Nintendo publishes no contest, so the page is labelled community-confirmed."
+    ],
+    "source_notes": [
+      "The community event page, habitat page, Pokedex entry and workaround guide were read on December 11, 2026 and are rewritten here in Pokopia Portal words.",
+      "The near-verbatim copy \"Pokemon Pokopia Guide: How to Win Hide-and-Sneak\" was retired with a 301 to this page, because it answered the same question.",
+      "The copy this page replaces claimed a set of mechanics and rewards that no readable source supports; the page publishes only the rules the event page gives."
+    ],
+    "sources": [
+      {
+        "label": "Pokopia Guide: Pokemon Pokopia Zorua Hide-and-Sneak event",
+        "url": "https://pokopiaguide.com/events/zorua-hide-and-sneak-event",
+        "type": "community"
+      },
+      {
+        "label": "Pokopia Guide: Breezy flower bed habitat",
+        "url": "https://pokopiaguide.com/habitat/breezy-flower-bed",
+        "type": "community"
+      },
+      {
+        "label": "Pokopia Guide: Zorua Pokedex entry",
+        "url": "https://pokopiaguide.com/pokedex/zorua",
+        "type": "community"
+      },
+      {
+        "label": "Pokopia Guide: Pokemon Pokopia Limited-Time Pokemon Workaround",
+        "url": "https://pokopiaguide.com/guides/limited-time-pokemon-workaround",
+        "type": "community"
+      }
+    ],
+    "verification_status": "community-confirmed",
+    "game_version": "Pokemon Pokopia, update history through version 3.0.0 of December 8, 2026; community pages read December 11, 2026",
+    "related_pokedex": [
+      "zorua",
+      "zoroark",
+      "pawmi",
+      "ditto"
+    ],
+    "index_status": "indexable",
+    "verified_at": "2026-12-11"
   }
 ]

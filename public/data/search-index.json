@@ -1599,6 +1599,19 @@
     "keywords": "Pokemon Pokopia Expansion Pass Release Dates: All Three Parts The Pokemon Pokopia Expansion Pass release dates run in three parts, and one purchase opens every part as it arrives. Nintendo Support dates Part 1, Bubbly Basin, to August 4, 2026, and Part 2, Dazzling Decorations, to December 9, 2026. Part 3 is scheduled for 2027 and adds a new town to explore and rebuild. guide Source-backed guide pokemon pokopia expansion pass release dates   "
   },
   {
+    "id": "guid125",
+    "type": "Guide",
+    "title": "Dry Flavors in Pokemon Pokopia: Which Foods Count",
+    "href": "/guides/dry-flavors-guide",
+    "description": "The Dry flavor foods in Pokemon Pokopia are Wheat, Cave mushrooms, Chesto Berry, Roserade Tea, Mushroom Hamburger Steak, Mushroom Soup and Crushed-Berry Salad. A Dry-flavored food is also the offering that makes Ho-Oh...",
+    "meta": "guides",
+    "status": "Reviewed guide",
+    "source": "Pokopia Portal original editorial illustration",
+    "updatedAt": "2026-12-11",
+    "priority": 85,
+    "keywords": "Dry Flavors in Pokemon Pokopia: Which Foods Count The Dry flavor foods in Pokemon Pokopia are Wheat, Cave mushrooms, Chesto Berry, Roserade Tea, Mushroom Hamburger Steak, Mushroom Soup and Crushed-Berry Salad. A Dry-flavored food is also the offering that makes Ho-Oh and Lugia more likely to appear when you give it to Mosslax. guides Reviewed guide pokemon pokopia dry flavors foods list   "
+  },
+  {
     "id": "guid127",
     "type": "Guide",
     "title": "How Long to Beat Pokemon Pokopia: What the Game Publishes",
@@ -1664,17 +1677,43 @@
     "keywords": "How to Make Glass in Pokemon Pokopia Glass is made in Pokemon Pokopia by processing sand-type material at a Smelting Furnace with a Pokemon that has the Burn specialty. Volcanic Ash comes from Rocky Ridges, and broken window glass in the world can also be collected. The furnace itself is unlocked through the Rocky Ridges story. guides Reviewed guide pokemon pokopia how to make glass from sand   "
   },
   {
-    "id": "guid144",
+    "id": "guid143",
     "type": "Guide",
-    "title": "How to Get Hoppip, Skiploom and Jumpluff in Pokemon Pokopia",
-    "href": "/guides/how-to-get-hoppip-skiploom-and-jumpluff",
-    "description": "Hoppip, Skiploom and Jumpluff were event Pokemon in Pokemon Pokopia, and the \"More Spores for Hoppip\" event has ended. The community workaround shows you can still attract them by rebuilding the three event habitats e...",
+    "title": "Illuminated Waterfall Habitat for Gyarados in Pokemon Pokopia",
+    "href": "/guides/how-to-get-gyarados",
+    "description": "Gyarados lives in the Illuminated Waterfall habitat in Pokemon Pokopia, and that habitat takes three Stepping stones, two Torches, three Water and a Waterfall. Gyarados is listed as Common there, and the community Pok...",
     "meta": "guides",
     "status": "Reviewed guide",
     "source": "Pokopia Portal original editorial illustration",
     "updatedAt": "2026-12-11",
     "priority": 85,
-    "keywords": "How to Get Hoppip, Skiploom and Jumpluff in Pokemon Pokopia Hoppip, Skiploom and Jumpluff were event Pokemon in Pokemon Pokopia, and the \"More Spores for Hoppip\" event has ended. The community workaround shows you can still attract them by rebuilding the three event habitats exactly - Yellow Carpet, Field-Trip Friends and Dandelion Lunchtime - from furniture you photograph and print yourself. guides Reviewed guide pokemon pokopia how to get hoppip skiploom jumpluff   "
+    "keywords": "Illuminated Waterfall Habitat for Gyarados in Pokemon Pokopia Gyarados lives in the Illuminated Waterfall habitat in Pokemon Pokopia, and that habitat takes three Stepping stones, two Torches, three Water and a Waterfall. Gyarados is listed as Common there, and the community Pokedex adds that it can also be obtained by talking to it in Sparkling Skylands. guides Reviewed guide pokemon pokopia illuminated waterfall habitat gyarados   "
+  },
+  {
+    "id": "guid144",
+    "type": "Guide",
+    "title": "How to Get Hoppip, Skiploom and Jumpluff in Pokemon Pokopia",
+    "href": "/guides/how-to-get-hoppip-skiploom-and-jumpluff",
+    "description": "Hoppip, Skiploom and Jumpluff were event Pokemon in Pokemon Pokopia, and the \"More Spores for Hoppip\" event ran from March 9 to March 24, 2026. The workaround shows you can still attract them by rebuilding the three e...",
+    "meta": "guides",
+    "status": "Reviewed guide",
+    "source": "Pokopia Portal original editorial illustration",
+    "updatedAt": "2026-12-11",
+    "priority": 85,
+    "keywords": "How to Get Hoppip, Skiploom and Jumpluff in Pokemon Pokopia Hoppip, Skiploom and Jumpluff were event Pokemon in Pokemon Pokopia, and the \"More Spores for Hoppip\" event ran from March 9 to March 24, 2026. The workaround shows you can still attract them by rebuilding the three event habitats exactly - Yellow Carpet, Field-Trip Friends and Dandelion Lunchtime - from furniture you photograph and print yourself. guides Reviewed guide pokemon pokopia how to get hoppip skiploom jumpluff   "
+  },
+  {
+    "id": "guid146",
+    "type": "Guide",
+    "title": "Inflatable Sudowoodo in Pokemon Pokopia: The April Fools Reward",
+    "href": "/guides/how-to-get-inflatable-sudowoodo",
+    "description": "The Inflatable Sudowoodo in Pokemon Pokopia was the reward for the April Fools Day event, which ran for one day on April 1, 2026. You claimed it from the PC in a rebuilt Pokemon Center, and no quests or spore collecti...",
+    "meta": "guides",
+    "status": "Reviewed guide",
+    "source": "Pokopia Portal original editorial illustration",
+    "updatedAt": "2026-12-11",
+    "priority": 85,
+    "keywords": "Inflatable Sudowoodo in Pokemon Pokopia: The April Fools Reward The Inflatable Sudowoodo in Pokemon Pokopia was the reward for the April Fools Day event, which ran for one day on April 1, 2026. You claimed it from the PC in a rebuilt Pokemon Center, and no quests or spore collecting were needed. guides Reviewed guide pokemon pokopia inflatable sudowoodo april fools event   "
   },
   {
     "id": "guid147",
@@ -1740,6 +1779,19 @@
     "updatedAt": "2026-12-11",
     "priority": 85,
     "keywords": "How to Get Pokemetal in Pokemon Pokopia Pokemetal in Pokemon Pokopia comes from Pokemetal Fragments, which you get by breaking ore blocks in the Withered Wastelands and Sparkling Skylands. Smelt the fragments at the Smelting Furnace, where a Burn specialty Pokemon handles the work, and the ingots are used for high-tier items such as the Big Storage Box. guides Reviewed guide pokemon pokopia how to get pokemetal   "
+  },
+  {
+    "id": "guid153",
+    "type": "Guide",
+    "title": "Researcher's Desk Habitat for Porygon in Pokemon Pokopia",
+    "href": "/guides/how-to-get-porygon",
+    "description": "Porygon lives in the Researcher's Desk habitat in Pokemon Pokopia, and the community Pokedex lists it there as Common. Its specialty is Recycle, its preferred environment is Bright, and its favourites include Construc...",
+    "meta": "guides",
+    "status": "Reviewed guide",
+    "source": "Pokopia Portal original editorial illustration",
+    "updatedAt": "2026-12-11",
+    "priority": 85,
+    "keywords": "Researcher's Desk Habitat for Porygon in Pokemon Pokopia Porygon lives in the Researcher's Desk habitat in Pokemon Pokopia, and the community Pokedex lists it there as Common. Its specialty is Recycle, its preferred environment is Bright, and its favourites include Construction and Blocky Stuff. guides Reviewed guide pokemon pokopia researchers desk habitat porygon   "
   },
   {
     "id": "guid155",
@@ -1872,6 +1924,19 @@
     "keywords": "How to Get Squishy Clay and Make Bricks in Pokemon Pokopia Squishy Clay comes from breaking clay blocks with Rock Smash in the Withered Wasteland, Bleak Beach or Beach Dream Island, and Pokemon with the Litter specialty also drop it near their habitats. Bricks are made from it: give 10 Squishy Clay to a Pokemon with the Burn specialty and you get 20 Bricks. guides Reviewed guide pokemon pokopia how to get squishy clay and bricks   "
   },
   {
+    "id": "guid174",
+    "type": "Guide",
+    "title": "Stardust and Star Piece in Pokemon Pokopia",
+    "href": "/guides/stardust-guide",
+    "description": "Stardust in Pokemon Pokopia has one source: Dream Islands. It appears across all island types, refreshes with the daily island reset, and 99 Stardust makes one Star Piece - an item used to give visiting Pokemon a gift...",
+    "meta": "guides",
+    "status": "Reviewed guide",
+    "source": "Pokopia Portal original editorial illustration",
+    "updatedAt": "2026-12-11",
+    "priority": 85,
+    "keywords": "Stardust and Star Piece in Pokemon Pokopia Stardust in Pokemon Pokopia has one source: Dream Islands. It appears across all island types, refreshes with the daily island reset, and 99 Stardust makes one Star Piece - an item used to give visiting Pokemon a gift that can turn into a Souvenir. guides Reviewed guide pokemon pokopia stardust star piece   "
+  },
+  {
     "id": "guid175",
     "type": "Guide",
     "title": "How to Complete the Team Initiation Challenge in Pokemon Pokopia",
@@ -1883,6 +1948,32 @@
     "updatedAt": "2026-12-11",
     "priority": 85,
     "keywords": "How to Complete the Team Initiation Challenge in Pokemon Pokopia The Team Initiation Challenge in Pokemon Pokopia is an eight-stage tower challenge on the coast of the Withered Wastelands. Start at the coastal tower southeast of the Pokemon Center, examine its front, and hand eight deliveries into the box at its base, ending with a photo you choose and two Crackers. guides Reviewed guide pokemon pokopia team initiation challenge walkthrough   "
+  },
+  {
+    "id": "guid178",
+    "type": "Guide",
+    "title": "Cotton Spores in Pokemon Pokopia: Where They Came From",
+    "href": "/guides/where-to-find-cotton-spores",
+    "description": "Cotton spores in Pokemon Pokopia were the currency of the More Spores for Hoppip event. The event page says they spawned exclusively on Dream Islands while the event was running, and that you traded them at a decorate...",
+    "meta": "guides",
+    "status": "Reviewed guide",
+    "source": "Pokopia Portal original editorial illustration",
+    "updatedAt": "2026-12-11",
+    "priority": 85,
+    "keywords": "Cotton Spores in Pokemon Pokopia: Where They Came From Cotton spores in Pokemon Pokopia were the currency of the More Spores for Hoppip event. The event page says they spawned exclusively on Dream Islands while the event was running, and that you traded them at a decorated Pokemon Center for picnic-themed furniture. guides Reviewed guide pokemon pokopia cotton spores where to find   "
+  },
+  {
+    "id": "guid180",
+    "type": "Guide",
+    "title": "Zorua Hide-and-Sneak Contest in Pokemon Pokopia",
+    "href": "/guides/zorua-hide-and-sneak-contest-guide",
+    "description": "The Zorua Hide-and-Sneak Contest in Pokemon Pokopia ran from July 19 to July 27, 2026 and is over. You unlocked the minigame by completing Zorua request in Bleak Beach, entered by talking to Zorua outside a Pokemon Ce...",
+    "meta": "guides",
+    "status": "Reviewed guide",
+    "source": "Pokopia Portal original editorial illustration",
+    "updatedAt": "2026-12-11",
+    "priority": 85,
+    "keywords": "Zorua Hide-and-Sneak Contest in Pokemon Pokopia The Zorua Hide-and-Sneak Contest in Pokemon Pokopia ran from July 19 to July 27, 2026 and is over. You unlocked the minigame by completing Zorua request in Bleak Beach, entered by talking to Zorua outside a Pokemon Center, and your fastest time decided your reward tier. guides Reviewed guide pokemon pokopia zorua hide and sneak contest   "
   },
   {
     "id": "official001",
