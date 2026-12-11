@@ -470,6 +470,84 @@
       "target_title": "How to Complete the Team Initiation Challenge in Pokemon Pokopia",
       "confidence": "high",
       "rationale": "The retired page was a near-verbatim copy of a pokopiawiki.com article (94% measured overlap) and that origin site answers with a bot check, so its stage list could not be verified where it came from. The target was written from the pokopiaguide.com tower challenge walkthrough, is indexable, and answers the same question: the eight stages, the items each one needs and how the ending is triggered. Where the two disagree the target page says so."
+    },
+    {
+      "url": "/guides/how-to-get-concrete/",
+      "kind": "guide",
+      "old_title": "Pokemon Pokopia Concrete Farming Guide",
+      "old_summary": "How Concrete is produced: the Pokemon with the right specialty, the machine you have to build first, and the raw material you have to harvest.",
+      "found_in_history": true,
+      "old_data_status": "Community guide copy",
+      "recommendation": "redirect",
+      "target": "/guides/how-to-make-concrete/",
+      "target_title": "How to Make Concrete in Pokemon Pokopia",
+      "confidence": "high",
+      "rationale": "The retired page was a near-verbatim copy of a pokopiawiki.com article, and that origin site answers with a bot check, so its steps could not be verified where they came from. The target was written from the community concrete recipe pages, is indexable, and answers the same question: how to build the Concrete Mixer, where the Limestone comes from and which Pokemon processes it."
+    },
+    {
+      "url": "/guides/how-to-unlock-dive-ability/",
+      "kind": "guide",
+      "old_title": "Pokemon Pokopia Dive Ability Unlock Guide",
+      "old_summary": "How the Dive ability is unlocked in version 2.0.0, what it opens up in Bleak Beach, and which requests and moves the unlock depends on.",
+      "found_in_history": true,
+      "old_data_status": "Community guide copy",
+      "recommendation": "redirect",
+      "target": "/guides/dive-unlock-requirements-guide/",
+      "target_title": "How to Unlock Dive in Pokemon Pokopia",
+      "confidence": "high",
+      "rationale": "The retired page was a near-verbatim copy of a pokopiawiki.com article that could not be read at its origin, and its unlock conditions could not be checked. The target is indexable, is confirmed against the Nintendo Support update history, and answers the same question: the three requirements behind the Dive unlock."
+    },
+    {
+      "url": "/guides/rocky-ridges-guide/",
+      "kind": "guide",
+      "old_title": "Rocky Ridges Guide: Time To Party Walkthrough",
+      "old_summary": "A walkthrough of Rocky Ridges: the broken Pokemon Center, the Strength stones, the party request and the cooking progression in the region.",
+      "found_in_history": true,
+      "old_data_status": "Community guide copy",
+      "recommendation": "redirect",
+      "target": "/guides/rocky-ridges-town-walkthrough/",
+      "target_title": "Pokemon Pokopia Rocky Ridges Town Walkthrough",
+      "confidence": "high",
+      "rationale": "The retired page was a near-verbatim copy of a pokopiawiki.com article that could not be read at its origin. The target is indexable, was written from the community Rocky Ridges walkthrough, and answers the same question: how the town is fixed up, which Pokemon appear there and what the region is used for."
+    },
+    {
+      "url": "/guides/version-2-0-0-patch-notes/",
+      "kind": "guide",
+      "old_title": "Pokemon Pokopia Version 2.0.0 Patch Notes: Every Change Explained",
+      "old_summary": "Every change in version 2.0.0 of Pokemon Pokopia, the update that shipped with the Bubbly Basin DLC on August 4, 2026.",
+      "found_in_history": true,
+      "old_data_status": "Community guide copy",
+      "recommendation": "redirect",
+      "target": "/guides/update-history/",
+      "target_title": "Pokemon Pokopia Update History: Every Version Nintendo Has Confirmed",
+      "confidence": "high",
+      "rationale": "The retired page was a near-verbatim copy of a pokopiawiki.com article, and a patch note list for one version is exactly what the target already carries from the Nintendo Support update history. The target is indexable, is confirmed against Nintendo, and lists the version 2.0.0 entries with the same date and the same wording."
+    },
+    {
+      "url": "/guides/how-to-unlock-bubbly-basin/",
+      "kind": "guide",
+      "old_title": "Pokemon Pokopia Bubbly Basin Unlock Guide",
+      "old_summary": "The requirements for reaching Bubbly Basin: the Withered Wasteland and Bleak Beach progress, the environment level request and the movement abilities needed for the underwater gate.",
+      "found_in_history": true,
+      "old_data_status": "Community guide copy",
+      "recommendation": "redirect",
+      "target": "/guides/bubbly-basin-expansion-access-guide/",
+      "target_title": "Bubbly Basin Expansion Pass Access Guide for Pokemon Pokopia",
+      "confidence": "high",
+      "rationale": "The retired page carried no source at all and repeated a question the target already answers with official evidence. The target is indexable, is confirmed against Nintendo, and states the two published gate conditions - completing the \"Raise the environment level!\" request in Bleak Beach and learning the Dive move - together with the one-day difference between the Support and store Part 1 dates."
+    },
+    {
+      "url": "/guides/expansion-pass-price/",
+      "kind": "guide",
+      "old_title": "Pokemon Pokopia Expansion Pass Price and Content",
+      "old_summary": "What the Expansion Pass costs, what each of its three waves contains, and whether the bundle with the base game is worth buying.",
+      "found_in_history": true,
+      "old_data_status": "Community guide copy",
+      "recommendation": "redirect",
+      "target": "/guides/dlc-wave-1-bubbly-basin-release-date/",
+      "target_title": "Pokemon Pokopia Expansion Pass Release Dates: All Three Parts",
+      "confidence": "high",
+      "rationale": "The target is indexable, is confirmed against the Nintendo Store listing and Nintendo Support, and already publishes the price of the Expansion Pass at $34.99 with the wording that one purchase unlocks every part as it is released. The retired copy also quoted a $104.99 bundle with the base game; the Nintendo Store listing does not show such a package, so that figure is dropped with the page rather than carried forward."
     }
   ]
 }

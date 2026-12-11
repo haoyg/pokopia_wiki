@@ -19,7 +19,7 @@ The site was not suffering from a keyword problem. It was suffering from an
 
 | Symptom | Real cause | Fix now in place |
 | --- | --- | --- |
-| Pages exist but never rank | 107 of 147 guides were quarantined (`noindex`, planning drafts, or near-verbatim copies). Google sees a large site with almost nothing indexable. | Fail-closed gate (`src/lib/indexing.ts`) + the release scripts. 45 guides are indexable now. |
+| Pages exist but never rank | 107 of 147 guides were quarantined (`noindex`, planning drafts, or near-verbatim copies). Google sees a large site with almost nothing indexable. | Fail-closed gate (`src/lib/indexing.ts`) + the release scripts. 47 guides are indexable now. |
 | Search console shows the right pages but no impressions | Titles and descriptions were missing or duplicated, and several pages targeted the same query (`pokopia` was used as a `seo_keyword` by more than one page), so Google picked one and dropped the rest. | One long-tail query per page, enforced by the cannibalization check. |
 | "Related" recommendations were empty or wrong | The internal link graph was built on `pkm###` records that are quarantined, so indexable pages linked to pages that cannot be indexed. | Indexable guides link the verified Pokédex (`related_pokedex`) and sibling guides that share a source URL. |
 | Crawlers wasted budget | The sitemap and the exported HTML disagreed about what was indexable. | The sitemap is generated from the same gate as the pages, and `check:postbuild` fails on any mismatch. |
@@ -197,10 +197,10 @@ the date into the past - fix the record.
 
 ## 5. What to work on next, and in what order
 
-`npm run audit:content` writes `reports/content-inventory.json` (280 URLs:
-45 indexed, 235 noindex) and `reports/url-migration-manifest.json`.
+`npm run audit:content` writes `reports/content-inventory.json` (274 URLs:
+47 indexed, 227 noindex) and `reports/url-migration-manifest.json`.
 
-1. **Finish the indexable set first.** Roughly 48 guides are near-verbatim
+1. **Finish the indexable set first.** Roughly 40 guides are near-verbatim
    copies of community articles and roughly 47 are "Editorial planning guide"
    records. Each one has to be rewritten from a fetched source, not paraphrased
    from the copy already in the repo.

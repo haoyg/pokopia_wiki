@@ -78,3 +78,12 @@
 # Both tower challenge pages answered the same question from the same
 # unverified copy. One page was rewritten from a fetched walkthrough.
 /guides/team-initiation-guide/ /guides/team-initiation-challenge/ 301
+
+# These six pages answered a question that a published guide already
+# answers, and each was a near-verbatim copy of an unverified article.
+/guides/how-to-get-concrete/ /guides/how-to-make-concrete/ 301
+/guides/how-to-unlock-dive-ability/ /guides/dive-unlock-requirements-guide/ 301
+/guides/rocky-ridges-guide/ /guides/rocky-ridges-town-walkthrough/ 301
+/guides/version-2-0-0-patch-notes/ /guides/update-history/ 301
+/guides/how-to-unlock-bubbly-basin/ /guides/bubbly-basin-expansion-access-guide/ 301
+/guides/expansion-pass-price/ /guides/dlc-wave-1-bubbly-basin-release-date/ 301

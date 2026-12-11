@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-10T23:54:50.997Z",
+  "generatedAt": "2026-12-11T00:12:35.807Z",
   "summary": {
-    "total": 280,
+    "total": 274,
     "byType": {
       "pokemon": 56,
       "habitat": 69,
       "recipe": 15,
-      "guide": 140
+      "guide": 134
     },
-    "NOINDEX": 235,
-    "KEEP_INDEXED": 45
+    "NOINDEX": 227,
+    "KEEP_INDEXED": 47
   },
   "rows": [
     {
@@ -2110,15 +2110,6 @@
       "reason": "Fails guide status or review-date gate."
     },
     {
-      "url": "/guides/expansion-pass-price",
-      "type": "guide",
-      "id": "guid126",
-      "title": "Pokémon Pokopia Expansion Pass Price and Content",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "References quarantined Pokemon IDs."
-    },
-    {
       "url": "/guides/game-length",
       "type": "guide",
       "id": "guid127",
@@ -2195,15 +2186,6 @@
       "type": "guide",
       "id": "guid139",
       "title": "Pokémon Pokopia Guide: How to Fix the Withered Wasteland Water Wheels",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "url": "/guides/how-to-get-concrete",
-      "type": "guide",
-      "id": "guid140",
-      "title": "Pokémon Pokopia Concrete Farming Guide",
       "currentAction": "NOINDEX",
       "nextAction": "MANUAL_REVIEW",
       "reason": "Fails guide status or review-date gate."
@@ -2380,31 +2362,13 @@
       "reason": "Fails guide status or review-date gate."
     },
     {
-      "url": "/guides/how-to-unlock-bubbly-basin",
-      "type": "guide",
-      "id": "guid161",
-      "title": "Pokémon Pokopia Bubbly Basin Unlock Guide",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "References quarantined Pokemon IDs."
-    },
-    {
-      "url": "/guides/how-to-unlock-dive-ability",
-      "type": "guide",
-      "id": "guid162",
-      "title": "Pokémon Pokopia Dive Ability Unlock Guide",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "References quarantined Pokemon IDs."
-    },
-    {
       "url": "/guides/how-to-unlock-magnet-rise",
       "type": "guide",
       "id": "guid163",
-      "title": "Pokémon Pokopia Magnemite Skill Guide: How to Unlock Magnet Rise",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "title": "How to Unlock Magnet Rise in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/how-to-use-security-cameras",
@@ -2452,15 +2416,6 @@
       "reason": "Fails guide status or review-date gate."
     },
     {
-      "url": "/guides/rocky-ridges-guide",
-      "type": "guide",
-      "id": "guid170",
-      "title": "Rocky Ridges Guide: Time To Party Walkthrough",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
       "url": "/guides/shiny-hunting",
       "type": "guide",
       "id": "guid171",
@@ -2473,10 +2428,10 @@
       "url": "/guides/smooth-rock",
       "type": "guide",
       "id": "guid172",
-      "title": "How to Get Smooth Rock and Create Onix Habitat in Pokopia",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "title": "How to Get Smooth Rock and Build the Onix Habitat in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/squishy-clay",
@@ -2504,15 +2459,6 @@
       "currentAction": "KEEP_INDEXED",
       "nextAction": "MONITOR",
       "reason": "Passes current guide publishing gate."
-    },
-    {
-      "url": "/guides/version-2-0-0-patch-notes",
-      "type": "guide",
-      "id": "guid177",
-      "title": "Pokémon Pokopia Version 2.0.0 Patch Notes: Every Change Explained",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "References quarantined Pokemon IDs."
     },
     {
       "url": "/guides/where-to-find-cotton-spores",

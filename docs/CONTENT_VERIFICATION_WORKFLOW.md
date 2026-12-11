@@ -150,6 +150,24 @@ JSON, so the evidence trail can be re-checked at any time:
   last delivery against two Crackers. The page follows the walkthrough that
   could be read and states the disagreement in `editorial_limits` instead of
   quietly dropping it.
+- `scripts/rewrite-guides-batch-onix-and-magnet-rise.js` - the Onix habitat
+  guide and the Magnet Rise guide, written from the pokopiaguide.com Onix and
+  Ditto moves pages and the Nintendo Support update history, all read on
+  December 11, 2026. The near-verbatim `smooth-rock` and
+  `how-to-unlock-magnet-rise` records are rewritten in place, so the site
+  answers the Smooth Rock and habitat question and the Ditto transformation
+  question once each. The Magnet Rise page cites the update history only for
+  the two entries that mention the move, because Nintendo publishes no unlock
+  condition, and says plainly that the steps inside Magnemite's request are
+  not published anywhere.
+- `scripts/retire-duplicate-guides-batch-1.js` - six copies retired with 301s
+  and map entries: `how-to-get-concrete`, `how-to-unlock-dive-ability`,
+  `rocky-ridges-guide`, `version-2-0-0-patch-notes`,
+  `how-to-unlock-bubbly-basin` and `expansion-pass-price`. Each target is
+  checked with `isIndexableGuide` before the rule is written. The retired
+  Expansion Pass price page also quoted a $104.99 bundle with the base game;
+  the Nintendo Store listing shows no such package, so that figure is dropped
+  with the page rather than carried into a target that does not support it.
 
 Review dates are calendar days, not instants. `verified_at` and `updated_at`
 are written as `YYYY-MM-DD`, and `scripts/lib/dates.js` compares them in the

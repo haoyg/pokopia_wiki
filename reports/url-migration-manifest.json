@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T23:54:50.999Z",
+  "generatedAt": "2026-12-11T00:12:35.809Z",
   "policy": "Do not issue a 301 without an evidence-backed equivalent. Use 410 only after manual review confirms no replacement.",
   "urls": [
     {
@@ -1361,13 +1361,6 @@
       "reason": "Fails guide status or review-date gate."
     },
     {
-      "from": "/guides/expansion-pass-price",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "References quarantined Pokemon IDs."
-    },
-    {
       "from": "/guides/game-length",
       "currentAction": "NOINDEX",
       "proposedAction": "MANUAL_REVIEW",
@@ -1418,13 +1411,6 @@
     },
     {
       "from": "/guides/how-to-fix-the-water-wheels",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "from": "/guides/how-to-get-concrete",
       "currentAction": "NOINDEX",
       "proposedAction": "MANUAL_REVIEW",
       "redirectTo": null,
@@ -1536,27 +1522,6 @@
       "reason": "Fails guide status or review-date gate."
     },
     {
-      "from": "/guides/how-to-unlock-bubbly-basin",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "References quarantined Pokemon IDs."
-    },
-    {
-      "from": "/guides/how-to-unlock-dive-ability",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "References quarantined Pokemon IDs."
-    },
-    {
-      "from": "/guides/how-to-unlock-magnet-rise",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
       "from": "/guides/how-to-use-security-cameras",
       "currentAction": "NOINDEX",
       "proposedAction": "MANUAL_REVIEW",
@@ -1592,25 +1557,11 @@
       "reason": "Fails guide status or review-date gate."
     },
     {
-      "from": "/guides/rocky-ridges-guide",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
       "from": "/guides/shiny-hunting",
       "currentAction": "NOINDEX",
       "proposedAction": "MANUAL_REVIEW",
       "redirectTo": null,
       "reason": "References quarantined Pokemon IDs."
-    },
-    {
-      "from": "/guides/smooth-rock",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
     },
     {
       "from": "/guides/squishy-clay",
@@ -1625,13 +1576,6 @@
       "proposedAction": "MANUAL_REVIEW",
       "redirectTo": null,
       "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "from": "/guides/version-2-0-0-patch-notes",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "References quarantined Pokemon IDs."
     },
     {
       "from": "/guides/where-to-find-cotton-spores",
