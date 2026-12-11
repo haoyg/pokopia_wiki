@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-11T02:50:17.707Z",
+  "generatedAt": "2026-12-11T02:59:18.557Z",
   "summary": {
-    "total": 272,
+    "total": 270,
     "byType": {
       "pokemon": 56,
       "habitat": 69,
       "recipe": 15,
-      "guide": 132
+      "guide": 130
     },
-    "NOINDEX": 216,
-    "KEEP_INDEXED": 56
+    "NOINDEX": 211,
+    "KEEP_INDEXED": 59
   },
   "rows": [
     {
@@ -2137,15 +2137,6 @@
       "reason": "Passes current guide publishing gate."
     },
     {
-      "url": "/guides/hoppip-event",
-      "type": "guide",
-      "id": "guid132",
-      "title": "More Spores for Hoppip Event Guide: Habitats &amp; Mechanics",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
       "url": "/guides/how-to-break-and-move-large-boulder-rocks",
       "type": "guide",
       "id": "guid137",
@@ -2203,10 +2194,10 @@
       "url": "/guides/how-to-get-hoppip-skiploom-and-jumpluff",
       "type": "guide",
       "id": "guid144",
-      "title": "Pokémon Pokopia Hoppip Skiploom Jumpluff Guide",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "title": "How to Get Hoppip, Skiploom and Jumpluff in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/how-to-get-inflatable-sudowoodo",
@@ -2248,10 +2239,10 @@
       "url": "/guides/how-to-get-phione",
       "type": "guide",
       "id": "guid150",
-      "title": "Pokémon Pokopia Phione Bubbly Basin Guide",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "References quarantined Pokemon IDs."
+      "title": "How to Get Phione in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/how-to-get-pokemetal",
@@ -2371,15 +2362,6 @@
       "reason": "Fails guide status or review-date gate."
     },
     {
-      "url": "/guides/jumpluff-habitat",
-      "type": "guide",
-      "id": "guid166",
-      "title": "Dandelion Lunchtime: Jumpluff Habitat &amp; Recruitment Guide",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
       "url": "/guides/mosslax-location-wake-up-guide",
       "type": "guide",
       "id": "guid168",
@@ -2392,10 +2374,10 @@
       "url": "/guides/photo-ops-guide",
       "type": "guide",
       "id": "guid169",
-      "title": "Pokemon Pokopia Photo Ops Guide",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "title": "How to Take and Print Photos in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/shiny-hunting",

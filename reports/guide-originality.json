@@ -1346,20 +1346,6 @@
       "classification": "original"
     },
     {
-      "id": "guid132",
-      "slug": "hoppip-event",
-      "title": "More Spores for Hoppip Event Guide: Habitats &amp; Mechanics",
-      "data_status": "Community guide copy",
-      "similarity": 0.992,
-      "shingle_jaccard": 0.992,
-      "longest_common_substring_words": 1,
-      "longest_common_substring_ratio": 0.002,
-      "matched_source": "guides_pokopiawiki.json",
-      "matched_source_slug": "hoppip-event",
-      "has_sources": false,
-      "classification": "near-verbatim-copy"
-    },
-    {
       "id": "guid137",
       "slug": "how-to-break-and-move-large-boulder-rocks",
       "title": "How to Break and Move Large Boulders in Pokemon Pokopia",
@@ -1446,16 +1432,16 @@
     {
       "id": "guid144",
       "slug": "how-to-get-hoppip-skiploom-and-jumpluff",
-      "title": "Pokémon Pokopia Hoppip Skiploom Jumpluff Guide",
-      "data_status": "Community guide copy",
-      "similarity": 0.993,
-      "shingle_jaccard": 0.993,
-      "longest_common_substring_words": 1,
-      "longest_common_substring_ratio": 0.001,
+      "title": "How to Get Hoppip, Skiploom and Jumpluff in Pokemon Pokopia",
+      "data_status": "Community source guide",
+      "similarity": 0.021,
+      "shingle_jaccard": 0.001,
+      "longest_common_substring_words": 15,
+      "longest_common_substring_ratio": 0.021,
       "matched_source": "guides_pokopiawiki.json",
-      "matched_source_slug": "how-to-get-hoppip-skiploom-and-jumpluff",
-      "has_sources": false,
-      "classification": "near-verbatim-copy"
+      "matched_source_slug": "jumpluff-habitat",
+      "has_sources": true,
+      "classification": "original"
     },
     {
       "id": "guid146",
@@ -1516,16 +1502,16 @@
     {
       "id": "guid150",
       "slug": "how-to-get-phione",
-      "title": "Pokémon Pokopia Phione Bubbly Basin Guide",
-      "data_status": "Community guide copy",
-      "similarity": 0.809,
-      "shingle_jaccard": 0.809,
-      "longest_common_substring_words": 1,
-      "longest_common_substring_ratio": 0.001,
+      "title": "How to Get Phione in Pokemon Pokopia",
+      "data_status": "Community source guide",
+      "similarity": 0.033,
+      "shingle_jaccard": 0.001,
+      "longest_common_substring_words": 21,
+      "longest_common_substring_ratio": 0.033,
       "matched_source": "guides_pokopiawiki.json",
-      "matched_source_slug": "how-to-get-phione",
-      "has_sources": false,
-      "classification": "near-verbatim-copy"
+      "matched_source_slug": "how-to-get-gold-teeth",
+      "has_sources": true,
+      "classification": "original"
     },
     {
       "id": "guid151",
@@ -1710,20 +1696,6 @@
       "classification": "near-verbatim-copy"
     },
     {
-      "id": "guid166",
-      "slug": "jumpluff-habitat",
-      "title": "Dandelion Lunchtime: Jumpluff Habitat &amp; Recruitment Guide",
-      "data_status": "Community guide copy",
-      "similarity": 0.945,
-      "shingle_jaccard": 0.945,
-      "longest_common_substring_words": 1,
-      "longest_common_substring_ratio": 0.001,
-      "matched_source": "guides_pokopiawiki.json",
-      "matched_source_slug": "jumpluff-habitat",
-      "has_sources": false,
-      "classification": "near-verbatim-copy"
-    },
-    {
       "id": "guid168",
       "slug": "mosslax-location-wake-up-guide",
       "title": "Mosslax in Pokemon Pokopia: Daily Buffs and What to Offer",
@@ -1740,16 +1712,16 @@
     {
       "id": "guid169",
       "slug": "photo-ops-guide",
-      "title": "Pokemon Pokopia Photo Ops Guide",
-      "data_status": "Community guide copy",
-      "similarity": 0.855,
-      "shingle_jaccard": 0.855,
-      "longest_common_substring_words": 1,
-      "longest_common_substring_ratio": 0.001,
+      "title": "How to Take and Print Photos in Pokemon Pokopia",
+      "data_status": "Community source guide",
+      "similarity": 0.034,
+      "shingle_jaccard": 0.001,
+      "longest_common_substring_words": 22,
+      "longest_common_substring_ratio": 0.034,
       "matched_source": "guides_pokopiawiki.json",
-      "matched_source_slug": "photo-ops-guide",
+      "matched_source_slug": "how-to-get-glass",
       "has_sources": true,
-      "classification": "near-verbatim-copy"
+      "classification": "original"
     },
     {
       "id": "guid171",

@@ -199,6 +199,20 @@ JSON, so the evidence trail can be re-checked at any time:
   Collect exchange, so that claim is recorded as unconfirmed rather than
   repeated, and the page publishes the one official line about the exchange
   instead - the version 3.0.0 adjustment to the Collect item lineup.
+- `scripts/rewrite-guides-batch-events-phione-photos.js` - the Hoppip event
+  guide, the Phione guide and the photo printing guide, written from the
+  pokopiaguide.com limited-time event workaround, Starmie Doll, Bubbly Basin
+  DLC, 3D Printer and quality-of-life guides, all read on December 11, 2026.
+  The Hoppip page publishes the three event habitats that could be read and
+  says plainly that no event dates and no spawn rates are published; the
+  retired copies carried both. The Phione page publishes the encounter
+  location, the Starmie Doll unlock chain and the town unlock route, and gives
+  no encounter percentage because no source gives one. The photo page
+  publishes the two costs the source gives and nothing else.
+- `scripts/retire-duplicate-guides-batch-3.js` - `hoppip-event` and
+  `jumpluff-habitat` retired with 301s to the rewritten Hoppip guide. The
+  retired copies carried event dates and a spawn-rate claim that no readable
+  source supports.
 - `scripts/rewrite-guides-batch-game-length.js` - the game length guide,
   written from the Nintendo Store listing, the Nintendo Support update
   history and two community guides, all read on December 11, 2026. It
