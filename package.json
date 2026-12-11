@@ -18,7 +18,7 @@
     "migrate:gematsu-images": "node scripts/migrate-gematsu-images.js",
     "build": "npm run check:prebuild && next build && node scripts/prune-export-artifacts.js && npm run check:postbuild",
     "build:fast": "node scripts/generate-responsive-media.js && node scripts/generate-tool-data.js && node scripts/generate-search-index.js && next build && node scripts/prune-export-artifacts.js",
-    "deploy": "echo \"Cloudflare Pages deploys the out directory automatically after npm run build.\"",
+    "deploy": "npm run build && wrangler pages deploy out --project-name pokopiacloud --branch main && npm run notify:bing",
     "preview": "npm run dev",
     "notify:bing": "node scripts/indexnow.js --notify",
     "notify:bing:removed": "node scripts/indexnow.js --removed"

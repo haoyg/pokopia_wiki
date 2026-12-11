@@ -204,6 +204,17 @@ the routable `out/404/index.html` copy (Pages would otherwise answer `/404/`
 with a 200 soft 404) and the published `out/data/*.json` copies of the
 authoring datasets, which no page fetches or links to.
 
+## Deploying
+
+`npm run deploy` builds the site, uploads the `out` directory to the Pages
+project `pokopiacloud` with the Wrangler CLI, and pushes the sitemap to Bing.
+The production domain `pokopia.cloud` is attached to that project.
+
+The other Pages project in the account, `pokopia-wiki`, is connected to the
+GitHub repository and its builds fail. It is not the production domain, so a
+failed Git build there does not mean the site is down - the deployment that
+serves `pokopia.cloud` is the CLI upload above.
+
 ## Telling Bing about changes
 
 `robots.txt` lists `https://pokopia.cloud/sitemap.xml`, and the same sitemap is
