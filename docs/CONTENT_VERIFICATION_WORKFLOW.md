@@ -213,6 +213,14 @@ JSON, so the evidence trail can be re-checked at any time:
   `jumpluff-habitat` retired with 301s to the rewritten Hoppip guide. The
   retired copies carried event dates and a spawn-rate claim that no readable
   source supports.
+- `scripts/rewrite-guides-batch-habitat-recipes.js` - four habitat recipe pages,
+  written from the pokopiaguide.com habitat and material pages for Hot-spring
+  shower, Uplifting duckweed, Piping-hot lava and Pikachu space, plus the
+  building techniques and water move guides, all read on December 11, 2026.
+  Each page publishes the item list and the Pokemon in the habitat and gives
+  the common or rare label without a percentage, because no source publishes
+  one. The published habitat building guide already covers the frame, so these
+  pages stay on the items and the Pokemon.
 - `scripts/rewrite-guides-batch-game-length.js` - the game length guide,
   written from the Nintendo Store listing, the Nintendo Support update
   history and two community guides, all read on December 11, 2026. It

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T03:00:51.918Z",
+  "generatedAt": "2026-12-11T03:11:44.767Z",
   "policy": "Do not issue a 301 without an evidence-backed equivalent. Use 410 only after manual review confirms no replacement.",
   "urls": [
     {
@@ -1408,34 +1408,6 @@
       "proposedAction": "MANUAL_REVIEW",
       "redirectTo": null,
       "reason": "References quarantined Pokemon IDs."
-    },
-    {
-      "from": "/guides/how-to-make-a-hot-spring-shower-and-get-psyduck",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "from": "/guides/how-to-make-a-pikachu-corner",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "from": "/guides/how-to-make-duckweed",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "from": "/guides/how-to-make-lava-pools-and-streams",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
     },
     {
       "from": "/guides/how-to-use-security-cameras",

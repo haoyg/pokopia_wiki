@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T03:00:51.917Z",
+  "generatedAt": "2026-12-11T03:11:44.766Z",
   "summary": {
     "total": 270,
     "byType": {
@@ -8,8 +8,8 @@
       "recipe": 15,
       "guide": 130
     },
-    "NOINDEX": 211,
-    "KEEP_INDEXED": 59
+    "NOINDEX": 207,
+    "KEEP_INDEXED": 63
   },
   "rows": [
     {
@@ -2302,37 +2302,37 @@
       "url": "/guides/how-to-make-a-hot-spring-shower-and-get-psyduck",
       "type": "guide",
       "id": "guid157",
-      "title": "Pokémon Pokopia Hot Spring Shower Psyduck Guide",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "title": "Hot Spring Shower Habitat for Psyduck in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/how-to-make-a-pikachu-corner",
       "type": "guide",
       "id": "guid158",
-      "title": "Pokémon Pokopia Pikachu Corner Mimikyu Guide",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "title": "Pikachu Space Habitat for Mimikyu in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/how-to-make-duckweed",
       "type": "guide",
       "id": "guid159",
-      "title": "Pokémon Pokopia Guide: How to Make Duckweed",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "title": "Uplifting Duckweed Habitat for Lotad in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/how-to-make-lava-pools-and-streams",
       "type": "guide",
       "id": "guid160",
-      "title": "Pokémon Pokopia: How to Make Lava Pools and Streams",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "title": "Piping-hot Lava Habitat for Volcarona in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/how-to-unlock-magnet-rise",
