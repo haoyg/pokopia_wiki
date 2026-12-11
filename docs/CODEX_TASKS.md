@@ -25,9 +25,9 @@ Task: decide which page to release next, and report the choice with reasons.
 
 Steps:
 1. Run `npm run audit:content` and read reports/content-inventory.json
-   (274 URLs: 50 indexed, 224 noindex) and reports/guide-originality.json
-   (37 guides classified as near-verbatim-copy, 97 as original).
-2. The backlog is: 37 guides whose body text is a near-verbatim copy of an
+   (273 URLs: 52 indexed, 221 noindex) and reports/guide-originality.json
+   (34 guides classified as near-verbatim-copy, 99 as original).
+2. The backlog is: 34 guides whose body text is a near-verbatim copy of an
    article in scraped_data/, and 47 records whose data_status is
    "Editorial planning guide". The /wiki/pokemon, /wiki/habitat and
    /wiki/recipe pages are quarantined as well.

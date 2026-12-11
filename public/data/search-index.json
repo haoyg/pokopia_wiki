@@ -1560,6 +1560,19 @@
     "keywords": "Pokemon Pokopia Co-op in Palette Town: What Players Can Do Together Pokemon Pokopia Palette Town co-op is the cooperative area of the game: a large open sandbox reached from the Withered Wasteland where the host can turn Spectator Mode off at the Pokémon Center PC and the whole group builds, crafts, discovers Pokémon and makes habitats together. Nintendo does not document a player-to-player trading system, so this guide covers the co-op rules that are confirmed instead. guide Source-backed guide pokemon pokopia palette town co-op   "
   },
   {
+    "id": "guid121",
+    "type": "Guide",
+    "title": "Pokemon Pokopia Cooking Guide: Recipes, Flavors and Move Buffs",
+    "href": "/guides/cooking-guide",
+    "description": "Cooking in Pokemon Pokopia unlocks when you rescue Chef Dente in Rocky Ridges, and it runs through four stations: a Cutting Board for salads, a Cooking Pot for soups, a Frying Pan for hamburger steaks and a Bread Oven...",
+    "meta": "guides",
+    "status": "Reviewed guide",
+    "source": "Pokopia Portal original editorial illustration",
+    "updatedAt": "2026-12-11",
+    "priority": 85,
+    "keywords": "Pokemon Pokopia Cooking Guide: Recipes, Flavors and Move Buffs Cooking in Pokemon Pokopia unlocks when you rescue Chef Dente in Rocky Ridges, and it runs through four stations: a Cutting Board for salads, a Cooking Pot for soups, a Frying Pan for hamburger steaks and a Bread Oven for bread. A helper Pokemon with the right specialty is needed for some recipes, and every dish has a flavor that raises comfort when you give it to a Pokemon that likes that taste. guides Reviewed guide pokemon pokopia cooking recipes and move buffs   "
+  },
+  {
     "id": "guid123",
     "type": "Guide",
     "title": "Pokemon Pokopia Expansion Pass Release Dates: All Three Parts",
@@ -1571,6 +1584,19 @@
     "updatedAt": "2026-12-10",
     "priority": 85,
     "keywords": "Pokemon Pokopia Expansion Pass Release Dates: All Three Parts The Pokemon Pokopia Expansion Pass release dates run in three parts, and one purchase opens every part as it arrives. Nintendo Support dates Part 1, Bubbly Basin, to August 4, 2026, and Part 2, Dazzling Decorations, to December 9, 2026. Part 3 is scheduled for 2027 and adds a new town to explore and rebuild. guide Source-backed guide pokemon pokopia expansion pass release dates   "
+  },
+  {
+    "id": "guid130",
+    "type": "Guide",
+    "title": "How to Build a Pokemon Habitat in Pokemon Pokopia",
+    "href": "/guides/habitats-building",
+    "description": "A habitat in Pokemon Pokopia is built from a block framework and the furnishings and environment its Pokemon want. Build the frame first - Mysterious Stone is recommended because its grid is visible - place the habita...",
+    "meta": "guides",
+    "status": "Reviewed guide",
+    "source": "Pokopia Portal original editorial illustration",
+    "updatedAt": "2026-12-11",
+    "priority": 85,
+    "keywords": "How to Build a Pokemon Habitat in Pokemon Pokopia A habitat in Pokemon Pokopia is built from a block framework and the furnishings and environment its Pokemon want. Build the frame first - Mysterious Stone is recommended because its grid is visible - place the habitat elements such as hot springs or muddy water, then bring in the Pokemon. Group related habitats so one piece of furniture can serve several residents. guides Reviewed guide pokemon pokopia how to build a pokemon habitat   "
   },
   {
     "id": "guid137",

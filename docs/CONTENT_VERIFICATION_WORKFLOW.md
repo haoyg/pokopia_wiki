@@ -168,6 +168,14 @@ JSON, so the evidence trail can be re-checked at any time:
   Ice guides. Two claims from the retired copies are recorded as unconfirmed
   rather than repeated: that Rollout can break clay blocks, and that Pokemetal
   can be bought from the Pokemon Center shop.
+- `scripts/rewrite-guides-batch-cooking-habitats.js` - the cooking recipes
+  guide and the habitat building guide, written from the pokopiaguide.com
+  cooking, favorites, building techniques and environment level guides, all
+  read on December 11, 2026. The cooking page answers which recipe makes which
+  dish and which helper Pokemon is needed, and the habitat page answers how a
+  habitat is framed and arranged. The copy that claimed a complete list of all
+  209 habitats was retired with a 301 to the habitat page, because that list
+  could not be verified.
 - `scripts/retire-duplicate-guides-batch-1.js` - six copies retired with 301s
   and map entries: `how-to-get-concrete`, `how-to-unlock-dive-ability`,
   `rocky-ridges-guide`, `version-2-0-0-patch-notes`,
@@ -176,6 +184,11 @@ JSON, so the evidence trail can be re-checked at any time:
   Expansion Pass price page also quoted a $104.99 bundle with the base game;
   the Nintendo Store listing shows no such package, so that figure is dropped
   with the page rather than carried into a target that does not support it.
+- `scripts/retire-duplicate-guides-batch-2.js` - `habitats-dex-list` retired
+  with a 301 to `/guides/habitats-building/`. The retired page listed all 209
+  habitats with their requirements, but the list came from an origin site that
+  answers with a bot check, so neither the number nor the entries could be
+  verified.
 
 Review dates are calendar days, not instants. `verified_at` and `updated_at`
 are written as `YYYY-MM-DD`, and `scripts/lib/dates.js` compares them in the

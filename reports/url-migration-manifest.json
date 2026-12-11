@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T02:10:22.165Z",
+  "generatedAt": "2026-12-11T02:30:42.196Z",
   "policy": "Do not issue a 301 without an evidence-backed equivalent. Use 410 only after manual review confirms no replacement.",
   "urls": [
     {
@@ -1340,13 +1340,6 @@
       "reason": "Fails guide status or review-date gate."
     },
     {
-      "from": "/guides/cooking-guide",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
       "from": "/guides/daily-activities-guide",
       "currentAction": "NOINDEX",
       "proposedAction": "MANUAL_REVIEW",
@@ -1380,20 +1373,6 @@
       "proposedAction": "MANUAL_REVIEW",
       "redirectTo": null,
       "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "from": "/guides/habitats-building",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "from": "/guides/habitats-dex-list",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "References quarantined Pokemon IDs."
     },
     {
       "from": "/guides/hoppip-event",

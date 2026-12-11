@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-11T02:10:22.164Z",
+  "generatedAt": "2026-12-11T02:30:42.195Z",
   "summary": {
-    "total": 274,
+    "total": 273,
     "byType": {
       "pokemon": 56,
       "habitat": 69,
       "recipe": 15,
-      "guide": 134
+      "guide": 133
     },
-    "NOINDEX": 224,
-    "KEEP_INDEXED": 50
+    "NOINDEX": 221,
+    "KEEP_INDEXED": 52
   },
   "rows": [
     {
@@ -2077,10 +2077,10 @@
       "url": "/guides/cooking-guide",
       "type": "guide",
       "id": "guid121",
-      "title": "Pokémon Pokopia Cooking Guide: All Recipes and Buffs",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "title": "Pokemon Pokopia Cooking Guide: Recipes, Flavors and Move Buffs",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/daily-activities-guide",
@@ -2140,19 +2140,10 @@
       "url": "/guides/habitats-building",
       "type": "guide",
       "id": "guid130",
-      "title": "Pokémon Pokopia Habitat Guide: How to Build Every Habitat",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "url": "/guides/habitats-dex-list",
-      "type": "guide",
-      "id": "guid131",
-      "title": "Pokémon Pokopia Habitat Dex: Complete Build Recipes (All 209 Habitats)",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "References quarantined Pokemon IDs."
+      "title": "How to Build a Pokemon Habitat in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/hoppip-event",

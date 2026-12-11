@@ -548,6 +548,19 @@
       "target_title": "Pokemon Pokopia Expansion Pass Release Dates: All Three Parts",
       "confidence": "high",
       "rationale": "The target is indexable, is confirmed against the Nintendo Store listing and Nintendo Support, and already publishes the price of the Expansion Pass at $34.99 with the wording that one purchase unlocks every part as it is released. The retired copy also quoted a $104.99 bundle with the base game; the Nintendo Store listing does not show such a package, so that figure is dropped with the page rather than carried forward."
+    },
+    {
+      "url": "/guides/habitats-dex-list/",
+      "kind": "guide",
+      "old_title": "Pokemon Pokopia Habitat Dex: Complete Build Recipes (All 209 Habitats)",
+      "old_summary": "A list of every habitat in the Habitat Dex with its block requirements and the Pokemon it attracts, numbered 001 to 209.",
+      "found_in_history": true,
+      "old_data_status": "Community guide copy",
+      "recommendation": "redirect",
+      "target": "/guides/habitats-building/",
+      "target_title": "How to Build a Pokemon Habitat in Pokemon Pokopia",
+      "confidence": "high",
+      "rationale": "The retired page was a near-verbatim copy of a pokopiawiki.com article that could not be read at its origin, so its 209-entry habitat list and its per-habitat requirements could not be verified. The target is indexable, was rewritten from community building and environment level guides that could be read, and answers the habitat-building question - the framework technique, the placement rules, the furnishings a habitat needs and the Pokemon that suit hot spring and muddy habitats - without publishing a list nobody on this site could confirm."
     }
   ]
 }
