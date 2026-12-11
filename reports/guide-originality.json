@@ -1264,16 +1264,16 @@
     {
       "id": "guid122",
       "slug": "daily-activities-guide",
-      "title": "Pokopia Daily Activities Guide: Your Morning Checklist",
-      "data_status": "Community guide copy",
-      "similarity": 0.938,
-      "shingle_jaccard": 0.938,
-      "longest_common_substring_words": 1,
-      "longest_common_substring_ratio": 0.002,
+      "title": "Pokemon Pokopia Daily Activities: What to Do Each Morning",
+      "data_status": "Community source guide",
+      "similarity": 0.03,
+      "shingle_jaccard": 0.001,
+      "longest_common_substring_words": 20,
+      "longest_common_substring_ratio": 0.03,
       "matched_source": "guides_pokopiawiki.json",
-      "matched_source_slug": "daily-activities-guide",
-      "has_sources": false,
-      "classification": "near-verbatim-copy"
+      "matched_source_slug": "how-to-get-shiny-pearls-in-bubbly-basin",
+      "has_sources": true,
+      "classification": "original"
     },
     {
       "id": "guid123",
@@ -1320,16 +1320,16 @@
     {
       "id": "guid129",
       "slug": "gimmighoul-trading-framed-items-rare-rewards",
-      "title": "Pokémon Pokopia Gimmighoul Trading: Best Framed Items for Rare Rewards",
-      "data_status": "Community guide copy",
-      "similarity": 0.992,
-      "shingle_jaccard": 0.992,
-      "longest_common_substring_words": 1,
-      "longest_common_substring_ratio": 0.001,
+      "title": "How to Trade with Gimmighoul and Gholdengo in Pokemon Pokopia",
+      "data_status": "Community source guide",
+      "similarity": 0.035,
+      "shingle_jaccard": 0,
+      "longest_common_substring_words": 20,
+      "longest_common_substring_ratio": 0.035,
       "matched_source": "guides_pokopiawiki.json",
-      "matched_source_slug": "gimmighoul-trading-framed-items-rare-rewards",
-      "has_sources": false,
-      "classification": "near-verbatim-copy"
+      "matched_source_slug": "all-hidden-furniture-guide",
+      "has_sources": true,
+      "classification": "original"
     },
     {
       "id": "guid130",
@@ -1726,16 +1726,16 @@
     {
       "id": "guid168",
       "slug": "mosslax-location-wake-up-guide",
-      "title": "Mosslax Guide: Location, Wake Up Quest &amp; Boosts List",
-      "data_status": "Community guide copy",
-      "similarity": 0.822,
-      "shingle_jaccard": 0.822,
-      "longest_common_substring_words": 1,
-      "longest_common_substring_ratio": 0.001,
-      "matched_source": "guides_pokopiawiki.json",
-      "matched_source_slug": "mosslax-location-wake-up-guide",
+      "title": "Mosslax in Pokemon Pokopia: Daily Buffs and What to Offer",
+      "data_status": "Community source guide",
+      "similarity": 0.023,
+      "shingle_jaccard": 0.001,
+      "longest_common_substring_words": 15,
+      "longest_common_substring_ratio": 0.023,
+      "matched_source": "guides_pokopiaguide.json",
+      "matched_source_slug": "smoothie-guide",
       "has_sources": true,
-      "classification": "near-verbatim-copy"
+      "classification": "original"
     },
     {
       "id": "guid169",

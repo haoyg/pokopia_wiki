@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T02:37:29.007Z",
+  "generatedAt": "2026-12-11T02:44:16.297Z",
   "summary": {
     "total": 272,
     "byType": {
@@ -8,8 +8,8 @@
       "recipe": 15,
       "guide": 132
     },
-    "NOINDEX": 219,
-    "KEEP_INDEXED": 53
+    "NOINDEX": 216,
+    "KEEP_INDEXED": 56
   },
   "rows": [
     {
@@ -2086,10 +2086,10 @@
       "url": "/guides/daily-activities-guide",
       "type": "guide",
       "id": "guid122",
-      "title": "Pokopia Daily Activities Guide: Your Morning Checklist",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "title": "Pokemon Pokopia Daily Activities: What to Do Each Morning",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/dlc-wave-1-bubbly-basin-release-date",
@@ -2122,10 +2122,10 @@
       "url": "/guides/gimmighoul-trading-framed-items-rare-rewards",
       "type": "guide",
       "id": "guid129",
-      "title": "Pokémon Pokopia Gimmighoul Trading: Best Framed Items for Rare Rewards",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "title": "How to Trade with Gimmighoul and Gholdengo in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/habitats-building",
@@ -2383,10 +2383,10 @@
       "url": "/guides/mosslax-location-wake-up-guide",
       "type": "guide",
       "id": "guid168",
-      "title": "Mosslax Guide: Location, Wake Up Quest &amp; Boosts List",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "title": "Mosslax in Pokemon Pokopia: Daily Buffs and What to Offer",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/photo-ops-guide",

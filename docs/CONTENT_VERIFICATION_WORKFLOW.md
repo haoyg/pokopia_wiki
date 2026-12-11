@@ -189,6 +189,16 @@ JSON, so the evidence trail can be re-checked at any time:
   habitats with their requirements, but the list came from an origin site that
   answers with a bot check, so neither the number nor the entries could be
   verified.
+- `scripts/rewrite-guides-batch-mosslax-trading-daily.js` - the Mosslax guide,
+  the Collect trading guide and the daily activities guide, written from the
+  pokopiaguide.com Mosslax and beginner guides and the Nintendo Support update
+  history, all read on December 11, 2026. Each page answers one question, so
+  they do not repeat each other or the published legendary, Dream Island and
+  environment level guides. The copy this replaces framed the Gimmighoul trade
+  around photo frames; no source on this site connects framed items to the
+  Collect exchange, so that claim is recorded as unconfirmed rather than
+  repeated, and the page publishes the one official line about the exchange
+  instead - the version 3.0.0 adjustment to the Collect item lineup.
 - `scripts/rewrite-guides-batch-game-length.js` - the game length guide,
   written from the Nintendo Store listing, the Nintendo Support update
   history and two community guides, all read on December 11, 2026. It

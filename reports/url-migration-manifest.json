@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T02:37:29.008Z",
+  "generatedAt": "2026-12-11T02:44:16.298Z",
   "policy": "Do not issue a 301 without an evidence-backed equivalent. Use 410 only after manual review confirms no replacement.",
   "urls": [
     {
@@ -1340,21 +1340,7 @@
       "reason": "Fails guide status or review-date gate."
     },
     {
-      "from": "/guides/daily-activities-guide",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
       "from": "/guides/dry-flavors-guide",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "from": "/guides/gimmighoul-trading-framed-items-rare-rewards",
       "currentAction": "NOINDEX",
       "proposedAction": "MANUAL_REVIEW",
       "redirectTo": null,
@@ -1488,13 +1474,6 @@
     },
     {
       "from": "/guides/jumpluff-habitat",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "from": "/guides/mosslax-location-wake-up-guide",
       "currentAction": "NOINDEX",
       "proposedAction": "MANUAL_REVIEW",
       "redirectTo": null,
