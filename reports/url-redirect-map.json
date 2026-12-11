@@ -561,6 +561,19 @@
       "target_title": "How to Build a Pokemon Habitat in Pokemon Pokopia",
       "confidence": "high",
       "rationale": "The retired page was a near-verbatim copy of a pokopiawiki.com article that could not be read at its origin, so its 209-entry habitat list and its per-habitat requirements could not be verified. The target is indexable, was rewritten from community building and environment level guides that could be read, and answers the habitat-building question - the framework technique, the placement rules, the furnishings a habitat needs and the Pokemon that suit hot spring and muddy habitats - without publishing a list nobody on this site could confirm."
+    },
+    {
+      "url": "/guides/game-length-estimate/",
+      "kind": "guide",
+      "old_title": "Pokopia Game Length (2026): Story Runtime, 100% Completion Time and Hours to Platinum",
+      "old_summary": "Estimated playtime for Pokemon Pokopia: 20 to 30 hours for the main story, 60 to 80 hours for full completion and 80 to 120 hours for a platinum run.",
+      "found_in_history": true,
+      "old_data_status": "Community guide copy",
+      "recommendation": "redirect",
+      "target": "/guides/game-length/",
+      "target_title": "How Long to Beat Pokemon Pokopia: What the Game Publishes",
+      "confidence": "high",
+      "rationale": "The retired page was a near-verbatim copy of an article that could not be read at its origin, so its hour figures - 20 to 30 hours for the story, 60 to 80 for full completion, 80 to 120 for a platinum - could not be verified, and neither the Nintendo Store listing nor the review round-up carries a completion time either. The target is indexable and answers the same question from what can be read: no completion time is published, and the daily request loop, the Environment Level requirements, the one-island-per-day legendary limit and the three DLC dates are what pace the game."
     }
   ]
 }

@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-11T02:30:42.195Z",
+  "generatedAt": "2026-12-11T02:37:29.007Z",
   "summary": {
-    "total": 273,
+    "total": 272,
     "byType": {
       "pokemon": 56,
       "habitat": 69,
       "recipe": 15,
-      "guide": 133
+      "guide": 132
     },
-    "NOINDEX": 221,
-    "KEEP_INDEXED": 52
+    "NOINDEX": 219,
+    "KEEP_INDEXED": 53
   },
   "rows": [
     {
@@ -2113,19 +2113,10 @@
       "url": "/guides/game-length",
       "type": "guide",
       "id": "guid127",
-      "title": "Game Length: How Long to Beat Pokopia?",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "url": "/guides/game-length-estimate",
-      "type": "guide",
-      "id": "guid128",
-      "title": "Pokopia Game Length (2026): Story Runtime, 100% Completion Time &amp; Hours to Platinum",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "title": "How Long to Beat Pokemon Pokopia: What the Game Publishes",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/gimmighoul-trading-framed-items-rare-rewards",

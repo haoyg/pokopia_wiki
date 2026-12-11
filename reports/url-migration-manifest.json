@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T02:30:42.196Z",
+  "generatedAt": "2026-12-11T02:37:29.008Z",
   "policy": "Do not issue a 301 without an evidence-backed equivalent. Use 410 only after manual review confirms no replacement.",
   "urls": [
     {
@@ -1348,20 +1348,6 @@
     },
     {
       "from": "/guides/dry-flavors-guide",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "from": "/guides/game-length",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "from": "/guides/game-length-estimate",
       "currentAction": "NOINDEX",
       "proposedAction": "MANUAL_REVIEW",
       "redirectTo": null,

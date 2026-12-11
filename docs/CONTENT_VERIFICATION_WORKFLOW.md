@@ -189,6 +189,17 @@ JSON, so the evidence trail can be re-checked at any time:
   habitats with their requirements, but the list came from an origin site that
   answers with a bot check, so neither the number nor the entries could be
   verified.
+- `scripts/rewrite-guides-batch-game-length.js` - the game length guide,
+  written from the Nintendo Store listing, the Nintendo Support update
+  history and two community guides, all read on December 11, 2026. It
+  publishes no hour estimate, because none of the four sources carries one:
+  the Store listing has no playtime field, no update entry gives a figure,
+  and the review round-up lists scores without hour estimates. Instead it
+  publishes what actually paces the game - the daily request loop, the four
+  towns that need Environment Level 5, the one-island-per-day legendary
+  limit and the three Expansion Pass dates. The second copy of the same
+  question was retired with a 301, so the unverified hour figures are dropped
+  with the page rather than carried forward.
 
 Review dates are calendar days, not instants. `verified_at` and `updated_at`
 are written as `YYYY-MM-DD`, and `scripts/lib/dates.js` compares them in the
