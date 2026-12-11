@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-11T03:44:56.251Z",
+  "generatedAt": "2026-12-11T05:16:20.860Z",
   "summary": {
-    "total": 269,
+    "total": 268,
     "byType": {
       "pokemon": 56,
       "habitat": 69,
       "recipe": 15,
-      "guide": 129
+      "guide": 128
     },
-    "NOINDEX": 199,
-    "KEEP_INDEXED": 70
+    "NOINDEX": 187,
+    "KEEP_INDEXED": 81
   },
   "rows": [
     {
@@ -2032,37 +2032,28 @@
       "url": "/guides/bubbly-basin-how-to-get-ocean-doors",
       "type": "guide",
       "id": "guid116",
-      "title": "Pokémon Pokopia Bubbly Basin How to Get Ocean Doors Guide",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "References quarantined Pokemon IDs."
+      "title": "Ocean Door in Pokemon Pokopia: How to Craft and Use It",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/bulldoze-pokemon",
       "type": "guide",
       "id": "guid117",
-      "title": "Pokémon Pokopia Windup Inkay Location Guide",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "url": "/guides/camera-placement-afk-monitoring-harvest-timing",
-      "type": "guide",
-      "id": "guid118",
-      "title": "Pokémon Pokopia Phione Location Guide",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "title": "Bulldoze Specialty Pokemon in Pokemon Pokopia: The Full Roster",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/cloud-islands-secret-developer-island-exploration",
       "type": "guide",
       "id": "guid119",
-      "title": "Pokémon Pokopia Guide: Cloud Islands Secret Developer Island Exploration",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "title": "Pokemon Pokopia Developer Island Codes: How to Visit the Showcase Islands",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/co-op-palette-town-trading",
@@ -2149,19 +2140,19 @@
       "url": "/guides/how-to-find-the-windup-inkay",
       "type": "guide",
       "id": "guid138",
-      "title": "Pokémon Pokopia Windup Inkay Bubbly Basin Guide",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "References quarantined Pokemon IDs."
+      "title": "Bobbing Inkay in Pokemon Pokopia: How to Get the Windup Inkay Toy",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/how-to-fix-the-water-wheels",
       "type": "guide",
       "id": "guid139",
-      "title": "Pokémon Pokopia Guide: How to Fix the Withered Wasteland Water Wheels",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "title": "How to Get Waterwheels and Build Waterwheel Spot in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/how-to-get-glass",
@@ -2176,10 +2167,10 @@
       "url": "/guides/how-to-get-gold-teeth",
       "type": "guide",
       "id": "guid142",
-      "title": "Pokémon Pokopia Guide: How to Get Gold Teeth",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "title": "How to Get Gold Teeth in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/how-to-get-gyarados",
@@ -2257,10 +2248,10 @@
       "url": "/guides/how-to-get-portal-pods",
       "type": "guide",
       "id": "guid152",
-      "title": "Pokémon Pokopia Guide: How to Get Portal Pods",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "title": "How to Get a Portal Pod in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/how-to-get-porygon",
@@ -2275,10 +2266,10 @@
       "url": "/guides/how-to-get-shiny-pearls-in-bubbly-basin",
       "type": "guide",
       "id": "guid154",
-      "title": "Pokémon Pokopia Guide: How to Get Shiny Pearls in Bubbly Basin",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "References quarantined Pokemon IDs."
+      "title": "How to Get Sparkling Pearls in Bubbly Basin in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/how-to-learn-suck-and-move-water",
@@ -2293,10 +2284,10 @@
       "url": "/guides/how-to-make-a-bubbly-basin-habitat-warmer",
       "type": "guide",
       "id": "guid156",
-      "title": "Pokémon Pokopia Bubbly Basin Habitat Warmer Guide",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "References quarantined Pokemon IDs."
+      "title": "Heat Rock in Pokemon Pokopia: How to Get One and Warm a Habitat",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/how-to-make-a-hot-spring-shower-and-get-psyduck",
@@ -2347,10 +2338,10 @@
       "url": "/guides/how-to-use-security-cameras",
       "type": "guide",
       "id": "guid164",
-      "title": "Pokemon Pokopia Guide: Hpw to Use Security Cameras",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "Fails guide status or review-date gate."
+      "title": "Security Camera in Pokemon Pokopia: Where to Buy It and What It Does",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/mosslax-location-wake-up-guide",
@@ -2374,10 +2365,10 @@
       "url": "/guides/shiny-hunting",
       "type": "guide",
       "id": "guid171",
-      "title": "Pokopia Shiny Hunting Guide (2026): Are There Shinies or Unique Variants?",
-      "currentAction": "NOINDEX",
-      "nextAction": "MANUAL_REVIEW",
-      "reason": "References quarantined Pokemon IDs."
+      "title": "Shiny Hunting in Pokemon Pokopia: Shinies or Unique Variants?",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
     },
     {
       "url": "/guides/smooth-rock",

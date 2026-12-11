@@ -25,12 +25,13 @@ Task: decide which page to release next, and report the choice with reasons.
 
 Steps:
 1. Run `npm run audit:content` and read reports/content-inventory.json
-   (269 URLs: 70 indexed, 199 noindex) and reports/guide-originality.json
-   (12 guides classified as near-verbatim-copy, 117 as original).
-2. The backlog is: 12 guides whose body text is a near-verbatim copy of an
-   article in scraped_data/, and 47 records whose data_status is
-   "Editorial planning guide". The /wiki/pokemon, /wiki/habitat and
-   /wiki/recipe pages are quarantined as well.
+   (268 URLs: 81 indexed, 187 noindex) and reports/guide-originality.json
+   (128 guides classified as original, 0 as near-verbatim-copy).
+2. The backlog is: 47 records whose data_status is "Editorial planning
+   guide". No near-verbatim copy is left in the set: each one has been
+   rewritten from a fetched source or retired with a 301 to an indexable
+   guide. The /wiki/pokemon, /wiki/habitat and /wiki/recipe pages are
+   quarantined as well.
 3. Propose the next 5 pages to work on, ordered by (a) search demand for the
    question, (b) whether a reachable official or community source exists to
    verify the claims, (c) how many other pages could link to it.
@@ -49,8 +50,9 @@ No files changed.
 
 ## Packet A - Release one guide from a copy or a planning draft
 
-This is the main production packet. It is how the 48 copies and the 47
-planning drafts turn into indexable pages.
+This is the main production packet. It is how the 47 planning drafts turn
+into indexable pages, and how a copied page that still has no source is
+retired with a 301 to one that does.
 
 ```text
 You are working in the pokopia_wiki repository (Next.js static export on

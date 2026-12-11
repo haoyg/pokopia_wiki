@@ -99,3 +99,7 @@
 # These pages answered a question that a published guide already
 # answers, and their figures could not be verified.
 /guides/how-to-win-hide-and-sneak/ /guides/zorua-hide-and-sneak-contest-guide/ 301
+
+# These pages answered a question that a published guide already
+# answers, and their figures could not be verified.
+/guides/camera-placement-afk-monitoring-harvest-timing/ /guides/how-to-use-security-cameras/ 301

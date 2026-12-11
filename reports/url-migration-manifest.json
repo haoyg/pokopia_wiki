@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T03:44:56.252Z",
+  "generatedAt": "2026-12-11T05:16:20.861Z",
   "policy": "Do not issue a 301 without an evidence-backed equivalent. Use 410 only after manual review confirms no replacement.",
   "urls": [
     {
@@ -1306,90 +1306,6 @@
     },
     {
       "from": "/guides/how-to-unlock-sky-isles",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "References quarantined Pokemon IDs."
-    },
-    {
-      "from": "/guides/bubbly-basin-how-to-get-ocean-doors",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "References quarantined Pokemon IDs."
-    },
-    {
-      "from": "/guides/bulldoze-pokemon",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "from": "/guides/camera-placement-afk-monitoring-harvest-timing",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "from": "/guides/cloud-islands-secret-developer-island-exploration",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "from": "/guides/how-to-find-the-windup-inkay",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "References quarantined Pokemon IDs."
-    },
-    {
-      "from": "/guides/how-to-fix-the-water-wheels",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "from": "/guides/how-to-get-gold-teeth",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "from": "/guides/how-to-get-portal-pods",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "from": "/guides/how-to-get-shiny-pearls-in-bubbly-basin",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "References quarantined Pokemon IDs."
-    },
-    {
-      "from": "/guides/how-to-make-a-bubbly-basin-habitat-warmer",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "References quarantined Pokemon IDs."
-    },
-    {
-      "from": "/guides/how-to-use-security-cameras",
-      "currentAction": "NOINDEX",
-      "proposedAction": "MANUAL_REVIEW",
-      "redirectTo": null,
-      "reason": "Fails guide status or review-date gate."
-    },
-    {
-      "from": "/guides/shiny-hunting",
       "currentAction": "NOINDEX",
       "proposedAction": "MANUAL_REVIEW",
       "redirectTo": null,

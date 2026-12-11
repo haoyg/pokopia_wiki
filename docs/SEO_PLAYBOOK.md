@@ -19,7 +19,7 @@ The site was not suffering from a keyword problem. It was suffering from an
 
 | Symptom | Real cause | Fix now in place |
 | --- | --- | --- |
-| Pages exist but never rank | 107 of 147 guides were quarantined (`noindex`, planning drafts, or near-verbatim copies). Google sees a large site with almost nothing indexable. | Fail-closed gate (`src/lib/indexing.ts`) + the release scripts. 70 guides are indexable now. |
+| Pages exist but never rank | 107 of 147 guides were quarantined (`noindex`, planning drafts, or near-verbatim copies). Google sees a large site with almost nothing indexable. | Fail-closed gate (`src/lib/indexing.ts`) + the release scripts. 81 guides are indexable now, and no near-verbatim copy is left in the set. |
 | Search console shows the right pages but no impressions | Titles and descriptions were missing or duplicated, and several pages targeted the same query (`pokopia` was used as a `seo_keyword` by more than one page), so Google picked one and dropped the rest. | One long-tail query per page, enforced by the cannibalization check. |
 | "Related" recommendations were empty or wrong | The internal link graph was built on `pkm###` records that are quarantined, so indexable pages linked to pages that cannot be indexed. | Indexable guides link the verified Pokédex (`related_pokedex`) and sibling guides that share a source URL. |
 | Crawlers wasted budget | The sitemap and the exported HTML disagreed about what was indexable. | The sitemap is generated from the same gate as the pages, and `check:postbuild` fails on any mismatch. |
@@ -197,13 +197,14 @@ the date into the past - fix the record.
 
 ## 5. What to work on next, and in what order
 
-`npm run audit:content` writes `reports/content-inventory.json` (269 URLs:
-70 indexed, 199 noindex) and `reports/url-migration-manifest.json`.
+`npm run audit:content` writes `reports/content-inventory.json` (268 URLs:
+81 indexed, 187 noindex) and `reports/url-migration-manifest.json`.
 
-1. **Finish the indexable set first.** Roughly 12 guides are near-verbatim
-   copies of community articles and roughly 47 are "Editorial planning guide"
-   records. Each one has to be rewritten from a fetched source, not paraphrased
-   from the copy already in the repo.
+1. **Finish the indexable set first.** No near-verbatim copy is left in the
+   set: every one has been rewritten from a fetched source or retired with a
+   301 to an indexable guide. The 47 "Editorial planning guide" records are
+   the only quarantined guides now, and each one has to be rewritten from a
+   fetched source, not paraphrased from the copy already in the repo.
 2. **Then the database pages.** The `/wiki/*` Pokédex, habitat and recipe pages
    are quarantined. Publishing them is what unlocks `/pokedex/<slug>/` scale
    (16 pages in the sitemap today, 300 verified records available) and the

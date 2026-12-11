@@ -258,6 +258,44 @@ JSON, so the evidence trail can be re-checked at any time:
   the event page does give them, so the earlier sentence was replaced rather
   than left in place, and the two community sources now sit side by side in
   the record.
+- `scripts/rewrite-guides-batch-specialty-and-lost-items.js` - the Bulldoze
+  specialty guide, the Gold Teeth guide and the Portal Pod guide, written from
+  the community specialty pages, the Appraise specialty page, the Hitmonchan
+  Pokedex entry, the Onix guide, the ancient items guide, the crafting list
+  and the items catalogue, all read on December 11, 2026. The Bulldoze page
+  lists the twenty Pokemon that carry the specialty, the Gold Teeth page
+  states that the teeth are identified by appraising a large lost item, and
+  the Portal Pod page gives the Pokemetal and Rare Pokemetal recipe together
+  with the four documented Rare Pokemetal routes.
+- `scripts/rewrite-guides-batch-dlc-items-and-habitats.js` - the special rocks
+  guide, the Waterwheel Spot habitat guide, the Bobbing Inkay item guide and
+  the ocean door guide, written from the community item catalogue, the Onix
+  guide, the Waterwheel Spot and Fun Mud Play habitat pages, the Inkay Pokedex
+  entry, the crafting list, the walkthrough and the Bubbly Basin habitats
+  guide, all read on December 11, 2026. The Heat, Icy, Smooth and Damp Rocks
+  are given as Gimmighoul trades, the Waterwheel Spot as a habitat recipe
+  that draws Prinplup and Empoleon, and the ocean door page keeps the
+  catalogue name Stardust Rock apart from the crafting list name
+  Star-spotted rock.
+- `scripts/rewrite-guides-batch-pearls-cameras-codes-shiny.js` - the Sparkling
+  Pearl guide, the Security camera guide, the showcase island code guide and
+  the shiny hunting guide, written from the community item catalogue, the
+  Polish specialty page, the crafting list, the Starmie Doll, materials,
+  walkthrough, Bubbly Basin habitats, 3D Printer, developer island, public
+  island code, overview and favorites pages, together with Nintendo's own
+  multiplayer article and the official Discover page, all read on
+  December 11, 2026. The pearl page follows the catalogue names Dirty Pearl
+  and Sparkling Pearl and keeps the crafting list name Shiny pearl apart from
+  them, the camera page publishes only what the catalogue records and states
+  that no readable source documents a live feed or a price, the island code
+  page uses the address Nintendo publishes and marks the expired addresses,
+  and the shiny page states that the game has no random shiny system.
+- `scripts/retire-camera-placement-guide.js` -
+  `camera-placement-afk-monitoring-harvest-timing` retired with a 301 to the
+  rewritten security camera guide. The retired copy asserted a live feed, a
+  camera app in the Pokedex menu, angle and zoom controls, spawn
+  notifications, an away-from-island harvesting bonus and a price of 100 Life
+  Coins, and none of that could be traced to a readable source.
 
 Review dates are calendar days, not instants. `verified_at` and `updated_at`
 are written as `YYYY-MM-DD`, and `scripts/lib/dates.js` compares them in the
