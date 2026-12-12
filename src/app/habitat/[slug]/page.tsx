@@ -166,6 +166,8 @@ export default async function HabitatDetailPage({ params }: PageProps) {
               The Habitat Dex lists {habitat.pokemon_count}{' '}
               {habitat.pokemon_count === 1 ? 'Pokémon' : 'Pokémon'} for this habitat. Each one is
               shown with the map locations the record gives and the rarity label the record prints.
+              The <Link href="/guides/pokemon-time-and-weather-windows/">time and weather guide</Link>{' '}
+              lists every Pokémon the reference records with a restricted window.
             </p>
             <div className="habitat-spawn-grid">
               {habitat.pokemon.map((entry) => (

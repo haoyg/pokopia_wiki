@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-12T17:10:00.939Z",
+  "generatedAt": "2026-12-12T17:15:23.303Z",
   "summary": {
-    "total": 356,
+    "total": 357,
     "byType": {
       "habitat": 275,
-      "guide": 81
+      "guide": 82
     },
-    "KEEP_INDEXED": 356
+    "KEEP_INDEXED": 357
   },
   "rows": [
     {
@@ -3209,6 +3209,15 @@
       "type": "guide",
       "id": "guid180",
       "title": "Zorua Hide-and-Sneak Contest in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/pokemon-time-and-weather-windows",
+      "type": "guide",
+      "id": "guid181",
+      "title": "Pokemon Time and Weather Windows in Pokemon Pokopia",
       "currentAction": "KEEP_INDEXED",
       "nextAction": "MONITOR",
       "reason": "Passes current guide publishing gate."

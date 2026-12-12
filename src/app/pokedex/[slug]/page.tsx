@@ -218,7 +218,9 @@ export default async function PokedexDetailPage({ params }: PageProps) {
                   A window is the restriction the reference prints, not a promise that the Pokémon
                   appears then: no source publishes a spawn rate for it. The{' '}
                   <Link href="/habitat/">habitat index</Link> lists every habitat with its own page,
-                  and the <Link href="/tools/habitat-planner/">habitat planner</Link> searches the same
+                  the <Link href="/guides/pokemon-time-and-weather-windows/">time and weather guide</Link>{' '}
+                  lists every Pokémon with a restricted window, and the{' '}
+                  <Link href="/tools/habitat-planner/">habitat planner</Link> searches the same
                   records.
                 </p>
               </>
