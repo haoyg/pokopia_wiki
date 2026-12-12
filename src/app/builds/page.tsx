@@ -79,7 +79,7 @@ export default function BuildsPage() {
             <strong>Progression build</strong>
             <p>Use this path when the goal is safer unlocks, cleaner habitat scouting, and fewer wasted recipe attempts.</p>
             <div>
-              <a href="/guides/best-starter-pokemon/">Starter guide</a>
+              <a href="/guides/how-to-get-all-pokemon/">Pokemon guide</a>
               <a href="/tools/team-builder/">Team Builder</a>
               <a href="/wiki/pokemon/">Pokemon database</a>
             </div>
@@ -88,7 +88,7 @@ export default function BuildsPage() {
             <strong>Farming build</strong>
             <p>Use this path when the route already works and the next question is how to repeat rare checks more efficiently.</p>
             <div>
-              <a href="/guides/fast-farming-rare-pokemon/">Rare farming</a>
+              <a href="/guides/shiny-hunting/">Rare variants</a>
               <a href="/tools/habitat-planner/">Habitat Planner</a>
               <a href="/tools/recipe-calculator/">Recipe Calculator</a>
             </div>
@@ -97,7 +97,7 @@ export default function BuildsPage() {
             <strong>Hard route build</strong>
             <p>Use this path when damage alone is not enough and the route needs survival, timing, and role coverage.</p>
             <div>
-              <a href="/guides/best-defense-team-pokopia/">Defense guide</a>
+              <a href="/guides/comfortable-pokemon-spaces-guide/">Comfortable spaces</a>
               <a href="/wiki/habitat/">Habitat index</a>
               <a href="/tier-list/">Priority index</a>
             </div>

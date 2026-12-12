@@ -19,7 +19,7 @@ const routeSteps = [
     text: 'Do not start by asking which recipe is strongest. Start by naming the problem: rare checks, boss damage, route speed, survival, or emergency recovery.',
     links: [
       { label: 'Recipe Calculator', href: '/tools/recipe-calculator/' },
-      { label: 'Complete Recipe List', href: '/guides/complete-recipe-list/' },
+      { label: 'How to Craft Every Item', href: '/guides/how-to-craft-all-recipes/' },
       { label: 'All Recipes', href: '/wiki/recipe/' },
     ],
   },

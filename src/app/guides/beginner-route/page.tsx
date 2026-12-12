@@ -18,7 +18,7 @@ const routeSteps = [
     title: 'Pick a forgiving starter role',
     text: 'Start with a Pokemon that makes the first route stable. Bulbin is the safe defender route, Aquap teaches support timing, and Pikafire is better saved for players who already know they want early fire pressure.',
     links: [
-      { label: 'Best Starter Pokemon', href: '/guides/best-starter-pokemon/' },
+      { label: 'How to Befriend Every Pokemon', href: '/guides/how-to-get-all-pokemon/' },
       { label: 'Bulbin', href: '/wiki/pokemon/pkm002/' },
       { label: 'Aquap', href: '/wiki/pokemon/pkm004/' },
     ],
@@ -45,7 +45,7 @@ const routeSteps = [
     title: 'Only push Volcanic Cave after the basics are stable',
     text: 'Volcanic Cave is useful, but it should not be the first serious test. Enter it when the team has a clear damage plan, a matching recipe, and a reason to farm its fire-side materials.',
     links: [
-      { label: 'How to Unlock Volcanic Cave', href: '/guides/how-to-unlock-volcanic-cave/' },
+      { label: 'Pokedex and Habitat Guide', href: '/guides/pokedex-and-habitat-dex-guide/' },
       { label: 'Volcanic Cave', href: '/wiki/habitat/hab001/' },
       { label: 'Fire Boost', href: '/wiki/recipe/rec002/' },
     ],

@@ -22,7 +22,7 @@ const goals = [
     preferredRoles: ['Defender', 'Attacker', 'Support', 'Speedster'],
     preferredTypes: ['Grass', 'Water', 'Fire', 'Electric'],
     recipeId: 'rec004',
-    guideKeyword: 'starter',
+    guideKeyword: 'habitat',
   },
   {
     id: 'boss',
@@ -31,7 +31,7 @@ const goals = [
     preferredRoles: ['Attacker', 'Tank', 'Defender', 'Support'],
     preferredTypes: ['Fire', 'Dragon', 'Electric', 'Steel'],
     recipeId: 'rec011',
-    guideKeyword: 'fire',
+    guideKeyword: 'legendary',
   },
   {
     id: 'rare-farming',
@@ -49,7 +49,7 @@ const goals = [
     preferredRoles: ['Defender', 'Support', 'Speedster', 'Attacker'],
     preferredTypes: ['Grass', 'Water', 'Normal', 'Electric'],
     recipeId: 'rec009',
-    guideKeyword: 'leveling',
+    guideKeyword: 'daily',
   },
   {
     id: 'speed',
@@ -58,7 +58,7 @@ const goals = [
     preferredRoles: ['Speedster', 'Attacker', 'Support', 'Assassin'],
     preferredTypes: ['Electric', 'Flying', 'Fire', 'Water'],
     recipeId: 'rec003',
-    guideKeyword: 'speed',
+    guideKeyword: 'unlock',
   },
 ]
 

@@ -42,7 +42,7 @@ const tips = [
     body: 'Each Pokemon has a documented favorite food that significantly increases its spawn and encounter rate when used as a lure. Guessing based on type or appearance leads to wasted ingredients and failed spawns. The Pokemon database on this wiki lists favorite food for every entry, along with the habitat and conditions where that Pokemon can appear. Before entering any habitat, check which Pokemon you want to encounter and bring their preferred lure. This is especially important for uncommon and rare tiers, where the difference between using the right food and the wrong food can be the difference between a spawn and an empty session.',
     links: [
       { label: 'Pokemon Database', href: '/wiki/pokemon/' },
-      { label: 'Recipe List', href: '/guides/complete-recipe-list/' },
+      { label: 'How to Craft Every Item', href: '/guides/how-to-craft-all-recipes/' },
     ],
   },
   {

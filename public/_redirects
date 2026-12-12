@@ -26,8 +26,6 @@
 /news/new-pokemon-update-v15/ /news/pokopia-dive-update-how-to-unlock-dive/ 301
 /news/patch-notes-v143/ /guides/update-history/ 301
 /news/patch-notes-v144/ /guides/update-history/ 301
-/news/shadow-marsh-release/ /guides/how-to-unlock-shadow-marsh/ 301
-/news/thunder-arena-opening/ /guides/how-to-unlock-thunder-arena/ 301
 /news/new-player-guide/ /news/pokemon-pokopia-official-beginner-tips/ 301
 /news/community-submissions-open/ /community/ 301
 /news/top-10-popular-pokemon/ /tier-list/ 301
@@ -103,3 +101,23 @@
 # These pages answered a question that a published guide already
 # answers, and their figures could not be verified.
 /guides/camera-placement-afk-monitoring-harvest-timing/ /guides/how-to-use-security-cameras/ 301
+
+# Guides from the retired editorial-planning backlog that have a live equivalent.
+# Each of these pages described Pokémon, habitats or mechanics that are not in
+# the game, so they are sent to the indexable page that answers the same
+# question from verified records.
+/guides/fast-farming-rare-pokemon/ /guides/shiny-hunting/ 301
+/guides/best-fire-type-team/ /tier-list/ 301
+/guides/best-grass-types/ /tier-list/ 301
+/guides/dragon-type-guide/ /tier-list/ 301
+/guides/water-type-team-build/ /tier-list/ 301
+/guides/ghost-type-hunting/ /tier-list/ 301
+/guides/electric-speed-build/ /tier-list/ 301
+/guides/poison-type-team/ /tier-list/ 301
+/guides/steel-type-build/ /tier-list/ 301
+/guides/best-defense-team-pokopia/ /tier-list/ 301
+/guides/top-10-powerful-pokemon/ /tier-list/ 301
+/guides/best-habitat-type-pokopia/ /pokedex/ 301
+/guides/endgame-build-guide/ /guides/habitats-building/ 301
+/guides/legendary-locations-guide/ /guides/how-to-get-legendary-pokemon/ 301
+/guides/complete-recipe-list/ /guides/how-to-craft-all-recipes/ 301

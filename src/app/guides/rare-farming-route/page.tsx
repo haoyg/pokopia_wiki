@@ -18,7 +18,7 @@ const routeSteps = [
     title: 'Start with a repeatable rare check',
     text: 'Rare farming starts when the route is already known. Use Honey Cake or a low-cost setup for routine rare checks before spending legendary-tier recipe value.',
     links: [
-      { label: 'Fast Rare Farming', href: '/guides/fast-farming-rare-pokemon/' },
+      { label: 'Rare Variants', href: '/guides/shiny-hunting/' },
       { label: 'Honey Cake', href: '/wiki/recipe/rec001/' },
       { label: 'Spawn Tracker', href: '/tools/spawn-tracker/' },
     ],
@@ -47,7 +47,7 @@ const routeSteps = [
     links: [
       { label: 'Habitat Planner', href: '/tools/habitat-planner/' },
       { label: 'Team Builder', href: '/tools/team-builder/' },
-      { label: 'Shadow Marsh Guide', href: '/guides/shadow-marsh-guide/' },
+      { label: 'How to Befriend Every Pokemon', href: '/guides/how-to-get-all-pokemon/' },
     ],
   },
 ]
