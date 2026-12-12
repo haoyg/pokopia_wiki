@@ -4,10 +4,10 @@ export const dynamic = 'force-static'
 import newsData from '@/data/news.json'
 import guidesData from '@/data/guides.json'
 import officialData from '@/data/official.json'
-import { habitatRecords } from '@/lib/databaseRecords'
+import { publishedHabitatDetails } from '@/lib/habitatPublishing'
 import { BASE_URL } from '@/lib/site'
 import { parseReviewDate } from '@/lib/dates'
-import { isIndexableDatabaseEntry, isIndexableGuide } from '@/lib/indexing'
+import { isIndexableGuide } from '@/lib/indexing'
 import { publishedPokedexDetails } from '@/lib/pokedexPublishing'
 import { publishedTagGroups } from '@/lib/pokedexTags'
 
@@ -20,6 +20,7 @@ const REDIRECTED_NEWS_SLUGS = new Set([
 const staticPages = [
   { url: '/', priority: 1.0, changefreq: 'daily', lastModified: POKEDEX_REVIEWED_AT },
   { url: '/pokedex/', priority: 0.92, changefreq: 'weekly', lastModified: POKEDEX_REVIEWED_AT },
+  { url: '/habitat/', priority: 0.78, changefreq: 'weekly' },
   { url: '/official/', priority: 0.9, changefreq: 'weekly' },
   { url: '/news/', priority: 0.85, changefreq: 'weekly' },
   { url: '/news/weekly-event-tracker/', priority: 0.76, changefreq: 'weekly' },
@@ -119,22 +120,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })
   })
 
-  // The Pokémon and recipe datasets were retired: they held records for
-  // Pokémon, habitats and recipes that are not in the game. The habitat
-  // records that remain are listed here only once a record carries the
-  // evidence the indexing gate asks for.
-  const databaseCollections = [
-    { entries: habitatRecords, path: '/wiki/habitat', priority: 0.6 },
-  ]
-
-  databaseCollections.forEach(({ entries: databaseEntries, path: basePath, priority }) => {
-    databaseEntries.filter(isIndexableDatabaseEntry).forEach((entry) => {
-      addEntry({
-        url: `${BASE_URL}${basePath}/${entry.id}/`,
-        lastModified: reviewedDate(entry.updated_at),
-        changeFrequency: 'monthly',
-        priority,
-      })
+  // The habitat pages read from the community Habitat Dex. Each one carries
+  // its own source, review date and verification status, so each one can be
+  // indexed.
+  publishedHabitatDetails.forEach((habitat) => {
+    addEntry({
+      url: `${BASE_URL}/habitat/${habitat.slug}/`,
+      lastModified: reviewedDate(habitat.reviewed_at),
+      changeFrequency: 'monthly',
+      priority: 0.62,
     })
   })
 

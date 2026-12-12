@@ -32,13 +32,22 @@ function databaseRows(type, route, records) {
 }
 
 const pokemon = readJson('src/data/pokemon.json')
-const habitats = readJson('src/data/habitats.json')
+const habitatDetails = readJson('src/data/habitat-details.json')
 const recipes = readJson('src/data/recipes.json')
 const guides = readJson('src/data/guides.json')
 
 const rows = [
   ...databaseRows('pokemon', '/wiki/pokemon', pokemon),
-  ...databaseRows('habitat', '/wiki/habitat', habitats),
+  ...Object.values(habitatDetails.records || {}).map((habitat) => ({
+    url: `/habitat/${habitat.slug}`,
+    type: 'habitat',
+    id: habitat.slug,
+    title: habitat.name,
+    currentAction: 'KEEP_INDEXED',
+    nextAction: 'MONITOR',
+    reason:
+      'Read from the community Habitat Dex page for this habitat, with a review date and a source URL.',
+  })),
   ...databaseRows('recipe', '/wiki/recipe', recipes),
   ...guides.map((guide) => {
     const quarantinedReference = hasQuarantinedPokemonReference(guide.related_pokemon)

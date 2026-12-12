@@ -1,455 +1,2488 @@
 {
-  "generatedAt": "2026-12-12T16:29:47.721Z",
+  "generatedAt": "2026-12-12T17:04:43.916Z",
   "summary": {
-    "total": 130,
+    "total": 356,
     "byType": {
-      "habitat": 49,
+      "habitat": 275,
       "guide": 81
     },
-    "NOINDEX": 49,
-    "KEEP_INDEXED": 81
+    "KEEP_INDEXED": 356
   },
   "rows": [
     {
-      "url": "/wiki/habitat/hab021",
+      "url": "/habitat/tall-grass",
       "type": "habitat",
-      "id": "hab021",
+      "id": "tall-grass",
+      "title": "Tall Grass",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/basin-tall-grass",
+      "type": "habitat",
+      "id": "basin-tall-grass",
+      "title": "Basin tall grass",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/stylish-flower-bed",
+      "type": "habitat",
+      "id": "stylish-flower-bed",
+      "title": "Stylish flower bed",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/yellow-carpet",
+      "type": "habitat",
+      "id": "yellow-carpet",
+      "title": "Yellow carpet",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/tree-shaded-tall-grass",
+      "type": "habitat",
+      "id": "tree-shaded-tall-grass",
       "title": "Tree-shaded tall grass",
-      "currentAction": "NOINDEX",
-      "nextAction": "VERIFY_THEN_301_OR_410",
-      "reason": "Missing publishable verification status, verification date, or accessible evidence URL."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
     },
     {
-      "url": "/wiki/habitat/hab022",
+      "url": "/habitat/basin-tall-grass-and-coral",
       "type": "habitat",
-      "id": "hab022",
-      "title": "Boulder-shaded tall grass",
-      "currentAction": "NOINDEX",
-      "nextAction": "VERIFY_THEN_301_OR_410",
-      "reason": "Missing publishable verification status, verification date, or accessible evidence URL."
+      "id": "basin-tall-grass-and-coral",
+      "title": "Basin tall grass and coral",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
     },
     {
-      "url": "/wiki/habitat/hab023",
+      "url": "/habitat/tree-shaded-stylish-flower-bed",
       "type": "habitat",
-      "id": "hab023",
+      "id": "tree-shaded-stylish-flower-bed",
+      "title": "Tree-shaded stylish flower bed",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/field-trip-friends",
+      "type": "habitat",
+      "id": "field-trip-friends",
+      "title": "Field-trip friends",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/boulder-shaded-tall-grass",
+      "type": "habitat",
+      "id": "boulder-shaded-tall-grass",
+      "title": "Boulder-shaded Tall Grass",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/swaying-flower-bed",
+      "type": "habitat",
+      "id": "swaying-flower-bed",
+      "title": "Swaying flower bed",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/hydrated-stylish-flowers",
+      "type": "habitat",
+      "id": "hydrated-stylish-flowers",
+      "title": "Hydrated stylish flowers",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/dandelion-lunchtime",
+      "type": "habitat",
+      "id": "dandelion-lunchtime",
+      "title": "Dandelion lunchtime",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/hydrated-tall-grass",
+      "type": "habitat",
+      "id": "hydrated-tall-grass",
       "title": "Hydrated tall grass",
-      "currentAction": "NOINDEX",
-      "nextAction": "VERIFY_THEN_301_OR_410",
-      "reason": "Missing publishable verification status, verification date, or accessible evidence URL."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
     },
     {
-      "url": "/wiki/habitat/hab024",
+      "url": "/habitat/swaying-flower-bed-and-coral",
       "type": "habitat",
-      "id": "hab024",
-      "title": "Seaside tall grass",
-      "currentAction": "NOINDEX",
-      "nextAction": "VERIFY_THEN_301_OR_410",
-      "reason": "Missing publishable verification status, verification date, or accessible evidence URL."
+      "id": "swaying-flower-bed-and-coral",
+      "title": "Swaying flower bed and coral",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
     },
     {
-      "url": "/wiki/habitat/hab025",
+      "url": "/habitat/flowery-concert",
       "type": "habitat",
-      "id": "hab025",
+      "id": "flowery-concert",
+      "title": "Flowery concert",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/treasure-hunting-set",
+      "type": "habitat",
+      "id": "treasure-hunting-set",
+      "title": "Treasure-hunting set",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/seaside-tall-grass",
+      "type": "habitat",
+      "id": "seaside-tall-grass",
+      "title": "Seaside Tall Grass",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/swaying-flower-bed-and-seaweed",
+      "type": "habitat",
+      "id": "swaying-flower-bed-and-seaweed",
+      "title": "Swaying flower bed and seaweed",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/ready-for-night-night",
+      "type": "habitat",
+      "id": "ready-for-night-night",
+      "title": "Ready for night-night",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/surrounded-by-stars",
+      "type": "habitat",
+      "id": "surrounded-by-stars",
+      "title": "Surrounded by stars",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/elevated-tall-grass",
+      "type": "habitat",
+      "id": "elevated-tall-grass",
       "title": "Elevated tall grass",
-      "currentAction": "NOINDEX",
-      "nextAction": "VERIFY_THEN_301_OR_410",
-      "reason": "Missing publishable verification status, verification date, or accessible evidence URL."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
     },
     {
-      "url": "/wiki/habitat/hab026",
+      "url": "/habitat/seaweed-and-netting",
       "type": "habitat",
-      "id": "hab026",
+      "id": "seaweed-and-netting",
+      "title": "Seaweed and netting",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/breezy-relaxation-zone",
+      "type": "habitat",
+      "id": "breezy-relaxation-zone",
+      "title": "Breezy relaxation zone",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/exciting-beach",
+      "type": "habitat",
+      "id": "exciting-beach",
+      "title": "Exciting beach",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/illuminated-tall-grass",
+      "type": "habitat",
+      "id": "illuminated-tall-grass",
       "title": "Illuminated tall grass",
-      "currentAction": "NOINDEX",
-      "nextAction": "VERIFY_THEN_301_OR_410",
-      "reason": "Missing publishable verification status, verification date, or accessible evidence URL."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
     },
     {
-      "url": "/wiki/habitat/hab027",
+      "url": "/habitat/coral-congregation",
       "type": "habitat",
-      "id": "hab027",
+      "id": "coral-congregation",
+      "title": "Coral congregation",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/accessory-shop",
+      "type": "habitat",
+      "id": "accessory-shop",
+      "title": "Accessory shop",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/marine-leisure-activities",
+      "type": "habitat",
+      "id": "marine-leisure-activities",
+      "title": "Marine leisure activities",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/pretty-flower-bed",
+      "type": "habitat",
+      "id": "pretty-flower-bed",
       "title": "Pretty flower bed",
-      "currentAction": "NOINDEX",
-      "nextAction": "VERIFY_THEN_301_OR_410",
-      "reason": "Missing publishable verification status, verification date, or accessible evidence URL."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
     },
     {
-      "url": "/wiki/habitat/hab028",
+      "url": "/habitat/sandy-basin-tall-grass",
       "type": "habitat",
-      "id": "hab028",
+      "id": "sandy-basin-tall-grass",
+      "title": "Sandy basin tall grass",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/all-grown-up-makeup-stand",
+      "type": "habitat",
+      "id": "all-grown-up-makeup-stand",
+      "title": "All-grown-up makeup stand",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/give-me-something-good-to-eat",
+      "type": "habitat",
+      "id": "give-me-something-good-to-eat",
+      "title": "Give me something good to eat",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/tree-shaded-flower-bed",
+      "type": "habitat",
+      "id": "tree-shaded-flower-bed",
       "title": "Tree-shaded flower bed",
-      "currentAction": "NOINDEX",
-      "nextAction": "VERIFY_THEN_301_OR_410",
-      "reason": "Missing publishable verification status, verification date, or accessible evidence URL."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
     },
     {
-      "url": "/wiki/habitat/hab029",
+      "url": "/habitat/sandy-digging-spot",
       "type": "habitat",
-      "id": "hab029",
+      "id": "sandy-digging-spot",
+      "title": "Sandy digging spot",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/fitting-room-and-clothes",
+      "type": "habitat",
+      "id": "fitting-room-and-clothes",
+      "title": "Fitting room and clothes",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/creepy-pumpkins",
+      "type": "habitat",
+      "id": "creepy-pumpkins",
+      "title": "Creepy pumpkins",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/hydrated-flower-bed",
+      "type": "habitat",
+      "id": "hydrated-flower-bed",
       "title": "Hydrated flower bed",
-      "currentAction": "NOINDEX",
-      "nextAction": "VERIFY_THEN_301_OR_410",
-      "reason": "Missing publishable verification status, verification date, or accessible evidence URL."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
     },
     {
-      "url": "/wiki/habitat/hab030",
+      "url": "/habitat/sandy-speech",
       "type": "habitat",
-      "id": "hab030",
-      "title": "Field of flowers",
-      "currentAction": "NOINDEX",
-      "nextAction": "VERIFY_THEN_301_OR_410",
-      "reason": "Missing publishable verification status, verification date, or accessible evidence URL."
+      "id": "sandy-speech",
+      "title": "Sandy speech",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
     },
     {
-      "url": "/wiki/habitat/hab031",
+      "url": "/habitat/heart-photo-spot",
       "type": "habitat",
-      "id": "hab031",
+      "id": "heart-photo-spot",
+      "title": "Heart photo spot",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/abundant-apples",
+      "type": "habitat",
+      "id": "abundant-apples",
+      "title": "Abundant apples",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/field-of-flowers",
+      "type": "habitat",
+      "id": "field-of-flowers",
+      "title": "Field of Flowers",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/biteable-punching-bag",
+      "type": "habitat",
+      "id": "biteable-punching-bag",
+      "title": "Biteable punching bag",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/squeezy-horn-train-tracks",
+      "type": "habitat",
+      "id": "squeezy-horn-train-tracks",
+      "title": "Squeezy-horn train tracks",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/sweet-apple-pie",
+      "type": "habitat",
+      "id": "sweet-apple-pie",
+      "title": "Sweet apple pie",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/elevated-flower-bed",
+      "type": "habitat",
+      "id": "elevated-flower-bed",
       "title": "Elevated flower bed",
-      "currentAction": "NOINDEX",
-      "nextAction": "VERIFY_THEN_301_OR_410",
-      "reason": "Missing publishable verification status, verification date, or accessible evidence URL."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
     },
     {
-      "url": "/wiki/habitat/hab032",
+      "url": "/habitat/marine-mossy-rest-spot",
       "type": "habitat",
-      "id": "hab032",
+      "id": "marine-mossy-rest-spot",
+      "title": "Marine mossy rest spot",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/fluffy-playtime",
+      "type": "habitat",
+      "id": "fluffy-playtime",
+      "title": "Fluffy playtime",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/apple-kitchen",
+      "type": "habitat",
+      "id": "apple-kitchen",
+      "title": "Apple kitchen",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/grave-with-flowers",
+      "type": "habitat",
+      "id": "grave-with-flowers",
       "title": "Grave with flowers",
-      "currentAction": "NOINDEX",
-      "nextAction": "VERIFY_THEN_301_OR_410",
-      "reason": "Missing publishable verification status, verification date, or accessible evidence URL."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
     },
     {
-      "url": "/wiki/habitat/hab033",
+      "url": "/habitat/molten-mossy-rest-spot",
       "type": "habitat",
-      "id": "hab033",
+      "id": "molten-mossy-rest-spot",
+      "title": "Molten mossy rest spot",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/balloon-art-display",
+      "type": "habitat",
+      "id": "balloon-art-display",
+      "title": "Balloon art display",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/present-delivery",
+      "type": "habitat",
+      "id": "present-delivery",
+      "title": "Present delivery",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/flower-garden",
+      "type": "habitat",
+      "id": "flower-garden",
       "title": "Flower garden",
-      "currentAction": "NOINDEX",
-      "nextAction": "VERIFY_THEN_301_OR_410",
-      "reason": "Missing publishable verification status, verification date, or accessible evidence URL."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
     },
     {
-      "url": "/wiki/habitat/hab034",
+      "url": "/habitat/creepy-chimney-rocks",
       "type": "habitat",
-      "id": "hab034",
-      "title": "Fresh veggie field",
-      "currentAction": "NOINDEX",
-      "nextAction": "VERIFY_THEN_301_OR_410",
-      "reason": "Missing publishable verification status, verification date, or accessible evidence URL."
+      "id": "creepy-chimney-rocks",
+      "title": "Creepy chimney rocks",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
     },
     {
-      "url": "/wiki/habitat/hab035",
+      "url": "/habitat/accessory-exhibition",
       "type": "habitat",
-      "id": "hab035",
+      "id": "accessory-exhibition",
+      "title": "Accessory exhibition",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/fresh-veggie-field",
+      "type": "habitat",
+      "id": "fresh-veggie-field",
+      "title": "Fresh Veggie Field",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/chimney-rocks-dig-site",
+      "type": "habitat",
+      "id": "chimney-rocks-dig-site",
+      "title": "Chimney rocks dig site",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/mysterious-magic-show",
+      "type": "habitat",
+      "id": "mysterious-magic-show",
+      "title": "Mysterious magic show",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/riding-warm-updrafts",
+      "type": "habitat",
+      "id": "riding-warm-updrafts",
       "title": "Riding warm updrafts",
-      "currentAction": "NOINDEX",
-      "nextAction": "VERIFY_THEN_301_OR_410",
-      "reason": "Missing publishable verification status, verification date, or accessible evidence URL."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
     },
     {
-      "url": "/wiki/habitat/hab036",
+      "url": "/habitat/discarded-treasure",
       "type": "habitat",
-      "id": "hab036",
+      "id": "discarded-treasure",
+      "title": "Discarded treasure",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/wabi-sabi-zone",
+      "type": "habitat",
+      "id": "wabi-sabi-zone",
+      "title": "Wabi-sabi zone",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/campsite",
+      "type": "habitat",
+      "id": "campsite",
       "title": "Campsite",
-      "currentAction": "NOINDEX",
-      "nextAction": "VERIFY_THEN_301_OR_410",
-      "reason": "Missing publishable verification status, verification date, or accessible evidence URL."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
     },
     {
-      "url": "/wiki/habitat/hab037",
+      "url": "/habitat/playing-sailor",
       "type": "habitat",
-      "id": "hab037",
+      "id": "playing-sailor",
+      "title": "Playing sailor",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/sweets-overload",
+      "type": "habitat",
+      "id": "sweets-overload",
+      "title": "Sweets overload",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/training-waterfall",
+      "type": "habitat",
+      "id": "training-waterfall",
       "title": "Training waterfall",
-      "currentAction": "NOINDEX",
-      "nextAction": "VERIFY_THEN_301_OR_410",
-      "reason": "Missing publishable verification status, verification date, or accessible evidence URL."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
     },
     {
-      "url": "/wiki/habitat/hab038",
+      "url": "/habitat/treasure-chest-and-sparkling-jewels",
       "type": "habitat",
-      "id": "hab038",
+      "id": "treasure-chest-and-sparkling-jewels",
+      "title": "Treasure chest and sparkling jewels",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/tantalizing-dining-set",
+      "type": "habitat",
+      "id": "tantalizing-dining-set",
       "title": "Tantalizing dining set",
-      "currentAction": "NOINDEX",
-      "nextAction": "VERIFY_THEN_301_OR_410",
-      "reason": "Missing publishable verification status, verification date, or accessible evidence URL."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
     },
     {
-      "url": "/wiki/habitat/hab039",
+      "url": "/habitat/ocean-rest-spot",
       "type": "habitat",
-      "id": "hab039",
-      "title": "Picnic set",
-      "currentAction": "NOINDEX",
-      "nextAction": "VERIFY_THEN_301_OR_410",
-      "reason": "Missing publishable verification status, verification date, or accessible evidence URL."
+      "id": "ocean-rest-spot",
+      "title": "Ocean rest spot",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
     },
     {
-      "url": "/wiki/habitat/hab040",
+      "url": "/habitat/picnic-set",
       "type": "habitat",
-      "id": "hab040",
+      "id": "picnic-set",
+      "title": "Picnic Set",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/marine-shop",
+      "type": "habitat",
+      "id": "marine-shop",
+      "title": "Marine shop",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/flowery-table",
+      "type": "habitat",
+      "id": "flowery-table",
       "title": "Flowery table",
-      "currentAction": "NOINDEX",
-      "nextAction": "VERIFY_THEN_301_OR_410",
-      "reason": "Missing publishable verification status, verification date, or accessible evidence URL."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
     },
     {
-      "url": "/wiki/habitat/hab041",
+      "url": "/habitat/ocean-treasures",
       "type": "habitat",
-      "id": "hab041",
+      "id": "ocean-treasures",
+      "title": "Ocean treasures",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/bench-with-greenery",
+      "type": "habitat",
+      "id": "bench-with-greenery",
       "title": "Bench with greenery",
-      "currentAction": "NOINDEX",
-      "nextAction": "VERIFY_THEN_301_OR_410",
-      "reason": "Missing publishable verification status, verification date, or accessible evidence URL."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
     },
     {
-      "url": "/wiki/habitat/hab042",
+      "url": "/habitat/smoothie-making-spot",
       "type": "habitat",
-      "id": "hab042",
+      "id": "smoothie-making-spot",
+      "title": "Smoothie-making spot",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/illuminated-bench",
+      "type": "habitat",
+      "id": "illuminated-bench",
       "title": "Illuminated bench",
-      "currentAction": "NOINDEX",
-      "nextAction": "VERIFY_THEN_301_OR_410",
-      "reason": "Missing publishable verification status, verification date, or accessible evidence URL."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
     },
     {
-      "url": "/wiki/habitat/hab043",
+      "url": "/habitat/fluffy-relaxation",
       "type": "habitat",
-      "id": "hab043",
+      "id": "fluffy-relaxation",
+      "title": "Fluffy relaxation",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/exercise-resting-spot",
+      "type": "habitat",
+      "id": "exercise-resting-spot",
       "title": "Exercise resting spot",
-      "currentAction": "NOINDEX",
-      "nextAction": "VERIFY_THEN_301_OR_410",
-      "reason": "Missing publishable verification status, verification date, or accessible evidence URL."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
     },
     {
-      "url": "/wiki/habitat/hab044",
+      "url": "/habitat/canoe-dock",
       "type": "habitat",
-      "id": "hab044",
+      "id": "canoe-dock",
+      "title": "Canoe dock",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/urgent-care",
+      "type": "habitat",
+      "id": "urgent-care",
       "title": "Urgent Care",
-      "currentAction": "NOINDEX",
-      "nextAction": "VERIFY_THEN_301_OR_410",
-      "reason": "Missing publishable verification status, verification date, or accessible evidence URL."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
     },
     {
-      "url": "/wiki/habitat/hab045",
+      "url": "/habitat/muddy-playtime",
       "type": "habitat",
-      "id": "hab045",
+      "id": "muddy-playtime",
+      "title": "Muddy playtime",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/gym-first-aid",
+      "type": "habitat",
+      "id": "gym-first-aid",
       "title": "Gym first aid",
-      "currentAction": "NOINDEX",
-      "nextAction": "VERIFY_THEN_301_OR_410",
-      "reason": "Missing publishable verification status, verification date, or accessible evidence URL."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
     },
     {
-      "url": "/wiki/habitat/hab046",
+      "url": "/habitat/muddy-spa",
       "type": "habitat",
-      "id": "hab046",
+      "id": "muddy-spa",
+      "title": "Muddy spa",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/road-sign",
+      "type": "habitat",
+      "id": "road-sign",
       "title": "Road Sign",
-      "currentAction": "NOINDEX",
-      "nextAction": "VERIFY_THEN_301_OR_410",
-      "reason": "Missing publishable verification status, verification date, or accessible evidence URL."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
     },
     {
-      "url": "/wiki/habitat/hab047",
+      "url": "/habitat/topsy-turvy",
       "type": "habitat",
-      "id": "hab047",
+      "id": "topsy-turvy",
+      "title": "Topsy-turvy",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/large-luggage-carrier",
+      "type": "habitat",
+      "id": "large-luggage-carrier",
       "title": "Large luggage carrier",
-      "currentAction": "NOINDEX",
-      "nextAction": "VERIFY_THEN_301_OR_410",
-      "reason": "Missing publishable verification status, verification date, or accessible evidence URL."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
     },
     {
-      "url": "/wiki/habitat/hab048",
+      "url": "/habitat/bubbly-bathtub",
       "type": "habitat",
-      "id": "hab048",
+      "id": "bubbly-bathtub",
+      "title": "Bubbly bathtub",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/lumberjack-s-workplace",
+      "type": "habitat",
+      "id": "lumberjack-s-workplace",
       "title": "Lumberjack's workplace",
-      "currentAction": "NOINDEX",
-      "nextAction": "VERIFY_THEN_301_OR_410",
-      "reason": "Missing publishable verification status, verification date, or accessible evidence URL."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
     },
     {
-      "url": "/wiki/habitat/hab049",
+      "url": "/habitat/bubbly-stage",
       "type": "habitat",
-      "id": "hab049",
+      "id": "bubbly-stage",
+      "title": "Bubbly stage",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/bed-with-a-plush",
+      "type": "habitat",
+      "id": "bed-with-a-plush",
       "title": "Bed with a plush",
-      "currentAction": "NOINDEX",
-      "nextAction": "VERIFY_THEN_301_OR_410",
-      "reason": "Missing publishable verification status, verification date, or accessible evidence URL."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
     },
     {
-      "url": "/wiki/habitat/hab050",
+      "url": "/habitat/glowing-stage-for-three",
       "type": "habitat",
-      "id": "hab050",
+      "id": "glowing-stage-for-three",
+      "title": "Glowing stage for three",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/gently-lit-bed",
+      "type": "habitat",
+      "id": "gently-lit-bed",
       "title": "Gently lit bed",
-      "currentAction": "NOINDEX",
-      "nextAction": "VERIFY_THEN_301_OR_410",
-      "reason": "Missing publishable verification status, verification date, or accessible evidence URL."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
     },
     {
-      "url": "/wiki/habitat/hab051",
+      "url": "/habitat/elegant-concert",
       "type": "habitat",
-      "id": "hab051",
+      "id": "elegant-concert",
+      "title": "Elegant concert",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/grave-offering",
+      "type": "habitat",
+      "id": "grave-offering",
       "title": "Grave offering",
-      "currentAction": "NOINDEX",
-      "nextAction": "VERIFY_THEN_301_OR_410",
-      "reason": "Missing publishable verification status, verification date, or accessible evidence URL."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
     },
     {
-      "url": "/wiki/habitat/hab052",
+      "url": "/habitat/marine-teatime",
       "type": "habitat",
-      "id": "hab052",
+      "id": "marine-teatime",
+      "title": "Marine teatime",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/creepy-grave-offering",
+      "type": "habitat",
+      "id": "creepy-grave-offering",
       "title": "Creepy grave offering",
-      "currentAction": "NOINDEX",
-      "nextAction": "VERIFY_THEN_301_OR_410",
-      "reason": "Missing publishable verification status, verification date, or accessible evidence URL."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
     },
     {
-      "url": "/wiki/habitat/hab053",
+      "url": "/habitat/nostalgia-zone",
       "type": "habitat",
-      "id": "hab053",
+      "id": "nostalgia-zone",
+      "title": "Nostalgia zone",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/chansey-resting-area",
+      "type": "habitat",
+      "id": "chansey-resting-area",
       "title": "Chansey Resting area",
-      "currentAction": "NOINDEX",
-      "nextAction": "VERIFY_THEN_301_OR_410",
-      "reason": "Missing publishable verification status, verification date, or accessible evidence URL."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
     },
     {
-      "url": "/wiki/habitat/hab054",
+      "url": "/habitat/marine-makeup-stand",
       "type": "habitat",
-      "id": "hab054",
+      "id": "marine-makeup-stand",
+      "title": "Marine makeup stand",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/irresistible-scent-and-glow",
+      "type": "habitat",
+      "id": "irresistible-scent-and-glow",
       "title": "Irresistible scent and glow",
-      "currentAction": "NOINDEX",
-      "nextAction": "VERIFY_THEN_301_OR_410",
-      "reason": "Missing publishable verification status, verification date, or accessible evidence URL."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
     },
     {
-      "url": "/wiki/habitat/hab055",
+      "url": "/habitat/gorgeous-sleeping-area",
       "type": "habitat",
-      "id": "hab055",
+      "id": "gorgeous-sleeping-area",
+      "title": "Gorgeous Sleeping Area",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/floating-in-the-shade",
+      "type": "habitat",
+      "id": "floating-in-the-shade",
       "title": "Floating in the shade",
-      "currentAction": "NOINDEX",
-      "nextAction": "VERIFY_THEN_301_OR_410",
-      "reason": "Missing publishable verification status, verification date, or accessible evidence URL."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
     },
     {
-      "url": "/wiki/habitat/hab056",
+      "url": "/habitat/mermaid-s-gym",
       "type": "habitat",
-      "id": "hab056",
+      "id": "mermaid-s-gym",
+      "title": "Mermaid's Gym",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/smooth-tall-grass",
+      "type": "habitat",
+      "id": "smooth-tall-grass",
       "title": "Smooth tall grass",
-      "currentAction": "NOINDEX",
-      "nextAction": "VERIFY_THEN_301_OR_410",
-      "reason": "Missing publishable verification status, verification date, or accessible evidence URL."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
     },
     {
-      "url": "/wiki/habitat/hab057",
+      "url": "/habitat/factory-storage",
       "type": "habitat",
-      "id": "hab057",
+      "id": "factory-storage",
       "title": "Factory Storage",
-      "currentAction": "NOINDEX",
-      "nextAction": "VERIFY_THEN_301_OR_410",
-      "reason": "Missing publishable verification status, verification date, or accessible evidence URL."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
     },
     {
-      "url": "/wiki/habitat/hab058",
+      "url": "/habitat/luxury-chirp-chirp-meal",
       "type": "habitat",
-      "id": "hab058",
+      "id": "luxury-chirp-chirp-meal",
       "title": "Luxury chirp-chirp meal",
-      "currentAction": "NOINDEX",
-      "nextAction": "VERIFY_THEN_301_OR_410",
-      "reason": "Missing publishable verification status, verification date, or accessible evidence URL."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
     },
     {
-      "url": "/wiki/habitat/hab059",
+      "url": "/habitat/berry-feast-campsite",
       "type": "habitat",
-      "id": "hab059",
+      "id": "berry-feast-campsite",
       "title": "Berry-feast Campsite",
-      "currentAction": "NOINDEX",
-      "nextAction": "VERIFY_THEN_301_OR_410",
-      "reason": "Missing publishable verification status, verification date, or accessible evidence URL."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
     },
     {
-      "url": "/wiki/habitat/hab060",
+      "url": "/habitat/rain-dance-site",
       "type": "habitat",
-      "id": "hab060",
+      "id": "rain-dance-site",
       "title": "Rain Dance site",
-      "currentAction": "NOINDEX",
-      "nextAction": "VERIFY_THEN_301_OR_410",
-      "reason": "Missing publishable verification status, verification date, or accessible evidence URL."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
     },
     {
-      "url": "/wiki/habitat/hab061",
+      "url": "/habitat/sunny-day-site",
       "type": "habitat",
-      "id": "hab061",
+      "id": "sunny-day-site",
       "title": "Sunny Day site",
-      "currentAction": "NOINDEX",
-      "nextAction": "VERIFY_THEN_301_OR_410",
-      "reason": "Missing publishable verification status, verification date, or accessible evidence URL."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
     },
     {
-      "url": "/wiki/habitat/hab062",
+      "url": "/habitat/professor-s-treasure-trove",
       "type": "habitat",
-      "id": "hab062",
+      "id": "professor-s-treasure-trove",
       "title": "Professor's treasure trove",
-      "currentAction": "NOINDEX",
-      "nextAction": "VERIFY_THEN_301_OR_410",
-      "reason": "Missing publishable verification status, verification date, or accessible evidence URL."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
     },
     {
-      "url": "/wiki/habitat/hab063",
+      "url": "/habitat/cozy-log-handicrafts",
       "type": "habitat",
-      "id": "hab063",
-      "title": "Crazy log handicrafts",
-      "currentAction": "NOINDEX",
-      "nextAction": "VERIFY_THEN_301_OR_410",
-      "reason": "Missing publishable verification status, verification date, or accessible evidence URL."
+      "id": "cozy-log-handicrafts",
+      "title": "Cozy log handicrafts",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
     },
     {
-      "url": "/wiki/habitat/hab064",
+      "url": "/habitat/very-berry-space",
       "type": "habitat",
-      "id": "hab064",
+      "id": "very-berry-space",
       "title": "Very-berry space",
-      "currentAction": "NOINDEX",
-      "nextAction": "VERIFY_THEN_301_OR_410",
-      "reason": "Missing publishable verification status, verification date, or accessible evidence URL."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
     },
     {
-      "url": "/wiki/habitat/hab065",
+      "url": "/habitat/garden-terrace",
       "type": "habitat",
-      "id": "hab065",
+      "id": "garden-terrace",
       "title": "Garden Terrace",
-      "currentAction": "NOINDEX",
-      "nextAction": "VERIFY_THEN_301_OR_410",
-      "reason": "Missing publishable verification status, verification date, or accessible evidence URL."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
     },
     {
-      "url": "/wiki/habitat/hab066",
+      "url": "/habitat/tree-shaded-snoozing-snorlax",
       "type": "habitat",
-      "id": "hab066",
+      "id": "tree-shaded-snoozing-snorlax",
       "title": "Tree-shaded snoozing Snorlax",
-      "currentAction": "NOINDEX",
-      "nextAction": "VERIFY_THEN_301_OR_410",
-      "reason": "Missing publishable verification status, verification date, or accessible evidence URL."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
     },
     {
-      "url": "/wiki/habitat/hab067",
+      "url": "/habitat/good-old-fashioned-antiques",
       "type": "habitat",
-      "id": "hab067",
+      "id": "good-old-fashioned-antiques",
       "title": "Good old-fashioned antiques",
-      "currentAction": "NOINDEX",
-      "nextAction": "VERIFY_THEN_301_OR_410",
-      "reason": "Missing publishable verification status, verification date, or accessible evidence URL."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
     },
     {
-      "url": "/wiki/habitat/hab068",
+      "url": "/habitat/nothin-but-poke-balls",
       "type": "habitat",
-      "id": "hab068",
+      "id": "nothin-but-poke-balls",
       "title": "Nothin' but Poke Balls",
-      "currentAction": "NOINDEX",
-      "nextAction": "VERIFY_THEN_301_OR_410",
-      "reason": "Missing publishable verification status, verification date, or accessible evidence URL."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
     },
     {
-      "url": "/wiki/habitat/hab069",
+      "url": "/habitat/yellow-tall-grass",
       "type": "habitat",
-      "id": "hab069",
+      "id": "yellow-tall-grass",
       "title": "Yellow tall grass",
-      "currentAction": "NOINDEX",
-      "nextAction": "VERIFY_THEN_301_OR_410",
-      "reason": "Missing publishable verification status, verification date, or accessible evidence URL."
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/tree-shaded-yellow-tall-grass",
+      "type": "habitat",
+      "id": "tree-shaded-yellow-tall-grass",
+      "title": "Tree-shaded Yellow tall grass",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/elevated-yellow-tall-grass",
+      "type": "habitat",
+      "id": "elevated-yellow-tall-grass",
+      "title": "Elevated yellow tall grass",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/hydrated-yellow-tall-grass",
+      "type": "habitat",
+      "id": "hydrated-yellow-tall-grass",
+      "title": "Hydrated yellow tall grass",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/marshy-tall-grass",
+      "type": "habitat",
+      "id": "marshy-tall-grass",
+      "title": "Marshy tall grass",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/overgrowth-vending-machine",
+      "type": "habitat",
+      "id": "overgrowth-vending-machine",
+      "title": "Overgrowth vending machine",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/breezy-flower-bed",
+      "type": "habitat",
+      "id": "breezy-flower-bed",
+      "title": "Breezy flower bed",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/tropical-vibes",
+      "type": "habitat",
+      "id": "tropical-vibes",
+      "title": "Tropical vibes",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/windy-flower-bed",
+      "type": "habitat",
+      "id": "windy-flower-bed",
+      "title": "Windy Flower Bed",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/shaded-beach",
+      "type": "habitat",
+      "id": "shaded-beach",
+      "title": "Shaded beach",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/tropical-seaside",
+      "type": "habitat",
+      "id": "tropical-seaside",
+      "title": "Tropical seaside",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/resting-spot",
+      "type": "habitat",
+      "id": "resting-spot",
+      "title": "Resting spot",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/perpetual-mess",
+      "type": "habitat",
+      "id": "perpetual-mess",
+      "title": "Perpetual mess",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/trash-collection-site",
+      "type": "habitat",
+      "id": "trash-collection-site",
+      "title": "Trash collection site",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/trash-can-central",
+      "type": "habitat",
+      "id": "trash-can-central",
+      "title": "Trash can central",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/trash-disposal-site",
+      "type": "habitat",
+      "id": "trash-disposal-site",
+      "title": "Trash disposal site",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/park-bench",
+      "type": "habitat",
+      "id": "park-bench",
+      "title": "Park bench",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/tantalizing-restaurant",
+      "type": "habitat",
+      "id": "tantalizing-restaurant",
+      "title": "Tantalizing restaurant",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/tableside-delivery-cart",
+      "type": "habitat",
+      "id": "tableside-delivery-cart",
+      "title": "Tableside delivery cart",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/chirp-chirp-meal",
+      "type": "habitat",
+      "id": "chirp-chirp-meal",
+      "title": "Chirp-chirp meal",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/caf-space",
+      "type": "habitat",
+      "id": "caf-space",
+      "title": "Café space",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/beach-set",
+      "type": "habitat",
+      "id": "beach-set",
+      "title": "Beach Set",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/light-up-stage",
+      "type": "habitat",
+      "id": "light-up-stage",
+      "title": "Light-up stage",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/surprise-in-store",
+      "type": "habitat",
+      "id": "surprise-in-store",
+      "title": "Surprise in store",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/night-festival-venue",
+      "type": "habitat",
+      "id": "night-festival-venue",
+      "title": "Night festival venue",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/changing-area",
+      "type": "habitat",
+      "id": "changing-area",
+      "title": "Changing area",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/private-makeup-stand",
+      "type": "habitat",
+      "id": "private-makeup-stand",
+      "title": "Private makeup stand",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/knitting-station",
+      "type": "habitat",
+      "id": "knitting-station",
+      "title": "Knitting station",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/hot-spring-shower",
+      "type": "habitat",
+      "id": "hot-spring-shower",
+      "title": "Hot-spring shower",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/resort-meal-prep",
+      "type": "habitat",
+      "id": "resort-meal-prep",
+      "title": "Resort meal prep",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/all-packed-up",
+      "type": "habitat",
+      "id": "all-packed-up",
+      "title": "All packed up",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/full-recovery",
+      "type": "habitat",
+      "id": "full-recovery",
+      "title": "Full recovery",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/alarm-clock-sleep-zone",
+      "type": "habitat",
+      "id": "alarm-clock-sleep-zone",
+      "title": "Alarm clock sleep zone",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/vending-machine-break-area",
+      "type": "habitat",
+      "id": "vending-machine-break-area",
+      "title": "Vending machine break area",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/vending-machine-set",
+      "type": "habitat",
+      "id": "vending-machine-set",
+      "title": "Vending machine set",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/mini-game-corner",
+      "type": "habitat",
+      "id": "mini-game-corner",
+      "title": "Mini Game Corner",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/waterwheel-spot",
+      "type": "habitat",
+      "id": "waterwheel-spot",
+      "title": "Waterwheel Spot",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/furnace-spot",
+      "type": "habitat",
+      "id": "furnace-spot",
+      "title": "Furnace Spot",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/dock",
+      "type": "habitat",
+      "id": "dock",
+      "title": "Dock",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/spooky-study",
+      "type": "habitat",
+      "id": "spooky-study",
+      "title": "Spooky study",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/playing-pirate",
+      "type": "habitat",
+      "id": "playing-pirate",
+      "title": "Playing pirate",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/working-the-register",
+      "type": "habitat",
+      "id": "working-the-register",
+      "title": "Working the register",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/tiny-atelier",
+      "type": "habitat",
+      "id": "tiny-atelier",
+      "title": "Tiny Atelier",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/gourmet-s-altar",
+      "type": "habitat",
+      "id": "gourmet-s-altar",
+      "title": "Gourmet's altar",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/pikachu-space",
+      "type": "habitat",
+      "id": "pikachu-space",
+      "title": "Pikachu space",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/cuteness-overload",
+      "type": "habitat",
+      "id": "cuteness-overload",
+      "title": "Cuteness overload",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/welcoming-resort",
+      "type": "habitat",
+      "id": "welcoming-resort",
+      "title": "Welcoming resort",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/plain-life",
+      "type": "habitat",
+      "id": "plain-life",
+      "title": "Plain life",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/red-tall-grass",
+      "type": "habitat",
+      "id": "red-tall-grass",
+      "title": "Red tall grass",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/tree-shaded-red-tall-grass",
+      "type": "habitat",
+      "id": "tree-shaded-red-tall-grass",
+      "title": "Tree-shaded red tall grass",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/pointy-tree-shaded-rocky-tall-grass",
+      "type": "habitat",
+      "id": "pointy-tree-shaded-rocky-tall-grass",
+      "title": "Pointy tree-shaded rocky tall grass",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/hydrated-red-tall-grass",
+      "type": "habitat",
+      "id": "hydrated-red-tall-grass",
+      "title": "Hydrated red tall grass",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/elevated-red-tall-grass",
+      "type": "habitat",
+      "id": "elevated-red-tall-grass",
+      "title": "Elevated red tall grass",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/grassy-training-field",
+      "type": "habitat",
+      "id": "grassy-training-field",
+      "title": "Grassy training field",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/graceful-flower-bed",
+      "type": "habitat",
+      "id": "graceful-flower-bed",
+      "title": "Graceful flower bed",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/tree-shaded-graceful-flower-bed",
+      "type": "habitat",
+      "id": "tree-shaded-graceful-flower-bed",
+      "title": "Tree-shaded graceful flower bed",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/hydrated-graceful-flower-bed",
+      "type": "habitat",
+      "id": "hydrated-graceful-flower-bed",
+      "title": "Hydrated graceful flower bed",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/flower-garden-stump-stage",
+      "type": "habitat",
+      "id": "flower-garden-stump-stage",
+      "title": "Flower garden stump stage",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/toil-in-the-soil",
+      "type": "habitat",
+      "id": "toil-in-the-soil",
+      "title": "Toil in the soil",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/uplifting-duckweed",
+      "type": "habitat",
+      "id": "uplifting-duckweed",
+      "title": "Uplifting duckweed",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/mossy-rest-spot",
+      "type": "habitat",
+      "id": "mossy-rest-spot",
+      "title": "Mossy rest spot",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/mossy-boulder",
+      "type": "habitat",
+      "id": "mossy-boulder",
+      "title": "Mossy boulder",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/mossy-hot-spring",
+      "type": "habitat",
+      "id": "mossy-hot-spring",
+      "title": "Mossy hot spring",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/open-air-bath",
+      "type": "habitat",
+      "id": "open-air-bath",
+      "title": "Open-air bath",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/harmonious-hot-spring",
+      "type": "habitat",
+      "id": "harmonious-hot-spring",
+      "title": "Harmonious hot spring",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/piping-hot-lava",
+      "type": "habitat",
+      "id": "piping-hot-lava",
+      "title": "Piping-hot lava",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/digging-and-burning",
+      "type": "habitat",
+      "id": "digging-and-burning",
+      "title": "Digging and burning",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/clink-clang-iron-construction",
+      "type": "habitat",
+      "id": "clink-clang-iron-construction",
+      "title": "Clink-clang iron construction",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/creepy-white-rocks",
+      "type": "habitat",
+      "id": "creepy-white-rocks",
+      "title": "Creepy white rocks",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/container-snacking",
+      "type": "habitat",
+      "id": "container-snacking",
+      "title": "Container snacking",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/dinner-table-surprise",
+      "type": "habitat",
+      "id": "dinner-table-surprise",
+      "title": "Dinner table surprise",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/best-bread-bakery",
+      "type": "habitat",
+      "id": "best-bread-bakery",
+      "title": "Best bread bakery",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/mini-kitchen",
+      "type": "habitat",
+      "id": "mini-kitchen",
+      "title": "Mini kitchen",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/house-party",
+      "type": "habitat",
+      "id": "house-party",
+      "title": "House party",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/lazy-photo-album-scrolling",
+      "type": "habitat",
+      "id": "lazy-photo-album-scrolling",
+      "title": "Lazy-photo album scrolling",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/chirping-recital",
+      "type": "habitat",
+      "id": "chirping-recital",
+      "title": "Chirping recital",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/recital-stage",
+      "type": "habitat",
+      "id": "recital-stage",
+      "title": "Recital stage",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/box-to-the-rhythm",
+      "type": "habitat",
+      "id": "box-to-the-rhythm",
+      "title": "Box to the rhythm",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/music-and-magazines",
+      "type": "habitat",
+      "id": "music-and-magazines",
+      "title": "Music and magazines",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/mini-museum",
+      "type": "habitat",
+      "id": "mini-museum",
+      "title": "Mini museum",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/refreshing-locker-room",
+      "type": "habitat",
+      "id": "refreshing-locker-room",
+      "title": "Refreshing locker room",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/bronze-landmark",
+      "type": "habitat",
+      "id": "bronze-landmark",
+      "title": "Bronze landmark",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/railroad-crossing",
+      "type": "habitat",
+      "id": "railroad-crossing",
+      "title": "Railroad crossing",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/chef-s-kitchen",
+      "type": "habitat",
+      "id": "chef-s-kitchen",
+      "title": "Chef's kitchen",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/absolute-luxury",
+      "type": "habitat",
+      "id": "absolute-luxury",
+      "title": "Absolute luxury",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/heavy-iron",
+      "type": "habitat",
+      "id": "heavy-iron",
+      "title": "Heavy iron",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/modern-living",
+      "type": "habitat",
+      "id": "modern-living",
+      "title": "Modern living",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/pink-tall-grass",
+      "type": "habitat",
+      "id": "pink-tall-grass",
+      "title": "Pink tall grass",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/tree-shaded-pink-tall-grass",
+      "type": "habitat",
+      "id": "tree-shaded-pink-tall-grass",
+      "title": "Tree-shaded pink tall grass",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/hydrated-pink-tall-grass",
+      "type": "habitat",
+      "id": "hydrated-pink-tall-grass",
+      "title": "Hydrated pink tall grass",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/elevated-pink-tall-grass",
+      "type": "habitat",
+      "id": "elevated-pink-tall-grass",
+      "title": "Elevated pink tall grass",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/concrete-pipe-secret-base",
+      "type": "habitat",
+      "id": "concrete-pipe-secret-base",
+      "title": "Concrete pipe secret base",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/fluffy-flower-bed",
+      "type": "habitat",
+      "id": "fluffy-flower-bed",
+      "title": "Fluffy flower bed",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/tree-shaded-fluffy-flower-bed",
+      "type": "habitat",
+      "id": "tree-shaded-fluffy-flower-bed",
+      "title": "Tree-shaded fluffy flower bed",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/hydrated-fluffy-flower-bed",
+      "type": "habitat",
+      "id": "hydrated-fluffy-flower-bed",
+      "title": "Hydrated fluffy flower bed",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/waterside-dinghy",
+      "type": "habitat",
+      "id": "waterside-dinghy",
+      "title": "Waterside dinghy",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/illuminated-waterfall",
+      "type": "habitat",
+      "id": "illuminated-waterfall",
+      "title": "Illuminated waterfall",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/birdsong-garden",
+      "type": "habitat",
+      "id": "birdsong-garden",
+      "title": "Birdsong garden",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/simple-bathroom",
+      "type": "habitat",
+      "id": "simple-bathroom",
+      "title": "Simple bathroom",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/cycling-rest-stop",
+      "type": "habitat",
+      "id": "cycling-rest-stop",
+      "title": "Cycling rest stop",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/fireplace-nap-spot",
+      "type": "habitat",
+      "id": "fireplace-nap-spot",
+      "title": "Fireplace nap spot",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/surging-psychic-power",
+      "type": "habitat",
+      "id": "surging-psychic-power",
+      "title": "Surging psychic power",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/fortune-teller-s-table",
+      "type": "habitat",
+      "id": "fortune-teller-s-table",
+      "title": "Fortune-teller's table",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/trash-site-tv",
+      "type": "habitat",
+      "id": "trash-site-tv",
+      "title": "Trash site TV",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/oversized-dumping-ground",
+      "type": "habitat",
+      "id": "oversized-dumping-ground",
+      "title": "Oversized dumping ground",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/interrogation-desk",
+      "type": "habitat",
+      "id": "interrogation-desk",
+      "title": "Interrogation desk",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/sewer-hole-inspection",
+      "type": "habitat",
+      "id": "sewer-hole-inspection",
+      "title": "Sewer hole inspection",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/spotless-washing-station",
+      "type": "habitat",
+      "id": "spotless-washing-station",
+      "title": "Spotless Washing station",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/home-theater",
+      "type": "habitat",
+      "id": "home-theater",
+      "title": "Home theater",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/study-area",
+      "type": "habitat",
+      "id": "study-area",
+      "title": "Study Area",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/rhythmic-living-room",
+      "type": "habitat",
+      "id": "rhythmic-living-room",
+      "title": "Rhythmic Living room",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/squeaky-clean",
+      "type": "habitat",
+      "id": "squeaky-clean",
+      "title": "Squeaky clean",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/moisturizing-makeup-stand",
+      "type": "habitat",
+      "id": "moisturizing-makeup-stand",
+      "title": "Moisturizing makeup stand",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/mini-library",
+      "type": "habitat",
+      "id": "mini-library",
+      "title": "Mini library",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/game-corner-battle-zone",
+      "type": "habitat",
+      "id": "game-corner-battle-zone",
+      "title": "Game Corner battle zone",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/playland",
+      "type": "habitat",
+      "id": "playland",
+      "title": "Playland",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/work-desk",
+      "type": "habitat",
+      "id": "work-desk",
+      "title": "Work desk",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/office-storeroom",
+      "type": "habitat",
+      "id": "office-storeroom",
+      "title": "Office storeroom",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/experiment-space",
+      "type": "habitat",
+      "id": "experiment-space",
+      "title": "Experiment Space",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/professor-s-apprentice-program",
+      "type": "habitat",
+      "id": "professor-s-apprentice-program",
+      "title": "Professor's apprentice program",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/researcher-s-desk",
+      "type": "habitat",
+      "id": "researcher-s-desk",
+      "title": "Researcher's desk",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/public-reading-material",
+      "type": "habitat",
+      "id": "public-reading-material",
+      "title": "Public reading material",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/heart-pounding-surprise-box",
+      "type": "habitat",
+      "id": "heart-pounding-surprise-box",
+      "title": "Heart-pounding surprise box",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/prank-button",
+      "type": "habitat",
+      "id": "prank-button",
+      "title": "Prank button",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/picturesque-photo-cutout-board",
+      "type": "habitat",
+      "id": "picturesque-photo-cutout-board",
+      "title": "Picturesque photo cutout board",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/tire-park",
+      "type": "habitat",
+      "id": "tire-park",
+      "title": "Tire Park",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/nature-s-market",
+      "type": "habitat",
+      "id": "nature-s-market",
+      "title": "Nature's market",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/construction-site-generator",
+      "type": "habitat",
+      "id": "construction-site-generator",
+      "title": "Construction-site generator",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/dojo-training",
+      "type": "habitat",
+      "id": "dojo-training",
+      "title": "Dojo training",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/evil-organization-hq",
+      "type": "habitat",
+      "id": "evil-organization-hq",
+      "title": "Evil organization HQ",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/nine-flames",
+      "type": "habitat",
+      "id": "nine-flames",
+      "title": "Nine flames",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/plush-central",
+      "type": "habitat",
+      "id": "plush-central",
+      "title": "Plush central",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/gamer-s-paradise",
+      "type": "habitat",
+      "id": "gamer-s-paradise",
+      "title": "Gamer's paradise",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/top-pop",
+      "type": "habitat",
+      "id": "top-pop",
+      "title": "Top pop",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/fishing-pond",
+      "type": "habitat",
+      "id": "fishing-pond",
+      "title": "Fishing pond",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/ocean-fishing-spot",
+      "type": "habitat",
+      "id": "ocean-fishing-spot",
+      "title": "Ocean fishing spot",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/marsh-fishing-spot",
+      "type": "habitat",
+      "id": "marsh-fishing-spot",
+      "title": "Marsh fishing spot",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/hot-spring-fishing-spot",
+      "type": "habitat",
+      "id": "hot-spring-fishing-spot",
+      "title": "Hot-spring Fishing Spot",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/magma-fishing-spot",
+      "type": "habitat",
+      "id": "magma-fishing-spot",
+      "title": "Magma fishing spot",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/amped-rock-stage",
+      "type": "habitat",
+      "id": "amped-rock-stage",
+      "title": "Amped rock stage",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/low-key-rock-stage",
+      "type": "habitat",
+      "id": "low-key-rock-stage",
+      "title": "Low-key rock stage",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/malicious-knight-s-shrine",
+      "type": "habitat",
+      "id": "malicious-knight-s-shrine",
+      "title": "Malicious knight's shrine",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/auspicious-knight-s-shrine",
+      "type": "habitat",
+      "id": "auspicious-knight-s-shrine",
+      "title": "Auspicious knight's shrine",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/wing-fossil-display",
+      "type": "habitat",
+      "id": "wing-fossil-display",
+      "title": "Wing Fossil Display",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/skull-fossil-display",
+      "type": "habitat",
+      "id": "skull-fossil-display",
+      "title": "Skull Fossil display",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/headbutt-fossil-display",
+      "type": "habitat",
+      "id": "headbutt-fossil-display",
+      "title": "Headbutt Fossil display",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/armor-fossil-display",
+      "type": "habitat",
+      "id": "armor-fossil-display",
+      "title": "Armor Fossil display",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/shield-fossil-display",
+      "type": "habitat",
+      "id": "shield-fossil-display",
+      "title": "Shield Fossil display",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/jaw-fossil-display",
+      "type": "habitat",
+      "id": "jaw-fossil-display",
+      "title": "Jaw Fossil display",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/despot-fossil-display",
+      "type": "habitat",
+      "id": "despot-fossil-display",
+      "title": "Despot fossil display",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/sail-fossil-display",
+      "type": "habitat",
+      "id": "sail-fossil-display",
+      "title": "Sail Fossil display",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/tundra-fossil-display",
+      "type": "habitat",
+      "id": "tundra-fossil-display",
+      "title": "Tundra fossil display",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/boundless-blue-beverage",
+      "type": "habitat",
+      "id": "boundless-blue-beverage",
+      "title": "Boundless blue beverage",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/electrifying-potatoes",
+      "type": "habitat",
+      "id": "electrifying-potatoes",
+      "title": "Electrifying potatoes",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/burning-hot-spice",
+      "type": "habitat",
+      "id": "burning-hot-spice",
+      "title": "Burning-hot spice",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/elegant-daytime-treats",
+      "type": "habitat",
+      "id": "elegant-daytime-treats",
+      "title": "Elegant daytime treats",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/dark-chocolate-cookies",
+      "type": "habitat",
+      "id": "dark-chocolate-cookies",
+      "title": "Dark-chocolate cookies",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/leafy-greens-sandwich",
+      "type": "habitat",
+      "id": "leafy-greens-sandwich",
+      "title": "Leafy greens sandwich",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/chilly-shaved-ice",
+      "type": "habitat",
+      "id": "chilly-shaved-ice",
+      "title": "Chilly shaved ice",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
+    },
+    {
+      "url": "/habitat/lovely-ribbon-cake",
+      "type": "habitat",
+      "id": "lovely-ribbon-cake",
+      "title": "Lovely ribbon cake",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Read from the community Habitat Dex page for this habitat, with a review date and a source URL."
     },
     {
       "url": "/guides/how-to-get-legendary-pokemon",

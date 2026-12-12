@@ -49,7 +49,7 @@ const plannerFaqs = [
   {
     question: 'Where does the habitat data come from?',
     answer:
-      'From the source-checked Pokedex in this site, which records the habitat each Pokemon uses. The habitat pages under /wiki/habitat/ use the same records.',
+      'From the community Habitat Dex, which gives the items each habitat is built from and the Pokemon recorded for it. The habitat pages under /habitat/ carry the same records.',
   },
 ]
 
@@ -97,7 +97,7 @@ export default function HabitatPlannerPage() {
           <a className="tool-pill" href="/guides/pokedex-and-habitat-dex-guide/">
             The Pokedex and Habitat Dex
           </a>
-          <a className="tool-pill" href="/wiki/habitat/">
+          <a className="tool-pill" href="/habitat/">
             Habitat index
           </a>
           <a className="tool-pill" href="/tools/">

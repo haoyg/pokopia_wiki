@@ -12,6 +12,7 @@ import {
   pokedexDetailTitle,
   publishedPokedexDetails,
 } from '@/lib/pokedexPublishing'
+import { habitatSlugForName } from '@/lib/habitatPublishing'
 import { AdsterraSlot } from '@/components/ads/AdsterraSlot'
 
 type PageProps = { params: Promise<{ slug: string }> }
@@ -65,6 +66,13 @@ export default async function PokedexDetailPage({ params }: PageProps) {
   const image = imageBySlug.get(pokemon.slug)
   const previous = publishedPokedexDetails[detailIndex - 1]
   const next = publishedPokedexDetails[detailIndex + 1]
+
+  // The habitats the record names, linked to the habitat page for each one
+  // when the Habitat Dex has that habitat.
+  const habitatNames = [...(detail?.habitats ?? []), ...(pokemon.habitats ?? [])]
+  const habitatLinks = [...new Set(habitatNames)]
+    .map((name) => ({ name, slug: habitatSlugForName(name) }))
+    .filter((entry): entry is { name: string; slug: string } => Boolean(entry.slug))
 
   const typeText = pokemon.types.join(' / ')
   const specialtyText = listOrFallback(pokemon.specialties, detail?.specialty)
@@ -153,6 +161,19 @@ export default async function PokedexDetailPage({ params }: PageProps) {
               lists for the Pokémon; the location field is the area of the world it is found in. A habitat is
               something you build, and a location is somewhere you travel to, so the two answer different questions.
             </p>
+            {habitatLinks.length > 0 ? (
+              <p>
+                Each habitat below has its own page with the items it is built from and the
+                Pokémon the reference records for it:{' '}
+                {habitatLinks.map((habitat, index) => (
+                  <span key={habitat.slug}>
+                    {index > 0 ? ', ' : ''}
+                    <Link href={`/habitat/${habitat.slug}/`}>{habitat.name}</Link>
+                  </span>
+                ))}
+                .
+              </p>
+            ) : null}
             <p>
               The <Link href="/guides/habitats-building/">habitats guide</Link> covers how the habitats are built
               and what the game asks for, and the <Link href="/tools/habitat-planner/">habitat planner</Link> looks up

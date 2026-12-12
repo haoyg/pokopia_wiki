@@ -110,3 +110,58 @@
 /guides/best-pokemon/ /pokedex/ 301
 /guides/builder-pokemon-list/ /pokedex/ 301
 /guides/pokopia-overwhelmed/ /guides/how-to-build-first-house/ 301
+
+# The habitat records were replaced by the habitat pages read from the
+# community Habitat Dex. Each retired record keeps its subject: the number in
+# its old slug is the Habitat Dex number, so every old URL has a live
+# equivalent and gets a 301.
+/wiki/habitat/ /habitat/ 301
+/wiki/habitat/hab021/ /habitat/tree-shaded-tall-grass/ 301
+/wiki/habitat/hab022/ /habitat/boulder-shaded-tall-grass/ 301
+/wiki/habitat/hab023/ /habitat/hydrated-tall-grass/ 301
+/wiki/habitat/hab024/ /habitat/seaside-tall-grass/ 301
+/wiki/habitat/hab025/ /habitat/elevated-tall-grass/ 301
+/wiki/habitat/hab026/ /habitat/illuminated-tall-grass/ 301
+/wiki/habitat/hab027/ /habitat/pretty-flower-bed/ 301
+/wiki/habitat/hab028/ /habitat/tree-shaded-flower-bed/ 301
+/wiki/habitat/hab029/ /habitat/hydrated-flower-bed/ 301
+/wiki/habitat/hab030/ /habitat/field-of-flowers/ 301
+/wiki/habitat/hab031/ /habitat/elevated-flower-bed/ 301
+/wiki/habitat/hab032/ /habitat/grave-with-flowers/ 301
+/wiki/habitat/hab033/ /habitat/flower-garden/ 301
+/wiki/habitat/hab034/ /habitat/fresh-veggie-field/ 301
+/wiki/habitat/hab035/ /habitat/riding-warm-updrafts/ 301
+/wiki/habitat/hab036/ /habitat/campsite/ 301
+/wiki/habitat/hab037/ /habitat/training-waterfall/ 301
+/wiki/habitat/hab038/ /habitat/tantalizing-dining-set/ 301
+/wiki/habitat/hab039/ /habitat/picnic-set/ 301
+/wiki/habitat/hab040/ /habitat/flowery-table/ 301
+/wiki/habitat/hab041/ /habitat/bench-with-greenery/ 301
+/wiki/habitat/hab042/ /habitat/illuminated-bench/ 301
+/wiki/habitat/hab043/ /habitat/exercise-resting-spot/ 301
+/wiki/habitat/hab044/ /habitat/urgent-care/ 301
+/wiki/habitat/hab045/ /habitat/gym-first-aid/ 301
+/wiki/habitat/hab046/ /habitat/road-sign/ 301
+/wiki/habitat/hab047/ /habitat/large-luggage-carrier/ 301
+/wiki/habitat/hab048/ /habitat/lumberjack-s-workplace/ 301
+/wiki/habitat/hab049/ /habitat/bed-with-a-plush/ 301
+/wiki/habitat/hab050/ /habitat/gently-lit-bed/ 301
+/wiki/habitat/hab051/ /habitat/grave-offering/ 301
+/wiki/habitat/hab052/ /habitat/creepy-grave-offering/ 301
+/wiki/habitat/hab053/ /habitat/chansey-resting-area/ 301
+/wiki/habitat/hab054/ /habitat/irresistible-scent-and-glow/ 301
+/wiki/habitat/hab055/ /habitat/floating-in-the-shade/ 301
+/wiki/habitat/hab056/ /habitat/smooth-tall-grass/ 301
+/wiki/habitat/hab057/ /habitat/factory-storage/ 301
+/wiki/habitat/hab058/ /habitat/luxury-chirp-chirp-meal/ 301
+/wiki/habitat/hab059/ /habitat/berry-feast-campsite/ 301
+/wiki/habitat/hab060/ /habitat/rain-dance-site/ 301
+/wiki/habitat/hab061/ /habitat/sunny-day-site/ 301
+/wiki/habitat/hab062/ /habitat/professor-s-treasure-trove/ 301
+/wiki/habitat/hab063/ /habitat/cozy-log-handicrafts/ 301
+/wiki/habitat/hab064/ /habitat/very-berry-space/ 301
+/wiki/habitat/hab065/ /habitat/garden-terrace/ 301
+/wiki/habitat/hab066/ /habitat/tree-shaded-snoozing-snorlax/ 301
+/wiki/habitat/hab067/ /habitat/good-old-fashioned-antiques/ 301
+/wiki/habitat/hab068/ /habitat/nothin-but-poke-balls/ 301
+/wiki/habitat/hab069/ /habitat/yellow-tall-grass/ 301

@@ -98,7 +98,7 @@ export default function BuildsPage() {
             <p>Use this path when the route needs the habitat list, the source-checked records, and a reviewed guide behind each step.</p>
             <div>
               <a href="/guides/comfortable-pokemon-spaces-guide/">Comfortable spaces</a>
-              <a href="/wiki/habitat/">Habitat index</a>
+              <a href="/habitat/">Habitat index</a>
               <a href="/tier-list/">Priority index</a>
             </div>
           </div>

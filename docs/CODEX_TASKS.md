@@ -30,8 +30,9 @@ Steps:
 2. The backlog is: 47 records whose data_status is "Editorial planning
    guide". No near-verbatim copy is left in the set: each one has been
    rewritten from a fetched source or retired with a 301 to an indexable
-   guide. The /wiki/pokemon, /wiki/habitat and /wiki/recipe pages are
-   quarantined as well.
+   guide. The /wiki/pokemon and /wiki/recipe pages are quarantined as well,
+   and the /wiki/habitat pages were retired with a 301 to the habitat pages
+   read from the community Habitat Dex.
 3. Propose the next 5 pages to work on, ordered by (a) search demand for the
    question, (b) whether a reachable official or community source exists to
    verify the claims, (c) how many other pages could link to it.

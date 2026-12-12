@@ -5,6 +5,7 @@ const {
   isIndexableGuide,
 } = require('./lib/indexing')
 const { pokedexDetailDescription, pokedexDetailTitle } = require('./lib/pokedexDetails')
+const { habitatDetailDescription, habitatDetailTitle } = require('./lib/habitatDetails')
 const { reviewDateOnly } = require('./lib/dates')
 
 const root = path.join(__dirname, '..')
@@ -70,6 +71,7 @@ function entry({
 
 const guides = readJson('src/data/guides.json')
 const habitats = readJson('src/data/habitats.json')
+const habitatDetails = readJson('src/data/habitat-details.json')
 const news = readJson('src/data/news.json')
 const pokemon = readJson('src/data/pokemon.json')
 const recipes = readJson('src/data/recipes.json')
@@ -81,6 +83,20 @@ const habitatById = new Map(habitats.map((item) => [item.id, item]))
 const pokedexBySlug = new Map(verifiedPokedex.pokemon.map((item) => [item.slug, item]))
 const pokedexDetails = readJson('src/data/pokedex-details.json')
 const detailRecords = pokedexDetails.records || {}
+const habitatDetailRecords = habitatDetails.records || {}
+// A habitat is published when it carries its own source, review date and
+// the Pokémon the reference lists for it.
+const habitatGroupOrder = ['main', 'basin', 'dazzling', 'event']
+const publishedHabitatDetails = Object.values(habitatDetailRecords)
+  .filter((habitat) => habitat.record_url && habitat.reviewed_at && habitat.pokemon_count > 0)
+  .sort((a, b) => {
+    const rank = (group) => {
+      const index = habitatGroupOrder.indexOf(group)
+      return index < 0 ? habitatGroupOrder.length : index
+    }
+    if (a.group !== b.group) return rank(a.group) - rank(b.group)
+    return a.no - b.no
+  })
 // A record can be published as a detail page when it carries its own
 // evidence: the per-Pokémon reading with a source and a review date, or the
 // reviewed acquisition and variant notes.
@@ -162,11 +178,13 @@ const staticEntries = [
   entry({
     id: 'habitat-database-hub',
     type: 'Habitat',
-    title: 'Pokopia Habitat Maps and Route Notes',
-    href: '/wiki/habitat',
-    description: 'Explore Pokopia habitats by unlock condition, weather, difficulty, resource bonus, spawn route, and route risk.',
-    meta: 'Habitat database hub',
-    status: 'Reviewed database hub',
+    title: 'Pokopia Habitat List — Every Habitat and Its Pokémon',
+    href: '/habitat',
+    description: 'Every habitat in the community Pokopia Habitat Dex, with the items it is built from, the Pokémon recorded for it, their rarity and the times and weather the reference gives.',
+    meta: 'Habitat index',
+    status: 'Community habitat index',
+    source: 'Serebii — Pokémon Pokopia Habitat Dex',
+    updatedAt: habitatDetails.reviewed_at,
     priority: 80,
   }),
   entry({
@@ -262,7 +280,6 @@ const staticEntries = [
 
 const quarantinedStaticHrefs = new Set([
   '/wiki/pokemon',
-  '/wiki/habitat',
   '/wiki/recipe',
   '/tools',
   '/tools/recipe-calculator',
@@ -390,18 +407,25 @@ const index = [
       item.skills,
     ].join(' '),
   })),
-  ...habitats.filter(isIndexableDatabaseEntry).map((item) => entry({
-    id: item.id,
+  ...publishedHabitatDetails.map((habitat) => entry({
+    id: `habitat-${habitat.slug}`,
     type: 'Habitat',
-    title: item.name,
-    href: `/wiki/habitat/${item.id}`,
-    description: item.overview || `${item.unlock_condition}. ${item.resource_bonus}`,
-    meta: `${item.weather} / ${item.difficulty}`,
-    status: item.data_status || 'Reviewed habitat guide',
-    source: item.image_source || null,
-    updatedAt: dateOnly(item.updated_at),
-    priority: 70,
-    keywords: [item.unlock_condition, item.recommended_build, item.resource_bonus, item.spawn_list].join(' '),
+    title: habitatDetailTitle(habitat),
+    href: `/habitat/${habitat.slug}`,
+    description: habitatDetailDescription(habitat),
+    meta: `Habitat #${String(habitat.no).padStart(3, '0')}`,
+    status: 'Community habitat record',
+    source: habitat.record_url,
+    updatedAt: habitat.reviewed_at,
+    priority: 72,
+    keywords: [
+      habitat.name,
+      habitat.description,
+      habitat.requirements.map((requirement) => `${requirement.item} ${requirement.quantity}`).join(' '),
+      habitat.pokemon.map((entry) => entry.name).join(' '),
+      habitat.pokemon.map((entry) => entry.rarity).join(' '),
+      habitat.pokemon.flatMap((entry) => entry.locations).join(' '),
+    ].filter(Boolean).join(' '),
   })),
   ...recipes.filter(isIndexableDatabaseEntry).map((item) => entry({
     id: item.id,

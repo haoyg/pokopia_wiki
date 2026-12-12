@@ -60,6 +60,7 @@ const guides = readJson('src/data/guides.json')
 const news = readJson('src/data/news.json')
 const pokemon = readJson('src/data/pokemon.json')
 const habitats = readJson('src/data/habitats.json')
+const habitatDetails = readJson('src/data/habitat-details.json')
 const recipes = readJson('src/data/recipes.json')
 
 const indexableGuidePaths = new Set(
@@ -68,9 +69,18 @@ const indexableGuidePaths = new Set(
 
 const indexableDatabasePaths = new Set([
   ...pokemon.filter(isIndexableDatabaseEntry).map((item) => `/wiki/pokemon/${item.id}/`),
-  ...habitats.filter(isIndexableDatabaseEntry).map((item) => `/wiki/habitat/${item.id}/`),
+  ...publishedHabitatPaths(),
   ...recipes.filter(isIndexableDatabaseEntry).map((item) => `/wiki/recipe/${item.id}/`),
 ])
+
+// The habitat pages are published from the Habitat Dex reading. A habitat is
+// published when it carries its own source, review date and the Pokémon the
+// reference lists for it.
+function publishedHabitatPaths() {
+  return Object.values(habitatDetails.records || {})
+    .filter((habitat) => habitat.record_url && habitat.reviewed_at && habitat.pokemon_count > 0)
+    .map((habitat) => `/habitat/${habitat.slug}/`)
+}
 
 const forbiddenIndexPathPatterns = [
   /^\/search\/?$/,
@@ -112,7 +122,6 @@ const expectedNoindexPaths = new Set([
     .filter((item) => isEditorialContent(item.data_status) || !isIndexableGuide(item))
     .map((item) => `/guides/${item.slug}/`),
   ...pokemon.filter((item) => !isIndexableDatabaseEntry(item)).map((item) => `/wiki/pokemon/${item.id}/`),
-  ...habitats.filter((item) => !isIndexableDatabaseEntry(item)).map((item) => `/wiki/habitat/${item.id}/`),
   ...recipes.filter((item) => !isIndexableDatabaseEntry(item)).map((item) => `/wiki/recipe/${item.id}/`),
 ])
 
@@ -148,8 +157,11 @@ if (fs.existsSync(sitemapPath)) {
       assert(!pattern.test(pagePath), `sitemap includes noindex URL: ${pagePath}`)
     }
 
-    if (/^\/wiki\/(pokemon|habitat|recipe)\/[^/]+\/$/.test(pagePath)) {
+    if (/^\/wiki\/(pokemon|recipe)\/[^/]+\/$/.test(pagePath)) {
       assert(indexableDatabasePaths.has(pagePath), `sitemap includes non-published database page: ${pagePath}`)
+    }
+    if (/^\/habitat\/[^/]+\/$/.test(pagePath)) {
+      assert(indexableDatabasePaths.has(pagePath), `sitemap includes habitat page without evidence: ${pagePath}`)
     }
     if (/^\/guides\/[^/]+\/$/.test(pagePath)) {
       assert(indexableGuidePaths.has(pagePath), `sitemap includes guide without complete review data: ${pagePath}`)
@@ -264,8 +276,11 @@ for (const item of searchIndex) {
     !staticGuideRoutes.has(pagePath),
     `search index includes hand-written guide route that is kept out of the index: ${pagePath}`
   )
-  if (/^\/wiki\/(pokemon|habitat|recipe)\/[^/]+\/$/.test(pagePath)) {
+  if (/^\/wiki\/(pokemon|recipe)\/[^/]+\/$/.test(pagePath)) {
     assert(indexableDatabasePaths.has(pagePath), `search index includes non-published database page: ${pagePath}`)
+  }
+  if (/^\/habitat\/[^/]+\/$/.test(pagePath)) {
+    assert(indexableDatabasePaths.has(pagePath), `search index includes habitat page without evidence: ${pagePath}`)
   }
   if (item.type === 'Guide' && pagePath !== '/guides/') {
     assert(indexableGuidePaths.has(pagePath), `search index includes guide without complete review data: ${pagePath}`)

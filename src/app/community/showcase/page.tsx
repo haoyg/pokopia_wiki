@@ -18,7 +18,7 @@ const futureCategories = [
   {
     title: 'Habitat Route Notes',
     summary: 'Player-tested route observations that include habitat, weather, target Pokemon, repeat count, and review date.',
-    href: '/wiki/habitat/',
+    href: '/habitat/',
   },
   {
     title: 'Recipe and Farming Reports',

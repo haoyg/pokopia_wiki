@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import verifiedPokedex from '@/data/pokedex-verified.json'
 import pokedexImageManifest from '@/data/pokedex-image-manifest.json'
-import { habitatRecords } from '@/lib/databaseRecords'
+import { publishedHabitatDetails, habitatImageFor } from '@/lib/habitatPublishing'
 import { canonicalUrl } from '@/lib/site'
 import { WebPageJsonLd } from '@/components/seo/JsonLd'
 import { HeroBackground } from '@/components/HeroBackground'
@@ -10,11 +10,10 @@ import { pokedexEntryHref } from '@/lib/pokedexPublishing'
 import guidesData from '@/data/guides.json'
 import { isIndexableGuide } from '@/lib/indexing'
 
-// The habitat records carry no verification fields, so the detail pages stay
-// quarantined. The homepage lists the records themselves and links to the
-// habitat index rather than into a quarantined detail route.
-const topHabitats = [...habitatRecords]
-  .sort((a, b) => b.pokemon_slugs.length - a.pokemon_slugs.length)
+// The habitats read from the community Habitat Dex, the ones with the most
+// Pokémon recorded for them.
+const topHabitats = [...publishedHabitatDetails]
+  .sort((a, b) => b.pokemon_count - a.pokemon_count)
   .slice(0, 6)
 const publishedGuides = guidesData.filter(isIndexableGuide)
 
@@ -256,32 +255,38 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Habitat records. The detail pages are quarantined, so the homepage
-          names the records without linking into them, and sends readers to
-          the index instead. */}
-      {habitatRecords.length > 0 ? <section style={{ padding: 'var(--space-6) 0' }}>
+      {/* Habitats read from the community Habitat Dex. Each one links to its
+          own page, which carries the build requirement and the Pokemon the
+          reference records for it. */}
+      {publishedHabitatDetails.length > 0 ? <section style={{ padding: 'var(--space-6) 0' }}>
         <div style={{ maxWidth: 1100, margin: '0 auto', padding: '0 var(--space-4)' }}>
           <div style={{ marginBottom: 'var(--space-4)', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
             <div>
               <p style={{ color: 'var(--color-secondary)', fontWeight: 800, textTransform: 'uppercase', fontSize: 'var(--font-size-xs)', margin: 0 }}>Habitats</p>
-              <h2 style={{ margin: '4px 0 0', fontSize: 'var(--font-size-xl)', fontWeight: 900 }}>{habitatRecords.length} recorded habitats</h2>
+              <h2 style={{ margin: '4px 0 0', fontSize: 'var(--font-size-xl)', fontWeight: 900 }}>{publishedHabitatDetails.length} recorded habitats</h2>
             </div>
-            <a href="/wiki/habitat/" style={{ color: 'var(--color-secondary)', fontWeight: 800, fontSize: 'var(--font-size-sm)' }}>Habitat index →</a>
+            <a href="/habitat/" style={{ color: 'var(--color-secondary)', fontWeight: 800, fontSize: 'var(--font-size-sm)' }}>Habitat index →</a>
           </div>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(190px, 1fr))', gap: 'var(--space-3)' }}>
-            {topHabitats.map((hab) => (
-              <div key={hab.id} className="card" style={{ background: 'var(--color-bg-card)', borderRadius: 'var(--radius-lg)', padding: 'var(--space-3)', boxShadow: 'var(--shadow-sm)' }}>
-                <p style={{ margin: 0, fontWeight: 800, fontSize: 'var(--font-size-base)', color: 'var(--color-text)' }}>{hab.name}</p>
-                <p style={{ margin: '4px 0 0', fontSize: 'var(--font-size-xs)', color: 'var(--color-text-secondary)' }}>
-                  {hab.pokemon_slugs.length} Pokemon in the source-checked Pokedex
-                </p>
-              </div>
-            ))}
+            {topHabitats.map((hab) => {
+              const image = habitatImageFor(hab.slug)
+              return (
+                <a key={hab.slug} href={`/habitat/${hab.slug}/`} className="card" style={{ background: 'var(--color-bg-card)', borderRadius: 'var(--radius-lg)', padding: 'var(--space-3)', boxShadow: 'var(--shadow-sm)', display: 'block' }}>
+                  {image ? (
+                    <img src={image.image_url} alt={image.image_alt} width={image.width} height={image.height} loading="lazy" style={{ width: '100%', height: 'auto', borderRadius: 'var(--radius-md)', marginBottom: 'var(--space-2)' }} />
+                  ) : null}
+                  <p style={{ margin: 0, fontWeight: 800, fontSize: 'var(--font-size-base)', color: 'var(--color-text)' }}>{hab.name}</p>
+                  <p style={{ margin: '4px 0 0', fontSize: 'var(--font-size-xs)', color: 'var(--color-text-secondary)' }}>
+                    {hab.pokemon_count} Pokemon recorded for this habitat
+                  </p>
+                </a>
+              )
+            })}
           </div>
           <p style={{ margin: 'var(--space-3) 0 0', fontSize: 'var(--font-size-xs)', color: 'var(--color-text-secondary)' }}>
-            These records name the habitat each Pokemon uses. No source publishes spawn
-            windows, weather windows, difficulty ratings, unlock conditions or route notes,
-            so those fields are not shown.
+            Each habitat page gives the items it is built from and the Pokemon the reference
+            records for it. No source publishes spawn rates, difficulty ratings, unlock
+            conditions or route notes, so those fields are not shown.
           </p>
         </div>
       </section> : null}

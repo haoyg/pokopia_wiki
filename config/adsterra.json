@@ -2,7 +2,11 @@
   "network": "adsterra",
   "enabled": true,
   "activation_note": "To go live: (1) open the Adsterra dashboard, Websites -> pokopia.cloud -> All codes -> Get code, and paste each unit snippet into units.<key>.snippet; (2) set that unit's enabled to true; (3) set the top-level enabled to true. Nothing else has to change. The snippet is the complete code block Adsterra shows you. Two snippet shapes are supported. The classic banner shape sets a global atOptions object in an inline script and then loads a loader script; that loader reads the global, so it is rendered as a blocking script right after its own inline script and never deferred, and a script that clears the global follows it. The native banner shape loads one script next to a container element; that script is deferred so the container is parsed before it runs, and it therefore never sees the configuration of a classic unit, because that configuration is cleared once the document has been parsed. A placement may list several units, for example a desktop banner and a mobile banner that are switched by a media query.",
-  "permitted_formats": ["native-banner", "banner", "rectangle"],
+  "permitted_formats": [
+    "native-banner",
+    "banner",
+    "rectangle"
+  ],
   "placement_scope": "content-pages-only",
   "permitted_route_prefixes": [
     "/guides/",
@@ -12,7 +16,8 @@
     "/wiki/pokemon/",
     "/wiki/habitat/",
     "/wiki/recipe/",
-    "/features/"
+    "/features/",
+    "/habitat/"
   ],
   "excluded_routes": [
     "/",
@@ -40,12 +45,20 @@
     "/wiki/collection",
     "/community",
     "/builds",
-    "/tier-list"
+    "/tier-list",
+    "/habitat"
   ],
   "groups": {
-    "native-banner": ["native-banner"],
-    "banner": ["banner-desktop", "banner-mobile"],
-    "rectangle": ["banner-rectangle"]
+    "native-banner": [
+      "native-banner"
+    ],
+    "banner": [
+      "banner-desktop",
+      "banner-mobile"
+    ],
+    "rectangle": [
+      "banner-rectangle"
+    ]
   },
   "units": {
     "native-banner": {

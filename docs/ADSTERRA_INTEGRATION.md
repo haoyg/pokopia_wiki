@@ -39,8 +39,7 @@ script) and the native banner shape (a loader script followed by a container ele
 | News articles | `/news/<slug>` | banner |
 | Official source roundups | `/official/<slug>` | banner |
 | Pokédex entries | `/pokedex/<slug>` | banner |
-| Pokémon pages | `/wiki/pokemon/<id>` | native banner + banner |
-| Habitat pages | `/wiki/habitat/<id>` | rectangle |
+| Habitat pages | `/habitat/<slug>` | rectangle |
 | Recipe pages | `/wiki/recipe/<id>` | rectangle |
 | Feature articles | `/features/<slug>` | banner |
 

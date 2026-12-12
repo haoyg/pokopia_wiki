@@ -87,7 +87,7 @@ export default function CommunityPage() {
             <strong>Route observations</strong>
             <p>Useful route notes should include the habitat, the target Pokemon, repeated attempts, and a review date.</p>
             <div>
-              <a href="/wiki/habitat/">Habitats</a>
+              <a href="/habitat/">Habitats</a>
               <a href="/tools/spawn-tracker/">Pokemon Tracker</a>
               <a href="/tools/habitat-planner/">Habitat Planner</a>
             </div>

@@ -120,8 +120,10 @@ The site has no authority to waste, so internal links are the main lever:
   from at least one exported page (`check-orphan-pages.js` fails the build
   otherwise).
 - Never link a quarantined route from an indexable page. `pkm###` records and
-  the `/wiki/(pokemon|habitat|recipe)/:id/` pages are quarantined; the
-  `check-indexing-link-boundaries.js` gate fails the build if you do.
+  the `/wiki/(pokemon|recipe)/:id/` pages are quarantined; the
+  `check-indexing-link-boundaries.js` gate fails the build if you do. The
+  `/wiki/habitat/:id/` pages were retired with a 301 to `/habitat/<slug>/`,
+  which now carry the Habitat Dex reading.
 
 ### Step 5 - Give it media and structured data
 
@@ -205,10 +207,11 @@ the date into the past - fix the record.
    301 to an indexable guide. The 47 "Editorial planning guide" records are
    the only quarantined guides now, and each one has to be rewritten from a
    fetched source, not paraphrased from the copy already in the repo.
-2. **Then the database pages.** The `/wiki/*` Pokédex, habitat and recipe pages
-   are quarantined. Publishing them is what unlocks `/pokedex/<slug>/` scale
-   (16 pages in the sitemap today, 300 verified records available) and the
-   internal link graph that goes with it.
+2. **Then the database pages.** The `/wiki/*` Pokédex and recipe pages are
+   quarantined. The Pokédex was published as `/pokedex/<slug>/` and the
+   habitat pages as `/habitat/<slug>/`, both read from the community
+   references the site already cites: 300 Pokédex records and 275 habitat
+   records, each with its own source, review date and verification status.
 3. **One cluster at a time.** A cluster is a hub page plus its member pages
    (for example the type and specialty tags under `/tags/`). Members link up
    to the hub, the hub links down to the members, and the member pages link to
