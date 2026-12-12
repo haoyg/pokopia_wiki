@@ -199,8 +199,9 @@ the date into the past - fix the record.
 
 ## 5. What to work on next, and in what order
 
-`npm run audit:content` writes `reports/content-inventory.json` (268 URLs:
-81 indexed, 187 noindex) and `reports/url-migration-manifest.json`.
+`npm run audit:content` writes `reports/content-inventory.json` (357 URLs: 275
+habitat pages and 82 guides, all indexable) and
+`reports/url-migration-manifest.json`.
 
 1. **Finish the indexable set first.** No near-verbatim copy is left in the
    set: every one has been rewritten from a fetched source or retired with a
@@ -224,8 +225,12 @@ the date into the past - fix the record.
 1. No source is never cited unless it was fetched and read. No invented URLs.
 2. No page claims to be official when its evidence is community material.
    The label on the page has to match `verification_status`.
-3. No page states a drop, spawn window, rarity, food, habitat or reward that a
-   cited source does not state. Unknown means unknown.
+3. No page states a drop, spawn rate, appearance percentage, rarity, food,
+   habitat or reward that a cited source does not state. Unknown means
+   unknown. A field a source does print may be published, but only as that
+   source states it: the Habitat Dex's time and weather cells are published
+   because the source prints them, and a cell that lists every option records
+   no restriction.
 4. No page is published with a copy of someone else's prose.
 5. One question per page, one long-tail keyword per page.
 6. No indexable page links a quarantined route, and no sitemap page is an

@@ -317,6 +317,57 @@ and every factual sentence maps to a cited source.
 
 ---
 
+## Packet D - Refresh the habitat and Pokedex data layer
+
+The habitat pages, the Pokedex detail pages and the time and weather guide
+are all generated from two community readings. This packet re-reads those
+readings and keeps every published page in step with the data.
+
+```text
+You are working in the pokopia_wiki repository (Next.js static export on
+Cloudflare Pages). Read docs/SEO_PLAYBOOK.md and
+docs/CONTENT_VERIFICATION_WORKFLOW.md first.
+
+Task: refresh the habitat and Pokedex data layer, and publish whatever the
+refresh makes publishable.
+
+Steps:
+1. node scripts/scrape-serebii-habitats.js - reads the Habitat Dex index
+   and every habitat page into scraped_data/habitats_serebii.json. The four
+   groups (main, basin, dazzling, event) each number their habitats from
+   one, so the group comes from the anchor that precedes the row, not from
+   the number.
+2. node scripts/build-habitat-details.js - joins the Habitat Dex rows with
+   src/data/pokedex-details.json and writes src/data/habitat-details.json.
+   It reports every habitat where the Habitat Dex and the Pokedex pages
+   disagree about the Pokemon list. Both readings stay published: the
+   habitat page prints them side by side rather than dropping one.
+3. node scripts/fetch-habitat-images.js - downloads the habitat pictures and
+   writes src/data/habitat-image-manifest.json. Two habitats have empty
+   source images; they are skipped and their pages carry no picture.
+4. node scripts/release-guide-time-and-weather-windows.js - regenerates the
+   time and weather guide from the habitat records.
+5. npm run build, then commit.
+
+Rules:
+- A time or weather cell that lists every option records no restriction. A
+  cell that lists fewer is a restriction. Never publish a window the
+  reference does not print, and never turn a full cell into a window.
+- The Habitat Dex numbers its habitats from one in each group. Match a
+  retired /wiki/habitat/<id>/ URL to a habitat page by that number, not by
+  name: #044 "Crazy log handicrafts" is "Cozy log handicrafts".
+- Never publish a spawn rate, an appearance percentage, a difficulty or an
+  unlock condition. No source prints them.
+- The next and previous links on a habitat page stay inside the same group,
+  so the groups keep the order main, basin, dazzling, event.
+```
+
+**Definition of done:** the rebuilt data files are committed, every habitat
+page and Pokedex page that the refresh touched is in `out/sitemap.xml`, the
+build is green, and the guide lists match the rows in the habitat records.
+
+---
+
 ## Packet H - Deploy and notify
 
 ```text
@@ -355,8 +406,9 @@ evidence trail can be re-checked at any time. The existing examples are
 `scripts/rewrite-guides-batch-legendary.js`,
 `scripts/rewrite-guides-batch-materials.js`,
 `scripts/rewrite-guides-batch-paint.js`,
-`scripts/rewrite-guides-batch-team-initiation.js`, `expand-thin-guides.js` and
-`expand-thin-guides-part2.js`.
+`scripts/rewrite-guides-batch-team-initiation.js`, `expand-thin-guides.js`,
+`expand-thin-guides-part2.js`, `scripts/build-habitat-details.js` and
+`scripts/release-guide-time-and-weather-windows.js`.
 
 A release script must:
 
