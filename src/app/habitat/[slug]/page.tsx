@@ -9,6 +9,7 @@ import {
   habitatDetailSources,
   habitatDetailTitle,
   habitatImageFor,
+  habitatWindowText,
   publishedHabitatDetails,
 } from '@/lib/habitatPublishing'
 import { publishedPokedexDetailSlugs } from '@/lib/pokedexPublishing'
@@ -51,14 +52,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 // The times and the weather a record gives. When the reference lists every
 // option for a Pokémon, it records no restriction, and the page says so
 // rather than printing a window that is not one.
-function windowText(entry: { time: string[] | null; weather: string[] | null }) {
-  const times = entry.time && entry.time.length > 0 ? entry.time : null
-  const weather = entry.weather && entry.weather.length > 0 ? entry.weather : null
-  const parts: string[] = []
-  if (times) parts.push(times.length >= 4 ? 'any time of day' : times.join(', '))
-  if (weather) parts.push(weather.length >= 3 ? 'any weather' : weather.join(', '))
-  return parts.length > 0 ? parts.join(' in ') : 'no time or weather window recorded'
-}
+const windowText = habitatWindowText
 
 export default async function HabitatDetailPage({ params }: PageProps) {
   const { slug } = await params

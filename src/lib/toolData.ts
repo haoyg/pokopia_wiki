@@ -1,4 +1,5 @@
 import { pokedexEntryHref, pokedexRecords } from '@/lib/pokedexPublishing'
+import { publishedHabitatDetails } from '@/lib/habitatPublishing'
 
 /**
  * The data the planning tools read.
@@ -69,3 +70,60 @@ export const toolHabitats: ToolHabitat[] = (() => {
 })()
 
 export const toolHabitatNames = toolHabitats.map((habitat) => habitat.name)
+
+export type ToolHabitatDexPokemon = {
+  slug: string
+  name: string
+  rarity: string | null
+  time: string[] | null
+  weather: string[] | null
+  locations: string[]
+  href: string
+}
+
+export type ToolHabitatDex = {
+  slug: string
+  name: string
+  no: number
+  group: string
+  href: string
+  requirements: { item: string; quantity: string }[]
+  pokemon: ToolHabitatDexPokemon[]
+}
+
+// The habitat directory the planner reads. It comes from the Habitat Dex
+// records rather than from the Pokédex rows, because the Habitat Dex is the
+// reference that carries the build requirement, the rarity label and the
+// time and weather window for each Pokémon in a habitat. The Pokédex rows
+// only say which habitats a Pokémon uses.
+export const toolHabitatDex: ToolHabitatDex[] = publishedHabitatDetails.map((habitat) => ({
+  slug: habitat.slug,
+  name: habitat.name,
+  no: habitat.no,
+  group: habitat.group,
+  href: `/habitat/${habitat.slug}/`,
+  requirements: habitat.requirements.map((requirement) => ({
+    item: requirement.item,
+    quantity: requirement.quantity,
+  })),
+  pokemon: habitat.pokemon.map((entry) => ({
+    slug: entry.slug,
+    name: entry.name,
+    rarity: entry.rarity,
+    time: entry.time,
+    weather: entry.weather,
+    locations: entry.locations,
+    href: pokedexEntryHref(entry.slug),
+  })),
+}))
+
+// The same records read the other way round: which habitats the Habitat Dex
+// records a Pokémon in, and what window it gives there.
+export type ToolPokemonHabitat = {
+  habitat: ToolHabitatDex
+  entry: ToolHabitatDexPokemon
+}
+
+export const toolHabitatDexByPokemon: ToolPokemonHabitat[] = toolHabitatDex.flatMap((habitat) =>
+  habitat.pokemon.map((entry) => ({ habitat, entry })),
+)

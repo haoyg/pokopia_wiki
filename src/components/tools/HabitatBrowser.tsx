@@ -1,32 +1,45 @@
 'use client'
 
 import { useMemo, useState } from 'react'
-import type { ToolHabitat, ToolPokemon } from '@/lib/toolData'
+import { habitatWindowText } from '@/lib/habitatPublishing'
+import type { ToolHabitatDex, ToolPokemon } from '@/lib/toolData'
 
 type Props = {
   entries: ToolPokemon[]
-  habitats: ToolHabitat[]
+  habitats: ToolHabitatDex[]
 }
+
+const MAX_HABITATS = 40
+const MAX_POKEMON = 12
 
 export function HabitatBrowser({ entries, habitats }: Props) {
   const [selectedHabitat, setSelectedHabitat] = useState('')
-  const [query, setQuery] = useState('')
+  const [habitatQuery, setHabitatQuery] = useState('')
+  const [pokemonQuery, setPokemonQuery] = useState('')
 
-  const habitat = habitats.find((entry) => entry.name === selectedHabitat)
+  const habitat = habitats.find((entry) => entry.slug === selectedHabitat)
 
-  const matches = useMemo(() => {
-    const normalizedQuery = query.trim().toLowerCase()
-    if (!normalizedQuery) return []
+  const habitatMatches = useMemo(() => {
+    const normalized = habitatQuery.trim().toLowerCase()
+    if (!normalized) return []
+    return habitats
+      .filter((entry) => entry.name.toLowerCase().includes(normalized))
+      .slice(0, MAX_HABITATS)
+  }, [habitats, habitatQuery])
+
+  const pokemonMatches = useMemo(() => {
+    const normalized = pokemonQuery.trim().toLowerCase()
+    if (!normalized) return []
     return entries
-      .filter((entry) => entry.name.toLowerCase().includes(normalizedQuery))
-      .slice(0, 12)
-  }, [entries, query])
+      .filter((entry) => entry.name.toLowerCase().includes(normalized))
+      .slice(0, MAX_POKEMON)
+  }, [entries, pokemonQuery])
 
   return (
     <div className="tool-panel">
       <div className="tool-panel-header">
         <strong className="tool-section-heading">
-          {habitats.length} habitats in the source-checked Pokédex
+          {habitats.length} habitats in the Habitat Dex
         </strong>
         {selectedHabitat ? (
           <button
@@ -41,37 +54,64 @@ export function HabitatBrowser({ entries, habitats }: Props) {
 
       <div className="tool-form-grid">
         <label>
-          <span className="tool-form-label">Pick a habitat</span>
-          <select
+          <span className="tool-form-label">Find a habitat</span>
+          <input
             className="tool-form-input"
-            value={selectedHabitat}
-            onChange={(event) => setSelectedHabitat(event.target.value)}
-          >
-            <option value="">Choose a habitat</option>
-            {habitats.map((entry) => (
-              <option key={entry.name} value={entry.name}>
-                {entry.name} ({entry.pokemon.length})
-              </option>
-            ))}
-          </select>
+            type="search"
+            value={habitatQuery}
+            placeholder="Search a habitat name"
+            onChange={(event) => setHabitatQuery(event.target.value)}
+          />
         </label>
         <label>
           <span className="tool-form-label">Find a Pokémon</span>
           <input
             className="tool-form-input"
             type="search"
-            value={query}
+            value={pokemonQuery}
             placeholder="Search a Pokémon name"
-            onChange={(event) => setQuery(event.target.value)}
+            onChange={(event) => setPokemonQuery(event.target.value)}
           />
         </label>
       </div>
+
+      {habitatQuery.trim() ? (
+        <div style={{ marginTop: '1rem' }}>
+          <h3 className="tool-section-heading">
+            Habitats matching “{habitatQuery.trim()}”
+          </h3>
+          {habitatMatches.length === 0 ? (
+            <p>No habitat in the Habitat Dex matches that name.</p>
+          ) : (
+            <div className="tool-pill-row">
+              {habitatMatches.map((entry) => (
+                <button
+                  key={entry.slug}
+                  type="button"
+                  className="tool-pill"
+                  onClick={() => setSelectedHabitat(entry.slug)}
+                >
+                  {entry.name} ({entry.pokemon.length})
+                </button>
+              ))}
+            </div>
+          )}
+        </div>
+      ) : null}
 
       {habitat ? (
         <div style={{ marginTop: '1rem' }}>
           <h3 className="tool-section-heading">
             Pokémon recorded in {habitat.name} ({habitat.pokemon.length})
           </h3>
+          <p>
+            Habitat #{String(habitat.no).padStart(3, '0')}.{' '}
+            {habitat.requirements.length > 0
+              ? `Built from ${habitat.requirements
+                  .map((requirement) => `${requirement.quantity} ${requirement.item}`)
+                  .join(', ')}.`
+              : 'No build requirement is recorded for this habitat.'}
+          </p>
           <div className="tool-card-grid">
             {habitat.pokemon.map((entry) => (
               <article key={entry.slug} className="tool-card">
@@ -86,13 +126,13 @@ export function HabitatBrowser({ entries, habitats }: Props) {
                   />
                   <div>
                     <strong>{entry.name}</strong>
-                    <div className="tool-pill-row" style={{ marginTop: '0.35rem' }}>
-                      {entry.types.map((value) => (
-                        <span key={value} className="tool-badge tool-badge-blue">
-                          {value}
-                        </span>
-                      ))}
-                    </div>
+                    <p>
+                      {entry.rarity ? `${entry.rarity} rarity` : 'No rarity label recorded'} ·{' '}
+                      {habitatWindowText(entry)}
+                    </p>
+                    {entry.locations.length > 0 ? (
+                      <p>Locations: {entry.locations.join(', ')}</p>
+                    ) : null}
                   </div>
                 </div>
                 <a className="tool-pill tool-pill-sm" href={entry.href}>
@@ -102,31 +142,45 @@ export function HabitatBrowser({ entries, habitats }: Props) {
             ))}
           </div>
           <p style={{ marginTop: '1rem' }}>
-            The Pokédex records the habitat each Pokémon uses. It does not record spawn
-            windows, spawn rates, weather windows, or difficulty, so this planner cannot
-            show them.
+            <a className="tool-pill tool-pill-sm" href={habitat.href}>
+              Open the {habitat.name} habitat page
+            </a>
           </p>
         </div>
       ) : null}
 
-      {query.trim() ? (
+      {pokemonQuery.trim() ? (
         <div style={{ marginTop: '1rem' }}>
-          <h3 className="tool-section-heading">Pokémon matching “{query.trim()}”</h3>
-          {matches.length === 0 ? (
+          <h3 className="tool-section-heading">
+            Pokémon matching “{pokemonQuery.trim()}”
+          </h3>
+          {pokemonMatches.length === 0 ? (
             <p>No reviewed Pokémon matches that name.</p>
           ) : (
             <div className="tool-card-grid">
-              {matches.map((entry) => (
-                <article key={entry.slug} className="tool-card">
-                  <strong>{entry.name}</strong>
-                  <p>
-                    Habitats: {entry.habitats.length > 0 ? entry.habitats.join(', ') : 'none recorded'}
-                  </p>
-                  <a className="tool-pill tool-pill-sm" href={entry.href}>
-                    Open Pokédex entry
-                  </a>
-                </article>
-              ))}
+              {pokemonMatches.map((entry) => {
+                const habitatsForPokemon = habitats.filter((habitatEntry) =>
+                  habitatEntry.pokemon.some((recorded) => recorded.slug === entry.slug),
+                )
+                return (
+                  <article key={entry.slug} className="tool-card">
+                    <strong>{entry.name}</strong>
+                    {habitatsForPokemon.length === 0 ? (
+                      <p>No habitat in the Habitat Dex records it.</p>
+                    ) : (
+                      <p>
+                        Habitats:{' '}
+                        {habitatsForPokemon
+                          .map((habitatEntry) => habitatEntry.name)
+                          .join(', ')}
+                      </p>
+                    )}
+                    <a className="tool-pill tool-pill-sm" href={entry.href}>
+                      Open Pokédex entry
+                    </a>
+                  </article>
+                )
+              })}
             </div>
           )}
         </div>
