@@ -17,13 +17,13 @@ export default function ContactPage() {
         type="ContactPage"
         name="Contact Pokopia Portal"
         description="Contact Pokopia Portal for corrections, source issues, guide suggestions, rights requests, and editorial feedback."
-        url="/contact"
+        url="/contact/"
         dateModified="2026-07-11"
       />
       <BreadcrumbJsonLd
         items={[
           { name: 'Home', url: '/' },
-          { name: 'Contact', url: '/contact' },
+          { name: 'Contact', url: '/contact/' },
         ]}
       />
       <article>
@@ -48,7 +48,7 @@ export default function ContactPage() {
 
         <h2 style={{ marginTop: '2rem' }}>Rights and Removal Requests</h2>
         <p>
-          If you are contacting us about copyrighted material, trademarks, screenshots, or image attribution, please include the page URL, the content in question, your relationship to the rights holder, and the action requested. See our <a href="/copyright">copyright and content removal page</a> for details.
+          If you are contacting us about copyrighted material, trademarks, screenshots, or image attribution, please include the page URL, the content in question, your relationship to the rights holder, and the action requested. See our <a href="/copyright/">copyright and content removal page</a> for details.
         </p>
 
         <h2 style={{ marginTop: '2rem' }}>Response Time</h2>

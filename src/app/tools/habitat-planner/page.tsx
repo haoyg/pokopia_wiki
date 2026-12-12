@@ -220,15 +220,15 @@ export default function HabitatPlanner() {
       <BreadcrumbJsonLd
         items={[
           { name: 'Home', url: '/' },
-          { name: 'Tools', url: '/tools' },
-          { name: 'Habitat Planner', url: '/tools/habitat-planner' },
+          { name: 'Tools', url: '/tools/' },
+          { name: 'Habitat Planner', url: '/tools/habitat-planner/' },
         ]}
       />
       <FAQJsonLd title="Habitat Planner FAQ" faqs={habitatPlannerFaqs} />
       <ToolJsonLd
         name="Pokopia Habitat Planner"
         description="Interactive Pokopia habitat planning tool for choosing route goals, checking level access, filtering weather, and opening related recipes, Pokemon, and guides."
-        url="/tools/habitat-planner"
+        url="/tools/habitat-planner/"
         featureList={[
           'Compare habitats by route goal',
           'Check player level access',
@@ -237,7 +237,7 @@ export default function HabitatPlanner() {
         ]}
       />
       <header style={{ marginBottom: '1.5rem' }}>
-        <Link href="/tools" style={{ fontSize: '0.875rem', color: '#637083' }}>
+        <Link href="/tools/" style={{ fontSize: '0.875rem', color: '#637083' }}>
           Back to Tools
         </Link>
         <h1 style={{ fontSize: '2rem', fontWeight: 800, marginTop: '0.5rem' }}>
@@ -481,7 +481,7 @@ export default function HabitatPlanner() {
                 <h2 style={{ fontSize: '1.6rem', marginTop: '0.2rem' }}>{selectedHabitat.name}</h2>
               </div>
               <Link
-                href={`/wiki/habitat/${selectedHabitat.id}`}
+                href={`/wiki/habitat/${selectedHabitat.id}/`}
                 style={{
                   display: 'inline-flex',
                   alignItems: 'center',
@@ -553,7 +553,7 @@ export default function HabitatPlanner() {
                 <div style={{ marginBottom: '1rem' }}>
                   <strong style={{ display: 'block', fontSize: '0.8rem', color: '#637083', marginBottom: '0.45rem' }}>Recommended Recipe</strong>
                   <Link
-                    href={`/wiki/recipe/${relatedRecipe.id}`}
+                    href={`/wiki/recipe/${relatedRecipe.id}/`}
                     style={{
                       display: 'inline-block',
                       padding: '0.45rem 0.65rem',
@@ -574,7 +574,7 @@ export default function HabitatPlanner() {
                   {spawnIds.slice(0, 8).map((id) => (
                     <Link
                       key={id}
-                      href={`/wiki/pokemon/${id}`}
+                      href={`/wiki/pokemon/${id}/`}
                       style={{
                         padding: '0.4rem 0.6rem',
                         border: '1px solid #dce8dc',
@@ -594,7 +594,7 @@ export default function HabitatPlanner() {
                   <strong style={{ display: 'block', fontSize: '0.8rem', color: '#637083', marginBottom: '0.45rem' }}>Related Guides</strong>
                   <div style={{ display: 'grid', gap: '0.45rem' }}>
                     {relatedGuides.map((guide) => (
-                      <Link key={guide.id} href={`/guides/${guide.slug}`} style={{ fontSize: '0.88rem' }}>
+                      <Link key={guide.id} href={`/guides/${guide.slug}/`} style={{ fontSize: '0.88rem' }}>
                         {guide.title}
                       </Link>
                     ))}
@@ -640,9 +640,9 @@ export default function HabitatPlanner() {
           Start with the goal, then narrow by level, difficulty, or weather. Open the habitat page before spending rare recipes, and use the linked Pokemon and guide pages to confirm food, drops, spawn timing, and route risks.
         </p>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.65rem', marginTop: '1rem' }}>
-          <Link href="/official/gameplay-overview" style={{ fontSize: '0.85rem', fontWeight: 800 }}>Check gameplay context</Link>
-          <Link href="/tools/recipe-calculator" style={{ fontSize: '0.85rem', fontWeight: 800 }}>Compare recipes</Link>
-          <Link href="/tools/team-builder" style={{ fontSize: '0.85rem', fontWeight: 800 }}>Build a team draft</Link>
+          <Link href="/official/gameplay-overview/" style={{ fontSize: '0.85rem', fontWeight: 800 }}>Check gameplay context</Link>
+          <Link href="/tools/recipe-calculator/" style={{ fontSize: '0.85rem', fontWeight: 800 }}>Compare recipes</Link>
+          <Link href="/tools/team-builder/" style={{ fontSize: '0.85rem', fontWeight: 800 }}>Build a team draft</Link>
         </div>
       </section>
     </main>

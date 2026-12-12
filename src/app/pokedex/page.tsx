@@ -5,7 +5,7 @@ import imageManifest from '@/data/pokedex-image-manifest.json'
 import { BreadcrumbJsonLd, ItemListJsonLd, WebPageJsonLd } from '@/components/seo/JsonLd'
 import { canonicalUrl } from '@/lib/site'
 import { PokedexFilterControls } from './PokedexFilterControls'
-import { publishedPokedexDetailSlugs } from '@/lib/pokedexPublishing'
+import { publishedPokedexDetailSlugs, pokedexEntryHref } from '@/lib/pokedexPublishing'
 
 export const metadata: Metadata = {
   title: 'Pokopia Pokédex — Verified Pokémon, Habitats & Specialties',
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
 
 const itemList = pokedex.pokemon.map((pokemon) => ({
   name: `#${String(pokemon.number).padStart(3, '0')} ${pokemon.name}`,
-  url: publishedPokedexDetailSlugs.has(pokemon.slug) ? `/pokedex/${pokemon.slug}` : `/pokedex#${pokemon.slug}`,
+  url: pokedexEntryHref(pokemon.slug),
 }))
 
 const imageBySlug = new Map(imageManifest.images.map((image) => [image.slug, image]))
@@ -35,14 +35,14 @@ export default function PokedexPage() {
         type="CollectionPage"
         name="Pokopia Pokédex"
         description="A source-checked list of Pokémon, specialties, and habitat requirements in Pokémon Pokopia."
-        url="/pokedex"
+        url="/pokedex/"
         dateModified={pokedex.reviewed_at}
       />
-      <BreadcrumbJsonLd items={[{ name: 'Home', url: '/' }, { name: 'Pokopia Pokédex', url: '/pokedex' }]} />
+      <BreadcrumbJsonLd items={[{ name: 'Home', url: '/' }, { name: 'Pokopia Pokédex', url: '/pokedex/' }]} />
       <ItemListJsonLd
         name="Reviewed Pokopia Pokédex entries"
         description="The first independently cross-checked batch of Pokémon Pokopia Pokédex entries."
-        url="/pokedex"
+        url="/pokedex/"
         items={itemList}
       />
 
@@ -72,7 +72,7 @@ export default function PokedexPage() {
             release appear below. Missing rows are still under review—not invented or silently filled.
           </p>
         </div>
-        <Link href="/source-policy">Read the source policy →</Link>
+        <Link href="/source-policy/">Read the source policy →</Link>
       </section>
 
       <PokedexFilterControls total={pokedex.pokemon.length} types={pokemonTypes} />
@@ -107,7 +107,15 @@ export default function PokedexPage() {
             ) : null}
             <div className="pokedex-card-heading">
               <span>#{String(pokemon.number).padStart(3, '0')}</span>
-              <h2>{publishedPokedexDetailSlugs.has(pokemon.slug) ? <Link href={`/pokedex/${pokemon.slug}`}>{pokemon.name}</Link> : pokemon.name}</h2>
+              <h2>
+                {publishedPokedexDetailSlugs.has(pokemon.slug) ? (
+                  <Link href={`/pokedex/${pokemon.slug}/`}>{pokemon.name}</Link>
+                ) : (
+                  // Records without a published detail page stay on the index
+                  // and are addressed by fragment.
+                  <a href={`/pokedex/#${pokemon.slug}`}>{pokemon.name}</a>
+                )}
+              </h2>
               <small>National #{String(pokemon.national_dex).padStart(4, '0')}</small>
             </div>
             <dl>
@@ -183,9 +191,9 @@ export default function PokedexPage() {
         <p className="pokedex-image-credit">
           Pokémon identification artwork is served locally at reduced resolution from the {imageManifest.source.name}.
           Pokémon characters and artwork belong to their respective rights holders. See our{' '}
-          <Link href="/source-policy">source policy</Link> for how media provenance is recorded.
+          <Link href="/source-policy/">source policy</Link> for how media provenance is recorded.
         </p>
-        <Link href="/corrections">Report a correction →</Link>
+        <Link href="/corrections/">Report a correction →</Link>
       </section>
     </main>
   )

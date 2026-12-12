@@ -7,7 +7,7 @@ import { BreadcrumbJsonLd, FAQJsonLd, ItemListJsonLd } from '@/components/seo/Js
 import { DataStatus } from '@/components/content/DataStatus'
 import { noIndexMetadata } from '@/lib/indexing'
 
-const PAGE_URL = '/wiki/collection'
+const PAGE_URL = '/wiki/collection/'
 const RARITY_ORDER: Record<string, number> = { common: 1, uncommon: 2, rare: 3, legendary: 4 }
 const habitatNames = Object.fromEntries(habitatsData.map((h) => [h.id, h.name]))
 const ALL_TYPES = [...new Set(pokemonData.flatMap((p) => p.type.split('/')))].sort()
@@ -108,7 +108,7 @@ export default function CollectionPage() {
       <BreadcrumbJsonLd
         items={[
           { name: 'Home', url: '/' },
-          { name: 'Pokemon', url: '/wiki/pokemon' },
+          { name: 'Pokemon', url: '/wiki/pokemon/' },
           { name: 'Collection List', url: PAGE_URL },
         ]}
       />
@@ -118,7 +118,7 @@ export default function CollectionPage() {
         url={PAGE_URL}
         items={pokemonData.map((p) => ({
           name: p.name,
-          url: `/wiki/pokemon/${p.id}`,
+          url: `/wiki/pokemon/${p.id}/`,
         }))}
       />
       <FAQJsonLd title="Pokopia Collection List FAQ" faqs={faqs} />
@@ -126,7 +126,7 @@ export default function CollectionPage() {
       {/* Hero */}
       <header style={{ marginBottom: '2rem' }}>
         <nav aria-label="Breadcrumb" style={{ marginBottom: '0.75rem' }}>
-          <Link href="/wiki/pokemon" style={{ fontSize: '0.875rem', color: '#637083' }}>
+          <Link href="/wiki/pokemon/" style={{ fontSize: '0.875rem', color: '#637083' }}>
             ← Back to Pokemon Database
           </Link>
         </nav>
@@ -139,7 +139,7 @@ export default function CollectionPage() {
           weather conditions for targeted farming.
         </p>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem', marginTop: '1rem' }}>
-          <Link href="/wiki/pokemon?view=collection" style={{
+          <Link href="/wiki/pokemon/?view=collection" style={{
             padding: '0.5rem 1rem',
             borderRadius: '999px',
             background: '#ff5c7a',
@@ -149,7 +149,7 @@ export default function CollectionPage() {
           }}>
             Open Interactive Checklist
           </Link>
-          <Link href="/tools/spawn-tracker" style={{
+          <Link href="/tools/spawn-tracker/" style={{
             padding: '0.5rem 1rem',
             borderRadius: '999px',
             border: '2px solid #dce8dc',
@@ -160,7 +160,7 @@ export default function CollectionPage() {
           }}>
             Use Spawn Tracker
           </Link>
-          <Link href="/tools/habitat-planner" style={{
+          <Link href="/tools/habitat-planner/" style={{
             padding: '0.5rem 1rem',
             borderRadius: '999px',
             border: '2px solid #dce8dc',
@@ -344,7 +344,7 @@ export default function CollectionPage() {
                 return (
                   <tr key={habitat.id} style={{ borderBottom: '1px solid rgba(220, 232, 220, 0.72)' }}>
                     <td style={{ padding: '0.65rem 0.85rem' }}>
-                      <Link href={`/wiki/habitat/${habitat.id}`} style={{ fontWeight: 800, color: '#ff5c7a' }}>{habitat.name}</Link>
+                      <Link href={`/wiki/habitat/${habitat.id}/`} style={{ fontWeight: 800, color: '#ff5c7a' }}>{habitat.name}</Link>
                     </td>
                     <td style={{ padding: '0.65rem 0.85rem', fontWeight: 800 }}>{pokemonInHabitat}</td>
                     <td style={{ padding: '0.65rem 0.85rem', color: '#637083' }}>{habitatData?.weather || '—'}</td>
@@ -445,7 +445,7 @@ export default function CollectionPage() {
                 border: '1px solid rgba(255, 193, 7, 0.45)',
                 background: 'rgba(255, 255, 255, 0.88)',
               }}>
-                <Link href={`/wiki/pokemon/${p.id}`} style={{ fontWeight: 900, fontSize: '0.95rem', display: 'block', marginBottom: '0.3rem' }}>
+                <Link href={`/wiki/pokemon/${p.id}/`} style={{ fontWeight: 900, fontSize: '0.95rem', display: 'block', marginBottom: '0.3rem' }}>
                   {p.name}
                 </Link>
                 <p style={{ color: '#637083', fontSize: '0.78rem' }}>{p.type} · {habitatNames[p.habitat] || p.habitat}</p>
@@ -481,11 +481,11 @@ export default function CollectionPage() {
         <h2 style={{ fontSize: '1.15rem', marginBottom: '0.85rem' }}>Planning Tools for Collection Completion</h2>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '0.75rem' }}>
           {[
-            { href: '/wiki/pokemon?view=collection', label: 'Interactive Checklist', desc: 'Filter and track your collection progress' },
-            { href: '/tools/spawn-tracker', label: 'Spawn Tracker', desc: 'Find the right weather and time window' },
-            { href: '/tools/habitat-planner', label: 'Habitat Planner', desc: 'Plan efficient multi-habitat farming routes' },
-            { href: '/tools/team-builder', label: 'Team Builder', desc: 'Draft balanced teams from your collection' },
-            { href: '/wiki/pokemon/compatibility', label: 'Compatibility Checker', desc: 'Evaluate team synergy for your collected Pokemon' },
+            { href: '/wiki/pokemon/?view=collection', label: 'Interactive Checklist', desc: 'Filter and track your collection progress' },
+            { href: '/tools/spawn-tracker/', label: 'Spawn Tracker', desc: 'Find the right weather and time window' },
+            { href: '/tools/habitat-planner/', label: 'Habitat Planner', desc: 'Plan efficient multi-habitat farming routes' },
+            { href: '/tools/team-builder/', label: 'Team Builder', desc: 'Draft balanced teams from your collection' },
+            { href: '/wiki/pokemon/compatibility/', label: 'Compatibility Checker', desc: 'Evaluate team synergy for your collected Pokemon' },
           ].map((tool) => (
             <Link key={tool.href} href={tool.href} style={{
               display: 'block',

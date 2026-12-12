@@ -153,15 +153,15 @@ export default function RecipeCalculator() {
       <BreadcrumbJsonLd
         items={[
           { name: 'Home', url: '/' },
-          { name: 'Tools', url: '/tools' },
-          { name: 'Recipe Calculator', url: '/tools/recipe-calculator' },
+          { name: 'Tools', url: '/tools/' },
+          { name: 'Recipe Calculator', url: '/tools/recipe-calculator/' },
         ]}
       />
       <FAQJsonLd title="Recipe Calculator FAQ" faqs={recipeCalculatorFaqs} />
       <ToolJsonLd
         name="Pokopia Recipe Calculator"
         description="Interactive Pokopia recipe planning tool for comparing recipe value by route goal, rarity, timing, Pokemon links, and habitat support."
-        url="/tools/recipe-calculator"
+        url="/tools/recipe-calculator/"
         featureList={[
           'Compare recipes by route goal',
           'Filter recipes by rarity',
@@ -170,7 +170,7 @@ export default function RecipeCalculator() {
         ]}
       />
       <header style={{ marginBottom: '1.5rem' }}>
-        <Link href="/tools" style={{ fontSize: '0.875rem', color: '#637083' }}>
+        <Link href="/tools/" style={{ fontSize: '0.875rem', color: '#637083' }}>
           Back to Tools
         </Link>
         <h1 style={{ fontSize: '2rem', fontWeight: 800, marginTop: '0.5rem' }}>
@@ -327,7 +327,7 @@ export default function RecipeCalculator() {
                 <h2 style={{ fontSize: '1.6rem', marginTop: '0.2rem' }}>{recipe.name}</h2>
               </div>
               <Link
-                href={`/wiki/recipe/${recipe.id}`}
+                href={`/wiki/recipe/${recipe.id}/`}
                 style={{
                   display: 'inline-flex',
                   alignItems: 'center',
@@ -402,7 +402,7 @@ export default function RecipeCalculator() {
                       {relatedPokemon.map((pokemon) => (
                         <Link
                           key={pokemon.id}
-                          href={`/wiki/pokemon/${pokemon.id}`}
+                          href={`/wiki/pokemon/${pokemon.id}/`}
                           style={{
                             padding: '0.4rem 0.6rem',
                             border: '1px solid #dce8dc',
@@ -424,7 +424,7 @@ export default function RecipeCalculator() {
                       {relatedHabitats.map((habitat) => (
                         <Link
                           key={habitat.id}
-                          href={`/wiki/habitat/${habitat.id}`}
+                          href={`/wiki/habitat/${habitat.id}/`}
                           style={{
                             padding: '0.4rem 0.6rem',
                             border: '1px solid #dce8dc',
@@ -479,9 +479,9 @@ export default function RecipeCalculator() {
           A high goal match means the recipe text, buff, best-use note, or route guidance lines up with the selected objective. Use the result as a short list, then open the linked Recipe, Pokemon, and Habitat pages before spending rare ingredients.
         </p>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.65rem', marginTop: '1rem' }}>
-          <Link href="/official/official-beginner-tips" style={{ fontSize: '0.85rem', fontWeight: 800 }}>Check official tips</Link>
-          <Link href="/tools/habitat-planner" style={{ fontSize: '0.85rem', fontWeight: 800 }}>Plan a habitat route</Link>
-          <Link href="/tools/team-builder" style={{ fontSize: '0.85rem', fontWeight: 800 }}>Match a team</Link>
+          <Link href="/official/official-beginner-tips/" style={{ fontSize: '0.85rem', fontWeight: 800 }}>Check official tips</Link>
+          <Link href="/tools/habitat-planner/" style={{ fontSize: '0.85rem', fontWeight: 800 }}>Plan a habitat route</Link>
+          <Link href="/tools/team-builder/" style={{ fontSize: '0.85rem', fontWeight: 800 }}>Match a team</Link>
         </div>
       </section>
     </main>

@@ -6,7 +6,7 @@ import { ArticleJsonLd, BreadcrumbJsonLd, FAQJsonLd, ItemListJsonLd } from '@/co
 import { BASE_URL, canonicalUrl } from '@/lib/site'
 import { AdsterraSlot } from '@/components/ads/AdsterraSlot'
 
-const pageUrl = '/features/friendship-requests-tracker'
+const pageUrl = '/features/friendship-requests-tracker/'
 const reviewedAt = '2026-07-11'
 
 const confirmedSignals = [
@@ -44,10 +44,10 @@ const recheckTriggers = [
 ]
 
 const relatedPages = [
-  { name: 'Official Beginner Tips', url: '/official/official-beginner-tips' },
-  { name: 'PC, Requests, and Daily Challenges', url: '/news/pokemon-pokopia-pc-requests-daily-challenges' },
-  { name: 'Official Gameplay Overview', url: '/official/gameplay-overview' },
-  { name: 'Multiplayer and Cloud Island', url: '/official/multiplayer-gameshare-cloud-island' },
+  { name: 'Official Beginner Tips', url: '/official/official-beginner-tips/' },
+  { name: 'PC, Requests, and Daily Challenges', url: '/news/pokemon-pokopia-pc-requests-daily-challenges/' },
+  { name: 'Official Gameplay Overview', url: '/official/gameplay-overview/' },
+  { name: 'Multiplayer and Cloud Island', url: '/official/multiplayer-gameshare-cloud-island/' },
 ]
 
 const faqs = [
@@ -99,7 +99,7 @@ export default function FriendshipRequestsTrackerPage() {
       <BreadcrumbJsonLd
         items={[
           { name: 'Home', url: '/' },
-          { name: 'Features', url: '/features' },
+          { name: 'Features', url: '/features/' },
           { name: 'Friendship and Requests Tracker', url: pageUrl },
         ]}
       />
@@ -112,7 +112,7 @@ export default function FriendshipRequestsTrackerPage() {
       <FAQJsonLd title="Pokopia Friendship and Requests FAQ" faqs={faqs} />
 
       <header className="topic-hero">
-        <Link href="/features" className="back-link">Back to Features</Link>
+        <Link href="/features/" className="back-link">Back to Features</Link>
         <div style={{ marginTop: '1rem' }}>
           <span className="badge source-roundup">System Tracker</span>
         </div>
@@ -121,8 +121,8 @@ export default function FriendshipRequestsTrackerPage() {
           A careful tracker for Pokopia&apos;s social and request-related systems. It covers confirmed signals around befriended Pokemon, requests, visits, and daily routines without pretending that a full NPC relationship database is already verified.
         </p>
         <div className="topic-hero-actions">
-          <a href="/official/official-beginner-tips">Read official tips</a>
-          <a href="/news/pokemon-pokopia-pc-requests-daily-challenges">Requests context</a>
+          <a href="/official/official-beginner-tips/">Read official tips</a>
+          <a href="/news/pokemon-pokopia-pc-requests-daily-challenges/">Requests context</a>
         </div>
       </header>
 
@@ -136,9 +136,9 @@ export default function FriendshipRequestsTrackerPage() {
         title="Friendship Coverage Needs Source Boundaries"
         description="Official context supports befriended Pokemon, requests, and visits. Exact relationship formulas, NPC schedules, and reward tables need direct confirmation before becoming database content."
         links={[
-          { href: '/official/official-beginner-tips', label: 'Official beginner tips' },
-          { href: '/official/gameplay-overview', label: 'Gameplay overview' },
-          { href: '/official/multiplayer-gameshare-cloud-island', label: 'Multiplayer context' },
+          { href: '/official/official-beginner-tips/', label: 'Official beginner tips' },
+          { href: '/official/gameplay-overview/', label: 'Gameplay overview' },
+          { href: '/official/multiplayer-gameshare-cloud-island/', label: 'Multiplayer context' },
         ]}
       />
 

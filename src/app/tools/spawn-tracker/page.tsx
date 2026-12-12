@@ -83,15 +83,15 @@ export default function SpawnTrackerPage() {
       <BreadcrumbJsonLd
         items={[
           { name: 'Home', url: '/' },
-          { name: 'Tools', url: '/tools' },
-          { name: 'Spawn Tracker', url: '/tools/spawn-tracker' },
+          { name: 'Tools', url: '/tools/' },
+          { name: 'Spawn Tracker', url: '/tools/spawn-tracker/' },
         ]}
       />
       <FAQJsonLd title="Spawn Tracker FAQ" faqs={spawnTrackerFaqs} />
       <ToolJsonLd
         name="Pokopia Spawn Tracker"
         description="Interactive Pokopia spawn tracking tool for filtering Pokemon by habitat, weather, time, rarity, food, drops, and type."
-        url="/tools/spawn-tracker"
+        url="/tools/spawn-tracker/"
         featureList={[
           'Search Pokemon spawn records',
           'Filter by habitat, weather, time, and rarity',
@@ -159,10 +159,10 @@ export default function SpawnTrackerPage() {
           then open the habitat page to confirm whether the route fits your team and recipe timing.
         </p>
         <div>
-          <a href="/official/gameplay-overview">Check gameplay context</a>
-          <a href="/official/official-beginner-tips">Read official tips</a>
-          <a href="/tools/habitat-planner">Plan habitat route</a>
-          <a href="/tools/recipe-calculator">Compare recipe support</a>
+          <a href="/official/gameplay-overview/">Check gameplay context</a>
+          <a href="/official/official-beginner-tips/">Read official tips</a>
+          <a href="/tools/habitat-planner/">Plan habitat route</a>
+          <a href="/tools/recipe-calculator/">Compare recipe support</a>
         </div>
       </section>
     </main>

@@ -4,7 +4,7 @@ import { canonicalUrl } from '@/lib/site'
 import { DataStatus } from '@/components/content/DataStatus'
 import { OfficialContext } from '@/components/content/OfficialContext'
 import { BreadcrumbJsonLd, ItemListJsonLd } from '@/components/seo/JsonLd'
-import { pokedexRecords, publishedPokedexDetailSlugs } from '@/lib/pokedexPublishing'
+import { pokedexRecords, pokedexEntryHref } from '@/lib/pokedexPublishing'
 
 const POKEDEX_REVIEWED_AT = 'November 5, 2026'
 
@@ -14,7 +14,7 @@ const allTypes = [...new Set(pokedex.flatMap((entry) => entry.types))].sort()
 const allSpecialties = [...new Set(pokedex.flatMap((entry) => entry.specialties))].sort()
 
 function pokedexHref(slug: string) {
-  return publishedPokedexDetailSlugs.has(slug) ? `/pokedex/${slug}` : `/pokedex#${slug}`
+  return pokedexEntryHref(slug)
 }
 
 const byType = allTypes.map((type) => ({
@@ -63,13 +63,13 @@ export default function TierListPage() {
       <BreadcrumbJsonLd
         items={[
           { name: 'Home', url: '/' },
-          { name: 'Pokemon Priority Index', url: '/tier-list' },
+          { name: 'Pokemon Priority Index', url: '/tier-list/' },
         ]}
       />
       <ItemListJsonLd
         name="Pokopia Pokemon Priority Index"
         description="Every source-checked Pokopia Pokémon grouped by type and specialty, linked to the verified Pokédex."
-        url="/tier-list"
+        url="/tier-list/"
         items={pokedex.slice(0, 100).map((entry) => ({
           name: entry.name,
           url: pokedexHref(entry.slug),
@@ -95,9 +95,9 @@ export default function TierListPage() {
         title="Check Confirmed Systems First"
         description="Official sources explain the confirmed gameplay loop, moves, food, multiplayer, and beginner systems. This index is a planning aid built on verified Pokédex records."
         links={[
-          { href: '/official/gameplay-overview', label: 'Gameplay overview' },
-          { href: '/official/official-beginner-tips', label: 'Beginner tips' },
-          { href: '/features/meta-analysis', label: 'Systems analysis' },
+          { href: '/official/gameplay-overview/', label: 'Gameplay overview' },
+          { href: '/official/official-beginner-tips/', label: 'Beginner tips' },
+          { href: '/features/meta-analysis/', label: 'Systems analysis' },
         ]}
       />
 
@@ -107,7 +107,7 @@ export default function TierListPage() {
             <span className="panel-kicker">Reading Guide</span>
             <h2>How to Use This Index</h2>
           </div>
-          <Link href="/pokedex">Open the verified Pokédex</Link>
+          <Link href="/pokedex/">Open the verified Pokédex</Link>
         </div>
         <div className="index-guide-grid">
           <div className="index-guide-card">

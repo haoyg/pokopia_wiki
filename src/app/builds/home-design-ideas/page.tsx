@@ -6,7 +6,7 @@ import { ArticleJsonLd, BreadcrumbJsonLd, FAQJsonLd, ItemListJsonLd } from '@/co
 import { BASE_URL, canonicalUrl } from '@/lib/site'
 import { noIndexMetadata } from '@/lib/indexing'
 
-const pageUrl = '/builds/home-design-ideas'
+const pageUrl = '/builds/home-design-ideas/'
 const reviewedAt = '2026-05-27'
 
 const designIdeas = [
@@ -44,10 +44,10 @@ const showcaseRules = [
 ]
 
 const relatedPages = [
-  { name: 'Pokopia Beginner Route', url: '/guides/beginner-route' },
-  { name: 'Recipe Planning Route', url: '/guides/recipe-planning-route' },
-  { name: 'Habitat Planner', url: '/tools/habitat-planner' },
-  { name: 'Community Guidelines', url: '/community' },
+  { name: 'Official Beginner Tips', url: '/official/official-beginner-tips/' },
+  { name: 'Craft Every Item', url: '/guides/how-to-craft-all-recipes/' },
+  { name: 'Habitat Planner', url: '/tools/habitat-planner/' },
+  { name: 'Community Guidelines', url: '/community/' },
 ]
 
 const faqs = [
@@ -100,7 +100,7 @@ export default function HomeDesignIdeasPage() {
       <BreadcrumbJsonLd
         items={[
           { name: 'Home', url: '/' },
-          { name: 'Builds', url: '/builds' },
+          { name: 'Builds', url: '/builds/' },
           { name: 'Home Design Ideas', url: pageUrl },
         ]}
       />
@@ -113,7 +113,7 @@ export default function HomeDesignIdeasPage() {
       <FAQJsonLd title="Pokopia Home Design Ideas FAQ" faqs={faqs} />
 
       <header className="topic-hero">
-        <Link href="/builds" className="back-link">Back to Builds</Link>
+        <Link href="/builds/" className="back-link">Back to Builds</Link>
         <div style={{ marginTop: '1rem' }}>
           <span className="badge team">Building Ideas</span>
         </div>
@@ -122,8 +122,8 @@ export default function HomeDesignIdeasPage() {
           A practical starting point for Pokopia home layouts, cozy base concepts, and future community showcases. This page focuses on design goals and movement flow first, so it can stay useful even before verified screenshots are added.
         </p>
         <div className="topic-hero-actions">
-          <a href="/tools/habitat-planner">Plan habitat routes</a>
-          <a href="/community">Read submission rules</a>
+          <a href="/tools/habitat-planner/">Plan habitat routes</a>
+          <a href="/community/">Read submission rules</a>
         </div>
       </header>
 
@@ -137,9 +137,9 @@ export default function HomeDesignIdeasPage() {
         title="Building Advice Should Stay Source-Aware"
         description="Official pages confirm Pokopia's building and cozy-life framing. Specific layouts here are editorial ideas, not official blueprint data."
         links={[
-          { href: '/official/gameplay-overview', label: 'Gameplay overview' },
-          { href: '/features/pokopia-animal-crossing', label: 'Cozy game comparison' },
-          { href: '/copyright', label: 'Image source rules' },
+          { href: '/official/gameplay-overview/', label: 'Gameplay overview' },
+          { href: '/features/pokopia-animal-crossing/', label: 'Cozy game comparison' },
+          { href: '/copyright/', label: 'Image source rules' },
         ]}
       />
 

@@ -19,31 +19,31 @@ const typeLabels: Record<SearchResult['type'], string> = {
 
 const quickPaths = [
   {
-    href: '/official/official-beginner-tips',
+    href: '/official/official-beginner-tips/',
     title: 'Official Beginner Tips',
     description: 'Start with a cited roundup of officially published beginner information.',
     label: 'Start',
   },
   {
-    href: '/official/gameplay-overview',
+    href: '/official/gameplay-overview/',
     title: 'Gameplay Overview',
     description: 'Review confirmed systems and the sources behind them.',
     label: 'Official',
   },
   {
-    href: '/features/creative-play-ideas',
+    href: '/features/creative-play-ideas/',
     title: 'Creative Play Ideas',
     description: 'Safe challenge ideas without downloads, patches, or fake events.',
     label: 'Feature',
   },
   {
-    href: '/news/weekly-event-tracker',
+    href: '/news/weekly-event-tracker/',
     title: 'Weekly Event Tracker',
     description: 'Confirmed-first monitoring for event-related updates.',
     label: 'News',
   },
   {
-    href: '/source-policy',
+    href: '/source-policy/',
     title: 'Source Policy',
     description: 'See what evidence a page needs before it can enter search.',
     label: 'Trust',
@@ -51,12 +51,12 @@ const quickPaths = [
 ]
 
 const topicSearches = [
-  { href: '/search?q=official%20gameplay', label: 'Official gameplay' },
-  { href: '/search?q=release%20date', label: 'Release date' },
-  { href: '/search?q=multiplayer', label: 'Multiplayer' },
-  { href: '/search?q=official%20beginner', label: 'Beginner tips' },
-  { href: '/search?q=animal%20crossing', label: 'Animal Crossing' },
-  { href: '/search?q=friendship%20requests', label: 'Friendship requests' },
+  { href: '/search/?q=official%20gameplay', label: 'Official gameplay' },
+  { href: '/search/?q=release%20date', label: 'Release date' },
+  { href: '/search/?q=multiplayer', label: 'Multiplayer' },
+  { href: '/search/?q=official%20beginner', label: 'Beginner tips' },
+  { href: '/search/?q=animal%20crossing', label: 'Animal Crossing' },
+  { href: '/search/?q=friendship%20requests', label: 'Friendship requests' },
 ]
 
 function groupResults(results: SearchResult[]) {
@@ -113,7 +113,7 @@ export function SearchClient() {
                 <h2>Popular Searches</h2>
                 <div className="pill-list">
                   {popularSearches.map((term) => (
-                    <Link key={term} href={`/search?q=${encodeURIComponent(term)}`}>
+                    <Link key={term} href={`/search/?q=${encodeURIComponent(term)}`}>
                       {term}
                     </Link>
                   ))}

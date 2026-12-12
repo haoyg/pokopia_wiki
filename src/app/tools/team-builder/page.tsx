@@ -237,15 +237,15 @@ export default function TeamBuilder() {
       <BreadcrumbJsonLd
         items={[
           { name: 'Home', url: '/' },
-          { name: 'Tools', url: '/tools' },
-          { name: 'Team Builder', url: '/tools/team-builder' },
+          { name: 'Tools', url: '/tools/' },
+          { name: 'Team Builder', url: '/tools/team-builder/' },
         ]}
       />
       <FAQJsonLd title="Team Builder FAQ" faqs={teamBuilderFaqs} />
       <ToolJsonLd
         name="Pokopia Team Builder"
         description="Interactive Pokopia team planning tool for drafting roles, comparing Pokemon by goal, and connecting team choices to recipes, habitats, and guides."
-        url="/tools/team-builder"
+        url="/tools/team-builder/"
         featureList={[
           'Draft a four-role team',
           'Compare Pokemon by route goal and role',
@@ -254,7 +254,7 @@ export default function TeamBuilder() {
         ]}
       />
       <header style={{ marginBottom: '1.5rem' }}>
-        <Link href="/tools" style={{ fontSize: '0.875rem', color: '#637083' }}>
+        <Link href="/tools/" style={{ fontSize: '0.875rem', color: '#637083' }}>
           Back to Tools
         </Link>
         <h1 style={{ fontSize: '2rem', fontWeight: 800, marginTop: '0.5rem' }}>
@@ -388,7 +388,7 @@ export default function TeamBuilder() {
                     Team match {score}
                   </small>
                   <Link
-                    href={`/wiki/pokemon/${pokemon.id}`}
+                    href={`/wiki/pokemon/${pokemon.id}/`}
                     onClick={(event) => event.stopPropagation()}
                     style={{ display: 'inline-block', marginTop: '0.55rem', fontSize: '0.78rem' }}
                   >
@@ -462,7 +462,7 @@ export default function TeamBuilder() {
                       <p style={{ marginTop: '0.2rem', color: '#637083', fontSize: '0.82rem' }}>{slot.note}</p>
                     </div>
                     {pokemon && (
-                      <Link href={`/wiki/pokemon/${pokemon.id}`} style={{ fontWeight: 800 }}>
+                      <Link href={`/wiki/pokemon/${pokemon.id}/`} style={{ fontWeight: 800 }}>
                         {pokemon.name}
                       </Link>
                     )}
@@ -484,7 +484,7 @@ export default function TeamBuilder() {
               <div style={{ marginBottom: '1rem' }}>
                 <strong style={{ display: 'block', fontSize: '0.8rem', color: '#637083', marginBottom: '0.45rem' }}>Recommended Recipe</strong>
                 <Link
-                  href={`/wiki/recipe/${relatedRecipe.id}`}
+                  href={`/wiki/recipe/${relatedRecipe.id}/`}
                   style={{
                     display: 'inline-block',
                     padding: '0.45rem 0.65rem',
@@ -506,7 +506,7 @@ export default function TeamBuilder() {
                   {relatedHabitats.map((habitat) => (
                     <Link
                       key={habitat.id}
-                      href={`/wiki/habitat/${habitat.id}`}
+                      href={`/wiki/habitat/${habitat.id}/`}
                       style={{
                         padding: '0.4rem 0.6rem',
                         border: '1px solid #dce8dc',
@@ -529,7 +529,7 @@ export default function TeamBuilder() {
                   {selectedPokemon.map((pokemon) => (
                     <Link
                       key={pokemon.id}
-                      href={`/wiki/pokemon/${pokemon.id}`}
+                      href={`/wiki/pokemon/${pokemon.id}/`}
                       style={{
                         padding: '0.4rem 0.6rem',
                         border: '1px solid #dce8dc',
@@ -550,7 +550,7 @@ export default function TeamBuilder() {
                 <strong style={{ display: 'block', fontSize: '0.8rem', color: '#637083', marginBottom: '0.45rem' }}>Related Guides</strong>
                 <div style={{ display: 'grid', gap: '0.45rem' }}>
                   {relatedGuides.map((guide) => (
-                    <Link key={guide.id} href={`/guides/${guide.slug}`} style={{ fontSize: '0.88rem' }}>
+                    <Link key={guide.id} href={`/guides/${guide.slug}/`} style={{ fontSize: '0.88rem' }}>
                       {guide.title}
                     </Link>
                   ))}
@@ -595,9 +595,9 @@ export default function TeamBuilder() {
           Start from the automatic four-role draft, then swap Pokemon from the pool if your target habitat needs a different type or rarity. Open the linked pages before spending rare recipes so the team matches weather, food, drops, and route risk.
         </p>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.65rem', marginTop: '1rem' }}>
-          <Link href="/official/gameplay-overview" style={{ fontSize: '0.85rem', fontWeight: 800 }}>Check gameplay context</Link>
-          <Link href="/tools/habitat-planner" style={{ fontSize: '0.85rem', fontWeight: 800 }}>Plan route first</Link>
-          <Link href="/tools/recipe-calculator" style={{ fontSize: '0.85rem', fontWeight: 800 }}>Choose recipe support</Link>
+          <Link href="/official/gameplay-overview/" style={{ fontSize: '0.85rem', fontWeight: 800 }}>Check gameplay context</Link>
+          <Link href="/tools/habitat-planner/" style={{ fontSize: '0.85rem', fontWeight: 800 }}>Plan route first</Link>
+          <Link href="/tools/recipe-calculator/" style={{ fontSize: '0.85rem', fontWeight: 800 }}>Choose recipe support</Link>
         </div>
       </section>
     </main>

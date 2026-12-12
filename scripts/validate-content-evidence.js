@@ -1,7 +1,7 @@
 const fs = require('node:fs')
 const path = require('node:path')
 const { isIndexableDatabaseEntry, isIndexableGuide } = require('./lib/indexing')
-const { isFutureDate } = require('./lib/dates')
+const { isPlausibleReviewDate } = require('./lib/dates')
 
 const root = path.join(__dirname, '..')
 const publishableStatuses = new Set(['official-confirmed', 'community-confirmed'])
@@ -17,15 +17,11 @@ function readJson(file) {
 }
 
 function validDate(value) {
-  if (!value) return false
   // A date-only value is a calendar day, not an instant, so it is compared in
-  // the local calendar frame instead of against Date.now().
-  if (typeof value === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(value)) {
-    if (Number.isNaN(new Date(`${value}T00:00:00Z`).getTime())) return false
-    return !isFutureDate(value)
-  }
-  const date = new Date(value)
-  return !Number.isNaN(date.getTime()) && date.getTime() <= Date.now()
+  // the local calendar frame instead of against Date.now(). The shared helper
+  // also resolves an epoch timestamp stored in seconds, so a date is never
+  // mistaken for 1970.
+  return isPlausibleReviewDate(value)
 }
 
 function validSources(sources) {
@@ -135,6 +131,43 @@ for (const [type, file, gate] of datasets) {
     if (!gate(record)) errors.push(`${type}:${id} claims a publishable status but fails the shared indexing gate`)
     publishable += 1
   }
+}
+
+// Every dated record, including the quarantined ones, has to name a real day.
+// A review date stored in epoch seconds and read as milliseconds resolves to
+// 1970, which is how a page ends up printing "Updated January 21, 1970", and a
+// quarantined page still renders its date even though it stays out of the
+// index. The check is fail-closed: an unreadable date is an error, not a
+// value to be tolerated.
+const datedDatasets = [
+  ['guide', 'src/data/guides.json'],
+  ['news', 'src/data/news.json'],
+  ['pokemon', 'src/data/pokemon.json'],
+  ['habitat', 'src/data/habitats.json'],
+  ['recipe', 'src/data/recipes.json'],
+]
+for (const [type, file] of datedDatasets) {
+  for (const record of readJson(file)) {
+    const id = record.id || record.slug || record.name || 'unknown'
+    const dated = [
+      ['updated_at', record.updated_at],
+      ['published_at', record.published_at],
+      ['verified_at', record.verified_at],
+    ].filter(([, value]) => value !== undefined && value !== null && value !== '')
+    if (dated.length === 0) continue
+    for (const [field, value] of dated) {
+      if (!isPlausibleReviewDate(value)) {
+        errors.push(`${type}:${id} has an implausible ${field} date: ${value}`)
+      }
+    }
+  }
+}
+
+// A guide page always prints its review date, so a guide without one is a
+// defect even while it is still quarantined.
+for (const guide of readJson('src/data/guides.json')) {
+  const reviewDate = guide.updated_at || guide.published_at
+  if (!reviewDate) errors.push(`guide:${guide.slug} has no review date`)
 }
 
 if (errors.length > 0) {

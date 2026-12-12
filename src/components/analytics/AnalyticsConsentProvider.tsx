@@ -45,7 +45,7 @@ export function AnalyticsConsentProvider() {
             <p className="consent-banner-text">
               We use Microsoft Clarity to understand how the site is used so we can fix confusing pages.
               The script is only downloaded if you accept. See the{' '}
-              <Link href="/privacy-policy">Privacy Policy</Link> for details.
+              <Link href="/privacy-policy/">Privacy Policy</Link> for details.
             </p>
             <div className="consent-banner-actions">
               <button type="button" className="consent-banner-button" onClick={() => decide('granted')}>

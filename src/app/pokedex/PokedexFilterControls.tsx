@@ -1,6 +1,6 @@
 'use client'
 
-import { useDeferredValue, useEffect, useId, useState } from 'react'
+import { useDeferredValue, useEffect, useId, useRef, useState } from 'react'
 
 const INITIAL_VISIBLE_COUNT = 48
 const LOAD_MORE_COUNT = 48
@@ -19,6 +19,11 @@ export function PokedexFilterControls({ total, types }: PokedexFilterControlsPro
   const [visibleCount, setVisibleCount] = useState(Math.min(total, INITIAL_VISIBLE_COUNT))
   const [visibleLimit, setVisibleLimit] = useState(INITIAL_VISIBLE_COUNT)
   const [urlStateReady, setUrlStateReady] = useState(false)
+  // A link such as /pokedex/#ditto points at a card that the progressive
+  // renderer would otherwise hide behind the "show more" button. The slug is
+  // kept so that card can stay visible and be scrolled into view.
+  const [anchorSlug, setAnchorSlug] = useState<string | null>(null)
+  const scrolledToAnchor = useRef(false)
   const deferredQuery = useDeferredValue(query.trim().toLocaleLowerCase())
 
   useEffect(() => {
@@ -31,6 +36,7 @@ export function PokedexFilterControls({ total, types }: PokedexFilterControlsPro
       setQuery(nextQuery)
       setType(validTypes.has(requestedType) ? requestedType : 'all')
       setVisibleLimit(INITIAL_VISIBLE_COUNT)
+      setAnchorSlug(window.location.hash.replace(/^#/, '') || null)
       setUrlStateReady(true)
     }
 
@@ -38,6 +44,22 @@ export function PokedexFilterControls({ total, types }: PokedexFilterControlsPro
     window.addEventListener('popstate', restoreFilters)
     return () => window.removeEventListener('popstate', restoreFilters)
   }, [types])
+
+  useEffect(() => {
+    // A click on an in-page /pokedex/#slug link does not reload the page, so
+    // the filter pass never re-runs. Reveal and scroll to the target here.
+    const revealAnchor = () => {
+      const slug = window.location.hash.replace(/^#/, '')
+      if (!slug) return
+      const card = document.getElementById(slug)
+      if (!card) return
+      card.hidden = false
+      card.scrollIntoView({ block: 'start' })
+    }
+
+    window.addEventListener('hashchange', revealAnchor)
+    return () => window.removeEventListener('hashchange', revealAnchor)
+  }, [])
 
   useEffect(() => {
     const loadMoreButton = document.querySelector<HTMLButtonElement>('#pokedex-load-more button')
@@ -110,12 +132,21 @@ export function PokedexFilterControls({ total, types }: PokedexFilterControlsPro
     if (results) {
       const fragment = document.createDocumentFragment()
       sortedCards.forEach(({ card, matches }) => {
-        const shouldShow = matches && shownCount < displayLimit
+        const isAnchor = anchorSlug !== null && card.id === anchorSlug
+        const shouldShow = matches && (shownCount < displayLimit || isAnchor)
         card.hidden = !shouldShow
         if (shouldShow) shownCount += 1
         fragment.append(card)
       })
       results.append(fragment)
+    }
+
+    if (anchorSlug && !scrolledToAnchor.current) {
+      const anchor = document.getElementById(anchorSlug)
+      if (anchor && !anchor.hidden) {
+        scrolledToAnchor.current = true
+        anchor.scrollIntoView({ block: 'start' })
+      }
     }
 
     if (loadMore && loadMoreButton && loadMoreStatus) {
@@ -127,7 +158,7 @@ export function PokedexFilterControls({ total, types }: PokedexFilterControlsPro
 
     setResultCount(matchedCount)
     setVisibleCount(shownCount)
-  }, [deferredQuery, type, visibleLimit])
+  }, [deferredQuery, type, visibleLimit, anchorSlug])
 
   useEffect(() => {
     if (!urlStateReady) return

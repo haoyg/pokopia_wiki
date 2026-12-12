@@ -8,7 +8,7 @@ import RoommateMatchmakerClient from './RoommateMatchmakerClient'
 import { noIndexMetadata } from '@/lib/indexing'
 import { AdsterraSlot } from '@/components/ads/AdsterraSlot'
 
-const PAGE_URL = '/features/roommate-matchmaker'
+const PAGE_URL = '/features/roommate-matchmaker/'
 const REVIEWED_AT = '2026-08-11'
 
 const faqs = [
@@ -31,11 +31,11 @@ const faqs = [
 ]
 
 const relatedPages = [
-  { name: 'Team Builder', url: '/tools/team-builder' },
-  { name: 'Spawn Tracker', url: '/tools/spawn-tracker' },
-  { name: 'Habitat Planner', url: '/tools/habitat-planner' },
-  { name: 'Pokemon Database', url: '/wiki/pokemon' },
-  { name: 'Pokemon Compatibility Checker', url: '/wiki/pokemon/compatibility' },
+  { name: 'Team Builder', url: '/tools/team-builder/' },
+  { name: 'Spawn Tracker', url: '/tools/spawn-tracker/' },
+  { name: 'Habitat Planner', url: '/tools/habitat-planner/' },
+  { name: 'Pokemon Database', url: '/wiki/pokemon/' },
+  { name: 'Pokemon Compatibility Checker', url: '/wiki/pokemon/compatibility/' },
 ]
 
 export const metadata: Metadata = {
@@ -84,14 +84,14 @@ export default function RoommateMatchmakerPage() {
       <BreadcrumbJsonLd
         items={[
           { name: 'Home', url: '/' },
-          { name: 'Features', url: '/features' },
+          { name: 'Features', url: '/features/' },
           { name: 'Roommate Matchmaker', url: PAGE_URL },
         ]}
       />
       <FAQJsonLd title="Pokopia Roommate Matchmaker FAQ" faqs={faqs} />
 
       <header className="topic-hero">
-        <Link href="/features" style={{ fontSize: '0.875rem', color: '#637083' }}>
+        <Link href="/features/" style={{ fontSize: '0.875rem', color: '#637083' }}>
           Back to Features
         </Link>
         <div style={{ marginTop: '1rem' }}>
@@ -116,9 +116,9 @@ export default function RoommateMatchmakerPage() {
           habitats, and spawn windows.
         </p>
         <div className="topic-hero-actions">
-          <a href="/wiki/pokemon">Browse Pokemon</a>
-          <a href="/tools/team-builder">Open Team Builder</a>
-          <a href="/wiki/pokemon/compatibility">Check Compatibility</a>
+          <a href="/wiki/pokemon/">Browse Pokemon</a>
+          <a href="/tools/team-builder/">Open Team Builder</a>
+          <a href="/wiki/pokemon/compatibility/">Check Compatibility</a>
         </div>
       </header>
 

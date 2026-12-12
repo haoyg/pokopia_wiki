@@ -78,10 +78,28 @@ const forbiddenIndexPathPatterns = [
   /^\/builds\/home-design-ideas\/?$/,
   /^\/community\/?$/,
   /^\/community\/showcase\/?$/,
-  /^\/guides\/beginner-route\/?$/,
-  /^\/guides\/rare-farming-route\/?$/,
-  /^\/guides\/recipe-planning-route\/?$/,
 ]
+
+// A guide route that is not backed by a record in guides.json is a hand-written
+// aggregation page. Those pages are kept out of the index on purpose, so the
+// gate has to know about every one of them. The list is derived from the
+// routes on disk instead of being written out by hand: a hand-written guide
+// page that nobody adds to this file would otherwise ship with no gate
+// coverage at all and could be indexed without anyone noticing.
+const staticGuideRoutes = new Set(
+  fs
+    .readdirSync(path.join(root, 'src', 'app', 'guides'), { withFileTypes: true })
+    .filter((entry) => entry.isDirectory() && entry.name !== '[slug]')
+    .map((entry) => `/guides/${entry.name}/`)
+)
+
+for (const route of staticGuideRoutes) {
+  const slug = route.replace('/guides/', '').replace(/\/$/, '')
+  assert(
+    !guides.some((item) => item.slug === slug),
+    `hand-written guide route shadows a guides.json record: ${route}`
+  )
+}
 
 const expectedNoindexPaths = new Set([
   '/search/',
@@ -89,9 +107,7 @@ const expectedNoindexPaths = new Set([
   '/builds/home-design-ideas/',
   '/community/',
   '/community/showcase/',
-  '/guides/beginner-route/',
-  '/guides/rare-farming-route/',
-  '/guides/recipe-planning-route/',
+  ...staticGuideRoutes,
   ...guides
     .filter((item) => isEditorialContent(item.data_status) || !isIndexableGuide(item))
     .map((item) => `/guides/${item.slug}/`),
@@ -138,6 +154,10 @@ if (fs.existsSync(sitemapPath)) {
     if (/^\/guides\/[^/]+\/$/.test(pagePath)) {
       assert(indexableGuidePaths.has(pagePath), `sitemap includes guide without complete review data: ${pagePath}`)
     }
+    assert(
+      !staticGuideRoutes.has(pagePath),
+      `sitemap includes hand-written guide route that is kept out of the index: ${pagePath}`
+    )
 
     const htmlFile = htmlPathForRoute(pagePath)
     assert(fs.existsSync(htmlFile), `sitemap URL has no exported HTML file: ${pagePath}`)
@@ -240,6 +260,10 @@ for (const item of searchIndex) {
   for (const pattern of forbiddenIndexPathPatterns) {
     assert(!pattern.test(pagePath), `search index includes noindex URL: ${pagePath}`)
   }
+  assert(
+    !staticGuideRoutes.has(pagePath),
+    `search index includes hand-written guide route that is kept out of the index: ${pagePath}`
+  )
   if (/^\/wiki\/(pokemon|habitat|recipe)\/[^/]+\/$/.test(pagePath)) {
     assert(indexableDatabasePaths.has(pagePath), `search index includes non-published database page: ${pagePath}`)
   }

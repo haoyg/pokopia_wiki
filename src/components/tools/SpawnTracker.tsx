@@ -247,14 +247,14 @@ export function SpawnTracker() {
                 {filteredPokemon.map((pokemon) => (
                   <tr key={pokemon.id}>
                     <td>
-                      <Link href={`/wiki/pokemon/${pokemon.id}`}>{pokemon.name}</Link>
+                      <Link href={`/wiki/pokemon/${pokemon.id}/`}>{pokemon.name}</Link>
                     </td>
                     <td>{pokemon.type}</td>
                     <td>
                       <span className={`rarity ${pokemon.rarity}`}>{pokemon.rarity}</span>
                     </td>
                     <td>
-                      <Link href={`/wiki/habitat/${pokemon.habitat}`}>{habitatName(pokemon.habitat)}</Link>
+                      <Link href={`/wiki/habitat/${pokemon.habitat}/`}>{habitatName(pokemon.habitat)}</Link>
                     </td>
                     <td>{pokemon.spawn_time}</td>
                     <td>{pokemon.weather}</td>

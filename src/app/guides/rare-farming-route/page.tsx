@@ -18,36 +18,36 @@ const routeSteps = [
     title: 'Start with a repeatable rare check',
     text: 'Rare farming starts when the route is already known. Use Honey Cake or a low-cost setup for routine rare checks before spending legendary-tier recipe value.',
     links: [
-      { label: 'Fast Rare Farming', href: '/guides/fast-farming-rare-pokemon' },
-      { label: 'Honey Cake', href: '/wiki/recipe/rec001' },
-      { label: 'Spawn Tracker', href: '/tools/spawn-tracker' },
+      { label: 'Fast Rare Farming', href: '/guides/fast-farming-rare-pokemon/' },
+      { label: 'Honey Cake', href: '/wiki/recipe/rec001/' },
+      { label: 'Spawn Tracker', href: '/tools/spawn-tracker/' },
     ],
   },
   {
     title: 'Save Lucky Charm for the tightest window',
     text: 'Lucky Charm should support a target with a clear habitat, food cost, time window, and weather condition. Do not spend it while still learning the route.',
     links: [
-      { label: 'Lucky Charm', href: '/wiki/recipe/rec005' },
-      { label: 'Legendary Guide', href: '/guides/how-to-get-legendary-pokemon' },
-      { label: 'Recipe Calculator', href: '/tools/recipe-calculator' },
+      { label: 'Lucky Charm', href: '/wiki/recipe/rec005/' },
+      { label: 'Legendary Guide', href: '/guides/how-to-get-legendary-pokemon/' },
+      { label: 'Recipe Calculator', href: '/tools/recipe-calculator/' },
     ],
   },
   {
     title: 'Pick the habitat by failure risk',
     text: 'Frost Peak is a cleaner mid-route rare farm, while Shadow Marsh and Volcanic Cave need tighter planning. Choose the route that your team can repeat without burning recovery resources.',
     links: [
-      { label: 'Frost Peak', href: '/wiki/habitat/hab005' },
-      { label: 'Shadow Marsh', href: '/wiki/habitat/hab006' },
-      { label: 'Volcanic Cave', href: '/wiki/habitat/hab001' },
+      { label: 'Frost Peak', href: '/wiki/habitat/hab005/' },
+      { label: 'Shadow Marsh', href: '/wiki/habitat/hab006/' },
+      { label: 'Volcanic Cave', href: '/wiki/habitat/hab001/' },
     ],
   },
   {
     title: 'Stop when the target check is finished',
     text: 'A rare route is not a full clear by default. Exit after the target spawn and material checks are done, then adjust the team or recipe before the next attempt.',
     links: [
-      { label: 'Habitat Planner', href: '/tools/habitat-planner' },
-      { label: 'Team Builder', href: '/tools/team-builder' },
-      { label: 'Shadow Marsh Guide', href: '/guides/shadow-marsh-guide' },
+      { label: 'Habitat Planner', href: '/tools/habitat-planner/' },
+      { label: 'Team Builder', href: '/tools/team-builder/' },
+      { label: 'Shadow Marsh Guide', href: '/guides/shadow-marsh-guide/' },
     ],
   },
 ]
@@ -122,7 +122,7 @@ export default function RareFarmingRoutePage() {
       <ArticleJsonLd
         title="Pokopia Rare Farming Route"
         description="Plan a Pokopia rare farming route with Lucky Charm timing, rare Pokemon targets, high-value habitats, recipe support, and tool workflows."
-        url="/guides/rare-farming-route"
+        url="/guides/rare-farming-route/"
         publishedAt={updatedAt}
         modifiedAt={updatedAt}
         type="Guide"
@@ -130,19 +130,19 @@ export default function RareFarmingRoutePage() {
       <BreadcrumbJsonLd
         items={[
           { name: 'Home', url: '/' },
-          { name: 'Guides', url: '/guides' },
-          { name: 'Rare Farming Route', url: '/guides/rare-farming-route' },
+          { name: 'Guides', url: '/guides/' },
+          { name: 'Rare Farming Route', url: '/guides/rare-farming-route/' },
         ]}
       />
       <ItemListJsonLd
         name="Pokopia Rare Farming Route Resources"
         description="Rare Pokemon targets, high-value habitats, recipes, and planning tools for Pokopia rare farming."
-        url="/guides/rare-farming-route"
+        url="/guides/rare-farming-route/"
         items={[
-          ...guides.map((guide) => ({ name: guide.title, url: `/guides/${guide.slug}` })),
-          ...pokemon.map((item) => ({ name: item.name, url: `/wiki/pokemon/${item.id}` })),
-          ...habitats.map((item) => ({ name: item.name, url: `/wiki/habitat/${item.id}` })),
-          ...recipes.map((item) => ({ name: item.name, url: `/wiki/recipe/${item.id}` })),
+          ...guides.map((guide) => ({ name: guide.title, url: `/guides/${guide.slug}/` })),
+          ...pokemon.map((item) => ({ name: item.name, url: `/wiki/pokemon/${item.id}/` })),
+          ...habitats.map((item) => ({ name: item.name, url: `/wiki/habitat/${item.id}/` })),
+          ...recipes.map((item) => ({ name: item.name, url: `/wiki/recipe/${item.id}/` })),
         ]}
       />
       <FAQJsonLd title="Pokopia Rare Farming Route FAQ" faqs={rareFaqs} />
@@ -155,9 +155,9 @@ export default function RareFarmingRoutePage() {
           Pick the target first, confirm the weather and time window, then decide whether the recipe cost is justified.
         </p>
         <div className="topic-hero-actions">
-          <Link href="/tools/spawn-tracker">Check spawn windows</Link>
-          <Link href="/tools/recipe-calculator">Compare recipes</Link>
-          <Link href="/tools/habitat-planner">Plan the habitat</Link>
+          <Link href="/tools/spawn-tracker/">Check spawn windows</Link>
+          <Link href="/tools/recipe-calculator/">Compare recipes</Link>
+          <Link href="/tools/habitat-planner/">Plan the habitat</Link>
         </div>
       </section>
 
@@ -172,8 +172,8 @@ export default function RareFarmingRoutePage() {
         title="Official Context Before Rare Farming"
         description="Official sources confirm the broader Pokopia building, food, and exploration loop. Rare farming recommendations here are editorial planning based on site data."
         links={[
-          { href: '/official/gameplay-overview', label: 'Gameplay overview' },
-          { href: '/official/official-beginner-tips', label: 'Official beginner tips' },
+          { href: '/official/gameplay-overview/', label: 'Gameplay overview' },
+          { href: '/official/official-beginner-tips/', label: 'Official beginner tips' },
         ]}
       />
 
@@ -183,7 +183,7 @@ export default function RareFarmingRoutePage() {
             <span className="panel-kicker">Route Logic</span>
             <h2>The Rare Farming Loop</h2>
           </div>
-          <Link href="/tools">Open tools</Link>
+          <Link href="/tools/">Open tools</Link>
         </div>
         <div className="topic-step-grid">
           {routeSteps.map((step, index) => (
@@ -207,11 +207,11 @@ export default function RareFarmingRoutePage() {
             <span className="panel-kicker">Targets</span>
             <h2>Rare and Legendary Pokemon to Check</h2>
           </div>
-          <Link href="/tools/spawn-tracker">Use Spawn Tracker</Link>
+          <Link href="/tools/spawn-tracker/">Use Spawn Tracker</Link>
         </div>
         <div className="topic-resource-grid">
           {pokemon.map((item) => (
-            <Link key={item.id} href={`/wiki/pokemon/${item.id}`} className="related-content-card">
+            <Link key={item.id} href={`/wiki/pokemon/${item.id}/`} className="related-content-card">
               <span>{item.rarity}</span>
               <strong>{item.name}</strong>
               <p>{item.type} · {item.favorite_food}</p>
@@ -227,13 +227,13 @@ export default function RareFarmingRoutePage() {
             <span className="panel-kicker">Route Support</span>
             <h2>Habitats and Recipes for Rare Checks</h2>
           </div>
-          <Link href="/tools/recipe-calculator">Recipe Calculator</Link>
+          <Link href="/tools/recipe-calculator/">Recipe Calculator</Link>
         </div>
         <div className="topic-two-column">
           <div className="topic-link-list">
             <h3>Habitats</h3>
             {habitats.map((item) => (
-              <Link key={item.id} href={`/wiki/habitat/${item.id}`}>
+              <Link key={item.id} href={`/wiki/habitat/${item.id}/`}>
                 <strong>{item.name}</strong>
                 <span>{item.difficulty} · {item.weather} · {item.resource_bonus}</span>
               </Link>
@@ -242,7 +242,7 @@ export default function RareFarmingRoutePage() {
           <div className="topic-link-list">
             <h3>Recipes</h3>
             {recipes.map((item) => (
-              <Link key={item.id} href={`/wiki/recipe/${item.id}`}>
+              <Link key={item.id} href={`/wiki/recipe/${item.id}/`}>
                 <strong>{item.name}</strong>
                 <span>{item.rarity} · {item.buff} · {item.best_use}</span>
               </Link>
@@ -260,7 +260,7 @@ export default function RareFarmingRoutePage() {
         </div>
         <div className="related-content-grid">
           {guides.map((guide) => (
-            <Link key={guide.id} href={`/guides/${guide.slug}`} className="related-content-card">
+            <Link key={guide.id} href={`/guides/${guide.slug}/`} className="related-content-card">
               <span>{guide.category}</span>
               <strong>{guide.title}</strong>
               <p>{guide.answer || guide.seo_keyword}</p>

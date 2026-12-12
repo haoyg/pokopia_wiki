@@ -76,16 +76,16 @@ export default function HabitatPage() {
       <BreadcrumbJsonLd
         items={[
           { name: 'Home', url: '/' },
-          { name: 'Habitats', url: '/wiki/habitat' },
+          { name: 'Habitats', url: '/wiki/habitat/' },
         ]}
       />
       <ItemListJsonLd
         name="Habitat Maps and Route Notes"
         description="Explore Pokopia habitats by unlock condition, weather, difficulty, resource bonus, and spawn route."
-        url="/wiki/habitat"
+        url="/wiki/habitat/"
         items={habitatsData.map((habitat) => ({
           name: habitat.name,
-          url: `/wiki/habitat/${habitat.id}`,
+          url: `/wiki/habitat/${habitat.id}/`,
         }))}
       />
       <section className="page-hero">
@@ -111,7 +111,7 @@ export default function HabitatPage() {
           </div>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(200px, 1fr))', gap: 'var(--space-4)' }}>
             {habitatsData.slice(0, 6).map((hab) => (
-              <a key={hab.id} href={`/wiki/habitat/${hab.id}`} className="card" style={{ background: 'var(--color-bg-card)', borderRadius: 'var(--radius-lg)', overflow: 'hidden', textDecoration: 'none', boxShadow: 'var(--shadow-sm)', display: 'flex', flexDirection: 'column' }}>
+              <a key={hab.id} href={`/wiki/habitat/${hab.id}/`} className="card" style={{ background: 'var(--color-bg-card)', borderRadius: 'var(--radius-lg)', overflow: 'hidden', textDecoration: 'none', boxShadow: 'var(--shadow-sm)', display: 'flex', flexDirection: 'column' }}>
                 <div style={{ height: 110, overflow: 'hidden', background: 'var(--color-bg-alt)' }}>
                   <MediaReviewPlaceholder compact label={`${hab.name} media pending review`} />
                 </div>
@@ -135,7 +135,7 @@ export default function HabitatPage() {
             <span className="panel-kicker">Route Index</span>
             <h2>Pick a Habitat by Risk and Reward</h2>
           </div>
-          <a href="/tools/habitat-planner">Open Habitat Planner</a>
+          <a href="/tools/habitat-planner/">Open Habitat Planner</a>
         </div>
         <div className="index-guide-grid">
           <div className="index-guide-card">
@@ -143,7 +143,7 @@ export default function HabitatPage() {
             <p>Use easy habitats for route learning, food checks, and low-cost farming before spending rare recipes.</p>
             <div>
               {starterHabitats.map((habitat) => (
-                <a key={habitat.id} href={`/wiki/habitat/${habitat.id}`}>{habitat.name}</a>
+                <a key={habitat.id} href={`/wiki/habitat/${habitat.id}/`}>{habitat.name}</a>
               ))}
             </div>
           </div>
@@ -152,7 +152,7 @@ export default function HabitatPage() {
             <p>Hard habitats should be scouted first, then repeated only when your team, recipe, and weather plan are stable.</p>
             <div>
               {hardHabitats.map((habitat) => (
-                <a key={habitat.id} href={`/wiki/habitat/${habitat.id}`}>{habitat.name}</a>
+                <a key={habitat.id} href={`/wiki/habitat/${habitat.id}/`}>{habitat.name}</a>
               ))}
             </div>
           </div>
@@ -174,7 +174,7 @@ export default function HabitatPage() {
             <span className="panel-kicker">Route Planner</span>
             <h2>Choose a Habitat for This Session</h2>
           </div>
-          <a href="/guides/beginner-route">Open beginner route</a>
+          <a href="/guides/habitats-building/">Open habitat guide</a>
         </div>
         <div className="index-guide-grid">
           {habitatRouteGroups.map((group) => (
@@ -186,7 +186,7 @@ export default function HabitatPage() {
                   const habitat = findHabitat(id)
                   if (!habitat) return null
                   return (
-                    <a key={id} href={`/wiki/habitat/${habitat.id}`}>
+                    <a key={id} href={`/wiki/habitat/${habitat.id}/`}>
                       {habitat.name} · {habitat.difficulty}
                     </a>
                   )
@@ -199,7 +199,7 @@ export default function HabitatPage() {
 
       <div className="pokemon-grid">
         {habitatsData.map((h) => (
-          <a key={h.id} href={`/wiki/habitat/${h.id}`} className="card">
+          <a key={h.id} href={`/wiki/habitat/${h.id}/`} className="card">
             <MediaReviewPlaceholder label="Habitat media pending review" />
             <h3 className="index-card-title index-card-title-center">{h.name}</h3>
             <p className="index-card-meta">{h.unlock_condition}</p>

@@ -111,21 +111,21 @@ export default function BestPokemonPage() {
       <BreadcrumbJsonLd
         items={[
           { name: 'Home', url: '/' },
-          { name: 'Guides', url: '/guides' },
-          { name: 'Best Pokemon', url: '/guides/best-pokemon' },
+          { name: 'Guides', url: '/guides/' },
+          { name: 'Best Pokemon', url: '/guides/best-pokemon/' },
         ]}
       />
       <ItemListJsonLd
         name="Pokopia Best Pokemon Guide"
         description="Top Pokemon picks for every role, rarity tier, and team slot in Pokopia."
-        url="/guides/best-pokemon"
+        url="/guides/best-pokemon/"
         items={[
-          { name: 'Best Starters', url: '/guides/best-pokemon#best-starters' },
-          { name: 'Best by Role', url: '/guides/best-pokemon#best-by-role' },
-          { name: 'Best by Rarity', url: '/guides/best-pokemon#best-by-rarity' },
-          { name: 'Best Legendary', url: '/guides/best-pokemon#best-legendary' },
-          { name: 'Evaluate Your Own Picks', url: '/guides/best-pokemon#evaluate' },
-          { name: 'Build a Balanced Team', url: '/guides/best-pokemon#team-building' },
+          { name: 'Best Starters', url: '/guides/best-pokemon/#best-starters' },
+          { name: 'Best by Role', url: '/guides/best-pokemon/#best-by-role' },
+          { name: 'Best by Rarity', url: '/guides/best-pokemon/#best-by-rarity' },
+          { name: 'Best Legendary', url: '/guides/best-pokemon/#best-legendary' },
+          { name: 'Evaluate Your Own Picks', url: '/guides/best-pokemon/#evaluate' },
+          { name: 'Build a Balanced Team', url: '/guides/best-pokemon/#team-building' },
         ]}
       />
       <FAQJsonLd title="Pokopia Best Pokemon FAQ" faqs={bestPokemonFaqs} />
@@ -139,9 +139,9 @@ export default function BestPokemonPage() {
           kind of sustained route performance that actually holds up after the first few runs.
         </p>
         <div className="topic-hero-actions">
-          <Link href="/wiki/pokemon">Pokemon database</Link>
-          <Link href="/tools/team-builder">Build a team</Link>
-          <Link href="/guides/beginner-route">Beginner route</Link>
+          <Link href="/wiki/pokemon/">Pokemon database</Link>
+          <Link href="/tools/team-builder/">Build a team</Link>
+          <Link href="/guides/beginner-route/">Beginner route</Link>
         </div>
       </section>
 
@@ -188,7 +188,7 @@ export default function BestPokemonPage() {
             <span className="panel-kicker">Starter Picks</span>
             <h2>Best Starter Pokemon in Pokopia</h2>
           </div>
-          <Link href="/wiki/pokemon">All Pokemon</Link>
+          <Link href="/wiki/pokemon/">All Pokemon</Link>
         </div>
         <div className="guide-answer-panel">
           <p>
@@ -202,7 +202,7 @@ export default function BestPokemonPage() {
           {starters.map((pokemon) => (
             <Link
               key={pokemon.id}
-              href={`/wiki/pokemon/${pokemon.id}`}
+              href={`/wiki/pokemon/${pokemon.id}/`}
               className="pokemon-team-card"
             >
               <span className="pokemon-quick-facts">
@@ -258,7 +258,7 @@ export default function BestPokemonPage() {
             <span className="panel-kicker">Role Rankings</span>
             <h2>Best Pokemon for Each Role</h2>
           </div>
-          <Link href="/wiki/pokemon">Pokemon database</Link>
+          <Link href="/wiki/pokemon/">Pokemon database</Link>
         </div>
         <div className="guide-answer-panel">
           <p>
@@ -275,7 +275,7 @@ export default function BestPokemonPage() {
             {attackers.map((pokemon) => (
               <Link
                 key={pokemon.id}
-                href={`/wiki/pokemon/${pokemon.id}`}
+                href={`/wiki/pokemon/${pokemon.id}/`}
                 className="pokemon-team-card"
               >
                 <span className="pokemon-quick-facts">
@@ -306,7 +306,7 @@ export default function BestPokemonPage() {
             {supports.map((pokemon) => (
               <Link
                 key={pokemon.id}
-                href={`/wiki/pokemon/${pokemon.id}`}
+                href={`/wiki/pokemon/${pokemon.id}/`}
                 className="pokemon-team-card"
               >
                 <span className="pokemon-quick-facts">
@@ -337,7 +337,7 @@ export default function BestPokemonPage() {
             {tanks.map((pokemon) => (
               <Link
                 key={pokemon.id}
-                href={`/wiki/pokemon/${pokemon.id}`}
+                href={`/wiki/pokemon/${pokemon.id}/`}
                 className="pokemon-team-card"
               >
                 <span className="pokemon-quick-facts">
@@ -368,7 +368,7 @@ export default function BestPokemonPage() {
             {speedsters.map((pokemon) => (
               <Link
                 key={pokemon.id}
-                href={`/wiki/pokemon/${pokemon.id}`}
+                href={`/wiki/pokemon/${pokemon.id}/`}
                 className="pokemon-team-card"
               >
                 <span className="pokemon-quick-facts">
@@ -401,7 +401,7 @@ export default function BestPokemonPage() {
             <span className="panel-kicker">Rarity Tiers</span>
             <h2>Best Pokemon by Rarity Tier</h2>
           </div>
-          <Link href="/wiki/pokemon">All Pokemon</Link>
+          <Link href="/wiki/pokemon/">All Pokemon</Link>
         </div>
         <div className="guide-answer-panel">
           <p>
@@ -417,7 +417,7 @@ export default function BestPokemonPage() {
             {commonPicks.map((pokemon) => (
               <Link
                 key={pokemon.id}
-                href={`/wiki/pokemon/${pokemon.id}`}
+                href={`/wiki/pokemon/${pokemon.id}/`}
                 className="pokemon-team-card"
               >
                 <span className="pokemon-quick-facts">
@@ -448,7 +448,7 @@ export default function BestPokemonPage() {
             {uncommonPicks.map((pokemon) => (
               <Link
                 key={pokemon.id}
-                href={`/wiki/pokemon/${pokemon.id}`}
+                href={`/wiki/pokemon/${pokemon.id}/`}
                 className="pokemon-team-card"
               >
                 <span className="pokemon-quick-facts">
@@ -480,7 +480,7 @@ export default function BestPokemonPage() {
             {rarePicks.map((pokemon) => (
               <Link
                 key={pokemon.id}
-                href={`/wiki/pokemon/${pokemon.id}`}
+                href={`/wiki/pokemon/${pokemon.id}/`}
                 className="pokemon-team-card"
               >
                 <span className="pokemon-quick-facts">
@@ -515,7 +515,7 @@ export default function BestPokemonPage() {
             <span className="panel-kicker">Legendary Tier</span>
             <h2>Best Legendary Pokemon</h2>
           </div>
-          <Link href="/wiki/pokemon">Pokemon database</Link>
+          <Link href="/wiki/pokemon/">Pokemon database</Link>
         </div>
         <div className="guide-answer-panel">
           <p>
@@ -529,7 +529,7 @@ export default function BestPokemonPage() {
           {legendaryPicks.map((pokemon) => (
             <Link
               key={pokemon.id}
-              href={`/wiki/pokemon/${pokemon.id}`}
+              href={`/wiki/pokemon/${pokemon.id}/`}
               className="pokemon-team-card"
             >
               <span className="pokemon-quick-facts">
@@ -612,7 +612,7 @@ export default function BestPokemonPage() {
             <span className="panel-kicker">Team Framework</span>
             <h2>Build a Balanced Team From Best Picks</h2>
           </div>
-          <Link href="/tools/team-builder">Team Builder tool</Link>
+          <Link href="/tools/team-builder/">Team Builder tool</Link>
         </div>
         <div className="guide-answer-panel">
           <p>
@@ -662,22 +662,22 @@ export default function BestPokemonPage() {
           </div>
         </div>
         <div className="related-content-grid">
-          <Link href="/wiki/pokemon" className="related-content-card">
+          <Link href="/wiki/pokemon/" className="related-content-card">
             <span>Pokemon Database</span>
             <strong>Pokemon</strong>
             <p>Browse the full Pokemon database with habitat, rarity, specialty, and material drop data.</p>
           </Link>
-          <Link href="/tools/team-builder" className="related-content-card">
+          <Link href="/tools/team-builder/" className="related-content-card">
             <span>Tool</span>
             <strong>Team Builder</strong>
             <p>Plan your four-slot team composition and check role coverage against your active habitat list.</p>
           </Link>
-          <Link href="/wiki/collection" className="related-content-card">
+          <Link href="/wiki/collection/" className="related-content-card">
             <span>Collection</span>
             <strong>Collection Guide</strong>
             <p>Track material drops, rarity tiers, and habitat-specific Pokemon across your progression path.</p>
           </Link>
-          <Link href="/guides/beginner-route" className="related-content-card">
+          <Link href="/guides/beginner-route/" className="related-content-card">
             <span>Guide</span>
             <strong>Beginner Route</strong>
             <p>Connect starter choices, easy habitats, recipe timing, and planning tools into one practical first route.</p>

@@ -95,19 +95,19 @@ export default function BuilderPokemonListPage() {
       <BreadcrumbJsonLd
         items={[
           { name: 'Home', url: '/' },
-          { name: 'Guides', url: '/guides' },
-          { name: 'Builder Pokemon List', url: '/guides/builder-pokemon-list' },
+          { name: 'Guides', url: '/guides/' },
+          { name: 'Builder Pokemon List', url: '/guides/builder-pokemon-list/' },
         ]}
       />
       <ItemListJsonLd
         name="Pokopia Builder Pokemon List"
         description="A complete list of builder-friendly Pokemon in Pokopia filtered by Support, Defender, Tank, and Speedster roles."
-        url="/guides/builder-pokemon-list"
+        url="/guides/builder-pokemon-list/"
         items={[
-          ...builderPokemon.map((p) => ({ name: p.name, url: `/wiki/pokemon/${p.id}` })),
-          { name: 'Full Pokemon Database', url: '/wiki/pokemon' },
-          { name: 'Habitat Planner', url: '/tools/habitat-planner' },
-          { name: 'Team Builder', url: '/tools/team-builder' },
+          ...builderPokemon.map((p) => ({ name: p.name, url: `/wiki/pokemon/${p.id}/` })),
+          { name: 'Full Pokemon Database', url: '/wiki/pokemon/' },
+          { name: 'Habitat Planner', url: '/tools/habitat-planner/' },
+          { name: 'Team Builder', url: '/tools/team-builder/' },
         ]}
       />
       <FAQJsonLd title="Pokopia Builder Mode FAQ" faqs={builderFaqs} />
@@ -121,9 +121,9 @@ export default function BuilderPokemonListPage() {
           and reliable performance during construction-focused gameplay.
         </p>
         <div className="topic-hero-actions">
-          <Link href="/wiki/pokemon">Full Pokemon database</Link>
-          <Link href="/tools/habitat-planner">Plan a habitat</Link>
-          <Link href="/tools/team-builder">Build a team</Link>
+          <Link href="/wiki/pokemon/">Full Pokemon database</Link>
+          <Link href="/tools/habitat-planner/">Plan a habitat</Link>
+          <Link href="/tools/team-builder/">Build a team</Link>
         </div>
       </section>
 
@@ -206,7 +206,7 @@ export default function BuilderPokemonListPage() {
             return (
               <Link
                 key={pokemon.id}
-                href={`/wiki/pokemon/${pokemon.id}`}
+                href={`/wiki/pokemon/${pokemon.id}/`}
                 className="related-content-card"
               >
                 <span>{pokemon.specialty}</span>
@@ -243,7 +243,7 @@ export default function BuilderPokemonListPage() {
                     return (
                       <Link
                         key={pokemon.id}
-                        href={`/wiki/pokemon/${pokemon.id}`}
+                        href={`/wiki/pokemon/${pokemon.id}/`}
                         className="related-content-card"
                       >
                         <span>{pokemon.rarity}</span>
@@ -310,17 +310,17 @@ export default function BuilderPokemonListPage() {
           </div>
         </div>
         <div className="related-content-grid">
-          <Link href="/wiki/pokemon" className="related-content-card">
+          <Link href="/wiki/pokemon/" className="related-content-card">
             <span>Database</span>
             <strong>Full Pokemon Database</strong>
             <p>Browse all Pokemon entries with detailed stats, skills, and habitat information.</p>
           </Link>
-          <Link href="/tools/habitat-planner" className="related-content-card">
+          <Link href="/tools/habitat-planner/" className="related-content-card">
             <span>Tool</span>
             <strong>Habitat Planner</strong>
             <p>Plan habitat sequences to optimize material collection and construction progression.</p>
           </Link>
-          <Link href="/tools/team-builder" className="related-content-card">
+          <Link href="/tools/team-builder/" className="related-content-card">
             <span>Tool</span>
             <strong>Team Builder</strong>
             <p>Assemble Pokemon teams tailored to your current construction and farming goals.</p>

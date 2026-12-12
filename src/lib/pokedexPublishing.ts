@@ -23,3 +23,10 @@ export function hasPokedexDetailEvidence(entry: VerifiedPokedexEntry) {
 
 export const publishedPokedexDetails = pokedex.pokemon.filter(hasPokedexDetailEvidence)
 export const publishedPokedexDetailSlugs = new Set(publishedPokedexDetails.map((entry) => entry.slug))
+
+// Where a Pokédex entry should send a reader. Records with a published detail
+// page go to that page; the rest stay on the Pokédex index and are addressed
+// by fragment, because no detail page exists for them.
+export function pokedexEntryHref(slug: string) {
+  return publishedPokedexDetailSlugs.has(slug) ? `/pokedex/${slug}/` : `/pokedex/#${slug}`
+}

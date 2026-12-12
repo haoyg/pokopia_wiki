@@ -31,13 +31,13 @@ export default function AboutPage() {
           type="AboutPage"
           name="About Pokopia Portal"
           description="About Pokopia Portal, an independent source-aware guide site with editorial policies, source standards, and correction process."
-          url="/about"
+          url="/about/"
           dateModified="2026-07-21"
         />
         <BreadcrumbJsonLd
           items={[
             { name: 'Home', url: '/' },
-            { name: 'About', url: '/about' },
+            { name: 'About', url: '/about/' },
           ]}
         />
         <article>
@@ -85,9 +85,9 @@ export default function AboutPage() {
               The editorial policy explains how pages are reviewed and when weak pages are kept out of search. The source policy explains which sources are preferred. The corrections page explains how readers can report errors.
             </p>
             <div className="topic-hero-actions">
-              <a href="/editorial-policy">Editorial policy</a>
-              <a href="/source-policy">Source policy</a>
-              <a href="/corrections">Corrections</a>
+              <a href="/editorial-policy/">Editorial policy</a>
+              <a href="/source-policy/">Source policy</a>
+              <a href="/corrections/">Corrections</a>
             </div>
           </section>
 
@@ -122,7 +122,7 @@ export default function AboutPage() {
           <section className="guide-content-section">
             <h2>Contact</h2>
             <p>
-              To suggest a correction, request a new guide, or report a rights concern, contact <a href="mailto:hello@pokopia.cloud">hello@pokopia.cloud</a>. You can also read our <a href="/disclaimer">disclaimer</a> and <a href="/copyright">copyright removal policy</a>.
+              To suggest a correction, request a new guide, or report a rights concern, contact <a href="mailto:hello@pokopia.cloud">hello@pokopia.cloud</a>. You can also read our <a href="/disclaimer/">disclaimer</a> and <a href="/copyright/">copyright removal policy</a>.
             </p>
           </section>
         </article>

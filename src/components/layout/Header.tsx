@@ -6,14 +6,14 @@ import { useState } from 'react'
 
 const navItems = [
   { href: '/', label: 'Home' },
-  { href: '/pokedex', label: 'Pokédex' },
-  { href: '/guides', label: 'Guides' },
-  { href: '/tags', label: 'Types' },
-  { href: '/official', label: 'Official Info' },
-  { href: '/news', label: 'News' },
-  { href: '/features', label: 'Features' },
-  { href: '/source-policy', label: 'Source Policy' },
-  { href: '/corrections', label: 'Corrections' },
+  { href: '/pokedex/', label: 'Pokédex' },
+  { href: '/guides/', label: 'Guides' },
+  { href: '/tags/', label: 'Types' },
+  { href: '/official/', label: 'Official Info' },
+  { href: '/news/', label: 'News' },
+  { href: '/features/', label: 'Features' },
+  { href: '/source-policy/', label: 'Source Policy' },
+  { href: '/corrections/', label: 'Corrections' },
 ]
 
 export function Header() {

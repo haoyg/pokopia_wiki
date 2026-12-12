@@ -34,22 +34,22 @@ export default function NotFound() {
       <div className="not-found-links">
         <h2>You might be looking for</h2>
         <div className="not-found-grid">
-          <Link href="/official/official-beginner-tips">
+          <Link href="/official/official-beginner-tips/">
             <span className="badge guides">Guide</span>
             <strong>Official Beginner Tips</strong>
             <span>Start with confirmed guidance</span>
           </Link>
-          <Link href="/official/gameplay-overview">
+          <Link href="/official/gameplay-overview/">
             <span className="badge tier">Official</span>
             <strong>Gameplay Overview</strong>
             <span>Review confirmed systems</span>
           </Link>
-          <Link href="/source-policy">
+          <Link href="/source-policy/">
             <span className="badge farming">Trust</span>
             <strong>Source Policy</strong>
             <span>See how claims are verified</span>
           </Link>
-          <Link href="/news">
+          <Link href="/news/">
             <span className="badge update">News</span>
             <strong>Latest News</strong>
             <span>Source roundups and updates</span>

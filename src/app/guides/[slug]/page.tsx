@@ -12,10 +12,11 @@ import { MediaReviewPlaceholder } from '@/components/media/MediaReviewPlaceholde
 import { DataStatus } from '@/components/content/DataStatus'
 import { OfficialContext } from '@/components/content/OfficialContext'
 import { isIndexableGuide, noIndexMetadata } from '@/lib/indexing'
+import { reviewDateIso } from '@/lib/dates'
 import { hasClearedMediaRights } from '@/lib/mediaRights'
 import { guideImage, pokemonImage, habitatImage, recipeImage } from '@/lib/localImages'
 import { guideVerification } from '@/lib/guideVerification'
-import { publishedPokedexDetailSlugs } from '@/lib/pokedexPublishing'
+import { pokedexEntryHref } from '@/lib/pokedexPublishing'
 import { AdsterraSlot } from '@/components/ads/AdsterraSlot'
 
 interface Props {
@@ -47,6 +48,26 @@ function guideTermCounts(text: string) {
   return counts
 }
 
+// Cosine similarity between two term-frequency maps. Raw term overlap grows
+// with the length of a guide, so without this a long guide on an unrelated
+// topic can outrank a short guide that is actually about the same subject.
+function guideTermSimilarity(left: Map<string, number>, right: Map<string, number>) {
+  if (left.size === 0 || right.size === 0) return 0
+  let dot = 0
+  let leftNorm = 0
+  let rightNorm = 0
+  left.forEach((count, word) => {
+    leftNorm += count * count
+    const other = right.get(word) || 0
+    if (other) dot += count * other
+  })
+  right.forEach((count) => {
+    rightNorm += count * count
+  })
+  if (leftNorm === 0 || rightNorm === 0) return 0
+  return dot / Math.sqrt(leftNorm * rightNorm)
+}
+
 export async function generateStaticParams() {
   return guidesData.map((guide) => ({
     slug: guide.slug,
@@ -71,8 +92,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       description,
       images: isIndexableGuide(guide) && hasClearedMediaRights(guide) ? [guide.image_url] : ['/og-image.svg'],
       type: 'article',
-      publishedTime: guide.published_at ? new Date(guide.published_at).toISOString() : undefined,
-      modifiedTime: guide.updated_at ? new Date(guide.updated_at).toISOString() : (guide.published_at ? new Date(guide.published_at).toISOString() : undefined),
+      publishedTime: reviewDateIso(guide.published_at),
+      modifiedTime: reviewDateIso(guide.updated_at) || reviewDateIso(guide.published_at),
     },
     twitter: {
       card: 'summary_large_image',
@@ -103,8 +124,12 @@ export default async function GuideDetailPage({ params }: Props) {
   const recipeIds = (guide.related_items || '').split(',').filter(Boolean)
   const relatedRecipes = recipesData.filter((r) => recipeIds.includes(r.id))
   const contentParagraphs = (guide.content || '').split('\n\n').filter(Boolean)
-  const publishedAt = guide.published_at || guide.updated_at || new Date().toISOString()
-  const updatedAt = guide.updated_at || guide.published_at || publishedAt
+  // A guide's review date can be stored as a calendar day or as an epoch
+  // timestamp. Both are read through the shared helper, so the date a reader
+  // sees, the date the sitemap lists, and the date the search index stores are
+  // the same day.
+  const publishedAt = reviewDateIso(guide.published_at) || reviewDateIso(guide.updated_at) || new Date().toISOString()
+  const updatedAt = reviewDateIso(guide.updated_at) || reviewDateIso(guide.published_at) || publishedAt
   const enrichedGuide = guide as typeof guide & {
     source_notes?: string[]
     confirmed_context?: string[]
@@ -157,19 +182,15 @@ export default async function GuideDetailPage({ params }: Props) {
       const entryTerms = guideTermCounts(
         `${enriched.title || ''} ${enriched.seo_keyword || ''} ${enriched.answer || ''} ${enriched.content || ''}`,
       )
-      let overlap = 0
-      guideTerms.forEach((count, word) => {
-        overlap += Math.min(count, entryTerms.get(word) || 0)
-      })
       return {
         entry,
         score: shared * 2 + (entry.category === guide.category ? 1 : 0),
-        overlap,
+        overlap: guideTermSimilarity(guideTerms, entryTerms),
       }
     })
     .filter((candidate) => candidate.score > 0)
     .sort((a, b) => b.score - a.score || b.overlap - a.overlap)
-    .slice(0, 4)
+    .slice(0, 6)
     .map((candidate) => candidate.entry)
 
   return (
@@ -177,21 +198,21 @@ export default async function GuideDetailPage({ params }: Props) {
       <ArticleJsonLd
         title={guide.title}
         description={guide.answer || guide.seo_keyword}
-        url={`/guides/${guide.slug}`}
-        publishedAt={new Date(publishedAt).toISOString()}
-        modifiedAt={new Date(updatedAt).toISOString()}
+        url={`/guides/${guide.slug}/`}
+        publishedAt={publishedAt}
+        modifiedAt={updatedAt}
         image={guideIsIndexable && hasClearedMediaRights(guide) ? guide.image_url : undefined}
         type="Article"
       />
       <BreadcrumbJsonLd
         items={[
           { name: 'Home', url: '/' },
-          { name: 'Guides', url: '/guides' },
-          { name: guide.title, url: `/guides/${guide.slug}` },
+          { name: 'Guides', url: '/guides/' },
+          { name: guide.title, url: `/guides/${guide.slug}/` },
         ]}
       />
       {guide.faqs && guide.faqs.length > 0 && <FAQJsonLd faqs={guide.faqs} />}
-      {guide.steps && guide.steps.length > 0 && <HowToJsonLd name={guide.title} description={guide.answer || guide.seo_keyword} steps={guide.steps} url={`/guides/${guide.slug}`} />}
+      {guide.steps && guide.steps.length > 0 && <HowToJsonLd name={guide.title} description={guide.answer || guide.seo_keyword} steps={guide.steps} url={`/guides/${guide.slug}/`} />}
       <main>
         <article className="guide-detail-page">
           <div className="guide-detail-hero">
@@ -362,14 +383,14 @@ export default async function GuideDetailPage({ params }: Props) {
               <span className="panel-kicker">Continue Planning</span>
               <h2>Related Route Notes</h2>
             </div>
-            <a href="/guides">All guides</a>
+            <a href="/guides/">All guides</a>
           </div>
           {guideIsIndexable && relatedGuides.length > 0 && (
             <>
               <h3 className="related-content-subhead">Related source-backed guides</h3>
               <div className="related-content-grid">
                 {relatedGuides.map((entry) => (
-                  <a key={entry.id} href={`/guides/${entry.slug}`} className="related-content-card related-content-card--text">
+                  <a key={entry.id} href={`/guides/${entry.slug}/`} className="related-content-card related-content-card--text">
                     <div>
                       <span style={{ fontSize: 'var(--font-size-xs)', color: 'var(--color-secondary)', fontWeight: 800, textTransform: 'uppercase' }}>Guide</span>
                       <strong>{entry.title}</strong>
@@ -387,7 +408,7 @@ export default async function GuideDetailPage({ params }: Props) {
                 {relatedPokedex.map((entry) => (
                   <a
                     key={entry.slug}
-                    href={publishedPokedexDetailSlugs.has(entry.slug) ? `/pokedex/${entry.slug}` : `/pokedex#${entry.slug}`}
+                    href={pokedexEntryHref(entry.slug)}
                     className="related-content-card"
                   >
                     <div style={{ width: 48, height: 48, borderRadius: 'var(--radius-md)', overflow: 'hidden', flexShrink: 0, background: 'var(--color-bg-alt)' }}>
@@ -405,7 +426,7 @@ export default async function GuideDetailPage({ params }: Props) {
           )}
           <div className="related-content-grid">
             {relatedPokemon.map((p) => (
-              <a key={p.id} href={`/wiki/pokemon/${p.id}`} className="related-content-card">
+              <a key={p.id} href={`/wiki/pokemon/${p.id}/`} className="related-content-card">
                 <div style={{ width: 48, height: 48, borderRadius: 'var(--radius-md)', overflow: 'hidden', flexShrink: 0, background: 'var(--color-bg-alt)' }}>
                   {guideIsIndexable ? <img src={pokemonImage(p.name)} alt={p.name} loading="lazy" style={{ width: '100%', height: '100%', objectFit: 'contain' }} /> : <MediaReviewPlaceholder compact />}
                 </div>
@@ -417,7 +438,7 @@ export default async function GuideDetailPage({ params }: Props) {
               </a>
             ))}
             {relatedHabitats.map((h) => (
-              <a key={h.id} href={`/wiki/habitat/${h.id}`} className="related-content-card">
+              <a key={h.id} href={`/wiki/habitat/${h.id}/`} className="related-content-card">
                 <div style={{ width: 48, height: 48, borderRadius: 'var(--radius-md)', overflow: 'hidden', flexShrink: 0, background: 'var(--color-bg-alt)' }}>
                   {guideIsIndexable ? <img src={h.image_url && !h.image_url.startsWith('http') ? h.image_url : habitatImage(h.id, h.name)} alt={h.name} loading="lazy" style={{ width: '100%', height: '100%', objectFit: 'cover' }} /> : <MediaReviewPlaceholder compact />}
                 </div>
@@ -429,7 +450,7 @@ export default async function GuideDetailPage({ params }: Props) {
               </a>
             ))}
             {relatedRecipes.map((recipe) => (
-              <a key={recipe.id} href={`/wiki/recipe/${recipe.id}`} className="related-content-card">
+              <a key={recipe.id} href={`/wiki/recipe/${recipe.id}/`} className="related-content-card">
                 <div style={{ width: 48, height: 48, borderRadius: 'var(--radius-md)', overflow: 'hidden', flexShrink: 0, background: 'var(--color-bg-alt)' }}>
                   {guideIsIndexable ? <img src={recipeImage(recipe.id, recipe.name)} alt={recipe.name} loading="lazy" style={{ width: '100%', height: '100%', objectFit: 'cover' }} /> : <MediaReviewPlaceholder compact />}
                 </div>

@@ -11,9 +11,9 @@ interface OfficialContextProps {
 }
 
 const defaultLinks: OfficialContextLink[] = [
-  { href: '/official/gameplay-overview', label: 'Gameplay overview' },
-  { href: '/official/release-date-platform-price', label: 'Release details' },
-  { href: '/official/official-beginner-tips', label: 'Beginner tips' },
+  { href: '/official/gameplay-overview/', label: 'Gameplay overview' },
+  { href: '/official/release-date-platform-price/', label: 'Release details' },
+  { href: '/official/official-beginner-tips/', label: 'Beginner tips' },
 ]
 
 export function OfficialContext({

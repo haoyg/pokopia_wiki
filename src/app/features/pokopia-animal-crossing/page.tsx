@@ -6,7 +6,7 @@ import { ArticleJsonLd, BreadcrumbJsonLd, FAQJsonLd, ItemListJsonLd } from '@/co
 import { BASE_URL, canonicalUrl } from '@/lib/site'
 import { AdsterraSlot } from '@/components/ads/AdsterraSlot'
 
-const pageUrl = '/features/pokopia-animal-crossing'
+const pageUrl = '/features/pokopia-animal-crossing/'
 const reviewedAt = '2026-07-11'
 
 const comparisonPoints = [
@@ -25,10 +25,10 @@ const comparisonPoints = [
 ]
 
 const readerPaths = [
-  { name: 'Official Gameplay Overview', url: '/official/gameplay-overview' },
-  { name: 'Official Beginner Tips', url: '/official/official-beginner-tips' },
-  { name: 'Habitat Planner', url: '/tools/habitat-planner' },
-  { name: 'Recipe Calculator', url: '/tools/recipe-calculator' },
+  { name: 'Official Gameplay Overview', url: '/official/gameplay-overview/' },
+  { name: 'Official Beginner Tips', url: '/official/official-beginner-tips/' },
+  { name: 'Habitat Planner', url: '/tools/habitat-planner/' },
+  { name: 'Recipe Calculator', url: '/tools/recipe-calculator/' },
 ]
 
 const sourceReviewNotes = [
@@ -92,7 +92,7 @@ export default function PokopiaAnimalCrossingFeaturePage() {
       <BreadcrumbJsonLd
         items={[
           { name: 'Home', url: '/' },
-          { name: 'Features', url: '/features' },
+          { name: 'Features', url: '/features/' },
           { name: 'Pokopia vs Animal Crossing', url: pageUrl },
         ]}
       />
@@ -105,7 +105,7 @@ export default function PokopiaAnimalCrossingFeaturePage() {
       <FAQJsonLd title="Pokopia vs Animal Crossing FAQ" faqs={faqs} />
 
       <header className="topic-hero">
-        <Link href="/features" className="back-link">Back to Features</Link>
+        <Link href="/features/" className="back-link">Back to Features</Link>
         <div style={{ marginTop: '1rem' }}>
           <span className="badge source-roundup">Source-Aware Comparison</span>
         </div>
@@ -114,8 +114,8 @@ export default function PokopiaAnimalCrossingFeaturePage() {
           Pokémon Pokopia naturally invites Animal Crossing comparisons because both sit close to cozy living, collecting, decorating, and long-term world care. The useful question is not whether they are the same game, but where the overlap helps players understand Pokopia.
         </p>
         <div className="topic-hero-actions">
-          <a href="/official/gameplay-overview">Check official Pokopia info</a>
-          <a href="/official/official-beginner-tips">Read official beginner tips</a>
+          <a href="/official/gameplay-overview/">Check official Pokopia info</a>
+          <a href="/official/official-beginner-tips/">Read official beginner tips</a>
         </div>
       </header>
 
@@ -129,9 +129,9 @@ export default function PokopiaAnimalCrossingFeaturePage() {
         title="Read Confirmed Pokopia Details First"
         description="Use official-source pages for confirmed gameplay, multiplayer, and beginner information before treating any comparison as buying advice or system documentation."
         links={[
-          { href: '/official/gameplay-overview', label: 'Gameplay overview' },
-          { href: '/official/official-beginner-tips', label: 'Official beginner tips' },
-          { href: '/official/multiplayer-gameshare-cloud-island', label: 'Multiplayer context' },
+          { href: '/official/gameplay-overview/', label: 'Gameplay overview' },
+          { href: '/official/official-beginner-tips/', label: 'Official beginner tips' },
+          { href: '/official/multiplayer-gameshare-cloud-island/', label: 'Multiplayer context' },
         ]}
       />
 

@@ -1,3 +1,5 @@
+import { isPlausibleReviewDate } from '@/lib/dates'
+
 const noIndexFlags = [
   'draft',
   'placeholder',
@@ -46,9 +48,11 @@ type DatabaseIndexingCandidate = {
   sources?: DatabaseSource[] | null
 }
 
+// A review date has to name a real day the site could have reviewed something
+// on. A mis-scaled epoch value (a date stored in seconds and read as
+// milliseconds) resolves to 1970, which is not evidence of a review.
 function hasValidReviewDate(value?: string | number | null) {
-  if (!value) return false
-  return !Number.isNaN(new Date(value).getTime())
+  return isPlausibleReviewDate(value)
 }
 
 function isExplicitlyNoindex(status?: string | null, indexStatus?: string | null) {

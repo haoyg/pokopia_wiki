@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import officialData from '@/data/official.json'
 import { canonicalUrl } from '@/lib/site'
+import { reviewDateIso } from '@/lib/dates'
 import { cleanDescription, cleanTitle } from '@/lib/seoText'
 import { DataStatus } from '@/components/content/DataStatus'
 import { ArticleJsonLd, BreadcrumbJsonLd, FAQJsonLd } from '@/components/seo/JsonLd'
@@ -64,11 +65,12 @@ export default async function OfficialInfoDetailPage({ params }: Props) {
     return <p>Official info page not found</p>
   }
 
-  const updatedAt = new Date(page.updated_at).toLocaleDateString('en-US', {
+  const reviewedOn = reviewDateIso(page.updated_at) ?? page.updated_at
+  const updatedAt = reviewedOn ? new Date(reviewedOn).toLocaleDateString('en-US', {
     year: 'numeric',
     month: 'long',
     day: 'numeric',
-  })
+  }) : ''
   const enrichedPage = page as typeof page & {
     source_review_notes?: string[]
     claim_limits?: string[]
@@ -82,16 +84,16 @@ export default async function OfficialInfoDetailPage({ params }: Props) {
       <ArticleJsonLd
         title={page.title}
         description={page.seo_description || page.summary}
-        url={`/official/${page.slug}`}
-        publishedAt={new Date(page.updated_at).toISOString()}
-        modifiedAt={new Date(page.updated_at).toISOString()}
+        url={`/official/${page.slug}/`}
+        publishedAt={reviewedOn}
+        modifiedAt={reviewedOn}
         type="Article"
       />
       <BreadcrumbJsonLd
         items={[
           { name: 'Home', url: '/' },
-          { name: 'Official Source Roundups', url: '/official' },
-          { name: page.title, url: `/official/${page.slug}` },
+          { name: 'Official Source Roundups', url: '/official/' },
+          { name: page.title, url: `/official/${page.slug}/` },
         ]}
       />
       {faqs.length > 0 && <FAQJsonLd title={page.title} faqs={faqs} />}
@@ -248,7 +250,7 @@ export default async function OfficialInfoDetailPage({ params }: Props) {
               {item.label}
             </Link>
           ))}
-          <Link href="/official" className="card">
+          <Link href="/official/" className="card">
             All official info
           </Link>
         </div>

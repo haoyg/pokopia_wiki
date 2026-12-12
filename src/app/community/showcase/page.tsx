@@ -6,29 +6,29 @@ import { ArticleJsonLd, BreadcrumbJsonLd, FAQJsonLd, ItemListJsonLd } from '@/co
 import { BASE_URL, canonicalUrl } from '@/lib/site'
 import { noIndexMetadata } from '@/lib/indexing'
 
-const pageUrl = '/community/showcase'
+const pageUrl = '/community/showcase/'
 const reviewedAt = '2026-05-27'
 
 const futureCategories = [
   {
     title: 'Home Design Showcase',
     summary: 'Verified player home layouts, cozy base ideas, and building notes with screenshot permission and source credit.',
-    href: '/builds/home-design-ideas',
+    href: '/builds/home-design-ideas/',
   },
   {
     title: 'Habitat Route Notes',
     summary: 'Player-tested route observations that include habitat, weather, target Pokemon, repeat count, and review date.',
-    href: '/wiki/habitat',
+    href: '/wiki/habitat/',
   },
   {
     title: 'Recipe and Farming Reports',
     summary: 'Recipe timing notes, farming loops, and material routes that clearly separate observation from confirmed official data.',
-    href: '/guides/recipe-planning-route',
+    href: '/guides/materials-crops-cooking-guide/',
   },
   {
     title: 'Multiplayer Build Sessions',
     summary: 'Community notes for visits, Palette Town, Cloud Island, and shared creative spaces with correct permission wording.',
-    href: '/official/multiplayer-gameshare-cloud-island',
+    href: '/official/multiplayer-gameshare-cloud-island/',
   },
 ]
 
@@ -41,10 +41,10 @@ const reviewChecklist = [
 ]
 
 const relatedPages = [
-  { name: 'Community Guidelines', url: '/community' },
-  { name: 'Copyright and Image Sources', url: '/copyright' },
-  { name: 'Home Design Ideas', url: '/builds/home-design-ideas' },
-  { name: 'Weekly Event Tracker', url: '/news/weekly-event-tracker' },
+  { name: 'Community Guidelines', url: '/community/' },
+  { name: 'Copyright and Image Sources', url: '/copyright/' },
+  { name: 'Home Design Ideas', url: '/builds/home-design-ideas/' },
+  { name: 'Weekly Event Tracker', url: '/news/weekly-event-tracker/' },
 ]
 
 const faqs = [
@@ -97,7 +97,7 @@ export default function CommunityShowcasePage() {
       <BreadcrumbJsonLd
         items={[
           { name: 'Home', url: '/' },
-          { name: 'Community', url: '/community' },
+          { name: 'Community', url: '/community/' },
           { name: 'Showcase', url: pageUrl },
         ]}
       />
@@ -110,7 +110,7 @@ export default function CommunityShowcasePage() {
       <FAQJsonLd title="Pokopia Community Showcase FAQ" faqs={faqs} />
 
       <header className="topic-hero">
-        <Link href="/community" className="back-link">Back to Community</Link>
+        <Link href="/community/" className="back-link">Back to Community</Link>
         <div style={{ marginTop: '1rem' }}>
           <span className="badge source-roundup">Community Index</span>
         </div>
@@ -119,8 +119,8 @@ export default function CommunityShowcasePage() {
           A future index for verified Pokopia community screenshots, home designs, route notes, and player-tested reports. This page defines what can be published before the site starts displaying community submissions.
         </p>
         <div className="topic-hero-actions">
-          <a href="/community">Read contribution rules</a>
-          <a href="/contact">Contact the site</a>
+          <a href="/community/">Read contribution rules</a>
+          <a href="/contact/">Contact the site</a>
         </div>
       </header>
 
@@ -134,9 +134,9 @@ export default function CommunityShowcasePage() {
         title="Community Content Needs Permission and Context"
         description="Community pages should support source-backed site content. Screenshots, route claims, and multiplayer notes need permission, source labels, and clear review dates."
         links={[
-          { href: '/copyright', label: 'Image source rules' },
-          { href: '/official/gameplay-overview', label: 'Official gameplay context' },
-          { href: '/official/multiplayer-gameshare-cloud-island', label: 'Multiplayer rules' },
+          { href: '/copyright/', label: 'Image source rules' },
+          { href: '/official/gameplay-overview/', label: 'Official gameplay context' },
+          { href: '/official/multiplayer-gameshare-cloud-island/', label: 'Multiplayer rules' },
         ]}
       />
 

@@ -4,7 +4,7 @@ import { DataStatus } from '@/components/content/DataStatus'
 import { ArticleJsonLd, BreadcrumbJsonLd } from '@/components/seo/JsonLd'
 import { BASE_URL, canonicalUrl } from '@/lib/site'
 
-const pageUrl = '/corrections'
+const pageUrl = '/corrections/'
 const reviewedAt = '2026-07-11'
 
 export const metadata: Metadata = {
@@ -35,13 +35,13 @@ export default function CorrectionsPage() {
       <BreadcrumbJsonLd
         items={[
           { name: 'Home', url: '/' },
-          { name: 'About', url: '/about' },
+          { name: 'About', url: '/about/' },
           { name: 'Corrections', url: pageUrl },
         ]}
       />
 
       <header className="topic-hero">
-        <Link href="/about" className="back-link">Back to About</Link>
+        <Link href="/about/" className="back-link">Back to About</Link>
         <div style={{ marginTop: '1rem' }}>
           <span className="badge source-roundup">Corrections</span>
         </div>
@@ -88,9 +88,9 @@ export default function CorrectionsPage() {
       <section className="guide-content-section">
         <h2>Related Policies</h2>
         <div className="topic-hero-actions">
-          <a href="/contact">Contact</a>
-          <a href="/source-policy">Source policy</a>
-          <a href="/editorial-policy">Editorial policy</a>
+          <a href="/contact/">Contact</a>
+          <a href="/source-policy/">Source policy</a>
+          <a href="/editorial-policy/">Editorial policy</a>
         </div>
       </section>
     </main>

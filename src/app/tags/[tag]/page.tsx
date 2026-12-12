@@ -4,7 +4,7 @@ import { notFound } from 'next/navigation'
 import { canonicalUrl } from '@/lib/site'
 import { BreadcrumbJsonLd, ItemListJsonLd } from '@/components/seo/JsonLd'
 import { DataStatus } from '@/components/content/DataStatus'
-import { publishedPokedexDetailSlugs } from '@/lib/pokedexPublishing'
+import { pokedexEntryHref } from '@/lib/pokedexPublishing'
 import { findTagGroup, publishedTagGroups } from '@/lib/pokedexTags'
 
 const POKEDEX_REVIEWED_AT = 'November 5, 2026'
@@ -68,17 +68,17 @@ export default async function TagPage({ params }: PageProps) {
       <BreadcrumbJsonLd
         items={[
           { name: 'Home', url: '/' },
-          { name: 'Tags', url: '/tags' },
-          { name: `${group.label} ${group.category}`, url: `/tags/${group.key}` },
+          { name: 'Tags', url: '/tags/' },
+          { name: `${group.label} ${group.category}`, url: `/tags/${group.key}/` },
         ]}
       />
       <ItemListJsonLd
         name={`Pokopia ${group.label} ${group.category} Pokemon`}
         description={`Every ${group.label} ${categoryWord} Pokemon in the source-checked Pokopia Pokédex.`}
-        url={`/tags/${group.key}`}
+        url={`/tags/${group.key}/`}
         items={group.entries.map((entry) => ({
           name: entry.name,
-          url: publishedPokedexDetailSlugs.has(entry.slug) ? `/pokedex/${entry.slug}` : `/pokedex#${entry.slug}`,
+          url: pokedexEntryHref(entry.slug),
         }))}
       />
 
@@ -107,7 +107,7 @@ export default async function TagPage({ params }: PageProps) {
           {group.entries.map((entry) => (
             <Link
               key={entry.slug}
-              href={publishedPokedexDetailSlugs.has(entry.slug) ? `/pokedex/${entry.slug}` : `/pokedex#${entry.slug}`}
+              href={pokedexEntryHref(entry.slug)}
               className="card"
             >
               <div style={{ width: 64, height: 64, margin: '0 auto', background: 'var(--color-bg-alt)', borderRadius: 'var(--radius-md)', overflow: 'hidden' }}>
@@ -142,7 +142,7 @@ export default async function TagPage({ params }: PageProps) {
           {relatedGroups.map((entry) => (
             <Link
               key={entry.key}
-              href={`/tags/${entry.key}`}
+              href={`/tags/${entry.key}/`}
               style={{
                 display: 'inline-block',
                 padding: '0.35rem 0.85rem',
@@ -165,7 +165,7 @@ export default async function TagPage({ params }: PageProps) {
           The {group.label} {categoryWord} list is a view over the Pokédex, not a separate database. Each Pokemon opens
           its reviewed record, and the index page lists the references the records were checked against.
         </p>
-        <Link href="/pokedex" style={{ display: 'inline-block', marginTop: '0.5rem' }}>
+        <Link href="/pokedex/" style={{ display: 'inline-block', marginTop: '0.5rem' }}>
           Open the verified Pokédex
         </Link>
       </section>

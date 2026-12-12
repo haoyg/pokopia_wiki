@@ -252,7 +252,7 @@ export default function PokemonClientPage() {
                 <span className="panel-kicker">Pokedex Routes</span>
                 <h2>Use Pokemon Pages as Small Route Guides</h2>
               </div>
-              <a href="/tools/team-builder">Open Team Builder</a>
+              <a href="/tools/team-builder/">Open Team Builder</a>
             </div>
             <div className="index-guide-grid">
               <div className="index-guide-card">
@@ -262,7 +262,7 @@ export default function PokemonClientPage() {
                   {['pkm001', 'pkm002', 'pkm007', 'pkm030'].map((id) => {
                     const p = pokemonData.find((pk) => pk.id === id)
                     if (!p) return null
-                    return <a key={id} href={`/wiki/pokemon/${p.id}`}>{p.name}</a>
+                    return <a key={id} href={`/wiki/pokemon/${p.id}/`}>{p.name}</a>
                   })}
                 </div>
               </div>
@@ -299,7 +299,7 @@ export default function PokemonClientPage() {
 
           <div className="pokemon-grid">
             {filtered.map((p) => (
-              <a key={p.id} href={`/wiki/pokemon/${p.id}`} className="card">
+              <a key={p.id} href={`/wiki/pokemon/${p.id}/`} className="card">
                 <MediaReviewPlaceholder label="Pokémon media pending review" />
                 <h3 className="index-card-title index-card-title-center">{p.name}</h3>
                 <p className="index-card-meta">{p.type}</p>
@@ -372,19 +372,19 @@ export default function PokemonClientPage() {
                   />
                 </span>
                 <span className="collection-name" role="cell">
-                  <a href={`/wiki/pokemon/${p.id}`}>{p.name}</a>
+                  <a href={`/wiki/pokemon/${p.id}/`}>{p.name}</a>
                   <span className={`rarity ${p.rarity}`}>{p.rarity}</span>
                 </span>
                 <span className="collection-type" role="cell">{p.type}</span>
                 <span className="collection-rarity" role="cell">{p.rarity}</span>
                 <span className="collection-specialty" role="cell">{p.specialty}</span>
                 <span className="collection-habitat" role="cell">
-                  <a href={`/wiki/habitat/${p.habitat}`}>{habitatNames[p.habitat] || p.habitat}</a>
+                  <a href={`/wiki/habitat/${p.habitat}/`}>{habitatNames[p.habitat] || p.habitat}</a>
                 </span>
                 <span className="collection-howto" role="cell">
                   <span className="howto-food">{p.favorite_food}</span>
                   <span className="howto-conditions">{p.spawn_time} / {p.weather}</span>
-                  <a href={`/wiki/habitat/${p.habitat}`} className="howto-link">→ Habitat guide</a>
+                  <a href={`/wiki/habitat/${p.habitat}/`} className="howto-link">→ Habitat guide</a>
                 </span>
               </div>
             ))}

@@ -50,9 +50,9 @@ export default function CommunityPage() {
         title="Community Content Must Stay Verifiable"
         description="Community notes should support the official-source baseline instead of replacing it. Claims about updates, events, or multiplayer rules need a clear source."
         links={[
-          { href: '/official/gameplay-overview', label: 'Gameplay overview' },
-          { href: '/official/multiplayer-gameshare-cloud-island', label: 'Multiplayer rules' },
-          { href: '/contact', label: 'Contact' },
+          { href: '/official/gameplay-overview/', label: 'Gameplay overview' },
+          { href: '/official/multiplayer-gameshare-cloud-island/', label: 'Multiplayer rules' },
+          { href: '/contact/', label: 'Contact' },
         ]}
       />
 
@@ -62,43 +62,43 @@ export default function CommunityPage() {
             <span className="panel-kicker">Contribution Paths</span>
             <h2>What Community Notes Should Support</h2>
           </div>
-          <a href="/community/showcase">Open showcase index</a>
+          <a href="/community/showcase/">Open showcase index</a>
         </div>
         <div className="index-guide-grid">
           <div className="index-guide-card">
             <strong>Community showcase</strong>
             <p>Showcase-style entries need permission, source credit, review dates, and links to related site pages.</p>
             <div>
-              <a href="/community/showcase">Showcase index</a>
-              <a href="/builds/home-design-ideas">Home designs</a>
-              <a href="/copyright">Image rules</a>
+              <a href="/community/showcase/">Showcase index</a>
+              <a href="/builds/home-design-ideas/">Home designs</a>
+              <a href="/copyright/">Image rules</a>
             </div>
           </div>
           <div className="index-guide-card">
             <strong>Image corrections</strong>
             <p>Use this path for better official media, licensed screenshots, clearer source labels, or removal requests.</p>
             <div>
-              <a href="/copyright">Copyright</a>
-              <a href="/contact">Contact</a>
-              <a href="/official">Official hub</a>
+              <a href="/copyright/">Copyright</a>
+              <a href="/contact/">Contact</a>
+              <a href="/official/">Official hub</a>
             </div>
           </div>
           <div className="index-guide-card">
             <strong>Route observations</strong>
             <p>Useful route notes should include habitat, weather, target Pokemon, repeated attempts, and a review date.</p>
             <div>
-              <a href="/wiki/habitat">Habitats</a>
-              <a href="/tools/spawn-tracker">Spawn Tracker</a>
-              <a href="/tools/habitat-planner">Habitat Planner</a>
+              <a href="/wiki/habitat/">Habitats</a>
+              <a href="/tools/spawn-tracker/">Spawn Tracker</a>
+              <a href="/tools/habitat-planner/">Habitat Planner</a>
             </div>
           </div>
           <div className="index-guide-card">
             <strong>Build feedback</strong>
             <p>Build feedback should explain role coverage, recipe timing, and the specific route where the team was tested.</p>
             <div>
-              <a href="/builds">Build standards</a>
-              <a href="/tools/team-builder">Team Builder</a>
-              <a href="/tools/recipe-calculator">Recipe Calculator</a>
+              <a href="/builds/">Build standards</a>
+              <a href="/tools/team-builder/">Team Builder</a>
+              <a href="/tools/recipe-calculator/">Recipe Calculator</a>
             </div>
           </div>
         </div>

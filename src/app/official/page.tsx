@@ -33,16 +33,16 @@ export default function OfficialInfoPage() {
       <BreadcrumbJsonLd
         items={[
           { name: 'Home', url: '/' },
-          { name: 'Official Source Roundups', url: '/official' },
+          { name: 'Official Source Roundups', url: '/official/' },
         ]}
       />
       <ItemListJsonLd
         name="Pokémon Pokopia Official Source Roundups"
         description="Confirmed Pokémon Pokopia release, gameplay, multiplayer, and beginner information from Nintendo and Pokémon sources."
-        url="/official"
+        url="/official/"
         items={officialData.map((page) => ({
           name: page.title,
-          url: `/official/${page.slug}`,
+          url: `/official/${page.slug}/`,
         }))}
       />
       <section className="page-hero official-info-hero">
@@ -57,11 +57,11 @@ export default function OfficialInfoPage() {
             <span className="panel-kicker">Verified Baseline</span>
             <h2>Start With Source-Backed Facts</h2>
           </div>
-          <Link href="/news">Open news updates</Link>
+          <Link href="/news/">Open news updates</Link>
         </div>
         <div className="guides-grid">
           {officialData.map((page) => (
-            <Link key={page.id} href={`/official/${page.slug}`} className="card">
+            <Link key={page.id} href={`/official/${page.slug}/`} className="card">
               <span className="badge announcement">{page.category}</span>
               <h3>{page.title}</h3>
               <p className="index-card-summary">{page.summary}</p>

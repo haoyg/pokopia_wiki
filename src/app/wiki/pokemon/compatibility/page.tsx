@@ -42,8 +42,8 @@ export default function CompatibilityPage() {
       <BreadcrumbJsonLd
         items={[
           { name: 'Home', url: '/' },
-          { name: 'Pokemon', url: '/wiki/pokemon' },
-          { name: 'Compatibility', url: '/wiki/pokemon/compatibility' },
+          { name: 'Pokemon', url: '/wiki/pokemon/' },
+          { name: 'Compatibility', url: '/wiki/pokemon/compatibility/' },
         ]}
       />
       <FAQJsonLd

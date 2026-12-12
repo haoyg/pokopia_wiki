@@ -51,13 +51,13 @@ export default function TagsPage() {
       <BreadcrumbJsonLd
         items={[
           { name: 'Home', url: '/' },
-          { name: 'Tags', url: '/tags' },
+          { name: 'Tags', url: '/tags/' },
         ]}
       />
       <ItemListJsonLd
         name="Pokopia Pokemon Types and Specialties"
         description="Type and specialty groupings from the source-checked Pokopia Pokédex."
-        url="/tags"
+        url="/tags/"
         items={publishedTagGroups.map((group) => ({
           name: `${group.label} ${group.category}`,
           url: groupHref(group.key),
@@ -172,7 +172,7 @@ export default function TagsPage() {
           print common, uncommon, rare, or legendary labels. The same rule applies to editorial role tags: a Pokemon
           is not listed as a tank or a support class unless a source records that. Browse the full Pokédex instead.
         </p>
-        <Link href="/pokedex" style={{ display: 'inline-block', marginTop: '0.5rem' }}>
+        <Link href="/pokedex/" style={{ display: 'inline-block', marginTop: '0.5rem' }}>
           Open the verified Pokédex
         </Link>
       </section>

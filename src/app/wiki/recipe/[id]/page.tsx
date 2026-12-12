@@ -4,6 +4,7 @@ import guidesData from '@/data/guides.json'
 import pokemonData from '@/data/pokemon.json'
 import habitatsData from '@/data/habitats.json'
 import { canonicalUrl } from '@/lib/site'
+import { reviewDateIso } from '@/lib/dates'
 import { recipeMetaDescription, recipeMetaTitle } from '@/lib/seoText'
 import { hasClearedMediaRights } from '@/lib/mediaRights'
 import { BreadcrumbJsonLd, FAQJsonLd, WikiPageJsonLd } from '@/components/seo/JsonLd'
@@ -77,19 +78,20 @@ export default async function RecipeDetailPage({ params }: Props) {
   const relatedHabitatIds = (recipe.related_habitats || '').split(',').map((item) => item.trim()).filter(Boolean)
   const relatedPokemon = pokemonData.filter((p) => relatedPokemonIds.includes(p.id)).slice(0, 6)
   const relatedHabitats = habitatsData.filter((h) => relatedHabitatIds.includes(h.id)).slice(0, 5)
-  const updatedAt = recipe.updated_at ? new Date(recipe.updated_at).toLocaleDateString('en-US', {
+  const reviewedOn = reviewDateIso(recipe.updated_at)
+  const updatedAt = reviewedOn ? new Date(reviewedOn).toLocaleDateString('en-US', {
     year: 'numeric',
     month: 'long',
     day: 'numeric',
   }) : null
-  const modifiedAt = recipe.updated_at ? new Date(recipe.updated_at).toISOString() : undefined
+  const modifiedAt = reviewedOn
 
   return (
     <main>
       <WikiPageJsonLd
         name={recipe.name}
         description={recipe.overview || `${recipe.name} - ${recipe.buff}`}
-        url={`/wiki/recipe/${recipe.id}`}
+        url={`/wiki/recipe/${recipe.id}/`}
         pageType="Recipe"
         image={recipeIsIndexable && hasClearedMediaRights(recipe) ? recipe.image_url : undefined}
         dateModified={modifiedAt}
@@ -104,8 +106,8 @@ export default async function RecipeDetailPage({ params }: Props) {
       <BreadcrumbJsonLd
         items={[
           { name: 'Home', url: '/' },
-          { name: 'Recipes', url: '/wiki/recipe' },
-          { name: recipe.name, url: `/wiki/recipe/${recipe.id}` },
+          { name: 'Recipes', url: '/wiki/recipe/' },
+          { name: recipe.name, url: `/wiki/recipe/${recipe.id}/` },
         ]}
       />
       {recipe.faqs && recipe.faqs.length > 0 && <FAQJsonLd faqs={recipe.faqs} title={recipe.name} />}
@@ -126,8 +128,8 @@ export default async function RecipeDetailPage({ params }: Props) {
               title="Official Food and Move Context"
               description="Recipe recommendations are editorial. Nintendo's official tips explain how food can power up Ditto's moves and support exploration."
               links={[
-                { href: '/official/official-beginner-tips', label: 'Official tips' },
-                { href: '/official/gameplay-overview', label: 'Gameplay overview' },
+                { href: '/official/official-beginner-tips/', label: 'Official tips' },
+                { href: '/official/gameplay-overview/', label: 'Gameplay overview' },
               ]}
             />
           </div>
@@ -185,18 +187,18 @@ export default async function RecipeDetailPage({ params }: Props) {
                 <span className="panel-kicker">Best Pairings</span>
                 <h2>Where {recipe.name} Fits</h2>
               </div>
-              <a href="/tools/recipe-calculator">Compare recipes</a>
+              <a href="/tools/recipe-calculator/">Compare recipes</a>
             </div>
             <div className="recipe-use-grid">
               {relatedPokemon.map((p) => (
-                <a key={p.id} href={`/wiki/pokemon/${p.id}`}>
+                <a key={p.id} href={`/wiki/pokemon/${p.id}/`}>
                   <span>Pokemon</span>
                   <strong>{p.name}</strong>
                   <small>{p.type} · {p.favorite_food}</small>
                 </a>
               ))}
               {relatedHabitats.map((h) => (
-                <a key={h.id} href={`/wiki/habitat/${h.id}`}>
+                <a key={h.id} href={`/wiki/habitat/${h.id}/`}>
                   <span>Habitat</span>
                   <strong>{h.name}</strong>
                   <small>{h.weather} · {h.difficulty}</small>
@@ -283,11 +285,11 @@ export default async function RecipeDetailPage({ params }: Props) {
             <span className="panel-kicker">Use This Recipe With</span>
             <h2>Related Pokemon, Habitats, and Guides</h2>
           </div>
-          <a href="/tools/recipe-calculator">Compare recipes</a>
+          <a href="/tools/recipe-calculator/">Compare recipes</a>
         </div>
         <div className="related-content-grid">
           {relatedPokemon.map((p) => (
-            <a key={p.id} href={`/wiki/pokemon/${p.id}`} className="related-content-card">
+            <a key={p.id} href={`/wiki/pokemon/${p.id}/`} className="related-content-card">
               <span>Pokemon</span>
               <strong>{p.name}</strong>
               <p>{p.type} · {p.specialty}</p>
@@ -295,7 +297,7 @@ export default async function RecipeDetailPage({ params }: Props) {
             </a>
           ))}
           {relatedHabitats.map((h) => (
-            <a key={h.id} href={`/wiki/habitat/${h.id}`} className="related-content-card">
+            <a key={h.id} href={`/wiki/habitat/${h.id}/`} className="related-content-card">
               <span>Habitat</span>
               <strong>{h.name}</strong>
               <p>{h.weather} · {h.resource_bonus}</p>
@@ -303,7 +305,7 @@ export default async function RecipeDetailPage({ params }: Props) {
             </a>
           ))}
           {relatedGuides.map((g) => (
-            <a key={g.id} href={`/guides/${g.slug}`} className="related-content-card">
+            <a key={g.id} href={`/guides/${g.slug}/`} className="related-content-card">
               <span>Guide</span>
               <strong>{g.title}</strong>
               <p>{g.answer}</p>

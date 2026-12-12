@@ -63,7 +63,10 @@ for (const pokemon of published) {
 
 for (const slug of featuredHomepageSlugs) {
   const isPublished = published.some((pokemon) => pokemon.slug === slug)
-  const expectedHref = isPublished ? `/pokedex/${slug}` : `/pokedex#${slug}`
+  // The site is exported with trailingSlash: true, so the homepage links to
+  // the canonical path form. Records without a published detail page stay on
+  // the Pokédex index and are addressed by fragment.
+  const expectedHref = isPublished ? `/pokedex/${slug}/` : `/pokedex/#${slug}`
   if (!homepage.includes(`href="${expectedHref}"`)) {
     failures.push(`homepage: ${slug} should link to ${expectedHref}`)
   }

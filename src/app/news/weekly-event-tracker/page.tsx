@@ -7,7 +7,7 @@ import { ArticleJsonLd, BreadcrumbJsonLd, FAQJsonLd, ItemListJsonLd } from '@/co
 import { BASE_URL, canonicalUrl } from '@/lib/site'
 import { AdsterraSlot } from '@/components/ads/AdsterraSlot'
 
-const pageUrl = '/news/weekly-event-tracker'
+const pageUrl = '/news/weekly-event-tracker/'
 const reviewedAt = '2026-07-11'
 
 const officialUpdates = newsData
@@ -100,7 +100,7 @@ export default function WeeklyEventTrackerPage() {
       <BreadcrumbJsonLd
         items={[
           { name: 'Home', url: '/' },
-          { name: 'News', url: '/news' },
+          { name: 'News', url: '/news/' },
           { name: 'Weekly Event Tracker', url: pageUrl },
         ]}
       />
@@ -113,7 +113,7 @@ export default function WeeklyEventTrackerPage() {
       <FAQJsonLd title="Pokopia Weekly Event Tracker FAQ" faqs={faqs} />
 
       <header className="topic-hero">
-        <Link href="/news" className="back-link">Back to News</Link>
+        <Link href="/news/" className="back-link">Back to News</Link>
         <div style={{ marginTop: '1rem' }}>
           <span className="badge event">Event Tracker</span>
         </div>
@@ -122,8 +122,8 @@ export default function WeeklyEventTrackerPage() {
           A source-aware tracker for Pokopia event-related updates. This page is designed to avoid fake event schedules by separating confirmed official information, topics that need rechecking, and archived notes.
         </p>
         <div className="topic-hero-actions">
-          <a href="/official">Open official source roundups</a>
-          <a href="/news">Read source updates</a>
+          <a href="/official/">Open official source roundups</a>
+          <a href="/news/">Read source updates</a>
         </div>
       </header>
 
@@ -137,9 +137,9 @@ export default function WeeklyEventTrackerPage() {
         title="Event Tracking Requires Primary Sources"
         description="Use official pages for confirmed dates, bonuses, multiplayer rules, and feature names. Editorial notes should not be presented as live event data."
         links={[
-          { href: '/official/release-date-platform-price', label: 'Release details' },
-          { href: '/news/pokemon-pokopia-early-purchase-bonus-ditto-rug', label: 'Early purchase bonus' },
-          { href: '/news/pokemon-pokopia-pc-requests-daily-challenges', label: 'Daily challenges context' },
+          { href: '/official/release-date-platform-price/', label: 'Release details' },
+          { href: '/news/pokemon-pokopia-early-purchase-bonus-ditto-rug/', label: 'Early purchase bonus' },
+          { href: '/news/pokemon-pokopia-pc-requests-daily-challenges/', label: 'Daily challenges context' },
         ]}
       />
 
@@ -191,7 +191,7 @@ export default function WeeklyEventTrackerPage() {
           <h2>Recent Source-Backed Pages</h2>
           <div className="topic-link-list">
             {officialUpdates.map((item) => (
-              <a key={item.id} href={`/news/${item.slug}`}>
+              <a key={item.id} href={`/news/${item.slug}/`}>
                 <strong>{item.title}</strong>
                 <span>{item.source_label}</span>
               </a>

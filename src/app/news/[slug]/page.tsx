@@ -5,6 +5,7 @@ import pokemonData from '@/data/pokemon.json'
 import habitatsData from '@/data/habitats.json'
 import { ArticleJsonLd, BreadcrumbJsonLd } from '@/components/seo/JsonLd'
 import { canonicalUrl } from '@/lib/site'
+import { reviewDateIso } from '@/lib/dates'
 import { cleanDescription, cleanTitle } from '@/lib/seoText'
 import { DataStatus } from '@/components/content/DataStatus'
 import { hasClearedMediaRights } from '@/lib/mediaRights'
@@ -55,8 +56,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       description,
       images: hasClearedMediaRights(news) ? [news.image_url] : ['/og-image.svg'],
       type: 'article',
-      publishedTime: new Date(news.published_at * 1000).toISOString(),
-      modifiedTime: news.updated_at ? new Date(news.updated_at).toISOString() : new Date(news.published_at * 1000).toISOString(),
+      publishedTime: reviewDateIso(news.published_at),
+      modifiedTime: reviewDateIso(news.updated_at) || reviewDateIso(news.published_at),
       authors: ['Pokopia Portal'],
     },
     twitter: {
@@ -79,7 +80,8 @@ export default async function NewsDetailPage({ params }: Props) {
     return <p>News not found</p>
   }
 
-  const date = new Date(news.published_at * 1000).toLocaleDateString()
+  const publishedAt = reviewDateIso(news.published_at) || ''
+  const date = publishedAt ? new Date(publishedAt).toLocaleDateString() : ''
   const guideSlugs = (news.related_guides || '').split(',').filter(Boolean)
   const relatedGuides = guidesData.filter((g) => guideSlugs.includes(g.slug) && isIndexableGuide(g))
 
@@ -101,8 +103,9 @@ export default async function NewsDetailPage({ params }: Props) {
     claim_limits?: string[]
     recheck_triggers?: string[]
   }
-  const reviewedDate = enrichedNews.updated_at
-    ? new Date(enrichedNews.updated_at).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })
+  const updatedAt = reviewDateIso(enrichedNews.updated_at)
+  const reviewedDate = updatedAt
+    ? new Date(updatedAt).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })
     : date
 
   return (
@@ -110,17 +113,17 @@ export default async function NewsDetailPage({ params }: Props) {
       <ArticleJsonLd
         title={news.title}
         description={news.excerpt}
-        url={`/news/${news.slug}`}
-        publishedAt={new Date(news.published_at * 1000).toISOString()}
-        modifiedAt={enrichedNews.updated_at ? new Date(enrichedNews.updated_at).toISOString() : new Date(news.published_at * 1000).toISOString()}
+        url={`/news/${news.slug}/`}
+        publishedAt={publishedAt}
+        modifiedAt={updatedAt || publishedAt}
         image={hasClearedMediaRights(news) ? news.image_url : undefined}
         type="NewsArticle"
       />
       <BreadcrumbJsonLd
         items={[
           { name: 'Home', url: '/' },
-          { name: 'News', url: '/news' },
-          { name: news.title, url: `/news/${news.slug}` },
+          { name: 'News', url: '/news/' },
+          { name: news.title, url: `/news/${news.slug}/` },
         ]}
       />
       <main>
@@ -249,7 +252,7 @@ export default async function NewsDetailPage({ params }: Props) {
           <ul>
             {relatedNews.map((n) => (
               <li key={n.id}>
-                <a href={`/news/${n.slug}`}>{n.title}</a>
+                <a href={`/news/${n.slug}/`}>{n.title}</a>
               </li>
             ))}
           </ul>
@@ -263,7 +266,7 @@ export default async function NewsDetailPage({ params }: Props) {
           <ul>
             {relatedGuides.map((g) => (
               <li key={g.id}>
-                <a href={`/guides/${g.slug}`}>{g.title}</a>
+                <a href={`/guides/${g.slug}/`}>{g.title}</a>
               </li>
             ))}
           </ul>
@@ -277,7 +280,7 @@ export default async function NewsDetailPage({ params }: Props) {
           <ul>
             {relatedPokemon.map((p) => (
               <li key={p.id}>
-                <a href={`/wiki/pokemon/${p.id}`}>{p.name}</a>
+                <a href={`/wiki/pokemon/${p.id}/`}>{p.name}</a>
               </li>
             ))}
           </ul>
@@ -291,7 +294,7 @@ export default async function NewsDetailPage({ params }: Props) {
           <ul>
             {relatedHabitats.map((h) => (
               <li key={h.id}>
-                <a href={`/wiki/habitat/${h.id}`}>{h.name}</a>
+                <a href={`/wiki/habitat/${h.id}/`}>{h.name}</a>
               </li>
             ))}
           </ul>

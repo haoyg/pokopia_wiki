@@ -51,9 +51,9 @@ export default function BuildsPage() {
         title="Build Advice Needs Source Context"
         description="Use official pages for confirmed gameplay and multiplayer rules. Build notes on this site should be treated as editorial planning until they are backed by verified testing."
         links={[
-          { href: '/official/gameplay-overview', label: 'Gameplay overview' },
-          { href: '/official/multiplayer-gameshare-cloud-island', label: 'Multiplayer rules' },
-          { href: '/features/meta-analysis', label: 'Systems analysis' },
+          { href: '/official/gameplay-overview/', label: 'Gameplay overview' },
+          { href: '/official/multiplayer-gameshare-cloud-island/', label: 'Multiplayer rules' },
+          { href: '/features/meta-analysis/', label: 'Systems analysis' },
         ]}
       />
 
@@ -63,43 +63,43 @@ export default function BuildsPage() {
             <span className="panel-kicker">Build Workflow</span>
             <h2>Start With a Route, Not a Ranking</h2>
           </div>
-          <a href="/builds/home-design-ideas">Home design ideas</a>
+          <a href="/builds/home-design-ideas/">Home design ideas</a>
         </div>
         <div className="index-guide-grid">
           <div className="index-guide-card">
             <strong>Home design ideas</strong>
             <p>Use text-based layout concepts for cozy bases, visitor courtyards, recipe workshops, and showcase-ready route notes.</p>
             <div>
-              <a href="/builds/home-design-ideas">Open ideas</a>
-              <a href="/features/pokopia-animal-crossing">Cozy comparison</a>
-              <a href="/community">Submission rules</a>
+              <a href="/builds/home-design-ideas/">Open ideas</a>
+              <a href="/features/pokopia-animal-crossing/">Cozy comparison</a>
+              <a href="/community/">Submission rules</a>
             </div>
           </div>
           <div className="index-guide-card">
             <strong>Progression build</strong>
             <p>Use this path when the goal is safer unlocks, cleaner habitat scouting, and fewer wasted recipe attempts.</p>
             <div>
-              <a href="/guides/best-starter-pokemon">Starter guide</a>
-              <a href="/tools/team-builder">Team Builder</a>
-              <a href="/wiki/pokemon">Pokemon database</a>
+              <a href="/guides/best-starter-pokemon/">Starter guide</a>
+              <a href="/tools/team-builder/">Team Builder</a>
+              <a href="/wiki/pokemon/">Pokemon database</a>
             </div>
           </div>
           <div className="index-guide-card">
             <strong>Farming build</strong>
             <p>Use this path when the route already works and the next question is how to repeat rare checks more efficiently.</p>
             <div>
-              <a href="/guides/fast-farming-rare-pokemon">Rare farming</a>
-              <a href="/tools/habitat-planner">Habitat Planner</a>
-              <a href="/tools/recipe-calculator">Recipe Calculator</a>
+              <a href="/guides/fast-farming-rare-pokemon/">Rare farming</a>
+              <a href="/tools/habitat-planner/">Habitat Planner</a>
+              <a href="/tools/recipe-calculator/">Recipe Calculator</a>
             </div>
           </div>
           <div className="index-guide-card">
             <strong>Hard route build</strong>
             <p>Use this path when damage alone is not enough and the route needs survival, timing, and role coverage.</p>
             <div>
-              <a href="/guides/best-defense-team-pokopia">Defense guide</a>
-              <a href="/wiki/habitat">Habitat index</a>
-              <a href="/tier-list">Priority index</a>
+              <a href="/guides/best-defense-team-pokopia/">Defense guide</a>
+              <a href="/wiki/habitat/">Habitat index</a>
+              <a href="/tier-list/">Priority index</a>
             </div>
           </div>
         </div>

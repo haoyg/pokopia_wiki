@@ -6,7 +6,7 @@ import { OfficialContext } from '@/components/content/OfficialContext'
 import { ArticleJsonLd, BreadcrumbJsonLd } from '@/components/seo/JsonLd'
 import { AdsterraSlot } from '@/components/ads/AdsterraSlot'
 
-const pageUrl = '/features/meta-analysis'
+const pageUrl = '/features/meta-analysis/'
 const reviewedAt = '2026-07-11'
 
 const sourceReviewNotes = [
@@ -49,12 +49,12 @@ export default function MetaAnalysisPage() {
       <BreadcrumbJsonLd
         items={[
           { name: 'Home', url: '/' },
-          { name: 'Features', url: '/features' },
+          { name: 'Features', url: '/features/' },
           { name: 'Confirmed Systems Analysis', url: pageUrl },
         ]}
       />
       <header style={{ marginBottom: '2rem' }}>
-        <Link href="/features" style={{ fontSize: '0.875rem', color: '#666' }}>
+        <Link href="/features/" style={{ fontSize: '0.875rem', color: '#666' }}>
           Back to Features
         </Link>
         <div style={{ marginTop: '1rem' }}>
@@ -75,9 +75,9 @@ export default function MetaAnalysisPage() {
           title="Official Sources Behind This Analysis"
           description="Read the official-source roundups before treating any strategy page as confirmed game data."
           links={[
-            { href: '/official/gameplay-overview', label: 'Gameplay overview' },
-            { href: '/official/multiplayer-gameshare-cloud-island', label: 'Multiplayer' },
-            { href: '/official/official-beginner-tips', label: 'Official tips' },
+            { href: '/official/gameplay-overview/', label: 'Gameplay overview' },
+            { href: '/official/multiplayer-gameshare-cloud-island/', label: 'Multiplayer' },
+            { href: '/official/official-beginner-tips/', label: 'Official tips' },
           ]}
         />
       </header>
@@ -159,13 +159,13 @@ export default function MetaAnalysisPage() {
       <aside style={{ marginTop: '3rem', padding: '1.5rem', background: '#f8f9fa', borderRadius: '12px' }}>
         <h3 style={{ fontSize: '1rem', fontWeight: 700, marginBottom: '1rem' }}>Related Source Pages</h3>
         <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
-          <Link href="/official/gameplay-overview" style={{ color: '#e94560', fontWeight: 600 }}>
+          <Link href="/official/gameplay-overview/" style={{ color: '#e94560', fontWeight: 600 }}>
             Official Gameplay Overview
           </Link>
-          <Link href="/official/official-beginner-tips" style={{ color: '#e94560', fontWeight: 600 }}>
+          <Link href="/official/official-beginner-tips/" style={{ color: '#e94560', fontWeight: 600 }}>
             Official Beginner Tips
           </Link>
-          <Link href="/news/pokopia-portal-official-editorial-labels" style={{ color: '#e94560', fontWeight: 600 }}>
+          <Link href="/news/pokopia-portal-official-editorial-labels/" style={{ color: '#e94560', fontWeight: 600 }}>
             How We Label Official and Editorial Content
           </Link>
         </div>

@@ -60,10 +60,10 @@ const faqs = [
 ]
 
 const relatedLinks = [
-  { label: 'Beginner Route Guide', href: '/guides/beginner-route' },
-  { label: 'Best Pokemon to Catch First', href: '/guides/best-pokemon' },
-  { label: 'Pokemon Database', href: '/wiki/pokemon' },
-  { label: 'Spawn Tracker Tool', href: '/tools/spawn-tracker' },
+  { label: 'Beginner Route Guide', href: '/guides/beginner-route/' },
+  { label: 'Best Pokemon to Catch First', href: '/guides/best-pokemon/' },
+  { label: 'Pokemon Database', href: '/wiki/pokemon/' },
+  { label: 'Spawn Tracker Tool', href: '/tools/spawn-tracker/' },
 ]
 
 export default function PokopiaOverwhelmedPage() {
@@ -72,14 +72,14 @@ export default function PokopiaOverwhelmedPage() {
       <BreadcrumbJsonLd
         items={[
           { name: 'Home', url: BASE_URL },
-          { name: 'Guides', url: '/guides' },
-          { name: 'How to Not Get Overwhelmed in Pokopia', url: '/guides/pokopia-overwhelmed' },
+          { name: 'Guides', url: '/guides/' },
+          { name: 'How to Not Get Overwhelmed in Pokopia', url: '/guides/pokopia-overwhelmed/' },
         ]}
       />
       <ItemListJsonLd
         name="How to Not Get Overwhelmed in Pokopia"
         description="A new player guide that cuts through Pokopia's information overload with a simple 5-step method to build a stable core team."
-        url="/guides/pokopia-overwhelmed"
+        url="/guides/pokopia-overwhelmed/"
         items={relatedLinks.map((link) => ({ name: link.label, url: link.href }))}
       />
       <FAQJsonLd title="Pokopia Overwhelmed Guide FAQ" faqs={faqs} />
@@ -124,7 +124,7 @@ export default function PokopiaOverwhelmedPage() {
               which one is best. Play five sessions with it. Learn its food preferences, its role, and when it
               struggles. That is your anchor.
             </p>
-            <Link href="/wiki/pokemon">Browse Pokemon</Link>
+            <Link href="/wiki/pokemon/">Browse Pokemon</Link>
           </article>
           <article className="topic-step-card">
             <span>02</span>
@@ -134,7 +134,7 @@ export default function PokopiaOverwhelmedPage() {
               the spawn patterns, the exit timing, and the food cost without checking a guide mid-run. One
               learned habitat is worth three partially explored ones.
             </p>
-            <Link href="/wiki/habitat/hab002">Start with Forest Valley</Link>
+            <Link href="/wiki/habitat/hab002/">Start with Forest Valley</Link>
           </article>
           <article className="topic-step-card">
             <span>03</span>
@@ -144,7 +144,7 @@ export default function PokopiaOverwhelmedPage() {
               spawns in your current habitat. Catch what is there. Fill gaps intentionally rather than wandering
               hoping something good appears.
             </p>
-            <Link href="/tools/spawn-tracker">Open Spawn Tracker</Link>
+            <Link href="/tools/spawn-tracker/">Open Spawn Tracker</Link>
           </article>
           <article className="topic-step-card">
             <span>04</span>
@@ -154,7 +154,7 @@ export default function PokopiaOverwhelmedPage() {
               rare spawns that you cannot reliably find. Add one rare only after the core four are stable and
               you have a clear reason to slot it in.
             </p>
-            <Link href="/tools/team-builder">Plan a balanced team</Link>
+            <Link href="/tools/team-builder/">Plan a balanced team</Link>
           </article>
           <article className="topic-step-card">
             <span>05</span>
@@ -164,7 +164,7 @@ export default function PokopiaOverwhelmedPage() {
               understood. Update it after each session. This is a progress map, not a grading sheet. If something
               is checked off, move on. If not, focus there before anything else.
             </p>
-            <Link href="/tools/habitat-planner">Plan your next session</Link>
+            <Link href="/tools/habitat-planner/">Plan your next session</Link>
           </article>
         </div>
       </section>
@@ -245,10 +245,10 @@ export default function PokopiaOverwhelmedPage() {
           limit yourself to these four pages. Everything else is a distraction.
         </p>
         <div className="topic-hero-actions">
-          <Link href="/guides/beginner-route">Beginner Route Guide</Link>
-          <Link href="/guides/best-pokemon">Best Pokemon to Catch First</Link>
-          <Link href="/wiki/pokemon">Pokemon Database</Link>
-          <Link href="/tools/spawn-tracker">Spawn Tracker</Link>
+          <Link href="/guides/beginner-route/">Beginner Route Guide</Link>
+          <Link href="/guides/best-pokemon/">Best Pokemon to Catch First</Link>
+          <Link href="/wiki/pokemon/">Pokemon Database</Link>
+          <Link href="/tools/spawn-tracker/">Spawn Tracker</Link>
         </div>
       </section>
 

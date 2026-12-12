@@ -20,13 +20,13 @@ export default function PrivacyPolicyPage() {
         type="WebPage"
         name="Privacy Policy"
         description="Pokopia Portal privacy policy covering analytics, advertising, cookies, advertising providers, user consent, and contact options."
-        url="/privacy-policy"
+        url="/privacy-policy/"
         dateModified="2026-12-05"
       />
       <BreadcrumbJsonLd
         items={[
           { name: 'Home', url: '/' },
-          { name: 'Privacy Policy', url: '/privacy-policy' },
+          { name: 'Privacy Policy', url: '/privacy-policy/' },
         ]}
       />
       <article>

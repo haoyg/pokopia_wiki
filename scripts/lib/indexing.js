@@ -1,3 +1,5 @@
+const { isPlausibleReviewDate } = require('./dates')
+
 const noIndexFlags = [
   'draft',
   'placeholder',
@@ -16,9 +18,11 @@ const publishableVerificationStatuses = new Set(['official-confirmed', 'communit
 // scripts/check-guide-provenance.js enforces the same rule at build time.
 const unpublishableGuideStatuses = new Set(['community guide copy'])
 
+// A review date has to name a real day the site could have reviewed something
+// on. A mis-scaled epoch value (a date stored in seconds and read as
+// milliseconds) resolves to 1970, which is not evidence of a review.
 function hasValidReviewDate(value) {
-  if (!value) return false
-  return !Number.isNaN(new Date(value).getTime())
+  return isPlausibleReviewDate(value)
 }
 
 function isExplicitlyNoindex(status, indexStatus) {

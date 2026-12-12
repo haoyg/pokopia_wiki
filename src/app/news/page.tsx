@@ -1,8 +1,16 @@
 import { Metadata } from 'next'
 import newsData from '@/data/news.json'
 import { canonicalUrl } from '@/lib/site'
+import { reviewDateIso } from '@/lib/dates'
 import { BreadcrumbJsonLd, ItemListJsonLd } from '@/components/seo/JsonLd'
 import { NewsEditorialCover } from '@/components/news/NewsEditorialCover'
+
+// A news date is stored as an epoch timestamp. The shared helper resolves it
+// to the same day the article page renders.
+function publishedDateLabel(value?: string | number | null) {
+  const iso = reviewDateIso(value)
+  return iso ? new Date(iso).toLocaleDateString() : ''
+}
 
 const categoryLabels: Record<string, string> = {
   official: 'Official',
@@ -85,16 +93,16 @@ export default function NewsPage() {
       <BreadcrumbJsonLd
         items={[
           { name: 'Home', url: '/' },
-          { name: 'News', url: '/news' },
+          { name: 'News', url: '/news/' },
         ]}
       />
       <ItemListJsonLd
         name="Pokopia News and Source Updates"
         description="Official source roundups, trailer notes, and transparent site updates for Pokémon Pokopia."
-        url="/news"
+        url="/news/"
         items={newsData.map((item) => ({
           name: item.title,
-          url: `/news/${item.slug}`,
+          url: `/news/${item.slug}/`,
         }))}
       />
       <section className="page-hero">
@@ -103,7 +111,7 @@ export default function NewsPage() {
       </section>
 
       <section className="news-lead-panel">
-        <a href={`/news/${leadNews.slug}`} className="news-lead-card">
+        <a href={`/news/${leadNews.slug}/`} className="news-lead-card">
           <NewsEditorialCover category={leadNews.category} title={leadNews.title} className="news-lead-image" />
           <div>
             <span className={`badge ${leadNews.category}`}>{categoryLabels[leadNews.category] || leadNews.category}</span>
@@ -120,7 +128,7 @@ export default function NewsPage() {
               </div>
               <div>
                 <dt>Published</dt>
-                <dd>{new Date(leadNews.published_at * 1000).toLocaleDateString()}</dd>
+                <dd>{publishedDateLabel(leadNews.published_at)}</dd>
               </div>
             </dl>
           </div>
@@ -129,7 +137,7 @@ export default function NewsPage() {
           <span className="panel-kicker">Source Mix</span>
           <h2>Track Confirmed Updates First</h2>
           <p>News pages prioritize official or source-backed updates. Editorial context is separated from confirmed facts so readers can verify the baseline.</p>
-          <a className="panel-link" href="/news/weekly-event-tracker">Open weekly event tracker</a>
+          <a className="panel-link" href="/news/weekly-event-tracker/">Open weekly event tracker</a>
           <div>
             {Object.entries(sourceCounts).map(([source, count]) => (
               <span key={source}>{source}: {count}</span>
@@ -149,12 +157,12 @@ export default function NewsPage() {
           </div>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(300px, 1fr))', gap: 'var(--space-4)' }}>
             {newsData.slice(1, 5).map((item) => (
-              <a key={item.id} href={`/news/${item.slug}`} className="card" style={{ background: 'var(--color-bg-card)', borderRadius: 'var(--radius-lg)', overflow: 'hidden', textDecoration: 'none', boxShadow: 'var(--shadow-sm)', display: 'flex', flexDirection: 'column' }}>
+              <a key={item.id} href={`/news/${item.slug}/`} className="card" style={{ background: 'var(--color-bg-card)', borderRadius: 'var(--radius-lg)', overflow: 'hidden', textDecoration: 'none', boxShadow: 'var(--shadow-sm)', display: 'flex', flexDirection: 'column' }}>
                 <NewsEditorialCover category={item.category} title={item.title} compact />
                 <div style={{ padding: 'var(--space-3)', flex: 1 }}>
                   <div style={{ display: 'flex', alignItems: 'center', gap: 'var(--space-2)', marginBottom: '6px' }}>
                     <span className={`badge ${item.category}`} style={{ fontSize: 'var(--font-size-xs)' }}>{categoryLabels[item.category] || item.category}</span>
-                    <span style={{ fontSize: 'var(--font-size-xs)', color: 'var(--color-text-muted)' }}>{new Date(item.published_at * 1000).toLocaleDateString()}</span>
+                    <span style={{ fontSize: 'var(--font-size-xs)', color: 'var(--color-text-muted)' }}>{publishedDateLabel(item.published_at)}</span>
                   </div>
                   <p style={{ margin: 0, fontWeight: 800, fontSize: 'var(--font-size-base)', color: 'var(--color-text)', lineHeight: 1.3 }}>{item.title}</p>
                   <p style={{ margin: '6px 0 0', fontSize: 'var(--font-size-xs)', color: 'var(--color-text-secondary)', overflow: 'hidden', display: '-webkit-box', WebkitLineClamp: 2, WebkitBoxOrient: 'vertical' }}>{item.excerpt}</p>
@@ -171,7 +179,7 @@ export default function NewsPage() {
             <span className="panel-kicker">News Reading Paths</span>
             <h2>Start With the Right Source Track</h2>
           </div>
-          <a href="/official">Open official info</a>
+          <a href="/official/">Open official info</a>
         </div>
         <div className="index-guide-grid">
           {newsReadingPaths.map((path) => (
@@ -183,7 +191,7 @@ export default function NewsPage() {
                   const item = findNews(slug)
                   if (!item) return null
                   return (
-                    <a key={slug} href={`/news/${item.slug}`}>
+                    <a key={slug} href={`/news/${item.slug}/`}>
                       {item.title}
                     </a>
                   )
@@ -196,7 +204,7 @@ export default function NewsPage() {
 
       <div className="news-grid">
         {newsData.slice(1).map((item) => (
-          <a key={item.id} href={`/news/${item.slug}`} className="card">
+          <a key={item.id} href={`/news/${item.slug}/`} className="card">
             <NewsEditorialCover category={item.category} title={item.title} compact />
             <span className={`badge ${item.category}`}>{categoryLabels[item.category] || item.category}</span>
             <h3>{item.title}</h3>
@@ -212,7 +220,7 @@ export default function NewsPage() {
               </p>
             )}
             <p className="news-card-date">
-              {new Date(item.published_at * 1000).toLocaleDateString()}
+              {publishedDateLabel(item.published_at)}
             </p>
           </a>
         ))}

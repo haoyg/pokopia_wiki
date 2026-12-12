@@ -8,6 +8,7 @@ import pokemonData from '@/data/pokemon.json'
 import habitatsData from '@/data/habitats.json'
 import recipesData from '@/data/recipes.json'
 import { BASE_URL } from '@/lib/site'
+import { parseReviewDate } from '@/lib/dates'
 import { isIndexableDatabaseEntry, isIndexableGuide } from '@/lib/indexing'
 import { publishedPokedexDetails } from '@/lib/pokedexPublishing'
 import { publishedTagGroups } from '@/lib/pokedexTags'
@@ -46,10 +47,11 @@ const staticPages = [
   { url: '/terms/', priority: 0.3, changefreq: 'yearly' },
 ]
 
+// A review date can be stored as a calendar day or as an epoch timestamp. The
+// shared helper resolves both, so the sitemap lists the day the guide page
+// actually shows.
 function reviewedDate(value?: string | number | null) {
-  if (!value) return undefined
-  const date = typeof value === 'number' ? new Date(value * 1000) : new Date(value)
-  return Number.isNaN(date.getTime()) ? undefined : date
+  return parseReviewDate(value) || undefined
 }
 
 export default function sitemap(): MetadataRoute.Sitemap {

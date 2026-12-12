@@ -27,7 +27,7 @@ export default function PokemonPage() {
       <BreadcrumbJsonLd
         items={[
           { name: 'Home', url: '/' },
-          { name: 'Pokemon Database', url: '/wiki/pokemon' },
+          { name: 'Pokemon Database', url: '/wiki/pokemon/' },
         ]}
       />
       <section className="page-hero">
@@ -37,7 +37,7 @@ export default function PokemonPage() {
       <section className="wiki-panel">
         <div className="wiki-panel-title"><h2>Verification in progress</h2></div>
         <p>No database entry will return to the public index until it has an explicit verification status, a review date, and at least one accessible source URL.</p>
-        <p><a href="/official">Browse confirmed official information</a> or <a href="/source-policy">read the source policy</a>.</p>
+        <p><a href="/official/">Browse confirmed official information</a> or <a href="/source-policy/">read the source policy</a>.</p>
       </section>
     </main>
   )

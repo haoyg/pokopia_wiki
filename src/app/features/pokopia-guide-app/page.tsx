@@ -5,7 +5,7 @@ import { BreadcrumbJsonLd, FAQJsonLd, ArticleJsonLd } from '@/components/seo/Jso
 import { BASE_URL, canonicalUrl } from '@/lib/site'
 import { AdsterraSlot } from '@/components/ads/AdsterraSlot'
 
-const pageUrl = '/features/pokopia-guide-app'
+const pageUrl = '/features/pokopia-guide-app/'
 const reviewedAt = '2026-08-11'
 
 const faqs = [
@@ -35,32 +35,32 @@ const keyFeatures = [
   {
     title: 'Spawn Tracker',
     description: 'Check spawn conditions, weather effects, and recommended habitats for every Pokemon. Work from the wiki database rather than guessing from forums.',
-    href: '/tools',
+    href: '/tools/',
   },
   {
     title: 'Team Builder',
     description: 'Plan your Pokemon team with type coverage, rarity balance, and habitat synergy. Compare builds without scrolling through Reddit threads.',
-    href: '/tools',
+    href: '/tools/',
   },
   {
     title: 'Habitat Planner',
     description: 'Map out habitat routes, unlock conditions, and resource bonuses. Get structured recommendations instead of scattered Discord tips.',
-    href: '/tools',
+    href: '/tools/',
   },
   {
     title: 'Recipe Calculator',
     description: 'Find the best recipes by rarity, buff type, and effect duration. No need to search through guide comments to figure out what to craft.',
-    href: '/tools',
+    href: '/tools/',
   },
 ]
 
 const relatedPages = [
   // /guides/beginner-route/ is quarantined (noindex), so this indexable page
   // points at the verified beginner guide instead.
-  { name: 'Official Beginner Tips', url: '/official/official-beginner-tips' },
-  { name: 'Pokemon Database', url: '/wiki/pokemon' },
-  { name: 'Planning Tools', url: '/tools' },
-  { name: 'Roommate Matchmaker', url: '/features/roommate-matchmaker' },
+  { name: 'Official Beginner Tips', url: '/official/official-beginner-tips/' },
+  { name: 'Pokemon Database', url: '/wiki/pokemon/' },
+  { name: 'Planning Tools', url: '/tools/' },
+  { name: 'Roommate Matchmaker', url: '/features/roommate-matchmaker/' },
 ]
 
 export const metadata: Metadata = {
@@ -109,14 +109,14 @@ export default function PokopiaGuideAppPage() {
       <BreadcrumbJsonLd
         items={[
           { name: 'Home', url: '/' },
-          { name: 'Features', url: '/features' },
+          { name: 'Features', url: '/features/' },
           { name: 'Pokopia Guide App', url: pageUrl },
         ]}
       />
       <FAQJsonLd title="Pokopia Guide App FAQ" faqs={faqs} />
 
       <header className="topic-hero">
-        <Link href="/features" className="back-link">Back to Features</Link>
+        <Link href="/features/" className="back-link">Back to Features</Link>
         <div style={{ marginTop: '1rem' }}>
           <span className="badge source-roundup">Guide App</span>
         </div>
@@ -125,8 +125,8 @@ export default function PokopiaGuideAppPage() {
           Pokopia Cloud is a structured free guide app for Pokopia players. It brings together a Pokemon database, habitat routes, recipes, and planning tools in one place — no download, no install, no account. Open the browser and start using it.
         </p>
         <div className="topic-hero-actions">
-          <a href="/wiki/pokemon">Browse Pokemon database</a>
-          <a href="/tools">Open planning tools</a>
+          <a href="/wiki/pokemon/">Browse Pokemon database</a>
+          <a href="/tools/">Open planning tools</a>
         </div>
       </header>
 
@@ -210,7 +210,7 @@ export default function PokopiaGuideAppPage() {
           <article className="topic-step-card">
             <strong>3. Start with the beginner guide</strong>
             <p>New to Pokopia? The official beginner guide gives you a confirmed starting path without invented mechanics.</p>
-            <Link href="/official/official-beginner-tips" className="card-link">Read beginner guide</Link>
+            <Link href="/official/official-beginner-tips/" className="card-link">Read beginner guide</Link>
           </article>
         </div>
       </section>

@@ -4,6 +4,7 @@ import pokemonData from '@/data/pokemon.json'
 import guidesData from '@/data/guides.json'
 import recipesData from '@/data/recipes.json'
 import { canonicalUrl } from '@/lib/site'
+import { reviewDateIso } from '@/lib/dates'
 import { habitatMetaDescription, habitatMetaTitle } from '@/lib/seoText'
 import { hasClearedMediaRights } from '@/lib/mediaRights'
 import { BreadcrumbJsonLd, FAQJsonLd, WikiPageJsonLd } from '@/components/seo/JsonLd'
@@ -77,19 +78,20 @@ export default async function HabitatDetailPage({ params }: Props) {
     (g.related_habitats || '').split(',').includes(id)
   ).slice(0, 5)
   const recommendedRecipe = recipesData.find((recipe) => recipe.id === habitat.recommended_recipe)
-  const updatedAt = habitat.updated_at ? new Date(habitat.updated_at).toLocaleDateString('en-US', {
+  const reviewedOn = reviewDateIso(habitat.updated_at)
+  const updatedAt = reviewedOn ? new Date(reviewedOn).toLocaleDateString('en-US', {
     year: 'numeric',
     month: 'long',
     day: 'numeric',
   }) : null
-  const modifiedAt = habitat.updated_at ? new Date(habitat.updated_at).toISOString() : undefined
+  const modifiedAt = reviewedOn
 
   return (
     <main>
       <WikiPageJsonLd
         name={habitat.name}
         description={habitat.overview}
-        url={`/wiki/habitat/${habitat.id}`}
+        url={`/wiki/habitat/${habitat.id}/`}
         pageType="Habitat"
         image={habitatIsIndexable && hasClearedMediaRights(habitat) ? habitat.image_url : undefined}
         dateModified={modifiedAt}
@@ -105,8 +107,8 @@ export default async function HabitatDetailPage({ params }: Props) {
       <BreadcrumbJsonLd
         items={[
           { name: 'Home', url: '/' },
-          { name: 'Habitats', url: '/wiki/habitat' },
-          { name: habitat.name, url: `/wiki/habitat/${habitat.id}` },
+          { name: 'Habitats', url: '/wiki/habitat/' },
+          { name: habitat.name, url: `/wiki/habitat/${habitat.id}/` },
         ]}
       />
       {habitat.faqs && habitat.faqs.length > 0 && <FAQJsonLd faqs={habitat.faqs} title={habitat.name} />}
@@ -127,9 +129,9 @@ export default async function HabitatDetailPage({ params }: Props) {
               title="Official Building and Exploration Context"
               description="Habitat route advice is editorial. Use official pages for confirmed systems around building, exploration, Pokémon moves, multiplayer, and world creation."
               links={[
-                { href: '/official/gameplay-overview', label: 'Gameplay overview' },
-                { href: '/official/multiplayer-gameshare-cloud-island', label: 'Multiplayer' },
-                { href: '/official/official-beginner-tips', label: 'Official tips' },
+                { href: '/official/gameplay-overview/', label: 'Gameplay overview' },
+                { href: '/official/multiplayer-gameshare-cloud-island/', label: 'Multiplayer' },
+                { href: '/official/official-beginner-tips/', label: 'Official tips' },
               ]}
             />
           </div>
@@ -154,7 +156,7 @@ export default async function HabitatDetailPage({ params }: Props) {
               { label: 'Unlock', value: habitat.unlock_condition },
               { label: 'Resource bonus', value: habitat.resource_bonus },
               { label: 'Spawns', value: `${relatedPokemon.length} Pokemon` },
-              ...(recommendedRecipe ? [{ label: 'Recipe', value: <a href={`/wiki/recipe/${recommendedRecipe.id}`}>{recommendedRecipe.name}</a> }] : []),
+              ...(recommendedRecipe ? [{ label: 'Recipe', value: <a href={`/wiki/recipe/${recommendedRecipe.id}/`}>{recommendedRecipe.name}</a> }] : []),
             ]}
             footer={updatedAt ? <>Last reviewed {updatedAt}</> : undefined}
           />
@@ -176,7 +178,7 @@ export default async function HabitatDetailPage({ params }: Props) {
           {recommendedRecipe && (
             <div>
               <span>Recommended Recipe</span>
-              <a href={`/wiki/recipe/${recommendedRecipe.id}`}>{recommendedRecipe.name}</a>
+              <a href={`/wiki/recipe/${recommendedRecipe.id}/`}>{recommendedRecipe.name}</a>
             </div>
           )}
         </div>
@@ -191,7 +193,7 @@ export default async function HabitatDetailPage({ params }: Props) {
             </div>
             <div className="habitat-spawn-grid">
               {relatedPokemon.map((p) => (
-                <a key={p.id} href={`/wiki/pokemon/${p.id}`} style={{ display: 'flex', alignItems: 'center', gap: 'var(--space-2)' }}>
+                <a key={p.id} href={`/wiki/pokemon/${p.id}/`} style={{ display: 'flex', alignItems: 'center', gap: 'var(--space-2)' }}>
                   {habitatIsIndexable ? <img src={pokemonImage(p.name)} alt={p.name} loading="lazy" style={{ width: 40, height: 40, objectFit: 'contain', flexShrink: 0 }} /> : <MediaReviewPlaceholder compact />}
                   <div>
                     <strong>{p.name}</strong>
@@ -292,11 +294,11 @@ export default async function HabitatDetailPage({ params }: Props) {
             <span className="panel-kicker">Route Network</span>
             <h2>Pokemon, Recipes, and Guides</h2>
           </div>
-          <a href="/tools/habitat-planner">Plan route</a>
+          <a href="/tools/habitat-planner/">Plan route</a>
         </div>
         <div className="related-content-grid">
           {relatedPokemon.map((p) => (
-            <a key={p.id} href={`/wiki/pokemon/${p.id}`} className="related-content-card">
+            <a key={p.id} href={`/wiki/pokemon/${p.id}/`} className="related-content-card">
               <div style={{ width: 48, height: 48, borderRadius: 'var(--radius-md)', overflow: 'hidden', flexShrink: 0, background: 'var(--color-bg-alt)' }}>
                 {habitatIsIndexable ? <img src={pokemonImage(p.name)} alt={p.name} loading="lazy" style={{ width: '100%', height: '100%', objectFit: 'contain' }} /> : <MediaReviewPlaceholder compact />}
               </div>
@@ -308,7 +310,7 @@ export default async function HabitatDetailPage({ params }: Props) {
             </a>
           ))}
           {recommendedRecipe && (
-            <a href={`/wiki/recipe/${recommendedRecipe.id}`} className="related-content-card">
+            <a href={`/wiki/recipe/${recommendedRecipe.id}/`} className="related-content-card">
               <div style={{ width: 48, height: 48, borderRadius: 'var(--radius-md)', overflow: 'hidden', flexShrink: 0, background: 'var(--color-bg-alt)' }}>
                 {habitatIsIndexable ? <img src={recipeImage(recommendedRecipe.id, recommendedRecipe.name)} alt={recommendedRecipe.name} loading="lazy" style={{ width: '100%', height: '100%', objectFit: 'cover' }} /> : <MediaReviewPlaceholder compact />}
               </div>
@@ -320,7 +322,7 @@ export default async function HabitatDetailPage({ params }: Props) {
             </a>
           )}
           {relatedGuides.map((g) => (
-            <a key={g.id} href={`/guides/${g.slug}`} className="related-content-card">
+            <a key={g.id} href={`/guides/${g.slug}/`} className="related-content-card">
               <div style={{ width: 48, height: 48, borderRadius: 'var(--radius-md)', overflow: 'hidden', flexShrink: 0, background: 'var(--color-bg-alt)' }}>
                 {habitatIsIndexable ? <img src={g.image_url && !g.image_url.startsWith('http') ? g.image_url : guideImage(g.slug)} alt={g.title} loading="lazy" style={{ width: '100%', height: '100%', objectFit: 'cover' }} /> : <MediaReviewPlaceholder compact />}
               </div>

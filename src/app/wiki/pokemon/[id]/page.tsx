@@ -4,6 +4,7 @@ import guidesData from '@/data/guides.json'
 import newsData from '@/data/news.json'
 import habitatsData from '@/data/habitats.json'
 import { canonicalUrl } from '@/lib/site'
+import { reviewDateIso } from '@/lib/dates'
 import { pokemonMetaDescription, pokemonMetaTitle } from '@/lib/seoText'
 import { hasClearedMediaRights } from '@/lib/mediaRights'
 import { BreadcrumbJsonLd, FAQJsonLd, WikiPageJsonLd } from '@/components/seo/JsonLd'
@@ -77,19 +78,20 @@ export default async function PokemonDetailPage({ params }: Props) {
   ).slice(0, 3)
   const recentNews = newsData.slice(0, 3)
   const habitat = habitatsData.find((h) => h.id === pokemon.habitat)
-  const updatedAt = pokemon.updated_at ? new Date(pokemon.updated_at).toLocaleDateString('en-US', {
+  const reviewedOn = reviewDateIso(pokemon.updated_at)
+  const updatedAt = reviewedOn ? new Date(reviewedOn).toLocaleDateString('en-US', {
     year: 'numeric',
     month: 'long',
     day: 'numeric',
   }) : null
-  const modifiedAt = pokemon.updated_at ? new Date(pokemon.updated_at).toISOString() : undefined
+  const modifiedAt = reviewedOn
 
   return (
     <main>
       <WikiPageJsonLd
         name={pokemon.name}
         description={pokemon.overview || pokemon.description}
-        url={`/wiki/pokemon/${pokemon.id}`}
+        url={`/wiki/pokemon/${pokemon.id}/`}
         pageType="Pokemon"
         image={pokemonIsIndexable && hasClearedMediaRights(pokemon) ? pokemon.image_url : undefined}
         dateModified={modifiedAt}
@@ -107,8 +109,8 @@ export default async function PokemonDetailPage({ params }: Props) {
       <BreadcrumbJsonLd
         items={[
           { name: 'Home', url: '/' },
-          { name: 'Pokemon Database', url: '/wiki/pokemon' },
-          { name: pokemon.name, url: `/wiki/pokemon/${pokemon.id}` },
+          { name: 'Pokemon Database', url: '/wiki/pokemon/' },
+          { name: pokemon.name, url: `/wiki/pokemon/${pokemon.id}/` },
         ]}
       />
       {pokemon.faqs && pokemon.faqs.length > 0 && <FAQJsonLd faqs={pokemon.faqs} title={pokemon.name} />}
@@ -129,8 +131,8 @@ export default async function PokemonDetailPage({ params }: Props) {
               title="Confirmed Gameplay Context"
               description="Pokémon pages include editorial database notes. Use the official gameplay overview for confirmed systems such as Ditto, moves, crafting, and exploration."
               links={[
-                { href: '/official/gameplay-overview', label: 'Gameplay overview' },
-                { href: '/official/official-beginner-tips', label: 'Official tips' },
+                { href: '/official/gameplay-overview/', label: 'Gameplay overview' },
+                { href: '/official/official-beginner-tips/', label: 'Official tips' },
               ]}
             />
           </div>
@@ -153,7 +155,7 @@ export default async function PokemonDetailPage({ params }: Props) {
               { label: 'Type', value: pokemon.type },
               { label: 'Rarity', value: <span className={`rarity ${pokemon.rarity}`}>{pokemon.rarity}</span> },
               { label: 'Specialty', value: pokemon.specialty },
-              { label: 'Habitat', value: <a href={`/wiki/habitat/${pokemon.habitat}`}>{habitat?.name || pokemon.habitat}</a> },
+              { label: 'Habitat', value: <a href={`/wiki/habitat/${pokemon.habitat}/`}>{habitat?.name || pokemon.habitat}</a> },
               { label: 'Favorite food', value: pokemon.favorite_food },
               { label: 'Spawn', value: `${pokemon.spawn_time} / ${pokemon.weather}` },
               { label: 'Drops', value: pokemon.drops },
@@ -165,7 +167,7 @@ export default async function PokemonDetailPage({ params }: Props) {
         <div className="pokemon-quick-facts" aria-label={`${pokemon.name} quick facts`}>
           <div>
             <span>Habitat</span>
-            <a href={`/wiki/habitat/${pokemon.habitat}`}>{habitat?.name || pokemon.habitat}</a>
+            <a href={`/wiki/habitat/${pokemon.habitat}/`}>{habitat?.name || pokemon.habitat}</a>
           </div>
           <div>
             <span>Favorite Food</span>
@@ -220,7 +222,7 @@ export default async function PokemonDetailPage({ params }: Props) {
                 if (!teammate) return null
                 const teammateHabitat = habitatsData.find((h) => h.id === teammate.habitat)
                 return (
-                  <a key={teamId} href={`/wiki/pokemon/${teamId}`} className="pokemon-team-card">
+                  <a key={teamId} href={`/wiki/pokemon/${teamId}/`} className="pokemon-team-card">
                     <span className="team-card-name">{teammate.name}</span>
                     <span className="team-card-type">{teammate.type}</span>
                     <span className="team-card-role">{teammate.specialty}</span>
@@ -287,11 +289,11 @@ export default async function PokemonDetailPage({ params }: Props) {
             <span className="panel-kicker">Next Checks</span>
             <h2>Related Guides and Source Updates</h2>
           </div>
-          <a href="/wiki/pokemon">All Pokemon</a>
+          <a href="/wiki/pokemon/">All Pokemon</a>
         </div>
         <div className="related-content-grid">
           {habitat && (
-            <a href={`/wiki/habitat/${habitat.id}`} className="related-content-card">
+            <a href={`/wiki/habitat/${habitat.id}/`} className="related-content-card">
               <div style={{ width: 48, height: 48, borderRadius: 'var(--radius-md)', overflow: 'hidden', flexShrink: 0, background: 'var(--color-bg-alt)' }}>
                 {pokemonIsIndexable ? <img src={habitat.image_url && !habitat.image_url.startsWith('http') ? habitat.image_url : habitatImage(habitat.id, habitat.name)} alt={habitat.name} loading="lazy" style={{ width: '100%', height: '100%', objectFit: 'cover' }} /> : <MediaReviewPlaceholder compact />}
               </div>
@@ -303,7 +305,7 @@ export default async function PokemonDetailPage({ params }: Props) {
             </a>
           )}
           {relatedGuides.map((g) => (
-            <a key={g.id} href={`/guides/${g.slug}`} className="related-content-card">
+            <a key={g.id} href={`/guides/${g.slug}/`} className="related-content-card">
               <div style={{ width: 48, height: 48, borderRadius: 'var(--radius-md)', overflow: 'hidden', flexShrink: 0, background: 'var(--color-bg-alt)' }}>
                 {pokemonIsIndexable ? <img src={g.image_url && !g.image_url.startsWith('http') ? g.image_url : guideImage(g.slug)} alt={g.title} loading="lazy" style={{ width: '100%', height: '100%', objectFit: 'cover' }} /> : <MediaReviewPlaceholder compact />}
               </div>
@@ -315,7 +317,7 @@ export default async function PokemonDetailPage({ params }: Props) {
             </a>
           ))}
           {recentNews.map((n) => (
-            <a key={n.id} href={`/news/${n.slug}`} className="related-content-card">
+            <a key={n.id} href={`/news/${n.slug}/`} className="related-content-card">
               <div style={{ width: 48, height: 48, borderRadius: 'var(--radius-md)', overflow: 'hidden', flexShrink: 0, background: 'var(--color-bg-alt)' }}>
                 <span className="news-related-mark" data-category={n.category} aria-hidden="true">P</span>
               </div>

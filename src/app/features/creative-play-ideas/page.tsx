@@ -6,29 +6,29 @@ import { ArticleJsonLd, BreadcrumbJsonLd, FAQJsonLd, ItemListJsonLd } from '@/co
 import { BASE_URL, canonicalUrl } from '@/lib/site'
 import { AdsterraSlot } from '@/components/ads/AdsterraSlot'
 
-const pageUrl = '/features/creative-play-ideas'
+const pageUrl = '/features/creative-play-ideas/'
 const reviewedAt = '2026-07-11'
 
 const playIdeas = [
   {
     title: 'One-Habitat Home Challenge',
     summary: 'Build a home or camp whose furniture, recipe planning, and Pokemon choices all come from one habitat theme.',
-    route: '/tools/habitat-planner',
+    route: '/tools/habitat-planner/',
   },
   {
     title: 'Recipe Workshop Run',
     summary: 'Plan a session around cooking, storage placement, and route timing instead of only chasing rare spawns.',
-    route: '/tools/recipe-calculator',
+    route: '/tools/recipe-calculator/',
   },
   {
     title: 'Visitor Courtyard Build',
     summary: 'Create a readable social space for Pokemon visits, screenshots, and future community showcase entries.',
-    route: '/official/multiplayer-gameshare-cloud-island',
+    route: '/official/multiplayer-gameshare-cloud-island/',
   },
   {
     title: 'Low-Rarity Route Draft',
     summary: 'Use common or easy-to-find Pokemon and recipes to make a route that feels stable without relying on rare options.',
-    route: '/tools/team-builder',
+    route: '/tools/team-builder/',
   },
 ]
 
@@ -40,10 +40,10 @@ const unsafeBoundaries = [
 ]
 
 const relatedPages = [
-  { name: 'Official Gameplay Overview', url: '/official/gameplay-overview' },
-  { name: 'Multiplayer Rules', url: '/official/multiplayer-gameshare-cloud-island' },
-  { name: 'Recipe Calculator', url: '/tools/recipe-calculator' },
-  { name: 'Habitat Planner', url: '/tools/habitat-planner' },
+  { name: 'Official Gameplay Overview', url: '/official/gameplay-overview/' },
+  { name: 'Multiplayer Rules', url: '/official/multiplayer-gameshare-cloud-island/' },
+  { name: 'Recipe Calculator', url: '/tools/recipe-calculator/' },
+  { name: 'Habitat Planner', url: '/tools/habitat-planner/' },
 ]
 
 const sourceReviewNotes = [
@@ -107,7 +107,7 @@ export default function CreativePlayIdeasPage() {
       <BreadcrumbJsonLd
         items={[
           { name: 'Home', url: '/' },
-          { name: 'Features', url: '/features' },
+          { name: 'Features', url: '/features/' },
           { name: 'Creative Play Ideas', url: pageUrl },
         ]}
       />
@@ -120,7 +120,7 @@ export default function CreativePlayIdeasPage() {
       <FAQJsonLd title="Pokopia Creative Play Ideas FAQ" faqs={faqs} />
 
       <header className="topic-hero">
-        <Link href="/features" className="back-link">Back to Features</Link>
+        <Link href="/features/" className="back-link">Back to Features</Link>
         <div style={{ marginTop: '1rem' }}>
           <span className="badge source-roundup">Creative Play</span>
         </div>
@@ -129,8 +129,8 @@ export default function CreativePlayIdeasPage() {
           Safe challenge ideas for players who want fresh ways to enjoy Pokopia without relying on unauthorized mods, downloads, patches, or fake community events.
         </p>
         <div className="topic-hero-actions">
-          <a href="/official/gameplay-overview">Gameplay context</a>
-          <a href="/official/multiplayer-gameshare-cloud-island">Multiplayer rules</a>
+          <a href="/official/gameplay-overview/">Gameplay context</a>
+          <a href="/official/multiplayer-gameshare-cloud-island/">Multiplayer rules</a>
         </div>
       </header>
 
@@ -144,9 +144,9 @@ export default function CreativePlayIdeasPage() {
         title="Creative Play Should Not Override Official Context"
         description="Use official pages for confirmed gameplay and multiplayer rules. Creative ideas here are optional editorial challenges, not official events or mod instructions."
         links={[
-          { href: '/official/gameplay-overview', label: 'Gameplay overview' },
-          { href: '/official/multiplayer-gameshare-cloud-island', label: 'Multiplayer rules' },
-          { href: '/news/weekly-event-tracker', label: 'Event tracker' },
+          { href: '/official/gameplay-overview/', label: 'Gameplay overview' },
+          { href: '/official/multiplayer-gameshare-cloud-island/', label: 'Multiplayer rules' },
+          { href: '/news/weekly-event-tracker/', label: 'Event tracker' },
         ]}
       />
 

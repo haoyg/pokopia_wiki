@@ -260,10 +260,10 @@ export default function RoommateMatchmakerClient() {
               </p>
             </div>
             <div className="tool-link-row" style={{ marginLeft: 'auto' }}>
-              <Link href={`/wiki/pokemon/${selected.id}`} className="tool-pill">
+              <Link href={`/wiki/pokemon/${selected.id}/`} className="tool-pill">
                 Open page
               </Link>
-              <Link href={`/wiki/pokemon/compatibility?a=${selected.id}`} className="tool-pill">
+              <Link href={`/wiki/pokemon/compatibility/?a=${selected.id}`} className="tool-pill">
                 Check compatibility
               </Link>
             </div>
@@ -301,7 +301,7 @@ export default function RoommateMatchmakerClient() {
                       <MediaReviewPlaceholder compact label={`${pokemon.name} media pending review`} />
                     </div>
                     <div style={{ flex: 1 }}>
-                      <Link href={`/wiki/pokemon/${pokemon.id}`} style={{ fontWeight: 900, fontSize: '0.95rem', display: 'block' }}>
+                      <Link href={`/wiki/pokemon/${pokemon.id}/`} style={{ fontWeight: 900, fontSize: '0.95rem', display: 'block' }}>
                         {pokemon.name}
                       </Link>
                       <p style={{ color: '#637083', fontSize: '0.78rem' }}>{pokemon.type} · {pokemon.specialty}</p>
@@ -316,10 +316,10 @@ export default function RoommateMatchmakerClient() {
                     ))}
                   </ul>
                   <div className="tool-link-row">
-                    <Link href={`/wiki/pokemon/${pokemon.id}`} className="tool-pill tool-pill-sm">
+                    <Link href={`/wiki/pokemon/${pokemon.id}/`} className="tool-pill tool-pill-sm">
                       Wiki page
                     </Link>
-                    <Link href={`/wiki/habitat/${pokemon.habitat}`} className="tool-pill tool-pill-sm">
+                    <Link href={`/wiki/habitat/${pokemon.habitat}/`} className="tool-pill tool-pill-sm">
                       {habitatNames[pokemon.habitat]}
                     </Link>
                   </div>
@@ -338,22 +338,22 @@ export default function RoommateMatchmakerClient() {
           <div className="topic-link-list">
             <h3>Build morning and evening pairs</h3>
             <p>Pick roommates with different spawn time windows so at least one is always active.</p>
-            <Link href="/tools/spawn-tracker">Check spawn windows with the Spawn Tracker</Link>
+            <Link href="/tools/spawn-tracker/">Check spawn windows with the Spawn Tracker</Link>
           </div>
           <div className="topic-link-list">
             <h3>Match weather for flexible farming</h3>
             <p>When weather changes, a roommate pair covering different conditions keeps your routine stable.</p>
-            <Link href="/wiki/habitat">Browse habitat weather conditions</Link>
+            <Link href="/wiki/habitat/">Browse habitat weather conditions</Link>
           </div>
           <div className="topic-link-list">
             <h3>Plan habitat pairs for material diversity</h3>
             <p>Roommates from different habitats give you access to two drop tables in one session.</p>
-            <Link href="/tools/habitat-planner">Plan multi-habitat routes</Link>
+            <Link href="/tools/habitat-planner/">Plan multi-habitat routes</Link>
           </div>
           <div className="topic-link-list">
             <h3>Use role balance to avoid dead slots</h3>
             <p>A Support roommate keeps farming loops running even when your Attacker is on cooldown.</p>
-            <Link href="/tools/team-builder">Draft balanced teams with the Team Builder</Link>
+            <Link href="/tools/team-builder/">Draft balanced teams with the Team Builder</Link>
           </div>
         </div>
       </section>

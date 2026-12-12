@@ -18,36 +18,36 @@ const routeSteps = [
     title: 'Pick a forgiving starter role',
     text: 'Start with a Pokemon that makes the first route stable. Bulbin is the safe defender route, Aquap teaches support timing, and Pikafire is better saved for players who already know they want early fire pressure.',
     links: [
-      { label: 'Best Starter Pokemon', href: '/guides/best-starter-pokemon' },
-      { label: 'Bulbin', href: '/wiki/pokemon/pkm002' },
-      { label: 'Aquap', href: '/wiki/pokemon/pkm004' },
+      { label: 'Best Starter Pokemon', href: '/guides/best-starter-pokemon/' },
+      { label: 'Bulbin', href: '/wiki/pokemon/pkm002/' },
+      { label: 'Aquap', href: '/wiki/pokemon/pkm004/' },
     ],
   },
   {
     title: 'Use easy habitats before chasing hard routes',
     text: 'Forest Valley, Crystal Lake, and Training Grounds are better first planning targets than a hard habitat. Use them to learn food costs, weather checks, and when a run should end.',
     links: [
-      { label: 'Forest Valley', href: '/wiki/habitat/hab002' },
-      { label: 'Crystal Lake', href: '/wiki/habitat/hab003' },
-      { label: 'Training Grounds', href: '/wiki/habitat/hab020' },
+      { label: 'Forest Valley', href: '/wiki/habitat/hab002/' },
+      { label: 'Crystal Lake', href: '/wiki/habitat/hab003/' },
+      { label: 'Training Grounds', href: '/wiki/habitat/hab020/' },
     ],
   },
   {
     title: 'Save recipes until the route has a job',
     text: 'A recipe should solve a named problem: safer daily farming, faster route movement, rare checks, or a hard fight. If the route is still being scouted, keep the ingredient cost low.',
     links: [
-      { label: 'Recipe Calculator', href: '/tools/recipe-calculator' },
-      { label: 'Honey Cake', href: '/wiki/recipe/rec001' },
-      { label: 'Grass Heal', href: '/wiki/recipe/rec009' },
+      { label: 'Recipe Calculator', href: '/tools/recipe-calculator/' },
+      { label: 'Honey Cake', href: '/wiki/recipe/rec001/' },
+      { label: 'Grass Heal', href: '/wiki/recipe/rec009/' },
     ],
   },
   {
     title: 'Only push Volcanic Cave after the basics are stable',
     text: 'Volcanic Cave is useful, but it should not be the first serious test. Enter it when the team has a clear damage plan, a matching recipe, and a reason to farm its fire-side materials.',
     links: [
-      { label: 'How to Unlock Volcanic Cave', href: '/guides/how-to-unlock-volcanic-cave' },
-      { label: 'Volcanic Cave', href: '/wiki/habitat/hab001' },
-      { label: 'Fire Boost', href: '/wiki/recipe/rec002' },
+      { label: 'How to Unlock Volcanic Cave', href: '/guides/how-to-unlock-volcanic-cave/' },
+      { label: 'Volcanic Cave', href: '/wiki/habitat/hab001/' },
+      { label: 'Fire Boost', href: '/wiki/recipe/rec002/' },
     ],
   },
 ]
@@ -122,7 +122,7 @@ export default function BeginnerRoutePage() {
       <ArticleJsonLd
         title="Pokopia Beginner Route"
         description="A beginner Pokopia route that connects starter choices, easy habitats, recipe timing, Pokemon pages, and planning tools into one practical path."
-        url="/guides/beginner-route"
+        url="/guides/beginner-route/"
         publishedAt={updatedAt}
         modifiedAt={updatedAt}
         type="Guide"
@@ -130,19 +130,19 @@ export default function BeginnerRoutePage() {
       <BreadcrumbJsonLd
         items={[
           { name: 'Home', url: '/' },
-          { name: 'Guides', url: '/guides' },
-          { name: 'Beginner Route', url: '/guides/beginner-route' },
+          { name: 'Guides', url: '/guides/' },
+          { name: 'Beginner Route', url: '/guides/beginner-route/' },
         ]}
       />
       <ItemListJsonLd
         name="Pokopia Beginner Route Resources"
         description="Starter guides, easy habitats, Pokemon picks, recipes, and tools for a beginner Pokopia route."
-        url="/guides/beginner-route"
+        url="/guides/beginner-route/"
         items={[
-          ...guides.map((guide) => ({ name: guide.title, url: `/guides/${guide.slug}` })),
-          ...pokemon.map((item) => ({ name: item.name, url: `/wiki/pokemon/${item.id}` })),
-          ...habitats.map((item) => ({ name: item.name, url: `/wiki/habitat/${item.id}` })),
-          ...recipes.map((item) => ({ name: item.name, url: `/wiki/recipe/${item.id}` })),
+          ...guides.map((guide) => ({ name: guide.title, url: `/guides/${guide.slug}/` })),
+          ...pokemon.map((item) => ({ name: item.name, url: `/wiki/pokemon/${item.id}/` })),
+          ...habitats.map((item) => ({ name: item.name, url: `/wiki/habitat/${item.id}/` })),
+          ...recipes.map((item) => ({ name: item.name, url: `/wiki/recipe/${item.id}/` })),
         ]}
       />
       <FAQJsonLd title="Pokopia Beginner Route FAQ" faqs={beginnerFaqs} />
@@ -155,9 +155,9 @@ export default function BeginnerRoutePage() {
           then use the tools to decide when a harder route is worth the cost.
         </p>
         <div className="topic-hero-actions">
-          <Link href="/tools/habitat-planner">Plan a habitat</Link>
-          <Link href="/tools/recipe-calculator">Compare recipes</Link>
-          <Link href="/tools/team-builder">Build a team</Link>
+          <Link href="/tools/habitat-planner/">Plan a habitat</Link>
+          <Link href="/tools/recipe-calculator/">Compare recipes</Link>
+          <Link href="/tools/team-builder/">Build a team</Link>
         </div>
       </section>
 
@@ -172,8 +172,8 @@ export default function BeginnerRoutePage() {
         title="Official Context Before Planning"
         description="Official sources explain the confirmed Pokopia premise, building loop, food-powered moves, and beginner systems. This route is editorial planning that links those concepts to site database pages."
         links={[
-          { href: '/official/gameplay-overview', label: 'Gameplay overview' },
-          { href: '/official/official-beginner-tips', label: 'Official beginner tips' },
+          { href: '/official/gameplay-overview/', label: 'Gameplay overview' },
+          { href: '/official/official-beginner-tips/', label: 'Official beginner tips' },
         ]}
       />
 
@@ -183,7 +183,7 @@ export default function BeginnerRoutePage() {
             <span className="panel-kicker">Route Logic</span>
             <h2>The First Four Decisions</h2>
           </div>
-          <Link href="/guides">All guides</Link>
+          <Link href="/guides/">All guides</Link>
         </div>
         <div className="topic-step-grid">
           {routeSteps.map((step, index) => (
@@ -207,11 +207,11 @@ export default function BeginnerRoutePage() {
             <span className="panel-kicker">Starter Picks</span>
             <h2>Beginner Pokemon to Check First</h2>
           </div>
-          <Link href="/wiki/pokemon">Pokemon database</Link>
+          <Link href="/wiki/pokemon/">Pokemon database</Link>
         </div>
         <div className="topic-resource-grid">
           {pokemon.map((item) => (
-            <Link key={item.id} href={`/wiki/pokemon/${item.id}`} className="related-content-card">
+            <Link key={item.id} href={`/wiki/pokemon/${item.id}/`} className="related-content-card">
               <span>{item.rarity}</span>
               <strong>{item.name}</strong>
               <p>{item.type} · {item.specialty} · {item.favorite_food}</p>
@@ -227,13 +227,13 @@ export default function BeginnerRoutePage() {
             <span className="panel-kicker">Route Foundation</span>
             <h2>Habitats and Recipes That Teach the Basics</h2>
           </div>
-          <Link href="/tools/spawn-tracker">Check spawns</Link>
+          <Link href="/tools/spawn-tracker/">Check spawns</Link>
         </div>
         <div className="topic-two-column">
           <div className="topic-link-list">
             <h3>Habitats</h3>
             {habitats.map((item) => (
-              <Link key={item.id} href={`/wiki/habitat/${item.id}`}>
+              <Link key={item.id} href={`/wiki/habitat/${item.id}/`}>
                 <strong>{item.name}</strong>
                 <span>{item.difficulty} · {item.weather} · {item.resource_bonus}</span>
               </Link>
@@ -242,7 +242,7 @@ export default function BeginnerRoutePage() {
           <div className="topic-link-list">
             <h3>Recipes</h3>
             {recipes.map((item) => (
-              <Link key={item.id} href={`/wiki/recipe/${item.id}`}>
+              <Link key={item.id} href={`/wiki/recipe/${item.id}/`}>
                 <strong>{item.name}</strong>
                 <span>{item.buff} · {item.best_use}</span>
               </Link>
@@ -260,7 +260,7 @@ export default function BeginnerRoutePage() {
         </div>
         <div className="related-content-grid">
           {guides.map((guide) => (
-            <Link key={guide.id} href={`/guides/${guide.slug}`} className="related-content-card">
+            <Link key={guide.id} href={`/guides/${guide.slug}/`} className="related-content-card">
               <span>{guide.category}</span>
               <strong>{guide.title}</strong>
               <p>{guide.answer || guide.seo_keyword}</p>

@@ -153,7 +153,7 @@ export default function CompatibilityPage() {
     <>
 
       <header style={{ marginBottom: '1.5rem' }}>
-        <Link href="/wiki/pokemon" style={{ fontSize: '0.875rem', color: '#637083' }}>
+        <Link href="/wiki/pokemon/" style={{ fontSize: '0.875rem', color: '#637083' }}>
           Back to Pokemon Database
         </Link>
         <h1 style={{ fontSize: 'clamp(1.8rem, 4vw, 2.8rem)', fontWeight: 800, marginTop: '0.5rem', lineHeight: 1.1 }}>
@@ -277,7 +277,7 @@ export default function CompatibilityPage() {
                         loading="lazy"
                       />
                       <div>
-                        <Link href={`/wiki/pokemon/${pokemon.id}`} style={{ fontWeight: 900, fontSize: '0.95rem' }}>
+                        <Link href={`/wiki/pokemon/${pokemon.id}/`} style={{ fontWeight: 900, fontSize: '0.95rem' }}>
                           {pokemon.name}
                         </Link>
                         <p style={{ color: '#637083', fontSize: '0.8rem' }}>{pokemon.type} · {pokemon.specialty}</p>
@@ -313,13 +313,13 @@ export default function CompatibilityPage() {
           )}
 
           <div className="tool-link-row">
-            <Link href={`/wiki/pokemon/${pokemonA?.id}`} className="tool-pill">
+            <Link href={`/wiki/pokemon/${pokemonA?.id}/`} className="tool-pill">
               Open {pokemonA?.name} page
             </Link>
-            <Link href={`/wiki/pokemon/${pokemonB?.id}`} className="tool-pill">
+            <Link href={`/wiki/pokemon/${pokemonB?.id}/`} className="tool-pill">
               Open {pokemonB?.name} page
             </Link>
-            <Link href={`/wiki/habitat/${pokemonA?.habitat}`} className="tool-pill">
+            <Link href={`/wiki/habitat/${pokemonA?.habitat}/`} className="tool-pill">
               {pokemonA && habitatNames[pokemonA.habitat]} habitat
             </Link>
           </div>
@@ -333,7 +333,7 @@ export default function CompatibilityPage() {
             <h2 className="tool-section-heading">
               Best Partners for {pokemonData.find((p) => p.id === slotA)?.name}
             </h2>
-            <Link href="/tools/team-builder" style={{ fontSize: '0.85rem', fontWeight: 800, color: '#2f84d8' }}>
+            <Link href="/tools/team-builder/" style={{ fontSize: '0.85rem', fontWeight: 800, color: '#2f84d8' }}>
               Open full Team Builder →
             </Link>
           </div>
@@ -353,7 +353,7 @@ export default function CompatibilityPage() {
                     loading="lazy"
                   />
                   <div>
-                    <Link href={`/wiki/pokemon/${pokemon.id}`} style={{ fontWeight: 900, fontSize: '0.95rem', display: 'block' }}>
+                    <Link href={`/wiki/pokemon/${pokemon.id}/`} style={{ fontWeight: 900, fontSize: '0.95rem', display: 'block' }}>
                       {pokemon.name}
                     </Link>
                     <p style={{ color: '#637083', fontSize: '0.78rem' }}>{pokemon.type} · {pokemon.specialty}</p>

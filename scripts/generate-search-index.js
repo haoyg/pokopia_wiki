@@ -4,6 +4,7 @@ const {
   isIndexableDatabaseEntry,
   isIndexableGuide,
 } = require('./lib/indexing')
+const { reviewDateOnly } = require('./lib/dates')
 
 const root = path.join(__dirname, '..')
 
@@ -31,18 +32,11 @@ function text(value, maxLength = 180) {
   return `${normalized.slice(0, maxLength - 3).trim()}...`
 }
 
+// A review date can be stored as a calendar day or as an epoch timestamp. The
+// shared helper resolves both to the same "YYYY-MM-DD" day the guide page
+// renders, so the search result never disagrees with the page it links to.
 function dateOnly(value) {
-  if (!value) return null
-  const date = new Date(value)
-  if (Number.isNaN(date.getTime())) return null
-  return date.toISOString().slice(0, 10)
-}
-
-function unixDate(value) {
-  if (!value) return null
-  const date = new Date(value * 1000)
-  if (Number.isNaN(date.getTime())) return null
-  return date.toISOString().slice(0, 10)
+  return reviewDateOnly(value)
 }
 
 function entry({
@@ -321,7 +315,7 @@ const index = [
     meta: item.verified_status || item.category,
     status: item.verified_status || 'Source update',
     source: item.source_label || null,
-    updatedAt: unixDate(item.published_at),
+    updatedAt: dateOnly(item.published_at),
     priority: 95,
     keywords: [item.category, item.source_label, item.source_type].join(' '),
   })),

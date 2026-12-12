@@ -35,7 +35,7 @@ export const metadata: Metadata = {
 
 const primaryTools = [
   {
-    href: '/tools/habitat-planner',
+    href: '/tools/habitat-planner/',
     label: 'Habitat Planner',
     status: 'Route planner',
     summary: 'Choose a goal, level, difficulty, and weather window, then get habitat routes with recipe, Pokemon, and guide links.',
@@ -43,7 +43,7 @@ const primaryTools = [
     connects: ['Habitats', 'Recipes', 'Pokemon', 'Guides'],
   },
   {
-    href: '/tools/recipe-calculator',
+    href: '/tools/recipe-calculator/',
     label: 'Recipe Calculator',
     status: 'Recipe planner',
     summary: 'Compare recipes by route goal, rarity, timing, and ingredient value before spending rare materials.',
@@ -51,7 +51,7 @@ const primaryTools = [
     connects: ['Recipes', 'Pokemon', 'Habitats'],
   },
   {
-    href: '/tools/team-builder',
+    href: '/tools/team-builder/',
     label: 'Team Builder',
     status: 'Team planner',
     summary: 'Build a four-role team draft for progression, bosses, rare farming, daily routes, or speed routing.',
@@ -62,7 +62,7 @@ const primaryTools = [
 
 const supportTools = [
   {
-    href: '/tools/spawn-tracker',
+    href: '/tools/spawn-tracker/',
     label: 'Spawn Tracker',
     status: 'Basic tracker',
     summary: 'Filter Pokemon spawn records by habitat, weather, time, rarity, and type while checking database pages.',
@@ -72,17 +72,17 @@ const supportTools = [
 
 const verificationLinks = [
   {
-    href: '/official/gameplay-overview',
+    href: '/official/gameplay-overview/',
     label: 'Gameplay Overview',
     text: 'Check confirmed crafting, building, movement, weather, and town systems before planning a route.',
   },
   {
-    href: '/official/official-beginner-tips',
+    href: '/official/official-beginner-tips/',
     label: 'Official Beginner Tips',
     text: 'Verify PC, storage, requests, Dex filters, and food-powered move context before using a tool result.',
   },
   {
-    href: '/official/multiplayer-gameshare-cloud-island',
+    href: '/official/multiplayer-gameshare-cloud-island/',
     label: 'Multiplayer and GameShare',
     text: 'Confirm visitor, co-building, GameShare, and Cloud Island boundaries before planning a shared project.',
   },
@@ -96,13 +96,13 @@ export default function ToolsPage() {
       <BreadcrumbJsonLd
         items={[
           { name: 'Home', url: '/' },
-          { name: 'Tools', url: '/tools' },
+          { name: 'Tools', url: '/tools/' },
         ]}
       />
       <ItemListJsonLd
         name="Pokopia Tools"
         description="Planning tools for recipes, habitats, teams, spawn checks, Pokemon pages, and guide routes."
-        url="/tools"
+        url="/tools/"
         items={allTools.map((tool) => ({
           name: tool.label,
           url: tool.href,

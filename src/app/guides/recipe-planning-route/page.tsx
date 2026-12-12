@@ -18,36 +18,36 @@ const routeSteps = [
     title: 'Name the route problem first',
     text: 'Do not start by asking which recipe is strongest. Start by naming the problem: rare checks, boss damage, route speed, survival, or emergency recovery.',
     links: [
-      { label: 'Recipe Calculator', href: '/tools/recipe-calculator' },
-      { label: 'Complete Recipe List', href: '/guides/complete-recipe-list' },
-      { label: 'All Recipes', href: '/wiki/recipe' },
+      { label: 'Recipe Calculator', href: '/tools/recipe-calculator/' },
+      { label: 'Complete Recipe List', href: '/guides/complete-recipe-list/' },
+      { label: 'All Recipes', href: '/wiki/recipe/' },
     ],
   },
   {
     title: 'Use cheap support while scouting',
     text: 'Honey Cake, Grass Heal, Speed Potion, and Water Shield make sense before expensive recipes because they help test repeatability without spending legendary value.',
     links: [
-      { label: 'Honey Cake', href: '/wiki/recipe/rec001' },
-      { label: 'Grass Heal', href: '/wiki/recipe/rec009' },
-      { label: 'Speed Potion', href: '/wiki/recipe/rec003' },
+      { label: 'Honey Cake', href: '/wiki/recipe/rec001/' },
+      { label: 'Grass Heal', href: '/wiki/recipe/rec009/' },
+      { label: 'Speed Potion', href: '/wiki/recipe/rec003/' },
     ],
   },
   {
     title: 'Spend rare recipes on known windows',
     text: 'Fire Boost, Ice Armor, Steel Shell, and Dragon’s Fury are stronger when the dangerous room or boss window is already identified.',
     links: [
-      { label: 'Fire Boost', href: '/wiki/recipe/rec002' },
-      { label: 'Ice Armor', href: '/wiki/recipe/rec008' },
-      { label: 'Steel Shell', href: '/wiki/recipe/rec012' },
+      { label: 'Fire Boost', href: '/wiki/recipe/rec002/' },
+      { label: 'Ice Armor', href: '/wiki/recipe/rec008/' },
+      { label: 'Steel Shell', href: '/wiki/recipe/rec012/' },
     ],
   },
   {
     title: 'Reserve legendary recipes for repeatable payoffs',
     text: 'Lucky Charm, Ghost Veil, and Mega Restore should protect a high-value route, not a guess. Use them after the habitat, team, and target are already locked in.',
     links: [
-      { label: 'Lucky Charm', href: '/wiki/recipe/rec005' },
-      { label: 'Ghost Veil', href: '/wiki/recipe/rec010' },
-      { label: 'Mega Restore', href: '/wiki/recipe/rec015' },
+      { label: 'Lucky Charm', href: '/wiki/recipe/rec005/' },
+      { label: 'Ghost Veil', href: '/wiki/recipe/rec010/' },
+      { label: 'Mega Restore', href: '/wiki/recipe/rec015/' },
     ],
   },
 ]
@@ -122,7 +122,7 @@ export default function RecipePlanningRoutePage() {
       <ArticleJsonLd
         title="Pokopia Recipe Planning Route"
         description="Plan Pokopia recipes by route objective, buff timing, rarity cost, habitat risk, Pokemon targets, and tool workflow."
-        url="/guides/recipe-planning-route"
+        url="/guides/recipe-planning-route/"
         publishedAt={updatedAt}
         modifiedAt={updatedAt}
         type="Guide"
@@ -130,19 +130,19 @@ export default function RecipePlanningRoutePage() {
       <BreadcrumbJsonLd
         items={[
           { name: 'Home', url: '/' },
-          { name: 'Guides', url: '/guides' },
-          { name: 'Recipe Planning Route', url: '/guides/recipe-planning-route' },
+          { name: 'Guides', url: '/guides/' },
+          { name: 'Recipe Planning Route', url: '/guides/recipe-planning-route/' },
         ]}
       />
       <ItemListJsonLd
         name="Pokopia Recipe Planning Route Resources"
         description="Recipes, habitats, Pokemon targets, guides, and tools for planning Pokopia recipe use."
-        url="/guides/recipe-planning-route"
+        url="/guides/recipe-planning-route/"
         items={[
-          ...guides.map((guide) => ({ name: guide.title, url: `/guides/${guide.slug}` })),
-          ...recipes.map((item) => ({ name: item.name, url: `/wiki/recipe/${item.id}` })),
-          ...habitats.map((item) => ({ name: item.name, url: `/wiki/habitat/${item.id}` })),
-          ...pokemon.map((item) => ({ name: item.name, url: `/wiki/pokemon/${item.id}` })),
+          ...guides.map((guide) => ({ name: guide.title, url: `/guides/${guide.slug}/` })),
+          ...recipes.map((item) => ({ name: item.name, url: `/wiki/recipe/${item.id}/` })),
+          ...habitats.map((item) => ({ name: item.name, url: `/wiki/habitat/${item.id}/` })),
+          ...pokemon.map((item) => ({ name: item.name, url: `/wiki/pokemon/${item.id}/` })),
         ]}
       />
       <FAQJsonLd title="Pokopia Recipe Planning Route FAQ" faqs={recipeFaqs} />
@@ -155,9 +155,9 @@ export default function RecipePlanningRoutePage() {
           crafting, when to save rare ingredients, and which tool should confirm the plan.
         </p>
         <div className="topic-hero-actions">
-          <Link href="/tools/recipe-calculator">Compare recipes</Link>
-          <Link href="/tools/habitat-planner">Check route risk</Link>
-          <Link href="/tools/team-builder">Match the team</Link>
+          <Link href="/tools/recipe-calculator/">Compare recipes</Link>
+          <Link href="/tools/habitat-planner/">Check route risk</Link>
+          <Link href="/tools/team-builder/">Match the team</Link>
         </div>
       </section>
 
@@ -172,8 +172,8 @@ export default function RecipePlanningRoutePage() {
         title="Official Food and Move Context"
         description="Official sources explain food-powered moves and beginner systems. This route adds editorial planning around recipe timing and resource spending."
         links={[
-          { href: '/official/official-beginner-tips', label: 'Official beginner tips' },
-          { href: '/official/gameplay-overview', label: 'Gameplay overview' },
+          { href: '/official/official-beginner-tips/', label: 'Official beginner tips' },
+          { href: '/official/gameplay-overview/', label: 'Gameplay overview' },
         ]}
       />
 
@@ -183,7 +183,7 @@ export default function RecipePlanningRoutePage() {
             <span className="panel-kicker">Recipe Logic</span>
             <h2>The Four Recipe Decisions</h2>
           </div>
-          <Link href="/wiki/recipe">Recipe database</Link>
+          <Link href="/wiki/recipe/">Recipe database</Link>
         </div>
         <div className="topic-step-grid">
           {routeSteps.map((step, index) => (
@@ -207,11 +207,11 @@ export default function RecipePlanningRoutePage() {
             <span className="panel-kicker">Recipe Shortlist</span>
             <h2>Recipes to Choose by Route Objective</h2>
           </div>
-          <Link href="/tools/recipe-calculator">Use Recipe Calculator</Link>
+          <Link href="/tools/recipe-calculator/">Use Recipe Calculator</Link>
         </div>
         <div className="topic-resource-grid">
           {recipes.map((item) => (
-            <Link key={item.id} href={`/wiki/recipe/${item.id}`} className="related-content-card">
+            <Link key={item.id} href={`/wiki/recipe/${item.id}/`} className="related-content-card">
               <span>{item.rarity}</span>
               <strong>{item.name}</strong>
               <p>{item.buff}</p>
@@ -227,13 +227,13 @@ export default function RecipePlanningRoutePage() {
             <span className="panel-kicker">Route Fit</span>
             <h2>Habitats and Pokemon That Change Recipe Value</h2>
           </div>
-          <Link href="/tools/habitat-planner">Habitat Planner</Link>
+          <Link href="/tools/habitat-planner/">Habitat Planner</Link>
         </div>
         <div className="topic-two-column">
           <div className="topic-link-list">
             <h3>Habitats</h3>
             {habitats.map((item) => (
-              <Link key={item.id} href={`/wiki/habitat/${item.id}`}>
+              <Link key={item.id} href={`/wiki/habitat/${item.id}/`}>
                 <strong>{item.name}</strong>
                 <span>{item.difficulty} · {item.weather} · {item.resource_bonus}</span>
               </Link>
@@ -242,7 +242,7 @@ export default function RecipePlanningRoutePage() {
           <div className="topic-link-list">
             <h3>Pokemon</h3>
             {pokemon.map((item) => (
-              <Link key={item.id} href={`/wiki/pokemon/${item.id}`}>
+              <Link key={item.id} href={`/wiki/pokemon/${item.id}/`}>
                 <strong>{item.name}</strong>
                 <span>{item.type} · {item.rarity} · {item.favorite_food}</span>
               </Link>
@@ -260,7 +260,7 @@ export default function RecipePlanningRoutePage() {
         </div>
         <div className="related-content-grid">
           {guides.map((guide) => (
-            <Link key={guide.id} href={`/guides/${guide.slug}`} className="related-content-card">
+            <Link key={guide.id} href={`/guides/${guide.slug}/`} className="related-content-card">
               <span>{guide.category}</span>
               <strong>{guide.title}</strong>
               <p>{guide.answer || guide.seo_keyword}</p>

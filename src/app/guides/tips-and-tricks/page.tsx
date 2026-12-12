@@ -14,8 +14,8 @@ const tips = [
     title: 'Match Weather and Time Before Entering Any Habitat',
     body: 'Every habitat in Pokopia has a specific weather condition and a time window when spawns are most active. Walking into a habitat without checking both means you are working at half efficiency from the first step. If a Pokemon prefers rainy conditions and you enter during clear weather, its spawn rate drops noticeably. The same applies to time-of-day: nocturnal Pokemon are far more likely to appear from dusk onward. Before every session, open the Spawn Tracker or the target habitat page and confirm the current weather and time match your goals. This single check eliminates the most common reason players feel they are "getting unlucky" when the real issue is a simple mismatch.',
     links: [
-      { label: 'Spawn Tracker', href: '/tools/spawn-tracker' },
-      { label: 'Habitat Planner', href: '/tools/habitat-planner' },
+      { label: 'Spawn Tracker', href: '/tools/spawn-tracker/' },
+      { label: 'Habitat Planner', href: '/tools/habitat-planner/' },
     ],
   },
   {
@@ -23,8 +23,8 @@ const tips = [
     title: 'Build a Balanced Team of 4 Before Chasing Rare Pokemon',
     body: 'It is tempting to pour resources into a single high-rarity Pokemon as soon as it appears, but a team of four well-matched roles will outperform a roster built around one outlier. A balanced team typically covers at least one defender, one damage dealer, one support or healer, and one utility Pokemon that handles movement or terrain. This spread means you can enter harder habitats without burning through healing items on every run. Once the core four are stable and equipped with appropriate recipes, rare and legendary targets become much safer to attempt because the team can sustain itself through longer sessions.',
     links: [
-      { label: 'Team Builder', href: '/tools/team-builder' },
-      { label: 'Beginner Route', href: '/guides/beginner-route' },
+      { label: 'Team Builder', href: '/tools/team-builder/' },
+      { label: 'Beginner Route', href: '/guides/beginner-route/' },
     ],
   },
   {
@@ -32,8 +32,8 @@ const tips = [
     title: 'Prioritize Common and Uncommon Material Drops Over Chasing Legendaries',
     body: 'Common and uncommon materials are the backbone of every sustainable route. They craft into the recipes that keep your team running, they sell for steady income, and they drop frequently enough to build stockpiles without dedicated farming sessions. Legendary Pokemon, by contrast, have extremely low spawn rates, high food costs, and often require specific weather and time conditions that make them impractical as regular farming targets. Spend your early and mid-game sessions gathering the materials that appear on every run. By the time a legendary does spawn, you will have the resources to attempt it without derailing your core progression.',
     links: [
-      { label: 'Recipe Calculator', href: '/tools/recipe-calculator' },
-      { label: 'Rare Farming Route', href: '/guides/rare-farming-route' },
+      { label: 'Recipe Calculator', href: '/tools/recipe-calculator/' },
+      { label: 'Rare Farming Route', href: '/guides/rare-farming-route/' },
     ],
   },
   {
@@ -41,8 +41,8 @@ const tips = [
     title: 'Use Favorite Food as the Primary Lure — Do Not Guess',
     body: 'Each Pokemon has a documented favorite food that significantly increases its spawn and encounter rate when used as a lure. Guessing based on type or appearance leads to wasted ingredients and failed spawns. The Pokemon database on this wiki lists favorite food for every entry, along with the habitat and conditions where that Pokemon can appear. Before entering any habitat, check which Pokemon you want to encounter and bring their preferred lure. This is especially important for uncommon and rare tiers, where the difference between using the right food and the wrong food can be the difference between a spawn and an empty session.',
     links: [
-      { label: 'Pokemon Database', href: '/wiki/pokemon' },
-      { label: 'Recipe List', href: '/guides/complete-recipe-list' },
+      { label: 'Pokemon Database', href: '/wiki/pokemon/' },
+      { label: 'Recipe List', href: '/guides/complete-recipe-list/' },
     ],
   },
   {
@@ -50,8 +50,8 @@ const tips = [
     title: 'Plan Multi-Habitat Routes to Double Material Drop Tables in One Session',
     body: 'Most players enter one habitat, complete a run, and exit to rest. A more efficient approach is to plan a route that covers two or three adjacent habitats in a single session, capitalizing on overlapping material needs. For example, if one habitat drops water-type ingredients and the next drops fire-type ingredients, a team built for both can clear both in one run, effectively doubling the material table you walk away with. Use the Habitat Planner to map adjacent habitats, check their weather and time requirements, and design a loop that minimizes backtracking. This approach works best once your team is stable enough to handle consecutive fights without full recovery between habitats.',
     links: [
-      { label: 'Habitat Planner', href: '/tools/habitat-planner' },
-      { label: 'Training Grounds', href: '/wiki/habitat/hab020' },
+      { label: 'Habitat Planner', href: '/tools/habitat-planner/' },
+      { label: 'Training Grounds', href: '/wiki/habitat/hab020/' },
     ],
   },
   {
@@ -59,8 +59,8 @@ const tips = [
     title: 'Keep a Core Team Stable for Five or More Sessions Before Rotating Members',
     body: 'Frequent team rotation is one of the most disruptive habits for long-term progression. Each time you swap a Pokemon into the active roster, you lose accumulated familiarity with its energy curve, its recipe synergy, and its performance under specific habitat conditions. A core team that has run five or more consecutive sessions together will perform more consistently because every member is operating near its ceiling. Rotation should happen only when a specific habitat or target demands a different role, or when a Pokemon has reached a growth plateau and a replacement clearly offers better stats for the current goal.',
     links: [
-      { label: 'Team Builder', href: '/tools/team-builder' },
-      { label: 'Best Pokemon Guide', href: '/guides/best-pokemon' },
+      { label: 'Team Builder', href: '/tools/team-builder/' },
+      { label: 'Best Pokemon Guide', href: '/guides/best-pokemon/' },
     ],
   },
   {
@@ -68,8 +68,8 @@ const tips = [
     title: 'Use the Spawn Tracker to Pre-Filter Before Entering Habitat',
     body: 'The Spawn Tracker is not just a reference tool — it is a pre-Run filter that saves time and ingredients. Before committing to a habitat, open the Spawn Tracker and enter your current team composition, the current weather, and the current time. The tool will show you which Pokemon are likely to appear, which are unlikely, and which require conditions you have not yet met. Use this output to decide whether the habitat is worth entering now, whether you should wait for a weather or time change, or whether you should bring a different lure. Players who skip this step frequently enter habitats expecting rare spawns that will not appear for another several hours.',
     links: [
-      { label: 'Spawn Tracker', href: '/tools/spawn-tracker' },
-      { label: 'Forest Valley', href: '/wiki/habitat/hab002' },
+      { label: 'Spawn Tracker', href: '/tools/spawn-tracker/' },
+      { label: 'Forest Valley', href: '/wiki/habitat/hab002/' },
     ],
   },
   {
@@ -77,8 +77,8 @@ const tips = [
     title: 'Treat Legendary Pokemon as Last-Tier Farming Targets, Not Early Goals',
     body: 'Legendary Pokemon are called legendary because they appear rarely, demand high resource investment, and often require specific and difficult-to-achieve conditions. Treating them as early-game goals leads to frustration and resource drain. The correct framing is to place legendary farming at the bottom of your priority stack: after your core team is built, after your material economy is stable, and after you have run enough habitat sessions to understand the spawn system. By that point, legendary encounters become exciting bonus content rather than stressful obligations. Chasing them prematurely is the single fastest way to stall progression in Pokopia.',
     links: [
-      { label: 'Rare Farming Route', href: '/guides/rare-farming-route' },
-      { label: 'Legendary Guide', href: '/guides/how-to-get-legendary-pokemon' },
+      { label: 'Rare Farming Route', href: '/guides/rare-farming-route/' },
+      { label: 'Legendary Guide', href: '/guides/how-to-get-legendary-pokemon/' },
     ],
   },
 ]
@@ -146,7 +146,7 @@ export default function TipsAndTricksPage() {
       <ArticleJsonLd
         title="Pokopia Tips and Tricks"
         description="Practical Pokopia tips and tricks covering team building, material farming, weather matching, habitat planning, spawn tracking, and legendary Pokemon priorities for new and intermediate players."
-        url="/guides/tips-and-tricks"
+        url="/guides/tips-and-tricks/"
         publishedAt={updatedAt}
         modifiedAt={updatedAt}
         type="Guide"
@@ -154,23 +154,23 @@ export default function TipsAndTricksPage() {
       <BreadcrumbJsonLd
         items={[
           { name: 'Home', url: BASE_URL },
-          { name: 'Guides', url: '/guides' },
-          { name: 'Tips and Tricks', url: '/guides/tips-and-tricks' },
+          { name: 'Guides', url: '/guides/' },
+          { name: 'Tips and Tricks', url: '/guides/tips-and-tricks/' },
         ]}
       />
       <ItemListJsonLd
         name="Pokopia Tips and Tricks Resources"
         description="Planning tools, database pages, and related guides referenced in the Pokopia Tips and Tricks guide."
-        url="/guides/tips-and-tricks"
+        url="/guides/tips-and-tricks/"
         items={[
-          { name: 'Spawn Tracker', url: '/tools/spawn-tracker' },
-          { name: 'Habitat Planner', url: '/tools/habitat-planner' },
-          { name: 'Team Builder', url: '/tools/team-builder' },
-          { name: 'Recipe Calculator', url: '/tools/recipe-calculator' },
-          { name: 'Pokemon Database', url: '/wiki/pokemon' },
-          { name: 'Habitat Database', url: '/wiki/habitat' },
-          { name: 'Beginner Route Guide', url: '/guides/beginner-route' },
-          { name: 'Rare Farming Route Guide', url: '/guides/rare-farming-route' },
+          { name: 'Spawn Tracker', url: '/tools/spawn-tracker/' },
+          { name: 'Habitat Planner', url: '/tools/habitat-planner/' },
+          { name: 'Team Builder', url: '/tools/team-builder/' },
+          { name: 'Recipe Calculator', url: '/tools/recipe-calculator/' },
+          { name: 'Pokemon Database', url: '/wiki/pokemon/' },
+          { name: 'Habitat Database', url: '/wiki/habitat/' },
+          { name: 'Beginner Route Guide', url: '/guides/beginner-route/' },
+          { name: 'Rare Farming Route Guide', url: '/guides/rare-farming-route/' },
         ]}
       />
       <FAQJsonLd title="Pokopia Tips and Tricks FAQ" faqs={faqs} />
@@ -184,9 +184,9 @@ export default function TipsAndTricksPage() {
           Each tip is designed to be actionable immediately — no legendary prerequisites, no late-game unlocks required.
         </p>
         <div className="topic-hero-actions">
-          <Link href="/tools/spawn-tracker">Check spawns</Link>
-          <Link href="/tools/habitat-planner">Plan a route</Link>
-          <Link href="/tools/team-builder">Build a team</Link>
+          <Link href="/tools/spawn-tracker/">Check spawns</Link>
+          <Link href="/tools/habitat-planner/">Plan a route</Link>
+          <Link href="/tools/team-builder/">Build a team</Link>
         </div>
       </section>
 
@@ -239,10 +239,10 @@ export default function TipsAndTricksPage() {
             every session. They are the operational layer that turns the principles in this guide into measurable progress.
           </p>
           <div className="topic-hero-actions">
-            <Link href="/tools/spawn-tracker">Open Spawn Tracker</Link>
-            <Link href="/tools/habitat-planner">Open Habitat Planner</Link>
-            <Link href="/tools/team-builder">Open Team Builder</Link>
-            <Link href="/tools/recipe-calculator">Open Recipe Calculator</Link>
+            <Link href="/tools/spawn-tracker/">Open Spawn Tracker</Link>
+            <Link href="/tools/habitat-planner/">Open Habitat Planner</Link>
+            <Link href="/tools/team-builder/">Open Team Builder</Link>
+            <Link href="/tools/recipe-calculator/">Open Recipe Calculator</Link>
           </div>
         </div>
       </section>
@@ -255,32 +255,32 @@ export default function TipsAndTricksPage() {
           </div>
         </div>
         <div className="related-content-grid">
-          <Link href="/wiki/pokemon" className="related-content-card">
+          <Link href="/wiki/pokemon/" className="related-content-card">
             <span>Database</span>
             <strong>Pokemon Database</strong>
             <p>Browse all Pokemon with spawn conditions, favorite foods, drops, and rarity ratings.</p>
           </Link>
-          <Link href="/wiki/habitat" className="related-content-card">
+          <Link href="/wiki/habitat/" className="related-content-card">
             <span>Database</span>
             <strong>Habitat Database</strong>
             <p>Explore habitats by weather, difficulty, unlock condition, and material drops.</p>
           </Link>
-          <Link href="/tools/team-builder" className="related-content-card">
+          <Link href="/tools/team-builder/" className="related-content-card">
             <span>Tool</span>
             <strong>Team Builder</strong>
             <p>Assemble a balanced four-Pokemon roster and check role coverage before a run.</p>
           </Link>
-          <Link href="/tools/spawn-tracker" className="related-content-card">
+          <Link href="/tools/spawn-tracker/" className="related-content-card">
             <span>Tool</span>
             <strong>Spawn Tracker</strong>
             <p>Filter Pokemon by current weather, time of day, and habitat to plan a targeted run.</p>
           </Link>
-          <Link href="/guides/beginner-route" className="related-content-card">
+          <Link href="/guides/beginner-route/" className="related-content-card">
             <span>Guide</span>
             <strong>Beginner Route</strong>
             <p>Follow a structured starter path from first habitat entry to stable material farming.</p>
           </Link>
-          <Link href="/guides/best-pokemon" className="related-content-card">
+          <Link href="/guides/best-pokemon/" className="related-content-card">
             <span>Guide</span>
             <strong>Best Pokemon</strong>
             <p>Current recommended Pokemon picks based on rarity, role coverage, and farming value.</p>

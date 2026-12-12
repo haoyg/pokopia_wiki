@@ -59,7 +59,7 @@ export default async function PokedexDetailPage({ params }: PageProps) {
       <WikiPageJsonLd
         name={`${pokemon.name} in Pokopia`}
         description={description}
-        url={`/pokedex/${pokemon.slug}`}
+        url={`/pokedex/${pokemon.slug}/`}
         pageType="Pokemon"
         image={image?.image_url}
         dateModified={pokedex.reviewed_at}
@@ -72,12 +72,12 @@ export default async function PokedexDetailPage({ params }: PageProps) {
       />
       <BreadcrumbJsonLd items={[
         { name: 'Home', url: '/' },
-        { name: 'Pokopia Pokédex', url: '/pokedex' },
-        { name: pokemon.name, url: `/pokedex/${pokemon.slug}` },
+        { name: 'Pokopia Pokédex', url: '/pokedex/' },
+        { name: pokemon.name, url: `/pokedex/${pokemon.slug}/` },
       ]} />
 
       <nav className="pokedex-detail-breadcrumb" aria-label="Breadcrumb">
-        <Link href="/pokedex">Pokopia Pokédex</Link>
+        <Link href="/pokedex/">Pokopia Pokédex</Link>
         <span aria-hidden="true">/</span>
         <span>{pokemon.name}</span>
       </nav>
@@ -151,16 +151,16 @@ export default async function PokedexDetailPage({ params }: PageProps) {
                 <li key={source.id}><a href={source.url} rel="nofollow noopener noreferrer">{source.name}</a></li>
               ))}
             </ul>
-            <p><Link href="/source-policy">Read the source policy</Link> or <Link href="/corrections">report a correction</Link>.</p>
+            <p><Link href="/source-policy/">Read the source policy</Link> or <Link href="/corrections/">report a correction</Link>.</p>
           </section>
         <AdsterraSlot format="banner" />
         </article>
 
         <aside className="pokedex-detail-related" aria-label="Related Pokédex entries">
           <h2>Continue browsing</h2>
-          {previous ? <Link href={`/pokedex/${previous.slug}`}>← {previous.name}</Link> : null}
-          {next ? <Link href={`/pokedex/${next.slug}`}>{next.name} →</Link> : null}
-          <Link href={`/pokedex#${pokemon.slug}`}>View in the complete Pokédex</Link>
+          {previous ? <Link href={`/pokedex/${previous.slug}/`}>← {previous.name}</Link> : null}
+          {next ? <Link href={`/pokedex/${next.slug}/`}>{next.name} →</Link> : null}
+          <Link href={`/pokedex/#${pokemon.slug}`}>View in the complete Pokédex</Link>
         </aside>
       </div>
     </main>

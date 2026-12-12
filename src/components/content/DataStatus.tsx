@@ -19,7 +19,7 @@ export function DataStatus({ status, note, updatedAt, showPolicyLink = false }: 
         <details className="data-status-details">
           <summary>View data limitations</summary>
           {note && <p>{note}</p>}
-          {showPolicyLink && <a className="data-status-link" href="/editorial-policy">How we review content</a>}
+          {showPolicyLink && <a className="data-status-link" href="/editorial-policy/">How we review content</a>}
         </details>
       )}
     </aside>

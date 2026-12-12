@@ -9,7 +9,7 @@ import { habitatImage, recipeImage } from '@/lib/localImages'
 import { HeroBackground } from '@/components/HeroBackground'
 import { ResponsiveImage } from '@/components/media/ResponsiveImage'
 import { isIndexableDatabaseEntry } from '@/lib/indexing'
-import { publishedPokedexDetailSlugs } from '@/lib/pokedexPublishing'
+import { pokedexEntryHref } from '@/lib/pokedexPublishing'
 import guidesData from '@/data/guides.json'
 import { isIndexableGuide } from '@/lib/indexing'
 
@@ -39,9 +39,7 @@ const featuredPokemon = featuredPokemonSlugs.flatMap((slug) => {
 })
 
 function featuredPokemonHref(slug: string) {
-  return publishedPokedexDetailSlugs.has(slug)
-    ? `/pokedex/${slug}`
-    : `/pokedex#${slug}`
+  return pokedexEntryHref(slug)
 }
 
 export const metadata: Metadata = {
@@ -78,49 +76,49 @@ export const metadata: Metadata = {
 
 const portalSections = [
   {
-    href: '/pokedex',
+    href: '/pokedex/',
     label: 'Verified Pokédex',
     description: 'Browse all 300 reviewed base-game Pokémon with cross-checked types, forms, specialties, habitats, and unlock methods.',
     tags: ['Reviewed entries', 'Source policy'],
-    tagHrefs: ['/pokedex', '/source-policy'],
+    tagHrefs: ['/pokedex/', '/source-policy/'],
   },
   {
-    href: '/guides',
+    href: '/guides/',
     label: 'Source-Backed Guides',
     description: 'Route guides written for this site, each one listing the Nintendo or Pokemon source page it rests on.',
     tags: ['Published guides', 'Editorial policy'],
-    tagHrefs: ['/guides', '/editorial-policy'],
+    tagHrefs: ['/guides/', '/editorial-policy/'],
   },
   {
-    href: '/tags',
+    href: '/tags/',
     label: 'Types and Specialties',
     description: 'Browse the Pokédex by type or by specialty, using the counts from the reviewed records instead of invented rarity tiers.',
     tags: ['Type lists', 'Specialty lists'],
-    tagHrefs: ['/tags', '/tier-list'],
+    tagHrefs: ['/tags/', '/tier-list/'],
   },
 ]
 
 const featuredGuides = [
   {
-    href: '/official/official-beginner-tips',
+    href: '/official/official-beginner-tips/',
     label: 'Official Beginner Tips',
     description: 'A cited roundup of beginner information published through official Pokopia channels.',
     image: '/images/guides/pokopia-official-2.png',
   },
   {
-    href: '/official/gameplay-overview',
+    href: '/official/gameplay-overview/',
     label: 'Confirmed Gameplay Overview',
     description: 'Review confirmed systems and follow each claim back to its published source.',
     image: '/images/guides/pokopia-official-5.png',
   },
   {
-    href: '/official/release-date-platform-price',
+    href: '/official/release-date-platform-price/',
     label: 'Release and Platform Details',
     description: 'Source-linked release, platform, and availability information.',
     image: '/images/guides/pokopia-official-1.png',
   },
   {
-    href: '/news',
+    href: '/news/',
     label: 'News and Source Updates',
     description: 'Follow official announcements, trailers, and dated source roundups.',
     image: '/images/guides/pokopia-official-6.png',
@@ -129,25 +127,25 @@ const featuredGuides = [
 
 const tools: Array<{ href: string; label: string; description: string; tags: string[] }> = [
   {
-    href: '/tools/spawn-tracker',
+    href: '/tools/spawn-tracker/',
     label: 'Spawn Tracker',
     description: 'Filter Pokemon by weather, time, rarity, and food preference to find the exact spawn window you need.',
     tags: ['Weather filter', 'Time filter', 'Rarity filter'],
   },
   {
-    href: '/tools/habitat-planner',
+    href: '/tools/habitat-planner/',
     label: 'Habitat Planner',
     description: 'Plan multi-stop farming routes that chain complementary habitats without dead travel time.',
     tags: ['Route builder', 'Weather sync'],
   },
   {
-    href: '/tools/recipe-calculator',
+    href: '/tools/recipe-calculator/',
     label: 'Recipe Calculator',
     description: 'Compare recipe efficiency side-by-side, see which ingredients you have, and calculate opportunity cost.',
     tags: ['Side-by-side', 'Inventory check'],
   },
   {
-    href: '/tools/team-builder',
+    href: '/tools/team-builder/',
     label: 'Team Builder',
     description: 'Draft team compositions, evaluate role coverage, and score your roster against meta benchmarks.',
     tags: ['Role balance', 'Type coverage'],
@@ -155,15 +153,15 @@ const tools: Array<{ href: string; label: string; description: string; tags: str
 ].filter(() => false)
 
 const quickLinks = [
-  { href: '/official/official-beginner-tips', label: 'New to Pokopia? Start here' },
-  { href: '/official/gameplay-overview', label: 'Review confirmed gameplay' },
-  { href: '/guides', label: 'Read source-backed guides' },
-  { href: '/tags', label: 'Browse Pokemon by type and specialty' },
-  { href: '/tier-list', label: 'Open the priority index' },
-  { href: '/official/release-date-platform-price', label: 'Check release information' },
-  { href: '/official/multiplayer-gameshare-cloud-island', label: 'Understand multiplayer' },
-  { href: '/source-policy', label: 'How claims are verified' },
-  { href: '/news', label: 'Follow official updates' },
+  { href: '/official/official-beginner-tips/', label: 'New to Pokopia? Start here' },
+  { href: '/official/gameplay-overview/', label: 'Review confirmed gameplay' },
+  { href: '/guides/', label: 'Read source-backed guides' },
+  { href: '/tags/', label: 'Browse Pokemon by type and specialty' },
+  { href: '/tier-list/', label: 'Open the priority index' },
+  { href: '/official/release-date-platform-price/', label: 'Check release information' },
+  { href: '/official/multiplayer-gameshare-cloud-island/', label: 'Understand multiplayer' },
+  { href: '/source-policy/', label: 'How claims are verified' },
+  { href: '/news/', label: 'Follow official updates' },
 ]
 
 export default function HomePage() {
@@ -185,9 +183,9 @@ export default function HomePage() {
           <h1>Pokopia Wiki with Sources First</h1>
           <p>Official information and source-checked guides, with unverified database pages kept out of search.</p>
           <div className="hero-actions">
-            <a href="/pokedex">Browse Verified Pokédex</a>
-            <a href="/news">Read Updates</a>
-            <a href="/source-policy">Review Sources</a>
+            <a href="/pokedex/">Browse Verified Pokédex</a>
+            <a href="/news/">Read Updates</a>
+            <a href="/source-policy/">Review Sources</a>
           </div>
         </div>
       </section>
@@ -234,11 +232,11 @@ export default function HomePage() {
               <p>Guides</p>
               <h2>Source-Backed Guides</h2>
             </div>
-            <a href="/guides">Browse all {publishedGuides.length} guides →</a>
+            <a href="/guides/">Browse all {publishedGuides.length} guides →</a>
           </div>
           <div className="home-pokedex-grid">
             {publishedGuides.slice(0, 6).map((guide) => (
-              <a key={guide.id} href={`/guides/${guide.slug}`} className="home-pokemon-card">
+              <a key={guide.id} href={`/guides/${guide.slug}/`} className="home-pokemon-card">
                 <span className="home-pokemon-copy">
                   <small>{guide.data_status}</small>
                   <strong>{guide.title}</strong>
@@ -258,7 +256,7 @@ export default function HomePage() {
               <p>Database</p>
               <h2>Verified Pokédex</h2>
             </div>
-            <a href="/pokedex">Browse all 300 entries →</a>
+            <a href="/pokedex/">Browse all 300 entries →</a>
           </div>
           <div className="home-pokedex-grid">
             {featuredPokemon.map(({ pokemon, image }) => (
@@ -292,11 +290,11 @@ export default function HomePage() {
               <p style={{ color: 'var(--color-secondary)', fontWeight: 800, textTransform: 'uppercase', fontSize: 'var(--font-size-xs)', margin: 0 }}>Routes</p>
               <h2 style={{ margin: '4px 0 0', fontSize: 'var(--font-size-xl)', fontWeight: 900 }}>Featured Habitats</h2>
             </div>
-            <a href="/wiki/habitat" style={{ color: 'var(--color-secondary)', fontWeight: 800, fontSize: 'var(--font-size-sm)' }}>Verification status →</a>
+            <a href="/wiki/habitat/" style={{ color: 'var(--color-secondary)', fontWeight: 800, fontSize: 'var(--font-size-sm)' }}>Verification status →</a>
           </div>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(240px, 1fr))', gap: 'var(--space-4)' }}>
             {verifiedHabitats.slice(0, 6).map((hab) => (
-              <a key={hab.id} href={`/wiki/habitat/${hab.id}`} className="card" style={{ background: 'var(--color-bg-card)', borderRadius: 'var(--radius-lg)', overflow: 'hidden', textDecoration: 'none', boxShadow: 'var(--shadow-sm)', display: 'flex', flexDirection: 'column' }}>
+              <a key={hab.id} href={`/wiki/habitat/${hab.id}/`} className="card" style={{ background: 'var(--color-bg-card)', borderRadius: 'var(--radius-lg)', overflow: 'hidden', textDecoration: 'none', boxShadow: 'var(--shadow-sm)', display: 'flex', flexDirection: 'column' }}>
                 <div style={{ height: 120, overflow: 'hidden', background: 'var(--color-bg-alt)' }}>
                   <img
                     src={hab.image_url && !hab.image_url.startsWith('http') ? hab.image_url : habitatImage(hab.id, hab.name)}
@@ -328,11 +326,11 @@ export default function HomePage() {
               <p style={{ color: 'var(--color-secondary)', fontWeight: 800, textTransform: 'uppercase', fontSize: 'var(--font-size-xs)', margin: 0 }}>Crafting</p>
               <h2 style={{ margin: '4px 0 0', fontSize: 'var(--font-size-xl)', fontWeight: 900 }}>Featured Recipes</h2>
             </div>
-            <a href="/wiki/recipe" style={{ color: 'var(--color-secondary)', fontWeight: 800, fontSize: 'var(--font-size-sm)' }}>Verification status →</a>
+            <a href="/wiki/recipe/" style={{ color: 'var(--color-secondary)', fontWeight: 800, fontSize: 'var(--font-size-sm)' }}>Verification status →</a>
           </div>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(200px, 1fr))', gap: 'var(--space-4)' }}>
             {verifiedRecipes.slice(0, 6).map((rec) => (
-              <a key={rec.id} href={`/wiki/recipe/${rec.id}`} className="card" style={{ background: 'var(--color-bg-card)', borderRadius: 'var(--radius-lg)', overflow: 'hidden', textDecoration: 'none', boxShadow: 'var(--shadow-sm)', display: 'flex', alignItems: 'center', gap: 'var(--space-3)', padding: 'var(--space-3)' }}>
+              <a key={rec.id} href={`/wiki/recipe/${rec.id}/`} className="card" style={{ background: 'var(--color-bg-card)', borderRadius: 'var(--radius-lg)', overflow: 'hidden', textDecoration: 'none', boxShadow: 'var(--shadow-sm)', display: 'flex', alignItems: 'center', gap: 'var(--space-3)', padding: 'var(--space-3)' }}>
                 <div style={{ width: 56, height: 56, flexShrink: 0, background: 'var(--color-bg-alt)', borderRadius: 'var(--radius-md)', display: 'flex', alignItems: 'center', justifyContent: 'center', overflow: 'hidden' }}>
                   <img
                     src={recipeImage(rec.id, rec.name)}
@@ -393,9 +391,9 @@ export default function HomePage() {
             <p>Every page distinguishes confirmed information (official posts, patch notes) from editorial guidance (route recommendations, build suggestions). Look for the Official badge on source-verified content.</p>
           </div>
           <div className="official-context-links">
-            <a href="/source-policy">Source policy</a>
-            <a href="/editorial-policy">Editorial policy</a>
-            <a href="/corrections">Submit a correction</a>
+            <a href="/source-policy/">Source policy</a>
+            <a href="/editorial-policy/">Editorial policy</a>
+            <a href="/corrections/">Submit a correction</a>
           </div>
         </div>
       </section>

@@ -84,16 +84,16 @@ export default function RecipePage() {
       <BreadcrumbJsonLd
         items={[
           { name: 'Home', url: '/' },
-          { name: 'Recipes', url: '/wiki/recipe' },
+          { name: 'Recipes', url: '/wiki/recipe/' },
         ]}
       />
       <ItemListJsonLd
         name="Recipe Cookbook and Buff Notes"
         description="Compare Pokopia recipes by ingredients, buff effect, duration, rarity, timing, and route fit."
-        url="/wiki/recipe"
+        url="/wiki/recipe/"
         items={recipesData.map((recipe) => ({
           name: recipe.name,
-          url: `/wiki/recipe/${recipe.id}`,
+          url: `/wiki/recipe/${recipe.id}/`,
         }))}
       />
       <section className="page-hero">
@@ -117,7 +117,7 @@ export default function RecipePage() {
           </div>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(280px, 1fr))', gap: 'var(--space-4)' }}>
             {recipesData.slice(0, 6).map((rec) => (
-              <a key={rec.id} href={`/wiki/recipe/${rec.id}`} className="card" style={{ background: 'var(--color-bg-card)', borderRadius: 'var(--radius-lg)', overflow: 'hidden', textDecoration: 'none', boxShadow: 'var(--shadow-sm)', display: 'flex', alignItems: 'center', gap: 'var(--space-3)', padding: 'var(--space-3)' }}>
+              <a key={rec.id} href={`/wiki/recipe/${rec.id}/`} className="card" style={{ background: 'var(--color-bg-card)', borderRadius: 'var(--radius-lg)', overflow: 'hidden', textDecoration: 'none', boxShadow: 'var(--shadow-sm)', display: 'flex', alignItems: 'center', gap: 'var(--space-3)', padding: 'var(--space-3)' }}>
                 <div style={{ width: 60, height: 60, flexShrink: 0, background: 'var(--color-bg-alt)', borderRadius: 'var(--radius-md)', overflow: 'hidden', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
                   <MediaReviewPlaceholder compact label={`${rec.name} media pending review`} />
                 </div>
@@ -142,7 +142,7 @@ export default function RecipePage() {
             <span className="panel-kicker">Cooking Routes</span>
             <h2>Choose Recipes by Route Objective</h2>
           </div>
-          <a href="/tools/recipe-calculator">Open Recipe Calculator</a>
+          <a href="/tools/recipe-calculator/">Open Recipe Calculator</a>
         </div>
         <div className="index-guide-grid">
           <div className="index-guide-card">
@@ -150,7 +150,7 @@ export default function RecipePage() {
             <p>Use these recipes when the route is already mapped and the goal is repeated rare or material checks.</p>
             <div>
               {farmingRecipes.map((recipe) => (
-                <a key={recipe.id} href={`/wiki/recipe/${recipe.id}`}>{recipe.name}</a>
+                <a key={recipe.id} href={`/wiki/recipe/${recipe.id}/`}>{recipe.name}</a>
               ))}
             </div>
           </div>
@@ -159,7 +159,7 @@ export default function RecipePage() {
             <p>Use defensive or recovery recipes when failed runs come from damage, long routes, or unstable final rooms.</p>
             <div>
               {survivalRecipes.map((recipe) => (
-                <a key={recipe.id} href={`/wiki/recipe/${recipe.id}`}>{recipe.name}</a>
+                <a key={recipe.id} href={`/wiki/recipe/${recipe.id}/`}>{recipe.name}</a>
               ))}
             </div>
           </div>
@@ -181,7 +181,7 @@ export default function RecipePage() {
             <span className="panel-kicker">Recipe Decisions</span>
             <h2>Pick the Buff Before You Start the Run</h2>
           </div>
-          <a href="/guides/recipe-planning-route">Open recipe route</a>
+          <a href="/guides/how-to-craft-all-recipes/">Open recipe guide</a>
         </div>
         <div className="index-guide-grid">
           {recipeDecisionGroups.map((group) => (
@@ -193,7 +193,7 @@ export default function RecipePage() {
                   const recipe = findRecipe(id)
                   if (!recipe) return null
                   return (
-                    <a key={id} href={`/wiki/recipe/${recipe.id}`}>
+                    <a key={id} href={`/wiki/recipe/${recipe.id}/`}>
                       {recipe.name} · {recipe.rarity}
                     </a>
                   )
@@ -206,7 +206,7 @@ export default function RecipePage() {
 
       <div className="pokemon-grid">
         {recipesData.map((r) => (
-          <a key={r.id} href={`/wiki/recipe/${r.id}`} className="card">
+          <a key={r.id} href={`/wiki/recipe/${r.id}/`} className="card">
             <MediaReviewPlaceholder label="Recipe media pending review" />
             <h3 className="index-card-title index-card-title-center">{r.name}</h3>
             <p className="index-card-meta">{r.buff}</p>

@@ -78,16 +78,16 @@ export default function GuidesPage() {
       <BreadcrumbJsonLd
         items={[
           { name: 'Home', url: '/' },
-          { name: 'Guides', url: '/guides' },
+          { name: 'Guides', url: '/guides/' },
         ]}
       />
       <ItemListJsonLd
         name="Pokopia Guides"
         description="Source-backed route guides and official-context planning pages for Pokopia players."
-        url="/guides"
+        url="/guides/"
         items={publishedGuides.map((guide) => ({
           name: guide.title,
-          url: `/guides/${guide.slug}`,
+          url: `/guides/${guide.slug}/`,
         }))}
       />
       <section className="page-hero">
@@ -116,7 +116,7 @@ export default function GuidesPage() {
           </div>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(320px, 1fr))', gap: 'var(--space-4)' }}>
             {publishedGuides.slice(0, 6).map((guide) => (
-              <a key={guide.id} href={`/guides/${guide.slug}`} className="card" style={{ background: 'var(--color-bg-card)', borderRadius: 'var(--radius-lg)', overflow: 'hidden', textDecoration: 'none', boxShadow: 'var(--shadow-sm)', display: 'flex', flexDirection: 'column' }}>
+              <a key={guide.id} href={`/guides/${guide.slug}/`} className="card" style={{ background: 'var(--color-bg-card)', borderRadius: 'var(--radius-lg)', overflow: 'hidden', textDecoration: 'none', boxShadow: 'var(--shadow-sm)', display: 'flex', flexDirection: 'column' }}>
                 <div style={{ height: 120, overflow: 'hidden', background: 'var(--color-bg-alt)' }}>
                   <img
                     src={guide.image_url && !guide.image_url.startsWith('http') ? guide.image_url : guideImage(guide.slug)}
@@ -150,7 +150,7 @@ export default function GuidesPage() {
         </div>
         <div className="features-topic-grid">
           {sourceBackedGuides.map((guide) => (
-          <a key={guide.id} href={`/guides/${guide.slug}`} className="feature-hero">
+          <a key={guide.id} href={`/guides/${guide.slug}/`} className="feature-hero">
             <span>{guide.data_status}</span>
             <h2>{guide.title}</h2>
             <p>
@@ -168,7 +168,7 @@ export default function GuidesPage() {
             <span className="panel-kicker">Recommended Paths</span>
             <h2>Choose the Guide Track That Fits Your Next Run</h2>
           </div>
-          <a href="/tools">Use planning tools</a>
+          <a href="/tools/">Use planning tools</a>
         </div>
         <div className="index-guide-grid">
           {guideTracks.map((track) => (
@@ -180,7 +180,7 @@ export default function GuidesPage() {
                   const guide = findGuide(slug)
                   if (!guide) return null
                   return (
-                    <a key={slug} href={`/guides/${guide.slug}`}>
+                    <a key={slug} href={`/guides/${guide.slug}/`}>
                       {guide.title}
                     </a>
                   )
@@ -188,14 +188,14 @@ export default function GuidesPage() {
                   <>
                     {track.title === 'Confirmed Systems' && (
                       <>
-                        <a href="/official/gameplay-overview">Gameplay overview</a>
-                        <a href="/official/official-beginner-tips">Official beginner tips</a>
+                        <a href="/official/gameplay-overview/">Gameplay overview</a>
+                        <a href="/official/official-beginner-tips/">Official beginner tips</a>
                       </>
                     )}
                     {track.title === 'Verified Pokédex' && (
                       <>
-                        <a href="/pokedex">Browse the verified Pokédex</a>
-                        <a href="/pokedex?type=Water">Pokémon by type</a>
+                        <a href="/pokedex/">Browse the verified Pokédex</a>
+                        <a href="/pokedex/?type=Water">Pokémon by type</a>
                       </>
                     )}
                   </>
@@ -208,7 +208,7 @@ export default function GuidesPage() {
 
       <div className="guides-grid">
         {publishedGuides.map((guide) => (
-          <a key={guide.id} href={`/guides/${guide.slug}`} className="card">
+          <a key={guide.id} href={`/guides/${guide.slug}/`} className="card">
             <CreditedImage src={guide.image_url} alt={guide.image_alt} source={guide.image_source} sourceUrl={guide.image_source_url} licenseNote={guide.image_license_note} originalMedia={guide.image_original_media} rightsStatus={guide.image_rights_status} creditLink={false} fallbackSrc={guideImage(guide.slug)} fallbackAlt={`${guide.title} guide illustration`} />
             <div className="index-card-badges">
               <span className="badge">{categoryLabels[guide.category] || guide.category}</span>
