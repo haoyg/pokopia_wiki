@@ -1,20 +1,21 @@
 import type { Metadata } from 'next'
 import verifiedPokedex from '@/data/pokedex-verified.json'
 import pokedexImageManifest from '@/data/pokedex-image-manifest.json'
-import habitatData from '@/data/habitats.json'
-import recipeData from '@/data/recipes.json'
+import { habitatRecords } from '@/lib/databaseRecords'
 import { canonicalUrl } from '@/lib/site'
 import { WebPageJsonLd } from '@/components/seo/JsonLd'
-import { habitatImage, recipeImage } from '@/lib/localImages'
 import { HeroBackground } from '@/components/HeroBackground'
 import { ResponsiveImage } from '@/components/media/ResponsiveImage'
-import { isIndexableDatabaseEntry } from '@/lib/indexing'
 import { pokedexEntryHref } from '@/lib/pokedexPublishing'
 import guidesData from '@/data/guides.json'
 import { isIndexableGuide } from '@/lib/indexing'
 
-const verifiedHabitats = habitatData.filter(isIndexableDatabaseEntry)
-const verifiedRecipes = recipeData.filter(isIndexableDatabaseEntry)
+// The habitat records carry no verification fields, so the detail pages stay
+// quarantined. The homepage lists the records themselves and links to the
+// habitat index rather than into a quarantined detail route.
+const topHabitats = [...habitatRecords]
+  .sort((a, b) => b.pokemon_slugs.length - a.pokemon_slugs.length)
+  .slice(0, 6)
 const publishedGuides = guidesData.filter(isIndexableGuide)
 
 const pokedexImageBySlug = new Map(
@@ -124,33 +125,6 @@ const featuredGuides = [
     image: '/images/guides/pokopia-official-6.png',
   },
 ]
-
-const tools: Array<{ href: string; label: string; description: string; tags: string[] }> = [
-  {
-    href: '/tools/spawn-tracker/',
-    label: 'Spawn Tracker',
-    description: 'Filter Pokemon by weather, time, rarity, and food preference to find the exact spawn window you need.',
-    tags: ['Weather filter', 'Time filter', 'Rarity filter'],
-  },
-  {
-    href: '/tools/habitat-planner/',
-    label: 'Habitat Planner',
-    description: 'Plan multi-stop farming routes that chain complementary habitats without dead travel time.',
-    tags: ['Route builder', 'Weather sync'],
-  },
-  {
-    href: '/tools/recipe-calculator/',
-    label: 'Recipe Calculator',
-    description: 'Compare recipe efficiency side-by-side, see which ingredients you have, and calculate opportunity cost.',
-    tags: ['Side-by-side', 'Inventory check'],
-  },
-  {
-    href: '/tools/team-builder/',
-    label: 'Team Builder',
-    description: 'Draft team compositions, evaluate role coverage, and score your roster against meta benchmarks.',
-    tags: ['Role balance', 'Type coverage'],
-  },
-].filter(() => false)
 
 const quickLinks = [
   { href: '/official/official-beginner-tips/', label: 'New to Pokopia? Start here' },
@@ -282,89 +256,33 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Featured Habitats strip */}
-      {verifiedHabitats.length > 0 ? <section style={{ padding: 'var(--space-6) 0' }}>
+      {/* Habitat records. The detail pages are quarantined, so the homepage
+          names the records without linking into them, and sends readers to
+          the index instead. */}
+      {habitatRecords.length > 0 ? <section style={{ padding: 'var(--space-6) 0' }}>
         <div style={{ maxWidth: 1100, margin: '0 auto', padding: '0 var(--space-4)' }}>
           <div style={{ marginBottom: 'var(--space-4)', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
             <div>
-              <p style={{ color: 'var(--color-secondary)', fontWeight: 800, textTransform: 'uppercase', fontSize: 'var(--font-size-xs)', margin: 0 }}>Routes</p>
-              <h2 style={{ margin: '4px 0 0', fontSize: 'var(--font-size-xl)', fontWeight: 900 }}>Featured Habitats</h2>
+              <p style={{ color: 'var(--color-secondary)', fontWeight: 800, textTransform: 'uppercase', fontSize: 'var(--font-size-xs)', margin: 0 }}>Habitats</p>
+              <h2 style={{ margin: '4px 0 0', fontSize: 'var(--font-size-xl)', fontWeight: 900 }}>{habitatRecords.length} recorded habitats</h2>
             </div>
-            <a href="/wiki/habitat/" style={{ color: 'var(--color-secondary)', fontWeight: 800, fontSize: 'var(--font-size-sm)' }}>Verification status →</a>
+            <a href="/wiki/habitat/" style={{ color: 'var(--color-secondary)', fontWeight: 800, fontSize: 'var(--font-size-sm)' }}>Habitat index →</a>
           </div>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(240px, 1fr))', gap: 'var(--space-4)' }}>
-            {verifiedHabitats.slice(0, 6).map((hab) => (
-              <a key={hab.id} href={`/wiki/habitat/${hab.id}/`} className="card" style={{ background: 'var(--color-bg-card)', borderRadius: 'var(--radius-lg)', overflow: 'hidden', textDecoration: 'none', boxShadow: 'var(--shadow-sm)', display: 'flex', flexDirection: 'column' }}>
-                <div style={{ height: 120, overflow: 'hidden', background: 'var(--color-bg-alt)' }}>
-                  <img
-                    src={hab.image_url && !hab.image_url.startsWith('http') ? hab.image_url : habitatImage(hab.id, hab.name)}
-                    alt={hab.name}
-                    loading="lazy"
-                    decoding="async"
-                    style={{ width: '100%', height: '100%', objectFit: 'cover' }}
-                  />
-                </div>
-                <div style={{ padding: 'var(--space-3)', flex: 1 }}>
-                  <div style={{ display: 'flex', alignItems: 'center', gap: 'var(--space-2)', marginBottom: '4px' }}>
-                    <span className={`badge ${hab.difficulty}`}>{hab.difficulty}</span>
-                    <span style={{ fontSize: 'var(--font-size-xs)', color: 'var(--color-text-secondary)' }}>{hab.weather}</span>
-                  </div>
-                  <p style={{ margin: 0, fontWeight: 800, fontSize: 'var(--font-size-base)', color: 'var(--color-text)' }}>{hab.name}</p>
-                  <p style={{ margin: '4px 0 0', fontSize: 'var(--font-size-xs)', color: 'var(--color-text-secondary)' }}>{hab.resource_bonus}</p>
-                </div>
-              </a>
-            ))}
-          </div>
-        </div>
-      </section> : null}
-
-      {/* Featured Recipes strip */}
-      {verifiedRecipes.length > 0 ? <section style={{ padding: 'var(--space-6) 0', background: 'var(--color-bg-alt)', borderTop: '1px solid var(--color-border)', borderBottom: '1px solid var(--color-border)' }}>
-        <div style={{ maxWidth: 1100, margin: '0 auto', padding: '0 var(--space-4)' }}>
-          <div style={{ marginBottom: 'var(--space-4)', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
-            <div>
-              <p style={{ color: 'var(--color-secondary)', fontWeight: 800, textTransform: 'uppercase', fontSize: 'var(--font-size-xs)', margin: 0 }}>Crafting</p>
-              <h2 style={{ margin: '4px 0 0', fontSize: 'var(--font-size-xl)', fontWeight: 900 }}>Featured Recipes</h2>
-            </div>
-            <a href="/wiki/recipe/" style={{ color: 'var(--color-secondary)', fontWeight: 800, fontSize: 'var(--font-size-sm)' }}>Verification status →</a>
-          </div>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(200px, 1fr))', gap: 'var(--space-4)' }}>
-            {verifiedRecipes.slice(0, 6).map((rec) => (
-              <a key={rec.id} href={`/wiki/recipe/${rec.id}/`} className="card" style={{ background: 'var(--color-bg-card)', borderRadius: 'var(--radius-lg)', overflow: 'hidden', textDecoration: 'none', boxShadow: 'var(--shadow-sm)', display: 'flex', alignItems: 'center', gap: 'var(--space-3)', padding: 'var(--space-3)' }}>
-                <div style={{ width: 56, height: 56, flexShrink: 0, background: 'var(--color-bg-alt)', borderRadius: 'var(--radius-md)', display: 'flex', alignItems: 'center', justifyContent: 'center', overflow: 'hidden' }}>
-                  <img
-                    src={recipeImage(rec.id, rec.name)}
-                    alt={rec.name}
-                    loading="lazy"
-                    decoding="async"
-                    style={{ width: '100%', height: '100%', objectFit: 'cover' }}
-                  />
-                </div>
-                <div>
-                  <p style={{ margin: 0, fontWeight: 800, fontSize: 'var(--font-size-sm)', color: 'var(--color-text)' }}>{rec.name}</p>
-                  <p style={{ margin: '2px 0 0', fontSize: 'var(--font-size-xs)', color: 'var(--color-text-secondary)' }}>{rec.buff}</p>
-                  <span style={{ fontSize: 'var(--font-size-xs)', color: 'var(--color-text-muted)' }}>{rec.rarity}</span>
-                </div>
-              </a>
-            ))}
-          </div>
-        </div>
-      </section> : null}
-
-      {/* Tools strip */}
-      {tools.length > 0 ? <section className="home-tools-strip">
-        <div className="home-tools-grid">
-          {tools.map((tool) => (
-            <a key={tool.href} href={tool.href} className="home-tool-card">
-              <strong>{tool.label}</strong>
-              <p>{tool.description}</p>
-              <div>
-                {tool.tags.map((tag) => (
-                  <span key={tag}>{tag}</span>
-                ))}
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(190px, 1fr))', gap: 'var(--space-3)' }}>
+            {topHabitats.map((hab) => (
+              <div key={hab.id} className="card" style={{ background: 'var(--color-bg-card)', borderRadius: 'var(--radius-lg)', padding: 'var(--space-3)', boxShadow: 'var(--shadow-sm)' }}>
+                <p style={{ margin: 0, fontWeight: 800, fontSize: 'var(--font-size-base)', color: 'var(--color-text)' }}>{hab.name}</p>
+                <p style={{ margin: '4px 0 0', fontSize: 'var(--font-size-xs)', color: 'var(--color-text-secondary)' }}>
+                  {hab.pokemon_slugs.length} Pokemon in the source-checked Pokedex
+                </p>
               </div>
-            </a>
-          ))}
+            ))}
+          </div>
+          <p style={{ margin: 'var(--space-3) 0 0', fontSize: 'var(--font-size-xs)', color: 'var(--color-text-secondary)' }}>
+            These records name the habitat each Pokemon uses. No source publishes spawn
+            windows, weather windows, difficulty ratings, unlock conditions or route notes,
+            so those fields are not shown.
+          </p>
         </div>
       </section> : null}
 

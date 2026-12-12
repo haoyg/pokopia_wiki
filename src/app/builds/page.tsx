@@ -80,8 +80,8 @@ export default function BuildsPage() {
             <p>Use this path when the goal is safer unlocks, cleaner habitat scouting, and fewer wasted recipe attempts.</p>
             <div>
               <a href="/guides/how-to-get-all-pokemon/">Pokemon guide</a>
-              <a href="/tools/team-builder/">Team Builder</a>
-              <a href="/wiki/pokemon/">Pokemon database</a>
+              <a href="/tools/team-builder/">Collection Checklist</a>
+              <a href="/pokedex/">Pokemon database</a>
             </div>
           </div>
           <div className="index-guide-card">
@@ -90,12 +90,12 @@ export default function BuildsPage() {
             <div>
               <a href="/guides/shiny-hunting/">Rare variants</a>
               <a href="/tools/habitat-planner/">Habitat Planner</a>
-              <a href="/tools/recipe-calculator/">Recipe Calculator</a>
+              <a href="/tools/recipe-calculator/">Crafting Checklist</a>
             </div>
           </div>
           <div className="index-guide-card">
             <strong>Hard route build</strong>
-            <p>Use this path when damage alone is not enough and the route needs survival, timing, and role coverage.</p>
+            <p>Use this path when the route needs the habitat list, the source-checked records, and a reviewed guide behind each step.</p>
             <div>
               <a href="/guides/comfortable-pokemon-spaces-guide/">Comfortable spaces</a>
               <a href="/wiki/habitat/">Habitat index</a>

@@ -33,41 +33,12 @@
 # Guides merged into the legendary Pokemon guide on 2026-12-11. Each of these
 # pages answered the same question from the same unverified copy, and the new
 # page is indexable and evidence-backed, so they are redirected to it.
-
-# Guides merged into the legendary Pokemon guide on 2026-12-11. Each of these
-# pages answered the same question from the same unverified copy, and the new
-# page is indexable and evidence-backed, so they are redirected to it.
-
-# Guides merged into the legendary Pokemon guide on 2026-12-11. Each of these
-# pages answered the same question from the same unverified copy, and the new
-# page is indexable and evidence-backed, so they are redirected to it.
 /guides/dream-islands-guide/ /guides/how-to-get-legendary-pokemon/ 301
 /guides/how-to-befriend-mew-and-mewtwo/ /guides/how-to-get-legendary-pokemon/ 301
 /guides/how-to-befriend-the-kanto-legendary-birds/ /guides/how-to-get-legendary-pokemon/ 301
 /guides/how-to-befriend-with-ho-oh-and-lugia/ /guides/how-to-get-legendary-pokemon/ 301
 /guides/how-to-befriend-with-raikou-entei-and-suicune/ /guides/how-to-get-legendary-pokemon/ 301
 /guides/best-dolls-dream-islands/ /guides/how-to-get-legendary-pokemon/ 301
-
-# The Lumber guide was rewritten on 2026-12-11 from fetched sources, and
-# this page answered the same question from the same unverified copy.
-
-# The Lumber guide was rewritten on 2026-12-11 from fetched sources, and
-# this page answered the same question from the same unverified copy.
-
-# The Lumber guide was rewritten on 2026-12-11 from fetched sources, and
-# this page answered the same question from the same unverified copy.
-
-# The Lumber guide was rewritten on 2026-12-11 from fetched sources, and
-# this page answered the same question from the same unverified copy.
-
-# The Lumber guide was rewritten on 2026-12-11 from fetched sources, and
-# this page answered the same question from the same unverified copy.
-
-# The Lumber guide was rewritten on 2026-12-11 from fetched sources, and
-# this page answered the same question from the same unverified copy.
-
-# The Lumber guide was rewritten on 2026-12-11 from fetched sources, and
-# this page answered the same question from the same unverified copy.
 
 # The Lumber guide was rewritten on 2026-12-11 from fetched sources, and
 # this page answered the same question from the same unverified copy.
@@ -121,3 +92,21 @@
 /guides/endgame-build-guide/ /guides/habitats-building/ 301
 /guides/legendary-locations-guide/ /guides/how-to-get-legendary-pokemon/ 301
 /guides/complete-recipe-list/ /guides/how-to-craft-all-recipes/ 301
+
+# Wiki indexes that answered a question the verified pages answer.
+# The records behind them described Pokémon, habitats and recipes that are
+# not in the game.
+/wiki/pokemon/ /pokedex/ 301
+/wiki/collection/ /guides/how-to-get-all-pokemon/ 301
+/wiki/recipe/ /guides/how-to-craft-all-recipes/ 301
+
+# Hand-written guide hub pages that were built on the same invented world as
+# the editorial-planning backlog: combat roles, levels and places that are not
+# in the game. Each topic is answered by a live guide.
+/guides/beginner-route/ /guides/how-to-get-all-pokemon/ 301
+/guides/rare-farming-route/ /guides/shiny-hunting/ 301
+/guides/recipe-planning-route/ /guides/how-to-craft-all-recipes/ 301
+/guides/tips-and-tricks/ /guides/daily-activities-guide/ 301
+/guides/best-pokemon/ /pokedex/ 301
+/guides/builder-pokemon-list/ /pokedex/ 301
+/guides/pokopia-overwhelmed/ /guides/how-to-build-first-house/ 301

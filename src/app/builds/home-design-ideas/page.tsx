@@ -32,7 +32,7 @@ const designIdeas = [
     title: 'Habitat Research Camp',
     goal: 'A field-base concept for players who care more about scouting, spawns, and route planning than decoration density.',
     layout: 'Use clear sections for weather notes, target Pokemon, food preparation, and return storage. Keep the camp readable from a single camera angle.',
-    bestFor: 'Habitat Planner users, Spawn Tracker checks, rare farming loops',
+    bestFor: 'Habitat Planner users, Pokemon Tracker checks, and collection checklists',
   },
 ]
 
@@ -122,7 +122,7 @@ export default function HomeDesignIdeasPage() {
           A practical starting point for Pokopia home layouts, cozy base concepts, and future community showcases. This page focuses on design goals and movement flow first, so it can stay useful even before verified screenshots are added.
         </p>
         <div className="topic-hero-actions">
-          <a href="/tools/habitat-planner/">Plan habitat routes</a>
+          <a href="/tools/habitat-planner/">Find the Pokemon in a habitat</a>
           <a href="/community/">Read submission rules</a>
         </div>
       </header>

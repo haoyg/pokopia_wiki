@@ -28,7 +28,7 @@ const readerPaths = [
   { name: 'Official Gameplay Overview', url: '/official/gameplay-overview/' },
   { name: 'Official Beginner Tips', url: '/official/official-beginner-tips/' },
   { name: 'Habitat Planner', url: '/tools/habitat-planner/' },
-  { name: 'Recipe Calculator', url: '/tools/recipe-calculator/' },
+  { name: 'Crafting Checklist', url: '/tools/recipe-calculator/' },
 ]
 
 const sourceReviewNotes = [

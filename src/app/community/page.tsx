@@ -85,20 +85,20 @@ export default function CommunityPage() {
           </div>
           <div className="index-guide-card">
             <strong>Route observations</strong>
-            <p>Useful route notes should include habitat, weather, target Pokemon, repeated attempts, and a review date.</p>
+            <p>Useful route notes should include the habitat, the target Pokemon, repeated attempts, and a review date.</p>
             <div>
               <a href="/wiki/habitat/">Habitats</a>
-              <a href="/tools/spawn-tracker/">Spawn Tracker</a>
+              <a href="/tools/spawn-tracker/">Pokemon Tracker</a>
               <a href="/tools/habitat-planner/">Habitat Planner</a>
             </div>
           </div>
           <div className="index-guide-card">
             <strong>Build feedback</strong>
-            <p>Build feedback should explain role coverage, recipe timing, and the specific route where the team was tested.</p>
+            <p>Build feedback should explain which Pokemon and habitats the build uses, the crafting steps behind it, and the specific route where it was tested.</p>
             <div>
               <a href="/builds/">Build standards</a>
-              <a href="/tools/team-builder/">Team Builder</a>
-              <a href="/tools/recipe-calculator/">Recipe Calculator</a>
+              <a href="/tools/team-builder/">Collection Checklist</a>
+              <a href="/tools/recipe-calculator/">Crafting Checklist</a>
             </div>
           </div>
         </div>

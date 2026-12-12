@@ -12,12 +12,12 @@ const reviewedAt = '2026-07-11'
 const playIdeas = [
   {
     title: 'One-Habitat Home Challenge',
-    summary: 'Build a home or camp whose furniture, recipe planning, and Pokemon choices all come from one habitat theme.',
+    summary: 'Build a home or camp whose furniture, crafting steps, and Pokemon choices all come from one habitat theme.',
     route: '/tools/habitat-planner/',
   },
   {
-    title: 'Recipe Workshop Run',
-    summary: 'Plan a session around cooking, storage placement, and route timing instead of only chasing rare spawns.',
+    title: 'Crafting Workshop Run',
+    summary: 'Plan a session around cooking, storage placement, and the checked guide for each item instead of guessing what to make.',
     route: '/tools/recipe-calculator/',
   },
   {
@@ -26,8 +26,8 @@ const playIdeas = [
     route: '/official/multiplayer-gameshare-cloud-island/',
   },
   {
-    title: 'Low-Rarity Route Draft',
-    summary: 'Use common or easy-to-find Pokemon and recipes to make a route that feels stable without relying on rare options.',
+    title: 'Collection Checklist Run',
+    summary: 'Use the collection checklist to pick the next Pokemon to befriend, and the guides for the crafting steps that need them.',
     route: '/tools/team-builder/',
   },
 ]
@@ -42,7 +42,7 @@ const unsafeBoundaries = [
 const relatedPages = [
   { name: 'Official Gameplay Overview', url: '/official/gameplay-overview/' },
   { name: 'Multiplayer Rules', url: '/official/multiplayer-gameshare-cloud-island/' },
-  { name: 'Recipe Calculator', url: '/tools/recipe-calculator/' },
+  { name: 'Crafting Checklist', url: '/tools/recipe-calculator/' },
   { name: 'Habitat Planner', url: '/tools/habitat-planner/' },
 ]
 

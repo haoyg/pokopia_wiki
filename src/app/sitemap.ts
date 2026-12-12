@@ -4,9 +4,7 @@ export const dynamic = 'force-static'
 import newsData from '@/data/news.json'
 import guidesData from '@/data/guides.json'
 import officialData from '@/data/official.json'
-import pokemonData from '@/data/pokemon.json'
-import habitatsData from '@/data/habitats.json'
-import recipesData from '@/data/recipes.json'
+import { habitatRecords } from '@/lib/databaseRecords'
 import { BASE_URL } from '@/lib/site'
 import { parseReviewDate } from '@/lib/dates'
 import { isIndexableDatabaseEntry, isIndexableGuide } from '@/lib/indexing'
@@ -121,10 +119,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })
   })
 
+  // The Pokémon and recipe datasets were retired: they held records for
+  // Pokémon, habitats and recipes that are not in the game. The habitat
+  // records that remain are listed here only once a record carries the
+  // evidence the indexing gate asks for.
   const databaseCollections = [
-    { entries: pokemonData, path: '/wiki/pokemon', priority: 0.62 },
-    { entries: habitatsData, path: '/wiki/habitat', priority: 0.6 },
-    { entries: recipesData, path: '/wiki/recipe', priority: 0.58 },
+    { entries: habitatRecords, path: '/wiki/habitat', priority: 0.6 },
   ]
 
   databaseCollections.forEach(({ entries: databaseEntries, path: basePath, priority }) => {

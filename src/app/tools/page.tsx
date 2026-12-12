@@ -6,26 +6,27 @@ import { noIndexMetadata } from '@/lib/indexing'
 
 export const metadata: Metadata = {
   robots: noIndexMetadata,
-  title: 'Pokopia Tools: Planner, Tracker, Builder',
-  description: 'Use Pokopia tools for team building, spawn tracking, habitat planning, recipe checks, Pokemon pages, and guide routes.',
+  title: 'Pokopia Tools: Pokedex Search, Habitat Planner, Checklists',
+  description:
+    'Planning tools built on the source-checked Pokopia Pokedex: search Pokemon, find the habitat a Pokemon uses, and track what you have made.',
   keywords: [
     'Pokopia tools',
-    'Pokopia route planner',
-    'Pokopia planning tools',
-    'Pokopia calculator',
-    'Pokopia tracker',
-    'Pokopia builder',
-    'Pokopia game tools',
+    'Pokopia pokedex search',
+    'Pokopia habitat planner',
+    'Pokopia collection checklist',
+    'Pokopia crafting checklist',
   ],
   openGraph: {
-    title: 'Pokopia Tools: Planner, Tracker, Builder',
-    description: 'Team builder, spawn tracker, habitat planner, recipe checks, Pokemon pages, and guide routes for Pokopia.',
+    title: 'Pokopia Tools: Pokedex Search, Habitat Planner, Checklists',
+    description:
+      'Planning tools built on the source-checked Pokopia Pokedex: search Pokemon, find the habitat a Pokemon uses, and track what you have made.',
     images: ['/og-image.svg'],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Pokopia Tools: Planner, Tracker, Builder',
-    description: 'Team builder, spawn tracker, habitat planner, recipe checks, Pokemon pages, and guide routes for Pokopia.',
+    title: 'Pokopia Tools: Pokedex Search, Habitat Planner, Checklists',
+    description:
+      'Planning tools built on the source-checked Pokopia Pokedex: search Pokemon, find the habitat a Pokemon uses, and track what you have made.',
     images: ['/og-image.svg'],
   },
   alternates: {
@@ -35,38 +36,41 @@ export const metadata: Metadata = {
 
 const primaryTools = [
   {
+    href: '/tools/spawn-tracker/',
+    label: 'Pokemon Tracker',
+    status: 'Pokedex search',
+    summary:
+      'Search the 300 reviewed Pokemon records by name, type, specialty, and habitat, then open the entry for the one you want.',
+    outputs: ['Name search', 'Type filter', 'Specialty filter', 'Habitat filter'],
+    connects: ['Pokedex', 'Guides'],
+  },
+  {
     href: '/tools/habitat-planner/',
     label: 'Habitat Planner',
-    status: 'Route planner',
-    summary: 'Choose a goal, level, difficulty, and weather window, then get habitat routes with recipe, Pokemon, and guide links.',
-    outputs: ['Route match', 'Recommended recipe', 'Pokemon spawns', 'Related guides'],
-    connects: ['Habitats', 'Recipes', 'Pokemon', 'Guides'],
-  },
-  {
-    href: '/tools/recipe-calculator/',
-    label: 'Recipe Calculator',
-    status: 'Recipe planner',
-    summary: 'Compare recipes by route goal, rarity, timing, and ingredient value before spending rare materials.',
-    outputs: ['Goal match', 'Use timing', 'Common mistakes', 'Planning links'],
-    connects: ['Recipes', 'Pokemon', 'Habitats'],
-  },
-  {
-    href: '/tools/team-builder/',
-    label: 'Team Builder',
-    status: 'Team planner',
-    summary: 'Build a four-role team draft for progression, bosses, rare farming, daily routes, or speed routing.',
-    outputs: ['Lead role', 'Damage role', 'Support role', 'Survival role'],
-    connects: ['Pokemon', 'Recipes', 'Habitats', 'Guides'],
+    status: 'Habitat lookup',
+    summary:
+      'Pick a habitat to see the Pokemon recorded for it, or search a Pokemon to see the habitats it uses.',
+    outputs: ['Habitat roster', 'Pokemon habitats', 'Pokedex links'],
+    connects: ['Pokedex', 'Habitat index', 'Guides'],
   },
 ]
 
 const supportTools = [
   {
-    href: '/tools/spawn-tracker/',
-    label: 'Spawn Tracker',
-    status: 'Basic tracker',
-    summary: 'Filter Pokemon spawn records by habitat, weather, time, rarity, and type while checking database pages.',
-    connects: ['Pokemon', 'Habitats'],
+    href: '/tools/team-builder/',
+    label: 'Collection Checklist',
+    status: 'Progress checklist',
+    summary:
+      'Tick off the Pokemon you have befriended against the reviewed Pokedex, and see what is still missing.',
+    connects: ['Pokedex', 'Guides'],
+  },
+  {
+    href: '/tools/recipe-calculator/',
+    label: 'Crafting Checklist',
+    status: 'Progress checklist',
+    summary:
+      'Tick off the items you have crafted, with a link to the checked guide for each one.',
+    connects: ['Crafting guides', 'Materials'],
   },
 ]
 
@@ -101,7 +105,7 @@ export default function ToolsPage() {
       />
       <ItemListJsonLd
         name="Pokopia Tools"
-        description="Planning tools for recipes, habitats, teams, spawn checks, Pokemon pages, and guide routes."
+        description="Planning tools built on the source-checked Pokopia Pokedex."
         url="/tools/"
         items={allTools.map((tool) => ({
           name: tool.label,
@@ -113,31 +117,30 @@ export default function ToolsPage() {
           <span className="tools-hub-kicker">Planning Tools</span>
           <h1>Pokopia Tools</h1>
           <p>
-            Pick a route goal, compare the supporting data, then move into the exact Recipe,
-            Habitat, Pokemon, and Guide pages that make the plan usable.
+            Every tool here reads the source-checked Pokédex, and nothing else. Find a
+            Pokémon, find the habitat it is recorded in, and track what you have made.
           </p>
         </div>
         <div className="tools-hub-panel" aria-label="Tools summary">
-          <strong>Core planning loop</strong>
+          <strong>What the tools read</strong>
           <ol>
-            <li>Choose the route or team goal.</li>
-            <li>Compare recommendations and risks.</li>
-            <li>Open the linked detail pages before spending resources.</li>
+            <li>300 reviewed Pokémon records with types, specialties, and habitats.</li>
+            <li>Published crafting guides that carry their own sources.</li>
+            <li>Nothing else - no invented spawn windows, buffs, drops, or roles.</li>
           </ol>
         </div>
       </section>
 
       <DataStatus
-        status="Tools using unverified editorial datasets"
-        note="These tools process Pokopia Portal planning data that is not official or confirmed game data. Results do not verify Pokémon, habitat, recipe, spawn, drop, ranking, or route claims."
-        updatedAt="July 21, 2026"
+        status="Tools built on the source-checked Pokedex"
+        note="The earlier versions of these tools filtered an editorial dataset with invented spawn windows, weather windows, rarity tiers, drop tables, buff recipes, and combat roles. That data was retired. The tools now read the reviewed Pokédex and the published guides, and they say plainly when a value is not published anywhere."
         showPolicyLink
       />
 
       <section className="tools-hub-section">
         <div className="tools-section-heading">
           <span>Core Tools</span>
-          <h2>Interactive Planners</h2>
+          <h2>Lookup and Planning</h2>
         </div>
 
         <div className="tools-feature-grid">
@@ -168,8 +171,8 @@ export default function ToolsPage() {
 
       <section className="tools-hub-section tools-support-section">
         <div className="tools-section-heading">
-          <span>Support Tool</span>
-          <h2>Lookup and Tracking</h2>
+          <span>Checklists</span>
+          <h2>Track Your Progress</h2>
         </div>
 
         <div className="tools-support-grid">
@@ -213,16 +216,16 @@ export default function ToolsPage() {
         </div>
         <div className="tools-workflow-grid">
           <div>
-            <strong>Planning a new area</strong>
-            <p>Start with Habitat Planner, then open the recommended recipe and spawn pages.</p>
+            <strong>Looking for a Pokemon</strong>
+            <p>Start with the Pokemon Tracker, filter by type or habitat, and open the entry.</p>
           </div>
           <div>
-            <strong>Preparing a hard fight</strong>
-            <p>Start with Team Builder, confirm the route habitat, then choose the recipe window.</p>
+            <strong>Heading somewhere new</strong>
+            <p>Start with the Habitat Planner to see which Pokemon are recorded there.</p>
           </div>
           <div>
-            <strong>Farming rare targets</strong>
-            <p>Start with Recipe Calculator, then verify the habitat and Pokemon spawn conditions.</p>
+            <strong>Working through a checklist</strong>
+            <p>Start with the Collection Checklist or the Crafting Checklist and tick items off.</p>
           </div>
         </div>
       </section>
@@ -235,15 +238,15 @@ export default function ToolsPage() {
         <div className="tools-workflow-grid">
           <div>
             <strong>Data basis</strong>
-            <p>Tool outputs are generated from site datasets and reviewed source-backed pages, not live official game APIs.</p>
+            <p>Tool outputs come from the reviewed Pokédex and the published guides on this site, not from live official game APIs.</p>
           </div>
           <div>
             <strong>Use limits</strong>
-            <p>Scores and drafts are editorial planning aids. They should not be treated as official rankings, final spawn rates, or balance data.</p>
+            <p>The Pokédex records which habitat a Pokémon uses. It does not record when it appears, how often, or what it drops.</p>
           </div>
           <div>
             <strong>Recheck trigger</strong>
-            <p>Recheck tools after official updates, new source pages, or database changes that affect routes, recipes, habitats, or team roles.</p>
+            <p>Recheck the tools after an official update or a source-checked guide is corrected.</p>
           </div>
         </div>
       </section>

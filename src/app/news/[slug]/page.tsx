@@ -1,8 +1,6 @@
 import { Metadata } from 'next'
 import newsData from '@/data/news.json'
 import guidesData from '@/data/guides.json'
-import pokemonData from '@/data/pokemon.json'
-import habitatsData from '@/data/habitats.json'
 import { ArticleJsonLd, BreadcrumbJsonLd } from '@/components/seo/JsonLd'
 import { canonicalUrl } from '@/lib/site'
 import { reviewDateIso } from '@/lib/dates'
@@ -10,7 +8,7 @@ import { cleanDescription, cleanTitle } from '@/lib/seoText'
 import { DataStatus } from '@/components/content/DataStatus'
 import { hasClearedMediaRights } from '@/lib/mediaRights'
 import { NewsEditorialCover } from '@/components/news/NewsEditorialCover'
-import { isIndexableDatabaseEntry, isIndexableGuide } from '@/lib/indexing'
+import { isIndexableGuide } from '@/lib/indexing'
 import { AdsterraSlot } from '@/components/ads/AdsterraSlot'
 
 const categoryLabels: Record<string, string> = {
@@ -84,12 +82,6 @@ export default async function NewsDetailPage({ params }: Props) {
   const date = publishedAt ? new Date(publishedAt).toLocaleDateString() : ''
   const guideSlugs = (news.related_guides || '').split(',').filter(Boolean)
   const relatedGuides = guidesData.filter((g) => guideSlugs.includes(g.slug) && isIndexableGuide(g))
-
-  const pokemonIds = (news.related_pokemon || '').split(',').filter(Boolean)
-  const relatedPokemon = pokemonData.filter((p) => pokemonIds.includes(p.id) && isIndexableDatabaseEntry(p))
-
-  const habitatIds = (news.related_habitats || '').split(',').filter(Boolean)
-  const relatedHabitats = habitatsData.filter((h) => habitatIds.includes(h.id) && isIndexableDatabaseEntry(h))
 
   const relatedNews = newsData.filter((n) => n.id !== news.id).slice(0, 3)
   const contentParagraphs = news.content.split('\n\n').filter(Boolean)
@@ -267,34 +259,6 @@ export default async function NewsDetailPage({ params }: Props) {
             {relatedGuides.map((g) => (
               <li key={g.id}>
                 <a href={`/guides/${g.slug}/`}>{g.title}</a>
-              </li>
-            ))}
-          </ul>
-
-          {relatedPokemon.length > 0 && (
-            <div>
-              <span className="panel-kicker">Field Notes</span>
-              <h2>Related Pokemon</h2>
-            </div>
-          )}
-          <ul>
-            {relatedPokemon.map((p) => (
-              <li key={p.id}>
-                <a href={`/wiki/pokemon/${p.id}/`}>{p.name}</a>
-              </li>
-            ))}
-          </ul>
-
-          {relatedHabitats.length > 0 && (
-            <div>
-              <span className="panel-kicker">Route Planning</span>
-              <h2>Related Habitats</h2>
-            </div>
-          )}
-          <ul>
-            {relatedHabitats.map((h) => (
-              <li key={h.id}>
-                <a href={`/wiki/habitat/${h.id}/`}>{h.name}</a>
               </li>
             ))}
           </ul>

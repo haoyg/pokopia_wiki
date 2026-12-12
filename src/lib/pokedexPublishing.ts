@@ -17,6 +17,11 @@ export type PokedexRecord = {
 
 export const pokedexRecords = pokedex.pokemon as PokedexRecord[]
 
+// The reviewed records keyed by slug, for pages that list Pokémon by slug.
+export const pokedexRecordsBySlug = new Map(
+  pokedexRecords.map((entry) => [entry.slug, entry]),
+)
+
 export function hasPokedexDetailEvidence(entry: VerifiedPokedexEntry) {
   return 'acquisition' in entry || 'variants' in entry
 }

@@ -1,55 +1,32 @@
 import { Metadata } from 'next'
-import habitatsData from '@/data/habitats.json'
+import { habitatRecords } from '@/lib/databaseRecords'
 import { canonicalUrl } from '@/lib/site'
 import { noIndexMetadata } from '@/lib/indexing'
 import { MediaReviewPlaceholder } from '@/components/media/MediaReviewPlaceholder'
 import { DataStatus } from '@/components/content/DataStatus'
 import { BreadcrumbJsonLd, ItemListJsonLd } from '@/components/seo/JsonLd'
 
-const habitatRouteGroups = [
-  {
-    title: 'First farming loop',
-    text: 'Use these areas when you need lower failure cost, clear resource goals, and simple spawn checks.',
-    ids: ['hab002', 'hab003', 'hab020'],
-  },
-  {
-    title: 'Weather practice',
-    text: 'Use these routes to learn how weather changes route timing before moving into hard areas.',
-    ids: ['hab004', 'hab005', 'hab008'],
-  },
-  {
-    title: 'High-risk farming',
-    text: 'Scout these habitats once your team, recipe timing, and retreat plan are already stable.',
-    ids: ['hab001', 'hab006', 'hab012'],
-  },
-]
-
-function shortText(text: string, length = 160) {
-  if (text.length <= length) return text
-  return `${text.slice(0, length).trim()}...`
-}
-
 export const metadata: Metadata = {
-  title: 'Habitat Maps and Route Notes',
-  description: 'Explore Pokopia habitats with unlock conditions, weather, difficulty, resource bonuses, spawn lists, and editorial route notes.',
+  title: 'Pokopia Habitat List',
+  description:
+    'Every habitat name used by the source-checked Pokopia Pokedex, with the Pokemon recorded for each one.',
   keywords: [
     'Pokopia habitats',
-    'Pokopia habitat map',
     'Pokopia habitat list',
+    'Pokopia habitat map',
     'Pokopia best habitat',
-    'Pokopia habitat route',
-    'Pokopia habitat difficulty',
-    'Pokopia unlock habitat',
   ],
   openGraph: {
-    title: 'Habitat Maps and Route Notes',
-    description: 'Explore Pokopia habitats with unlocks, weather, difficulty, resources, and spawns.',
+    title: 'Pokopia Habitat List',
+    description:
+      'Every habitat name used by the source-checked Pokopia Pokedex, with the Pokemon recorded for each one.',
     images: ['/og-image.svg'],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Habitat Maps and Route Notes',
-    description: 'Explore Pokopia habitats with unlocks, weather, difficulty, resources, and spawns.',
+    title: 'Pokopia Habitat List',
+    description:
+      'Every habitat name used by the source-checked Pokopia Pokedex, with the Pokemon recorded for each one.',
     images: ['/og-image.svg'],
   },
   alternates: {
@@ -59,17 +36,9 @@ export const metadata: Metadata = {
 }
 
 export default function HabitatPage() {
-  const difficultyCounts = habitatsData.reduce<Record<string, number>>((counts, habitat) => {
-    counts[habitat.difficulty] = (counts[habitat.difficulty] || 0) + 1
-    return counts
-  }, {})
-  const starterHabitats = habitatsData
-    .filter((habitat) => habitat.difficulty === 'easy')
-    .slice(0, 4)
-  const hardHabitats = habitatsData
-    .filter((habitat) => habitat.difficulty === 'hard')
-    .slice(0, 4)
-  const findHabitat = (id: string) => habitatsData.find((habitat) => habitat.id === id)
+  const habitats = [...habitatRecords].sort((a, b) => a.name.localeCompare(b.name))
+  const withPokemon = habitats.filter((habitat) => habitat.pokemon_slugs.length > 0)
+  const totalRecords = habitats.reduce((total, habitat) => total + habitat.pokemon_slugs.length, 0)
 
   return (
     <main className="page-shell">
@@ -80,144 +49,70 @@ export default function HabitatPage() {
         ]}
       />
       <ItemListJsonLd
-        name="Habitat Maps and Route Notes"
-        description="Explore Pokopia habitats by unlock condition, weather, difficulty, resource bonus, and spawn route."
+        name="Pokopia Habitat List"
+        description="Habitat names used by the source-checked Pokopia Pokedex, with the Pokemon recorded for each one."
         url="/wiki/habitat/"
-        items={habitatsData.map((habitat) => ({
+        items={habitats.map((habitat) => ({
           name: habitat.name,
           url: `/wiki/habitat/${habitat.id}/`,
         }))}
       />
       <section className="page-hero">
-        <h1>Habitat Maps and Route Notes</h1>
-        <p>Explore Pokopia habitats by unlock condition, weather, difficulty, resource bonus, and spawn route.</p>
+        <h1>Pokopia Habitat List</h1>
+        <p>
+          Every habitat name used by the source-checked Pokédex, with the Pokémon that are
+          recorded for it. Nothing on this page is an editorial difficulty rating, spawn
+          window, or route plan, because no source publishes those.
+        </p>
       </section>
 
       <DataStatus
-        status="Unverified editorial habitat data"
-        note="These habitat records are editorial planning data, not official or confirmed Pokopia locations. Credited promotional images identify their media sources only and do not depict or verify the named habitats or their gameplay claims."
-        updatedAt="July 21, 2026"
+        status="Community habitat names, source-checked Pokémon lists"
+        note="The habitat names come from the community Pokopia habitat index that the credited images belong to. The Pokémon lists come from the source-checked Pokédex. No source publishes spawn windows, weather windows, difficulty ratings, unlock conditions, or route notes for these habitats, so this index does not show any."
         showPolicyLink
       />
 
-      {/* Featured habitats strip */}
-      <section style={{ padding: 'var(--space-5) 0', background: 'var(--color-bg-alt)', borderBottom: '1px solid var(--color-border)' }}>
-        <div style={{ maxWidth: 1100, margin: '0 auto', padding: '0 var(--space-4)' }}>
-          <div style={{ marginBottom: 'var(--space-4)', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
-            <div>
-              <p style={{ color: 'var(--color-secondary)', fontWeight: 800, textTransform: 'uppercase', fontSize: 'var(--font-size-xs)', margin: 0 }}>Route Highlights</p>
-              <h2 style={{ margin: '4px 0 0', fontSize: 'var(--font-size-xl)', fontWeight: 900 }}>Featured Habitats</h2>
-            </div>
-          </div>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(200px, 1fr))', gap: 'var(--space-4)' }}>
-            {habitatsData.slice(0, 6).map((hab) => (
-              <a key={hab.id} href={`/wiki/habitat/${hab.id}/`} className="card" style={{ background: 'var(--color-bg-card)', borderRadius: 'var(--radius-lg)', overflow: 'hidden', textDecoration: 'none', boxShadow: 'var(--shadow-sm)', display: 'flex', flexDirection: 'column' }}>
-                <div style={{ height: 110, overflow: 'hidden', background: 'var(--color-bg-alt)' }}>
-                  <MediaReviewPlaceholder compact label={`${hab.name} media pending review`} />
-                </div>
-                <div style={{ padding: 'var(--space-2) var(--space-3)', flex: 1 }}>
-                  <div style={{ display: 'flex', alignItems: 'center', gap: 'var(--space-2)', marginBottom: '4px' }}>
-                    <span className={`badge ${hab.difficulty}`}>{hab.difficulty}</span>
-                    <span style={{ fontSize: 'var(--font-size-xs)', color: 'var(--color-text-muted)' }}>{hab.weather}</span>
-                  </div>
-                  <p style={{ margin: 0, fontWeight: 800, fontSize: 'var(--font-size-sm)', color: 'var(--color-text)' }}>{hab.name}</p>
-                  <p style={{ margin: '2px 0 0', fontSize: 'var(--font-size-xs)', color: 'var(--color-text-secondary)' }}>{hab.resource_bonus}</p>
-                </div>
-              </a>
-            ))}
-          </div>
-        </div>
-      </section>
-
       <section className="index-guide-panel">
         <div className="section-title-row">
           <div>
-            <span className="panel-kicker">Route Index</span>
-            <h2>Pick a Habitat by Risk and Reward</h2>
+            <span className="panel-kicker">Coverage</span>
+            <h2>What this index covers</h2>
           </div>
-          <a href="/tools/habitat-planner/">Open Habitat Planner</a>
+          <a href="/pokedex/">Open the Pokédex</a>
         </div>
         <div className="index-guide-grid">
           <div className="index-guide-card">
-            <strong>Starter-safe areas</strong>
-            <p>Use easy habitats for route learning, food checks, and low-cost farming before spending rare recipes.</p>
-            <div>
-              {starterHabitats.map((habitat) => (
-                <a key={habitat.id} href={`/wiki/habitat/${habitat.id}/`}>{habitat.name}</a>
-              ))}
-            </div>
+            <strong>Habitats</strong>
+            <p>{habitats.length} habitat names from the community habitat index.</p>
           </div>
           <div className="index-guide-card">
-            <strong>Hard route targets</strong>
-            <p>Hard habitats should be scouted first, then repeated only when your team, recipe, and weather plan are stable.</p>
-            <div>
-              {hardHabitats.map((habitat) => (
-                <a key={habitat.id} href={`/wiki/habitat/${habitat.id}/`}>{habitat.name}</a>
-              ))}
-            </div>
+            <strong>Matched to the Pokédex</strong>
+            <p>
+              {withPokemon.length} of them carry a Pokémon list from the source-checked
+              Pokédex.
+            </p>
           </div>
           <div className="index-guide-card">
-            <strong>Difficulty spread</strong>
-            <p>Use this spread to decide whether the next session should focus on progression, farming, or safer daily loops.</p>
-            <div>
-              {Object.entries(difficultyCounts).map(([difficulty, count]) => (
-                <span key={difficulty}>{difficulty}: {count}</span>
-              ))}
-            </div>
+            <strong>Pokémon records</strong>
+            <p>
+              {totalRecords} Pokémon records across those habitats, each linking to its
+              Pokédex page.
+            </p>
           </div>
-        </div>
-      </section>
-
-      <section className="index-guide-panel">
-        <div className="section-title-row">
-          <div>
-            <span className="panel-kicker">Route Planner</span>
-            <h2>Choose a Habitat for This Session</h2>
-          </div>
-          <a href="/guides/habitats-building/">Open habitat guide</a>
-        </div>
-        <div className="index-guide-grid">
-          {habitatRouteGroups.map((group) => (
-            <div key={group.title} className="index-guide-card">
-              <strong>{group.title}</strong>
-              <p>{group.text}</p>
-              <div>
-                {group.ids.map((id) => {
-                  const habitat = findHabitat(id)
-                  if (!habitat) return null
-                  return (
-                    <a key={id} href={`/wiki/habitat/${habitat.id}/`}>
-                      {habitat.name} · {habitat.difficulty}
-                    </a>
-                  )
-                })}
-              </div>
-            </div>
-          ))}
         </div>
       </section>
 
       <div className="pokemon-grid">
-        {habitatsData.map((h) => (
-          <a key={h.id} href={`/wiki/habitat/${h.id}/`} className="card">
+        {habitats.map((habitat) => (
+          <a key={habitat.id} href={`/wiki/habitat/${habitat.id}/`} className="card">
             <MediaReviewPlaceholder label="Habitat media pending review" />
-            <h3 className="index-card-title index-card-title-center">{h.name}</h3>
-            <p className="index-card-meta">{h.unlock_condition}</p>
-            <p className="index-card-submeta">{h.weather} · {h.resource_bonus}</p>
-            <p className="index-card-summary">{shortText(h.overview, 145)}</p>
-            <dl className="index-card-facts">
-              <div>
-                <dt>Build</dt>
-                <dd>{h.recommended_build}</dd>
-              </div>
-              <div>
-                <dt>Route</dt>
-                <dd>{h.farming_route && h.farming_route[1] ? shortText(h.farming_route[1], 72) : 'N/A'}</dd>
-              </div>
-            </dl>
-            <div className="index-card-badges index-card-badges-center">
-              <span className={`badge ${h.difficulty}`}>{h.difficulty}</span>
-            </div>
+            <h3 className="index-card-title index-card-title-center">{habitat.name}</h3>
+            <p className="index-card-submeta">
+              {habitat.pokemon_slugs.length > 0
+                ? `${habitat.pokemon_slugs.length} Pokémon in the verified Pokédex`
+                : 'No Pokédex record uses this name'}
+            </p>
+            <p className="index-card-summary">{habitat.description}</p>
           </a>
         ))}
       </div>

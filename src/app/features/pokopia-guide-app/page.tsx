@@ -23,7 +23,7 @@ const faqs = [
   },
   {
     question: 'Does Pokopia Cloud work on a phone?',
-    answer: 'Yes. The site is responsive and works on mobile browsers. The Spawn Tracker, Team Builder, Habitat Planner, and Recipe Calculator are all mobile-friendly — no install needed.',
+    answer: 'Yes. The site is responsive and works on mobile browsers. The Pokemon Tracker, Collection Checklist, Habitat Planner, and Crafting Checklist are all mobile-friendly — no install needed.',
   },
   {
     question: 'Is the information on Pokopia Cloud accurate?',
@@ -33,24 +33,24 @@ const faqs = [
 
 const keyFeatures = [
   {
-    title: 'Spawn Tracker',
-    description: 'Check spawn conditions, weather effects, and recommended habitats for every Pokemon. Work from the wiki database rather than guessing from forums.',
-    href: '/tools/',
+    title: 'Pokemon Tracker',
+    description: 'Search the 300 reviewed Pokemon records by name, type, specialty, and habitat, then open the entry for the one you want.',
+    href: '/tools/spawn-tracker/',
   },
   {
-    title: 'Team Builder',
-    description: 'Plan your Pokemon team with type coverage, rarity balance, and habitat synergy. Compare builds without scrolling through Reddit threads.',
-    href: '/tools/',
+    title: 'Collection Checklist',
+    description: 'Tick off the Pokemon you have befriended and see what is still missing. Your list stays in your own browser.',
+    href: '/tools/team-builder/',
   },
   {
     title: 'Habitat Planner',
-    description: 'Map out habitat routes, unlock conditions, and resource bonuses. Get structured recommendations instead of scattered Discord tips.',
-    href: '/tools/',
+    description: 'Pick a habitat to see the Pokemon the source-checked Pokedex records for it, or search a Pokemon to see where it is recorded.',
+    href: '/tools/habitat-planner/',
   },
   {
-    title: 'Recipe Calculator',
-    description: 'Find the best recipes by rarity, buff type, and effect duration. No need to search through guide comments to figure out what to craft.',
-    href: '/tools/',
+    title: 'Crafting Checklist',
+    description: 'Track the items you have made and open the checked guide for each one. No invented ingredient tables or buff effects.',
+    href: '/tools/recipe-calculator/',
   },
 ]
 
@@ -58,9 +58,9 @@ const relatedPages = [
   // /guides/beginner-route/ is quarantined (noindex), so this indexable page
   // points at the verified beginner guide instead.
   { name: 'Official Beginner Tips', url: '/official/official-beginner-tips/' },
-  { name: 'Pokemon Database', url: '/wiki/pokemon/' },
+  { name: 'Pokemon Database', url: '/pokedex/' },
   { name: 'Planning Tools', url: '/tools/' },
-  { name: 'Roommate Matchmaker', url: '/features/roommate-matchmaker/' },
+  { name: 'Verified Pokemon index', url: '/pokedex/' },
 ]
 
 export const metadata: Metadata = {
@@ -100,7 +100,7 @@ export default function PokopiaGuideAppPage() {
     <main className="topic-page page-shell">
       <ArticleJsonLd
         title="Pokopia Guide App – The Best Pokopia Wiki and Planning Tools"
-        description="Pokopia Cloud is a structured free guide app for Pokopia players. Browse the Pokemon database, habitat routes, recipes, and planning tools with no download required."
+        description="Pokopia Cloud is a structured free guide app for Pokopia players. Browse the Pokemon database, habitat records, source-backed crafting guides, and planning tools with no download required."
         url={pageUrl}
         publishedAt={reviewedAt}
         modifiedAt={reviewedAt}
@@ -122,10 +122,10 @@ export default function PokopiaGuideAppPage() {
         </div>
         <h1>The Pokopia Guide App — Your All-in-One Pokopia Wiki in the Browser</h1>
         <p>
-          Pokopia Cloud is a structured free guide app for Pokopia players. It brings together a Pokemon database, habitat routes, recipes, and planning tools in one place — no download, no install, no account. Open the browser and start using it.
+          Pokopia Cloud is a structured free guide app for Pokopia players. It brings together a Pokemon database, habitat records, source-backed crafting guides, and planning tools in one place — no download, no install, no account. Open the browser and start using it.
         </p>
         <div className="topic-hero-actions">
-          <a href="/wiki/pokemon/">Browse Pokemon database</a>
+          <a href="/pokedex/">Browse Pokemon database</a>
           <a href="/tools/">Open planning tools</a>
         </div>
       </header>
@@ -143,11 +143,11 @@ export default function PokopiaGuideAppPage() {
           Pokopia Cloud is built around a structured database that other fan communities lack. Instead of searching Reddit or Discord for a fragment of information, you browse organized pages:
         </p>
         <ul>
-          <li><strong>Pokemon database</strong> — types, rarities, habitats, favorite foods, spawn times, weather conditions, specialty skills, and drops.</li>
-          <li><strong>Habitat routes</strong> — unlock conditions, recommended builds, difficulty ratings, weather effects, and resource bonuses.</li>
-          <li><strong>Recipe database</strong> — ingredients, buffs, effect duration, rarity, and best-use recommendations.</li>
-          <li><strong>Planning tools</strong> — Spawn Tracker, Team Builder, Habitat Planner, Recipe Calculator.</li>
-          <li><strong>Guides</strong> — beginner routes, farming strategies, tier lists, and editorial explainers.</li>
+          <li><strong>Pokemon database</strong> — 300 reviewed Pokemon with their types, specialties, and the habitat each one is recorded in.</li>
+          <li><strong>Habitat records</strong> — every habitat name the Pokedex uses, with the Pokemon recorded for it.</li>
+          <li><strong>Crafting guides</strong> — source-checked guides for materials, crops, cooking, and each item, with the sources behind them.</li>
+          <li><strong>Planning tools</strong> — Pokemon Tracker, Collection Checklist, Habitat Planner, Crafting Checklist.</li>
+          <li><strong>Guides</strong> — source-backed guides for collecting, habitats, crafting, towns, updates, and DLC.</li>
         </ul>
       </section>
 
@@ -178,7 +178,7 @@ export default function PokopiaGuideAppPage() {
               <li>Information is buried in threads and comments</li>
               <li>No guaranteed search accuracy — top answer may be outdated</li>
               <li>New players ask the same questions repeatedly</li>
-              <li>No structured database for Pokemon, habitats, or recipes</li>
+              <li>No structured database for Pokemon or habitats</li>
               <li>Signal lost in noise — helpful tips disappear fast</li>
             </ul>
           </div>
@@ -205,7 +205,7 @@ export default function PokopiaGuideAppPage() {
           </article>
           <article className="topic-step-card">
             <strong>2. Use the search bar</strong>
-            <p>Search for any Pokemon, habitat, recipe, or guide topic. Results are structured pages, not comment threads.</p>
+            <p>Search for any Pokemon, habitat, or guide topic. Results are structured pages, not comment threads.</p>
           </article>
           <article className="topic-step-card">
             <strong>3. Start with the beginner guide</strong>
@@ -222,7 +222,7 @@ export default function PokopiaGuideAppPage() {
           Pokopia Cloud is built for mobile. Every page is responsive, and the planning tools are touch-friendly. Open the site on your phone, bookmark it, and use it the same way you would a downloaded app. There is no install step, no app store approval, and no update to manage.
         </p>
         <p>
-          The Spawn Tracker, Team Builder, Habitat Planner, and Recipe Calculator all work on smaller screens. You get structured data and planning tools without filling your phone storage.
+          The Pokemon Tracker, Collection Checklist, Habitat Planner, and Crafting Checklist all work on smaller screens. You get structured data and planning tools without filling your phone storage.
         </p>
       </section>
 
@@ -234,11 +234,11 @@ export default function PokopiaGuideAppPage() {
         </p>
         <ul>
           <li><strong>Search</strong> — live search queries the database directly.</li>
-          <li><strong>Planning tools</strong> — calculators and planners use current wiki data.</li>
+          <li><strong>Planning tools</strong> — the tracker and checklists read the reviewed Pokedex records.</li>
           <li><strong>Guide updates</strong> — editorial content is reviewed and updated regularly online.</li>
         </ul>
         <p>
-          Pages you have previously visited will load quickly, but for the most accurate Pokemon data, recipe results, and habitat information, a connection ensures you see the latest reviewed content.
+          Pages you have previously visited will load quickly, but for the most accurate Pokemon and habitat information, a connection ensures you see the latest reviewed content.
         </p>
       </section>
 
