@@ -173,6 +173,27 @@ export function habitatPokemonEntries(record: HabitatDetailRecord) {
   return record.pokemon
 }
 
+export interface HabitatRecordForPokemon {
+  habitat: HabitatDetailRecord
+  entry: HabitatPokemonEntry
+}
+
+// The Habitat Dex read the other way round: the habitats it records a
+// Pokémon in, with the rarity label and the time and weather window it
+// prints for that Pokémon in that habitat.
+const recordsForPokemon = new Map<string, HabitatRecordForPokemon[]>()
+for (const record of Object.values(habitatDetails)) {
+  for (const entry of record.pokemon) {
+    const list = recordsForPokemon.get(entry.slug) ?? []
+    list.push({ habitat: record, entry })
+    recordsForPokemon.set(entry.slug, list)
+  }
+}
+
+export function habitatRecordsForPokemon(slug: string): HabitatRecordForPokemon[] {
+  return recordsForPokemon.get(slug) ?? []
+}
+
 // The times and the weather a record gives. When the reference lists every
 // option for a Pokémon, it records no restriction, and the page says so
 // rather than printing a window that is not one.

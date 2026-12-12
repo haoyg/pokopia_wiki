@@ -84,6 +84,24 @@ const pokedexBySlug = new Map(verifiedPokedex.pokemon.map((item) => [item.slug, 
 const pokedexDetails = readJson('src/data/pokedex-details.json')
 const detailRecords = pokedexDetails.records || {}
 const habitatDetailRecords = habitatDetails.records || {}
+// The restricted times and weather the Habitat Dex prints for a Pokémon, so
+// that a search for a night or a rain Pokémon finds the record. A cell that
+// lists every option records no restriction and adds nothing here.
+const pokedexWindowKeywords = new Map()
+for (const habitat of Object.values(habitatDetailRecords)) {
+  for (const entry of habitat.pokemon || []) {
+    const words = []
+    if (entry.time && entry.time.length > 0 && entry.time.length < 4) {
+      words.push(...entry.time.map((value) => `${value} only`))
+    }
+    if (entry.weather && entry.weather.length > 0 && entry.weather.length < 3) {
+      words.push(...entry.weather.map((value) => `${value} only`))
+    }
+    if (!pokedexWindowKeywords.has(entry.slug)) pokedexWindowKeywords.set(entry.slug, new Set())
+    const set = pokedexWindowKeywords.get(entry.slug)
+    for (const word of words) set.add(word)
+  }
+}
 // A habitat is published when it carries its own source, review date and
 // the Pokémon the reference lists for it.
 const habitatGroupOrder = ['main', 'basin', 'dazzling', 'event']
@@ -318,6 +336,7 @@ const index = [
         detail.favorites,
         item.acquisition,
         item.variants?.map((variant) => `${variant.name} ${variant.specialties.join(' ')} ${variant.habitats.join(' ')}`).join(' '),
+        [...(pokedexWindowKeywords.get(item.slug) || [])],
       ].flat().filter(Boolean).join(' '),
     })
   }),

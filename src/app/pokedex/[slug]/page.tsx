@@ -12,7 +12,7 @@ import {
   pokedexDetailTitle,
   publishedPokedexDetails,
 } from '@/lib/pokedexPublishing'
-import { habitatSlugForName } from '@/lib/habitatPublishing'
+import { habitatRecordsForPokemon, habitatSlugForName, habitatWindowText } from '@/lib/habitatPublishing'
 import { AdsterraSlot } from '@/components/ads/AdsterraSlot'
 
 type PageProps = { params: Promise<{ slug: string }> }
@@ -73,6 +73,11 @@ export default async function PokedexDetailPage({ params }: PageProps) {
   const habitatLinks = [...new Set(habitatNames)]
     .map((name) => ({ name, slug: habitatSlugForName(name) }))
     .filter((entry): entry is { name: string; slug: string } => Boolean(entry.slug))
+
+  // What the Habitat Dex records for this Pokémon in each habitat: the
+  // rarity label it prints for that habitat and the times of day and
+  // weather it lists.
+  const habitatRecords = habitatRecordsForPokemon(pokemon.slug)
 
   const typeText = pokemon.types.join(' / ')
   const specialtyText = listOrFallback(pokemon.specialties, detail?.specialty)
@@ -180,6 +185,51 @@ export default async function PokedexDetailPage({ params }: PageProps) {
               the Pokémon recorded in each habitat. To find {pokemon.name} in the wild rather than in a record, start
               with <Link href="/guides/how-to-get-all-pokemon/">how to befriend every Pokémon</Link>.
             </p>
+          </section>
+
+          <section>
+            <h2>When {pokemon.name} appears</h2>
+            {habitatRecords.length > 0 ? (
+              <>
+                <p>
+                  The Habitat Dex records {pokemon.name} in {habitatRecords.length}{' '}
+                  {habitatRecords.length === 1 ? 'habitat' : 'habitats'}, and prints a rarity label
+                  and a time and weather window for each one. The rarity on this page is the
+                  Pokémon-level label, and a habitat can print a rarer label than the Pokémon
+                  carries overall.
+                </p>
+                <dl className="pokedex-detail-facts">
+                  {habitatRecords.map(({ habitat, entry }) => (
+                    <div key={habitat.slug}>
+                      <dt>
+                        <Link href={`/habitat/${habitat.slug}/`}>{habitat.name}</Link>
+                      </dt>
+                      <dd>
+                        {entry.rarity ? `${entry.rarity} rarity` : 'No rarity label recorded'} ·{' '}
+                        {habitatWindowText(entry)}
+                        {entry.locations.length > 0
+                          ? ` · Locations: ${entry.locations.join(', ')}`
+                          : ''}
+                      </dd>
+                    </div>
+                  ))}
+                </dl>
+                <p>
+                  A window is the restriction the reference prints, not a promise that the Pokémon
+                  appears then: no source publishes a spawn rate for it. The{' '}
+                  <Link href="/habitat/">habitat index</Link> lists every habitat with its own page,
+                  and the <Link href="/tools/habitat-planner/">habitat planner</Link> searches the same
+                  records.
+                </p>
+              </>
+            ) : (
+              <p>
+                The Habitat Dex does not record {pokemon.name} in any habitat, so no time or weather
+                window is published for it. The habitat list above is the one the Pokédex record gives,
+                and the <Link href="/habitat/">habitat index</Link> carries the habitats that the
+                Habitat Dex documents.
+              </p>
+            )}
           </section>
 
           <section>
