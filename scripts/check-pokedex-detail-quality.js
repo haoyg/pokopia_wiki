@@ -6,7 +6,17 @@ const outDir = path.join(root, 'out')
 const pokedex = JSON.parse(fs.readFileSync(path.join(root, 'src', 'data', 'pokedex-verified.json'), 'utf8'))
 const searchIndex = JSON.parse(fs.readFileSync(path.join(root, 'src', 'data', 'search-index.json'), 'utf8'))
 const sitemap = fs.readFileSync(path.join(outDir, 'sitemap.xml'), 'utf8')
-const published = pokedex.pokemon.filter((entry) => entry.acquisition || entry.variants?.length)
+const details = JSON.parse(fs.readFileSync(path.join(root, 'src', 'data', 'pokedex-details.json'), 'utf8'))
+const detailRecords = details.records || {}
+// A record can be published as a detail page when it carries its own
+// evidence: the per-Pokémon reading with a source and a review date, or the
+// reviewed acquisition and variant notes.
+const published = pokedex.pokemon.filter(
+  (entry) =>
+    (detailRecords[entry.slug] && detailRecords[entry.slug].record_url) ||
+    entry.acquisition ||
+    entry.variants?.length,
+)
 const failures = []
 const titles = new Map()
 const descriptions = new Map()
@@ -53,7 +63,17 @@ for (const pokemon of published) {
   if (!html.includes(`/images/pokedex/${pokemon.slug}.webp`)) failures.push(`${pokemon.slug}: local Pokédex image is missing`)
   if ((html.match(/rel="nofollow noopener noreferrer"/g) || []).length < 4) failures.push(`${pokemon.slug}: fewer than four reviewed source links`)
   if (!sitemap.includes(`<loc>${expectedUrl}</loc>`)) failures.push(`${pokemon.slug}: missing from sitemap`)
-  if (!searchIndex.some((entry) => entry.href === `/pokedex/${pokemon.slug}`)) failures.push(`${pokemon.slug}: missing from search index`)
+  const searchEntry = searchIndex.find((entry) => entry.href === `/pokedex/${pokemon.slug}`)
+  if (!searchEntry) failures.push(`${pokemon.slug}: missing from search index`)
+  else {
+    // The search result and the page have to describe the same record.
+    // The layout appends the site name to the document title.
+    const pageTitle = title.replace(/\s*\|\s*Pokopia Portal$/, '')
+    if (searchEntry.title !== pageTitle) failures.push(`${pokemon.slug}: search entry title does not match the page title`)
+    if (searchEntry.description !== description) {
+      failures.push(`${pokemon.slug}: search entry description does not match the page description`)
+    }
+  }
 
   if (titles.has(title)) failures.push(`${pokemon.slug}: duplicate title with ${titles.get(title)}`)
   else titles.set(title, pokemon.slug)

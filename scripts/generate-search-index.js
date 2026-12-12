@@ -4,6 +4,7 @@ const {
   isIndexableDatabaseEntry,
   isIndexableGuide,
 } = require('./lib/indexing')
+const { pokedexDetailDescription, pokedexDetailTitle } = require('./lib/pokedexDetails')
 const { reviewDateOnly } = require('./lib/dates')
 
 const root = path.join(__dirname, '..')
@@ -78,7 +79,14 @@ const pokedexTags = readJson('src/data/pokedex-tags.json')
 
 const habitatById = new Map(habitats.map((item) => [item.id, item]))
 const pokedexBySlug = new Map(verifiedPokedex.pokemon.map((item) => [item.slug, item]))
-const publishedPokedexDetails = verifiedPokedex.pokemon.filter((item) => item.acquisition || item.variants?.length)
+const pokedexDetails = readJson('src/data/pokedex-details.json')
+const detailRecords = pokedexDetails.records || {}
+// A record can be published as a detail page when it carries its own
+// evidence: the per-Pokémon reading with a source and a review date, or the
+// reviewed acquisition and variant notes.
+const publishedPokedexDetails = verifiedPokedex.pokemon.filter(
+  (item) => (detailRecords[item.slug] && detailRecords[item.slug].record_url) || item.acquisition || item.variants?.length,
+)
 const redirectedNewsSlugs = new Set([
   'pokemon-pokopia-multiplayer-gameshare-details',
   'pokemon-pokopia-switch-2-online-local-gameshare',
@@ -265,28 +273,37 @@ const quarantinedStaticHrefs = new Set([
 
 const index = [
   ...staticEntries.filter((item) => !quarantinedStaticHrefs.has(item.href)),
-  ...publishedPokedexDetails.map((item) => entry({
-    id: `verified-pokedex-${item.slug}`,
-    type: 'Pokemon',
-    title: `${item.name} in Pokopia — How to Get, Type & Specialty`,
-    href: `/pokedex/${item.slug}`,
-    description: item.acquisition
-      ? `How to get ${item.name} in Pokopia, with its Pokopia Pokédex number, type, specialty, acquisition method, and source notes.`
-      : `${item.name} in Pokopia: Pokédex number, type, specialty, habitat requirements, variants, and reviewed source notes.`,
-    meta: `Pokopia #${String(item.number).padStart(3, '0')} / National #${String(item.national_dex).padStart(4, '0')}`,
-    status: 'Source-checked Pokédex detail',
-    source: verifiedPokedex.sources.map((source) => source.name).join('; '),
-    updatedAt: verifiedPokedex.reviewed_at,
-    priority: 90,
-    keywords: [
-      item.name,
-      item.types,
-      item.specialties,
-      item.habitats,
-      item.acquisition,
-      item.variants?.map((variant) => `${variant.name} ${variant.specialties.join(' ')} ${variant.habitats.join(' ')}`).join(' '),
-    ].flat().filter(Boolean).join(' '),
-  })),
+  ...publishedPokedexDetails.map((item) => {
+    const detail = detailRecords[item.slug] || {}
+    const specialty = detail.specialty && detail.specialty.length ? detail.specialty : item.specialties
+    const habitats = detail.habitats && detail.habitats.length ? detail.habitats : item.habitats
+    return entry({
+      id: `verified-pokedex-${item.slug}`,
+      type: 'Pokemon',
+      title: pokedexDetailTitle(item),
+      href: `/pokedex/${item.slug}`,
+      description: pokedexDetailDescription(item, detail),
+      meta: `Pokopia #${String(item.number).padStart(3, '0')} / National #${String(item.national_dex).padStart(4, '0')}`,
+      status: 'Source-checked Pokédex detail',
+      source: [detail.record_url, ...verifiedPokedex.sources.map((source) => source.url)]
+        .filter(Boolean)
+        .join('; '),
+      updatedAt: detail.reviewed_at || verifiedPokedex.reviewed_at,
+      priority: 90,
+      keywords: [
+        item.name,
+        item.types,
+        specialty,
+        habitats,
+        detail.ideal_habitat,
+        detail.rarity,
+        detail.locations,
+        detail.favorites,
+        item.acquisition,
+        item.variants?.map((variant) => `${variant.name} ${variant.specialties.join(' ')} ${variant.habitats.join(' ')}`).join(' '),
+      ].flat().filter(Boolean).join(' '),
+    })
+  }),
   ...pokedexTags.groups
     .filter((group) => group.count >= pokedexTags.min_tag_group_size)
     .map((group) => entry({

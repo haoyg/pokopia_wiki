@@ -5,7 +5,13 @@ import imageManifest from '@/data/pokedex-image-manifest.json'
 import pokedex from '@/data/pokedex-verified.json'
 import { BreadcrumbJsonLd, WikiPageJsonLd } from '@/components/seo/JsonLd'
 import { canonicalUrl } from '@/lib/site'
-import { publishedPokedexDetails } from '@/lib/pokedexPublishing'
+import {
+  pokedexDetailDescription,
+  pokedexDetailFor,
+  pokedexDetailSources,
+  pokedexDetailTitle,
+  publishedPokedexDetails,
+} from '@/lib/pokedexPublishing'
 import { AdsterraSlot } from '@/components/ads/AdsterraSlot'
 
 type PageProps = { params: Promise<{ slug: string }> }
@@ -21,21 +27,32 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const pokemon = publishedPokedexDetails.find((entry) => entry.slug === slug)
   if (!pokemon) return { robots: { index: false, follow: false } }
 
-  const description = 'acquisition' in pokemon
-    ? `How to get ${pokemon.name} in Pokopia, with its Pokopia Pokédex number, type, specialty, acquisition method, and source notes.`
-    : `${pokemon.name} in Pokopia: Pokédex number, type, specialty, habitat requirements, variants, and reviewed source notes.`
+  const description = pokedexDetailDescription(pokemon, pokedexDetailFor(slug))
+  const title = pokedexDetailTitle(pokemon)
 
   return {
-    title: `${pokemon.name} in Pokopia — How to Get, Type & Specialty`,
+    title,
     description,
     alternates: { canonical: canonicalUrl(`/pokedex/${pokemon.slug}`) },
     openGraph: {
-      title: `${pokemon.name} in Pokopia`,
+      title,
       description,
       type: 'article',
       images: [`/images/pokedex/${pokemon.slug}.webp`],
     },
+    twitter: {
+      card: 'summary_large_image',
+      title,
+      description,
+      images: [`/images/pokedex/${pokemon.slug}.webp`],
+    },
   }
+}
+
+function listOrFallback(values: string[] | undefined, fallback: string[] | undefined) {
+  if (values && values.length > 0) return values.join(', ')
+  if (fallback && fallback.length > 0) return fallback.join(', ')
+  return 'Not recorded'
 }
 
 export default async function PokedexDetailPage({ params }: PageProps) {
@@ -44,37 +61,50 @@ export default async function PokedexDetailPage({ params }: PageProps) {
   if (detailIndex < 0) notFound()
 
   const pokemon = publishedPokedexDetails[detailIndex]
+  const detail = pokedexDetailFor(pokemon.slug)
   const image = imageBySlug.get(pokemon.slug)
   const previous = publishedPokedexDetails[detailIndex - 1]
   const next = publishedPokedexDetails[detailIndex + 1]
+
   const typeText = pokemon.types.join(' / ')
-  const specialtyText = pokemon.specialties.length > 0 ? pokemon.specialties.join(', ') : 'No specialty listed'
-  const habitatText = pokemon.habitats.length > 0 ? pokemon.habitats.join('; ') : 'No habitat requirement'
-  const description = 'acquisition' in pokemon
-    ? `${pokemon.name} is Pokopia Pokédex #${String(pokemon.number).padStart(3, '0')}. This reviewed record documents its ${typeText} typing, ${specialtyText.toLocaleLowerCase()} specialty status, and confirmed acquisition route.`
-    : `${pokemon.name} is Pokopia Pokédex #${String(pokemon.number).padStart(3, '0')}. This reviewed record documents its ${typeText} typing, ${specialtyText.toLocaleLowerCase()} specialty status, habitat requirements, and named variants.`
+  const specialtyText = listOrFallback(pokemon.specialties, detail?.specialty)
+  const habitatText = listOrFallback(pokemon.habitats, detail?.habitats)
+  const locationText = listOrFallback(detail?.locations ?? [], undefined)
+  const favoriteText = listOrFallback(detail?.favorites ?? [], undefined)
+  const conflicts = detail?.field_conflicts ?? {}
+  const classification = detail?.classification ?? 'Not recorded'
+  const rarity = detail?.rarity ?? 'Not recorded'
+  const idealHabitat = detail?.ideal_habitat ?? 'Not recorded'
+  const underwater = detail?.go_underwater ?? 'Not recorded'
+  const reviewedAt = detail?.reviewed_at ?? pokedex.reviewed_at
+
+  const summary = `${pokemon.name} is Pokopia Pokédex #${String(pokemon.number).padStart(3, '0')}. The community Pokédex records ${pokemon.name} as ${typeText} with the ${specialtyText.toLowerCase()} specialty and a ${classification} classification.`
 
   return (
     <main className="pokedex-detail-page">
       <WikiPageJsonLd
         name={`${pokemon.name} in Pokopia`}
-        description={description}
+        description={summary}
         url={`/pokedex/${pokemon.slug}/`}
         pageType="Pokemon"
         image={image?.image_url}
-        dateModified={pokedex.reviewed_at}
+        dateModified={reviewedAt}
         properties={[
           { name: 'Pokopia Pokédex number', value: String(pokemon.number) },
           { name: 'National Pokédex number', value: String(pokemon.national_dex) },
           { name: 'Type', value: typeText },
           { name: 'Specialty', value: specialtyText },
+          { name: 'Rarity', value: rarity },
+          { name: 'Classification', value: classification },
         ]}
       />
-      <BreadcrumbJsonLd items={[
-        { name: 'Home', url: '/' },
-        { name: 'Pokopia Pokédex', url: '/pokedex/' },
-        { name: pokemon.name, url: `/pokedex/${pokemon.slug}/` },
-      ]} />
+      <BreadcrumbJsonLd
+        items={[
+          { name: 'Home', url: '/' },
+          { name: 'Pokopia Pokédex', url: '/pokedex/' },
+          { name: pokemon.name, url: `/pokedex/${pokemon.slug}/` },
+        ]}
+      />
 
       <nav className="pokedex-detail-breadcrumb" aria-label="Breadcrumb">
         <Link href="/pokedex/">Pokopia Pokédex</Link>
@@ -87,9 +117,9 @@ export default async function PokedexDetailPage({ params }: PageProps) {
           {image ? <img src={image.image_url} alt={image.image_alt} width={image.width} height={image.height} /> : null}
         </div>
         <div>
-          <span className="hero-kicker">Verified Pokopia record</span>
+          <span className="hero-kicker">Reviewed Pokopia record</span>
           <h1>{pokemon.name} in Pokopia</h1>
-          <p>{description}</p>
+          <p>{summary}</p>
           <div className="pokedex-detail-numbers">
             <span>Pokopia #{String(pokemon.number).padStart(3, '0')}</span>
             <span>National #{String(pokemon.national_dex).padStart(4, '0')}</span>
@@ -100,23 +130,59 @@ export default async function PokedexDetailPage({ params }: PageProps) {
       <div className="pokedex-detail-layout">
         <article className="pokedex-detail-content">
           <section>
-            <h2>{'acquisition' in pokemon ? `How to get ${pokemon.name}` : `${pokemon.name} habitat requirements`}</h2>
-            <p>{'acquisition' in pokemon ? pokemon.acquisition : habitatText}</p>
+            <h2>{pokemon.name} in the Pokopia Pokédex</h2>
             <p>
-              This entry separates acquisition instructions from ordinary habitat arrivals. It only publishes the
-              condition recorded by the reviewed references and does not add an unverified spawn window, food preference,
-              weather rule, or encounter rate.
+              {pokemon.name} is Pokopia Pokédex #{String(pokemon.number).padStart(3, '0')} and National
+              Pokédex #{String(pokemon.national_dex).padStart(4, '0')}. The community Pokédex records it as{' '}
+              {typeText} typing with the {specialtyText.toLowerCase()} specialty, and gives it the{' '}
+              {classification} classification. It stands {detail?.height ?? 'an unrecorded height'} tall and weighs{' '}
+              {detail?.weight ?? 'an unrecorded weight'}. The rarity label on the record is {rarity.toLowerCase()}.
+            </p>
+            <p>
+              Every field on this page was read from the Pokédex page for {pokemon.name} on {reviewedAt}. The
+              record is community-confirmed: no official Nintendo page publishes a per-Pokémon Pokopia record, so
+              the values here are what the community reference states, not an official game database.
             </p>
           </section>
 
           <section>
-            <h2>Type and specialty</h2>
-            <dl className="pokedex-detail-facts">
-              <div><dt>Type</dt><dd>{typeText}</dd></div>
-              <div><dt>Specialty</dt><dd>{specialtyText}</dd></div>
-              <div><dt>Habitat</dt><dd>{habitatText}</dd></div>
-            </dl>
+            <h2>Where {pokemon.name} appears</h2>
+            <p>
+              {pokemon.name} is recorded in the {habitatText.toLowerCase()} habitats. On the map, the same record
+              places {pokemon.name} in {locationText.toLowerCase()}. The habitat field is the habitat the reference
+              lists for the Pokémon; the location field is the area of the world it is found in. A habitat is
+              something you build, and a location is somewhere you travel to, so the two answer different questions.
+            </p>
+            <p>
+              The <Link href="/guides/habitats-building/">habitats guide</Link> covers how the habitats are built
+              and what the game asks for, and the <Link href="/tools/habitat-planner/">habitat planner</Link> looks up
+              the Pokémon recorded in each habitat. To find {pokemon.name} in the wild rather than in a record, start
+              with <Link href="/guides/how-to-get-all-pokemon/">how to befriend every Pokémon</Link>.
+            </p>
           </section>
+
+          <section>
+            <h2>{pokemon.name} gifts and specialty</h2>
+            <p>
+              The reference records the following favourite categories for {pokemon.name}: {favoriteText}. It also
+              names {idealHabitat} as the ideal habitat for the Pokémon, and records whether the Pokémon can go
+              underwater: {underwater.toLowerCase()}. The specialty decides which kind of help {pokemon.name}
+              gives around town, and the <Link href="/guides/daily-activities-guide/">daily activities guide</Link>{' '}
+              covers where that help is used.
+            </p>
+          </section>
+
+          {'acquisition' in pokemon ? (
+            <section>
+              <h2>How to get {pokemon.name}</h2>
+              <p>{pokemon.acquisition}</p>
+              <p>
+                This entry separates acquisition instructions from ordinary habitat arrivals. It only publishes the
+                condition recorded by the reviewed references and does not add an unverified spawn window, food
+                preference, weather rule, or encounter rate.
+              </p>
+            </section>
+          ) : null}
 
           {'variants' in pokemon && pokemon.variants ? (
             <section>
@@ -141,17 +207,65 @@ export default async function PokedexDetailPage({ params }: PageProps) {
           ) : null}
 
           <section>
+            <h2>What the sources do not say</h2>
+            <p>
+              No source publishes spawn rates, evolution requirements, drop tables or a wild-appearance percentage
+              for {pokemon.name} in Pokopia. The rarity on this page is the label the community reference gives the
+              record, not a chance of finding it, and the habitat list is where the Pokémon is recorded rather than a
+              guarantee that it appears on any particular day. The{' '}
+              <Link href="/guides/shiny-hunting/">shiny hunting guide</Link> covers what the game actually calls a
+              rare variant, and the <Link href="/tools/spawn-tracker/">Pokémon tracker</Link> searches the same
+              reviewed roster this page is built from.
+            </p>
+          </section>
+
+          {Object.keys(conflicts).length > 0 ? (
+            <section className="pokedex-detail-review-note">
+              <h2>Where the sources disagree</h2>
+              <p>
+                The reviewed Pokédex and the community Pokédex page do not always describe {pokemon.name} in
+                the same words. Both readings are given here rather than one being dropped.
+              </p>
+              <dl className="pokedex-detail-facts">
+                {Object.entries(conflicts).map(([field, conflict]) => (
+                  <div key={field}>
+                    <dt>{field}</dt>
+                    <dd>
+                      Reviewed Pokédex: {conflict.reviewed?.length ? conflict.reviewed.join(', ') : 'no value recorded'}.
+                      <br />
+                      Community Pokédex page: {conflict.read?.length ? conflict.read.join(', ') : 'no value recorded'}.
+                    </dd>
+                  </div>
+                ))}
+              </dl>
+            </section>
+          ) : null}
+
+          <section>
             <h2>Sources and verification</h2>
             <p>
-              This record was reviewed on {pokedex.reviewed_at}. The listed fields were cross-checked against the
-              community references below. They are independent references, not official Nintendo or Pokémon databases.
+              This record was read on {reviewedAt}. The fields above come from the community Pokédex page for{' '}
+              {pokemon.name}; the roster fields behind them were reviewed against the references below. They are
+              independent community references, not official Nintendo or Pokémon databases.
             </p>
             <ul>
-              {pokedex.sources.map((source) => (
-                <li key={source.id}><a href={source.url} rel="nofollow noopener noreferrer">{source.name}</a></li>
+              {detail?.record_url ? (
+                <li>
+                  <a href={detail.record_url} rel="nofollow noopener noreferrer">
+                    Serebii — Pokémon Pokopia Pokédex: {pokemon.name}
+                  </a>
+                </li>
+              ) : null}
+              {pokedexDetailSources.map((source) => (
+                <li key={source.id}>
+                  <a href={source.url} rel="nofollow noopener noreferrer">{source.name}</a>
+                </li>
               ))}
             </ul>
-            <p><Link href="/source-policy/">Read the source policy</Link> or <Link href="/corrections/">report a correction</Link>.</p>
+            <p>
+              <Link href="/source-policy/">Read the source policy</Link> or{' '}
+              <Link href="/corrections/">report a correction</Link>.
+            </p>
           </section>
         <AdsterraSlot format="banner" />
         </article>
@@ -161,6 +275,8 @@ export default async function PokedexDetailPage({ params }: PageProps) {
           {previous ? <Link href={`/pokedex/${previous.slug}/`}>← {previous.name}</Link> : null}
           {next ? <Link href={`/pokedex/${next.slug}/`}>{next.name} →</Link> : null}
           <Link href={`/pokedex/#${pokemon.slug}`}>View in the complete Pokédex</Link>
+          <Link href="/tools/habitat-planner/">Look up habitats</Link>
+          <Link href="/tools/team-builder/">Track your collection</Link>
         </aside>
       </div>
     </main>

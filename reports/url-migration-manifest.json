@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T13:37:16.167Z",
+  "generatedAt": "2026-12-12T16:29:47.722Z",
   "policy": "Do not issue a 301 without an evidence-backed equivalent. Use 410 only after manual review confirms no replacement.",
   "urls": [
     {
