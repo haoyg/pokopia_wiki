@@ -21,7 +21,10 @@
     "deploy": "npm run build && wrangler pages deploy out --project-name pokopiacloud --branch main && npm run notify:bing",
     "preview": "npm run dev",
     "notify:bing": "node scripts/indexnow.js --notify",
-    "notify:bing:removed": "node scripts/indexnow.js --removed"
+    "notify:bing:removed": "node scripts/indexnow.js --removed",
+    "gsc:performance": "node scripts/gsc-report.js --performance",
+    "gsc:inspection": "node scripts/gsc-report.js --inspection",
+    "gsc:sitemaps": "node scripts/gsc-report.js --sitemaps"
   },
   "dependencies": {
     "next": "^15.0.0",

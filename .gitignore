@@ -6,3 +6,6 @@ out/
 .env.production
 *.log
 .DS_Store
+
+# Search Console service account key (never commit)
+.gsc/

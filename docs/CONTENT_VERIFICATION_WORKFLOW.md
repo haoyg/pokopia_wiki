@@ -426,6 +426,30 @@ in `config/adsense-account-readiness.json` says the account is ready.
 
 ## Search Console dependency
 
+### Reading it without the screens
+
+`scripts/gsc-report.js` reads the Search Console data over the API, so the
+numbers do not have to be read off the screens by hand and the page-indexing
+report can be joined to the URL manifest.
+
+```text
+node scripts/gsc-report.js --sitemaps
+node scripts/gsc-report.js --performance --days=28
+node scripts/gsc-report.js --inspection --urls=reports/inspection-urls.txt
+```
+
+It needs a Google Cloud service account whose email has been added as a user
+on the `pokopia.cloud` Search Console property. The key file is read from
+`GSC_KEY_FILE`, or from `.gsc/service-account.json`; the `.gsc/` directory is
+in `.gitignore` and the key is never committed. The script signs its own
+request with the RSA key from that file and needs no other dependency.
+
+The URL list for the inspection run is written by the release scripts into
+`reports/inspection-urls.txt`, so the check covers the pages the batch added
+rather than the whole site.
+
+### Reading it by hand
+
 Grant the operating Google account access to the `pokopia.cloud` Search Console property. Export Page indexing counts and examples for:
 
 - Crawled - currently not indexed
