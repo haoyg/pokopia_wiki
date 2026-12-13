@@ -19,7 +19,7 @@ The site was not suffering from a keyword problem. It was suffering from an
 
 | Symptom | Real cause | Fix now in place |
 | --- | --- | --- |
-| Pages exist but never rank | 107 of 147 guides were quarantined (`noindex`, planning drafts, or near-verbatim copies). Google sees a large site with almost nothing indexable. | Fail-closed gate (`src/lib/indexing.ts`) + the release scripts. 81 guides are indexable now, and no near-verbatim copy is left in the set. |
+| Pages exist but never rank | 107 of 147 guides were quarantined (`noindex`, planning drafts, or near-verbatim copies). Google sees a large site with almost nothing indexable. | Fail-closed gate (`src/lib/indexing.ts`) + the release scripts. 301 guides are indexable now, and no near-verbatim copy is left in the set. |
 | Search console shows the right pages but no impressions | Titles and descriptions were missing or duplicated, and several pages targeted the same query (`pokopia` was used as a `seo_keyword` by more than one page), so Google picked one and dropped the rest. | One long-tail query per page, enforced by the cannibalization check. |
 | "Related" recommendations were empty or wrong | The internal link graph was built on `pkm###` records that are quarantined, so indexable pages linked to pages that cannot be indexed. | Indexable guides link the verified Pokédex (`related_pokedex`) and sibling guides that share a source URL. |
 | Crawlers wasted budget | The sitemap and the exported HTML disagreed about what was indexable. | The sitemap is generated from the same gate as the pages, and `check:postbuild` fails on any mismatch. |
@@ -174,6 +174,8 @@ publisher policy checks. A page is not released until all of them pass.
 | `updated_at`, `verified_at` | `YYYY-MM-DD`, calendar day, never in the future. | Review dates and sitemap `lastmod`. |
 | `related_pokedex[]` | 2+ verified Pokédex slugs. | The only Pokémon links an indexable page may use. |
 | `related_pokemon` | Leave empty on indexable pages (`pkm###` is quarantined). | A quarantined link fails the boundary gate. |
+| `related_habitat_slugs[]` | Habitat slugs from `src/data/habitat-details.json`. | The guide links the habitat page it discusses, and the habitat page links the guide back. |
+| `material_slug`, `material_name` | The material the guide covers, on the material guides only. | Lets the habitat pages link the guide for a build requirement by name. |
 
 ---
 
@@ -199,9 +201,8 @@ the date into the past - fix the record.
 
 ## 5. What to work on next, and in what order
 
-`npm run audit:content` writes `reports/content-inventory.json` (357 URLs: 275
-habitat pages and 82 guides, all indexable) and
-`reports/url-migration-manifest.json`.
+`npm run audit:content` writes `reports/content-inventory.json` (576 URLs, all
+indexable) and `reports/url-migration-manifest.json`.
 
 1. **Finish the indexable set first.** No near-verbatim copy is left in the
    set: every one has been rewritten from a fetched source or retired with a
@@ -215,7 +216,11 @@ habitat pages and 82 guides, all indexable) and
    records, each with its own source, review date and verification status.
    The Pokédex records are split across the four lists the game keeps, so
    read section 5a before publishing one.
-3. **One cluster at a time.** A cluster is a hub page plus its member pages
+3. **The material family is published.** 219 material guides answer "where do
+   I get X" for the things a habitat is built from, each linked to the
+   habitat page that asks for it, and each habitat page links the material
+   guides it names. See section 5b before adding one.
+4. **One cluster at a time.** A cluster is a hub page plus its member pages
    (for example the type and specialty tags under `/tags/`). Members link up
    to the hub, the hub links down to the members, and the member pages link to
    each other through the shared source rule.
@@ -273,6 +278,52 @@ The rules that follow from this:
    `src/lib/pokedexPublishing.ts` are twins. The search index entry and the
    rendered page have to say the same thing, and the gate compares them
    exactly, so a change to one has to be made in the other.
+
+---
+
+## 5b. The habitat material guides
+
+The site has a page per Pokémon and a page per habitat, but the things a
+habitat is built from had no pages of their own. The habitat pages list
+their build requirements by name, and only a handful of materials had a
+guide. The rest — 219 of them — were named across 275 habitat pages with
+nowhere to send the reader.
+
+The material list gives the route for each one, and the route is what makes
+the page worth writing: it is concrete and it differs from material to
+material.
+
+| The route the source prints | What the guide says |
+| --- | --- |
+| "Dig glowing ground with Dowsing Machine in Rocky Ridges" | dig the glowing spots in the ground with the Dowsing Machine in Rocky Ridges |
+| "Duplicate with 3D Printer at Pokémon Center" | duplicate it with the 3D Printer in a Pokémon Center |
+| "Random trade with Vespiquen" | trade with a Vespiquen, which hands over a random item |
+| "Appraise a Large Lost Item" | appraise large lost items until one of them identifies as the item |
+| "Purchase from Shop (Bleak Beach Town Lv.2)" | buy it from the Bleak Beach Town shop once that town reaches level 2 |
+
+The rules that follow from this:
+
+1. A material with no recorded route is not published. The source list has
+   346 materials; 55 of those pages no longer exist and 71 of the remaining
+   pages record no way to obtain the item. Neither group is published, and
+   neither is filled in from memory.
+2. The body is written in the site's own words. The source line is quoted in
+   `confirmed_context` and not copied into the body, because the provenance
+   gate fails the build when a published guide copies a third-party page.
+3. No source gives a drop rate, so the page gives none. The material list
+   carries no rarity label for the item either, so the page says that rather
+   than borrowing the rarity of the Pokémon that live in the habitat.
+4. The page names the habitat it belongs to and the Pokémon that habitat
+   records, and every Pokémon it names is linked through `related_pokedex`.
+   The habitat is linked back through `related_habitat_slugs`, and the
+   habitat pages link the material guides through `src/lib/materialGuides.ts`.
+   The two directions keep each other from becoming orphans.
+5. A material that already has a guide keeps that guide. The release script
+   skips it rather than publishing a second page for the same question,
+   because two pages for one question cannibalize each other.
+6. These pages are community-confirmed, like every other material page on
+   the site. Nintendo publishes no per-item table for Pokémon Pokopia, and
+   the label on the page says so.
 
 ---
 

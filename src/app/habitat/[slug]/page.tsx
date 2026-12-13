@@ -13,6 +13,7 @@ import {
   publishedHabitatDetails,
 } from '@/lib/habitatPublishing'
 import { pokedexHrefForSpeciesName } from '@/lib/pokedexPublishing'
+import { materialGuideFor } from '@/lib/materialGuides'
 import { AdsterraSlot } from '@/components/ads/AdsterraSlot'
 
 type PageProps = { params: Promise<{ slug: string }> }
@@ -146,11 +147,22 @@ export default async function HabitatDetailPage({ params }: PageProps) {
                   : 'No item is named for this habitat, so no build recipe can be given from the reference.'}
             </p>
             <ul>
-              {habitat.requirements.map((requirement) => (
-                <li key={requirement.item}>
-                  <strong>{requirement.quantity}</strong> × {requirement.item}
-                </li>
-              ))}
+              {habitat.requirements.map((requirement) => {
+                // A requirement that has a material guide links to it, so a
+                // reader who is short of one item can read how to get it
+                // without going back to search.
+                const guideSlug = materialGuideFor(requirement.item)
+                return (
+                  <li key={requirement.item}>
+                    <strong>{requirement.quantity}</strong> ×{' '}
+                    {guideSlug ? (
+                      <Link href={`/guides/${guideSlug}/`}>{requirement.item}</Link>
+                    ) : (
+                      requirement.item
+                    )}
+                  </li>
+                )
+              })}
             </ul>
             <p>
               The <Link href="/guides/habitats-building/">habitats guide</Link> covers how a habitat is

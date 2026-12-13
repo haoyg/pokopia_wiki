@@ -428,6 +428,61 @@ source.
 
 ---
 
+## Packet J - Publish the habitat material guides
+
+The site had a page per Pokémon and a page per habitat, but nothing for the
+things a habitat is built from. The habitat pages list their build
+requirements, and the guides answered "how do I get copper ore" for a
+handful of materials. This packet publishes the rest of the material
+family.
+
+```text
+You are working in the pokopia_wiki repository (Next.js static export on
+Cloudflare Pages). Read docs/SEO_PLAYBOOK.md, section 5b, and
+docs/CONTENT_VERIFICATION_WORKFLOW.md first.
+
+Task: publish a guide for every material the game asks for and the
+material list gives a route to.
+
+Steps:
+1. node scripts/fetch-habitat-materials.js - reads the Pokopia Guide
+   material pages into scraped_data/habitat_materials_pokopiaguide.json.
+   Each record keeps the route lines, the habitats that need the material
+   and the quantity each of them asks for. A page that no longer exists is
+   recorded as missing rather than dropped.
+2. node scripts/release-material-guides.js --tranche=all - writes the
+   guides into src/data/guides.json. Add --dry-run to see what it would
+   publish. The default tranche publishes only the materials whose habitat
+   records a rare Pokémon; --tranche=all publishes every material with a
+   route.
+3. npm run build. The editorial audit is advisory:
+   node scripts/check-guide-editorial.js --strict --min=high.
+
+Rules:
+- A material with no recorded way to obtain it is not published. Neither is
+  a material whose page no longer exists. Never fill a route in from memory.
+- The route is written in the site's own words. The source line is quoted in
+  `confirmed_context`, not copied into the body, because the provenance
+  gate fails the build when a published guide copies a third-party page.
+- No source gives a drop rate, so the page gives none. The material list
+  carries no rarity label for the item, and the page says so rather than
+  borrowing the rarity of the Pokémon that live in the habitat.
+- The habitat and the Pokémon are named because they are in the reading, and
+  every Pokémon named in the body is linked through `related_pokedex`.
+- The guide points back at the habitat pages through
+  `related_habitat_slugs`, and the habitat pages link the material guides
+  through `src/lib/materialGuides.ts`. Keep both directions.
+- A material that already has a guide is skipped rather than duplicated.
+```
+
+**Definition of done:** every material with a route has a guide in
+`out/sitemap.xml`, each guide links the habitat it belongs to and the
+Pokémon that habitat records, each habitat page links the material guides
+it names, the build is green, and no guide carries a rate the source does
+not publish.
+
+---
+
 ## Packet H - Deploy and notify
 
 ```text

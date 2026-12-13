@@ -14,6 +14,7 @@ import { hasClearedMediaRights } from '@/lib/mediaRights'
 import { guideImage } from '@/lib/localImages'
 import { guideVerification } from '@/lib/guideVerification'
 import { pokedexEntryHref } from '@/lib/pokedexPublishing'
+import { habitatDetailFor } from '@/lib/habitatPublishing'
 import { AdsterraSlot } from '@/components/ads/AdsterraSlot'
 
 interface Props {
@@ -135,6 +136,14 @@ export default async function GuideDetailPage({ params }: Props) {
   const relatedPokedex = (enrichedGuide.related_pokedex || [])
     .map((slug) => pokedexBySlug.get(slug))
     .filter((entry): entry is (typeof verifiedPokedex.pokemon)[number] => Boolean(entry))
+
+  // A guide can point at the habitat pages it discusses. The slugs are read
+  // from the Habitat Dex records, so a link always lands on a page that
+  // exists, and a slug that names no habitat is dropped rather than rendered
+  // as a dead link.
+  const relatedHabitats = ((enrichedGuide.related_habitat_slugs || []) as string[])
+    .map((slug) => habitatDetailFor(slug))
+    .filter((entry): entry is NonNullable<typeof entry> => Boolean(entry))
 
   // Sibling guides that rest on the same official pages are the most useful
   // next click on a guide page.
@@ -384,6 +393,26 @@ export default async function GuideDetailPage({ params }: Props) {
                       <span style={{ fontSize: 'var(--font-size-xs)', color: 'var(--color-secondary)', fontWeight: 800, textTransform: 'uppercase' }}>Guide</span>
                       <strong>{entry.title}</strong>
                       <p>{entry.answer}</p>
+                    </div>
+                  </a>
+                ))}
+              </div>
+            </>
+          )}
+          {guideIsIndexable && relatedHabitats.length > 0 && (
+            <>
+              <h3 className="related-content-subhead">Habitats this guide covers</h3>
+              <div className="related-content-grid">
+                {relatedHabitats.map((habitat) => (
+                  <a
+                    key={habitat.slug}
+                    href={`/habitat/${habitat.slug}/`}
+                    className="related-content-card related-content-card--text"
+                  >
+                    <div>
+                      <span style={{ fontSize: 'var(--font-size-xs)', color: 'var(--color-secondary)', fontWeight: 800, textTransform: 'uppercase' }}>Habitat</span>
+                      <strong>{habitat.name}</strong>
+                      <p>{habitat.requirements.map((requirement) => `${requirement.item} x${requirement.quantity}`).join(', ')}</p>
                     </div>
                   </a>
                 ))}

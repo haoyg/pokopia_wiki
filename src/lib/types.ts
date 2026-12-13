@@ -102,6 +102,7 @@ export interface Recipe {
   }[]
   related_pokemon?: string
   related_habitats?: string
+  related_habitat_slugs?: string[]
   updated_at?: string
   image_url?: string
   image_alt?: string

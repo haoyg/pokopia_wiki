@@ -434,6 +434,24 @@ function auditInternalLinks(guide) {
   // renders those as "Pokémon in the verified Pokédex" cards.
   const relatedPokedex = ids(guide.related_pokedex).filter((slug) => verifiedPokedexSlugs.has(slug))
 
+  // A guide may point at the habitat pages it discusses. The template renders
+  // those slugs as links to the published habitat pages, so a slug that names
+  // no habitat would be a dead link and a slug that names a quarantined
+  // habitat would send a reader to a page that is out of the index.
+  const habitatDetailSlugs = new Set(
+    Object.keys(readJson('src/data/habitat-details.json').records || {}),
+  )
+  const relatedHabitatSlugs = Array.isArray(guide.related_habitat_slugs)
+    ? guide.related_habitat_slugs.map((slug) => String(slug || '').trim()).filter(Boolean)
+    : []
+  const danglingHabitats = relatedHabitatSlugs.filter((slug) => !habitatDetailSlugs.has(slug))
+  if (danglingHabitats.length > 0) {
+    report('high', 'Internal links', guide, `related_habitat_slugs references unknown habitat slug(s): ${danglingHabitats.join(', ')}`,
+      'The guide template renders these slugs as links to habitat pages, so a slug with no habitat behind it is a dead link.',
+      'Point the field at habitat slugs that exist in src/data/habitat-details.json, or drop the entry.')
+  }
+  const renderedHabitats = relatedHabitatSlugs.filter((slug) => habitatDetailSlugs.has(slug)).length
+
   // An indexable guide may only link the verified Pokédex: the pkm### records
   // are quarantined, and so are the /wiki habitat and recipe pages. Counting
   // populated *fields* would therefore report every published guide as
@@ -441,7 +459,7 @@ function auditInternalLinks(guide) {
   // page actually renders.
   const indexable = isIndexable(guide)
   const populated = indexable
-    ? relatedPokedex.length
+    ? relatedPokedex.length + renderedHabitats
     : [
       ...Object.values(related).filter((entry) => entry.values.length > 0).map(() => true),
       relatedPokedex.length > 0,

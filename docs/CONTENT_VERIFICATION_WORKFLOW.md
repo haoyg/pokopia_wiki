@@ -128,6 +128,15 @@ JSON, so the evidence trail can be re-checked at any time:
   community pages disagree on the furnace inputs - Volcanic Ash, beach sand
   and ordinary sand against Volcanic Ash, Sand and Sandstone - the Glass page
   publishes both lists instead of picking one.
+- `scripts/fetch-habitat-materials.js` and
+  `scripts/release-material-guides.js` - the habitat material guides. The
+  first reads the Pokopia Guide material pages on December 13, 2026 and
+  records the route each material has, the habitats that need it and the
+  quantity each of them asks for; a page that no longer exists is recorded
+  as missing. The second writes a guide for every material that has a route,
+  in the site's own words, with the source line quoted in the confirmed
+  context rather than copied into the body. A material with no recorded route
+  is not published, no source gives a drop rate, and the page says so.
 - `scripts/rewrite-guides-batch-paint.js` - the paint guide, rewritten from
   the Nintendo Support update history, the Nintendo tips article, the official
   character page and two pokopiaguide.com pages, all read on December 11,

@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-13T03:29:56.890Z",
+  "generatedAt": "2026-12-13T07:19:59.279Z",
   "summary": {
-    "total": 357,
+    "total": 576,
     "byType": {
       "habitat": 275,
-      "guide": 82
+      "guide": 301
     },
-    "KEEP_INDEXED": 357
+    "KEEP_INDEXED": 576
   },
   "rows": [
     {
@@ -3218,6 +3218,1977 @@
       "type": "guide",
       "id": "guid181",
       "title": "Pokemon Time and Weather Windows in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-afternoon-tea-set",
+      "type": "guide",
+      "id": "mtrl-afternoon-tea-set",
+      "title": "How to Get Afternoon tea set in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-alarm-clock",
+      "type": "guide",
+      "id": "mtrl-alarm-clock",
+      "title": "How to Get Alarm clock in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-antique-bed",
+      "type": "guide",
+      "id": "mtrl-antique-bed",
+      "title": "How to Get Antique bed in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-antique-chair",
+      "type": "guide",
+      "id": "mtrl-antique-chair",
+      "title": "How to Get Antique chair in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-antique-closet",
+      "type": "guide",
+      "id": "mtrl-antique-closet",
+      "title": "How to Get Antique closet in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-antique-dresser",
+      "type": "guide",
+      "id": "mtrl-antique-dresser",
+      "title": "How to Get Antique dresser in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-arcade-machine",
+      "type": "guide",
+      "id": "mtrl-arcade-machine",
+      "title": "How to Get Arcade machine in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-arcanine-doll",
+      "type": "guide",
+      "id": "mtrl-arcanine-doll",
+      "title": "How to Get Arcanine doll in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-armor-fossil",
+      "type": "guide",
+      "id": "mtrl-armor-fossil",
+      "title": "How to Get Armor Fossil in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-arrow-sign",
+      "type": "guide",
+      "id": "mtrl-arrow-sign",
+      "title": "How to Get Arrow sign in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-auspicious-armor",
+      "type": "guide",
+      "id": "mtrl-auspicious-armor",
+      "title": "How to Get Auspicious Armor in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-balloon",
+      "type": "guide",
+      "id": "mtrl-balloon",
+      "title": "How to Get Balloon in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-barrel",
+      "type": "guide",
+      "id": "mtrl-barrel",
+      "title": "How to Get Barrel in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-bathub",
+      "type": "guide",
+      "id": "mtrl-bathub",
+      "title": "How to Get Bathub in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-beach-chair",
+      "type": "guide",
+      "id": "mtrl-beach-chair",
+      "title": "How to Get Beach chair in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-beach-parasol",
+      "type": "guide",
+      "id": "mtrl-beach-parasol",
+      "title": "How to Get Beach Parasol in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-beach-volleyball-set",
+      "type": "guide",
+      "id": "mtrl-beach-volleyball-set",
+      "title": "How to Get Beach volleyball set in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-berry-basket",
+      "type": "guide",
+      "id": "mtrl-berry-basket",
+      "title": "How to Get Berry basket in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-berry-bed",
+      "type": "guide",
+      "id": "mtrl-berry-bed",
+      "title": "How to Get Berry bed in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-berry-chair",
+      "type": "guide",
+      "id": "mtrl-berry-chair",
+      "title": "How to Get Berry chair in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-berry-table",
+      "type": "guide",
+      "id": "mtrl-berry-table",
+      "title": "How to Get Berry table in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-berry-table-lamp",
+      "type": "guide",
+      "id": "mtrl-berry-table-lamp",
+      "title": "How to Get Berry table lamp in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-bicycle",
+      "type": "guide",
+      "id": "mtrl-bicycle",
+      "title": "How to Get Bicycle in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-big-drum",
+      "type": "guide",
+      "id": "mtrl-big-drum",
+      "title": "How to Get Big drum in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-big-swim-ring",
+      "type": "guide",
+      "id": "mtrl-big-swim-ring",
+      "title": "How to Get Big swim ring in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-bonfire",
+      "type": "guide",
+      "id": "mtrl-bonfire",
+      "title": "How to Get Bonfire in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-boo-in-the-box",
+      "type": "guide",
+      "id": "mtrl-boo-in-the-box",
+      "title": "How to Get Boo-in-the-box in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-bookcase",
+      "type": "guide",
+      "id": "mtrl-bookcase",
+      "title": "How to Get Bookcase in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-bread-oven",
+      "type": "guide",
+      "id": "mtrl-bread-oven",
+      "title": "How to Get Bread oven in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-campfire",
+      "type": "guide",
+      "id": "mtrl-campfire",
+      "title": "How to Get Campfire in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-canoe",
+      "type": "guide",
+      "id": "mtrl-canoe",
+      "title": "How to Get Canoe in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-cardboard-boxes",
+      "type": "guide",
+      "id": "mtrl-cardboard-boxes",
+      "title": "How to Get Cardboard boxes in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-cart",
+      "type": "guide",
+      "id": "mtrl-cart",
+      "title": "How to Get Cart in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-cash-register",
+      "type": "guide",
+      "id": "mtrl-cash-register",
+      "title": "How to Get Cash register in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-cd-player",
+      "type": "guide",
+      "id": "mtrl-cd-player",
+      "title": "How to Get CD player in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-cd-rack",
+      "type": "guide",
+      "id": "mtrl-cd-rack",
+      "title": "How to Get CD rack in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-chansey-plant",
+      "type": "guide",
+      "id": "mtrl-chansey-plant",
+      "title": "How to Get Chansey plant in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-chic-chair",
+      "type": "guide",
+      "id": "mtrl-chic-chair",
+      "title": "How to Get Chic chair in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-chic-sofa",
+      "type": "guide",
+      "id": "mtrl-chic-sofa",
+      "title": "How to Get Chic sofa in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-chic-table",
+      "type": "guide",
+      "id": "mtrl-chic-table",
+      "title": "How to Get Chic table in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-chocolate-cookies",
+      "type": "guide",
+      "id": "mtrl-chocolate-cookies",
+      "title": "How to Get Chocolate cookies in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-cleaning-set",
+      "type": "guide",
+      "id": "mtrl-cleaning-set",
+      "title": "How to Get Cleaning set in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-computer",
+      "type": "guide",
+      "id": "mtrl-computer",
+      "title": "How to Get Computer in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-concrete-pipe",
+      "type": "guide",
+      "id": "mtrl-concrete-pipe",
+      "title": "How to Get Concrete pipe in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-control-unit",
+      "type": "guide",
+      "id": "mtrl-control-unit",
+      "title": "How to Get Control unit in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-cooking-stove",
+      "type": "guide",
+      "id": "mtrl-cooking-stove",
+      "title": "How to Get Cooking stove in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-cool-electric-bass",
+      "type": "guide",
+      "id": "mtrl-cool-electric-bass",
+      "title": "How to Get Cool electric bass in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-cool-electric-guitar",
+      "type": "guide",
+      "id": "mtrl-cool-electric-guitar",
+      "title": "How to Get Cool electric guitar in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-cooler",
+      "type": "guide",
+      "id": "mtrl-cooler",
+      "title": "How to Get Cooler in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-counter",
+      "type": "guide",
+      "id": "mtrl-counter",
+      "title": "How to Get Counter in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-crossing-gate",
+      "type": "guide",
+      "id": "mtrl-crossing-gate",
+      "title": "How to Get Crossing gate in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-crystal-ball",
+      "type": "guide",
+      "id": "mtrl-crystal-ball",
+      "title": "How to Get Crystal ball in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-cute-bed",
+      "type": "guide",
+      "id": "mtrl-cute-bed",
+      "title": "How to Get Cute bed in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-cute-dresser",
+      "type": "guide",
+      "id": "mtrl-cute-dresser",
+      "title": "How to Get Cute dresser in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-cute-lamp",
+      "type": "guide",
+      "id": "mtrl-cute-lamp",
+      "title": "How to Get Cute lamp in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-cute-sofa",
+      "type": "guide",
+      "id": "mtrl-cute-sofa",
+      "title": "How to Get Cute sofa in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-cute-table",
+      "type": "guide",
+      "id": "mtrl-cute-table",
+      "title": "How to Get Cute table in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-cutting-board",
+      "type": "guide",
+      "id": "mtrl-cutting-board",
+      "title": "How to Get Cutting board in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-desk-light",
+      "type": "guide",
+      "id": "mtrl-desk-light",
+      "title": "How to Get Desk light in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-despot-fossil-body",
+      "type": "guide",
+      "id": "mtrl-despot-fossil-body",
+      "title": "How to Get Despot Fossil (body) in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-despot-fossil-head",
+      "type": "guide",
+      "id": "mtrl-despot-fossil-head",
+      "title": "How to Get Despot Fossil (head) in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-despot-fossil-legs",
+      "type": "guide",
+      "id": "mtrl-despot-fossil-legs",
+      "title": "How to Get Despot Fossil (legs) in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-despot-fossil-tail",
+      "type": "guide",
+      "id": "mtrl-despot-fossil-tail",
+      "title": "How to Get Despot Fossil (tail) in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-dragonite-doll",
+      "type": "guide",
+      "id": "mtrl-dragonite-doll",
+      "title": "How to Get Dragonite doll in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-dry-tall-grass",
+      "type": "guide",
+      "id": "mtrl-dry-tall-grass",
+      "title": "How to Get Dry tall grass in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-duckweed",
+      "type": "guide",
+      "id": "mtrl-duckweed",
+      "title": "How to Get Duckweed in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-eerie-candle",
+      "type": "guide",
+      "id": "mtrl-eerie-candle",
+      "title": "How to Get Eerie candle in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-eevee-doll",
+      "type": "guide",
+      "id": "mtrl-eevee-doll",
+      "title": "How to Get Eevee doll in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-excavation-tools",
+      "type": "guide",
+      "id": "mtrl-excavation-tools",
+      "title": "How to Get Excavation tools in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-face-cutout-board",
+      "type": "guide",
+      "id": "mtrl-face-cutout-board",
+      "title": "How to Get Face cutout board in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-firepit",
+      "type": "guide",
+      "id": "mtrl-firepit",
+      "title": "How to Get Firepit in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-first-aid-kit",
+      "type": "guide",
+      "id": "mtrl-first-aid-kit",
+      "title": "How to Get First aid kit in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-fishing-rod",
+      "type": "guide",
+      "id": "mtrl-fishing-rod",
+      "title": "How to Get Fishing rod in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-floor-switch",
+      "type": "guide",
+      "id": "mtrl-floor-switch",
+      "title": "How to Get Floor switch in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-flower-backpack",
+      "type": "guide",
+      "id": "mtrl-flower-backpack",
+      "title": "How to Get Flower backpack in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-flower-cushion",
+      "type": "guide",
+      "id": "mtrl-flower-cushion",
+      "title": "How to Get Flower cushion in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-food-counter",
+      "type": "guide",
+      "id": "mtrl-food-counter",
+      "title": "How to Get Food counter in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-fried-potatoes",
+      "type": "guide",
+      "id": "mtrl-fried-potatoes",
+      "title": "How to Get Fried potatoes in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-gaming-bed",
+      "type": "guide",
+      "id": "mtrl-gaming-bed",
+      "title": "How to Get Gaming bed in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-gaming-chair",
+      "type": "guide",
+      "id": "mtrl-gaming-chair",
+      "title": "How to Get Gaming chair in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-gaming-fridge",
+      "type": "guide",
+      "id": "mtrl-gaming-fridge",
+      "title": "How to Get Gaming fridge in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-gaming-pc",
+      "type": "guide",
+      "id": "mtrl-gaming-pc",
+      "title": "How to Get Gaming PC in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-garbage-bags",
+      "type": "guide",
+      "id": "mtrl-garbage-bags",
+      "title": "How to Get Garbage bags in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-garden-chair",
+      "type": "guide",
+      "id": "mtrl-garden-chair",
+      "title": "How to Get Garden chair in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-garden-light",
+      "type": "guide",
+      "id": "mtrl-garden-light",
+      "title": "How to Get Garden light in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-garden-table",
+      "type": "guide",
+      "id": "mtrl-garden-table",
+      "title": "How to Get Garden table in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-gravestone",
+      "type": "guide",
+      "id": "mtrl-gravestone",
+      "title": "How to Get Gravestone in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-hanging-scroll",
+      "type": "guide",
+      "id": "mtrl-hanging-scroll",
+      "title": "How to Get Hanging scroll in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-headbutt-fossil-body",
+      "type": "guide",
+      "id": "mtrl-headbutt-fossil-body",
+      "title": "How to Get Headbutt Fossil (body) in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-headbutt-fossil-head",
+      "type": "guide",
+      "id": "mtrl-headbutt-fossil-head",
+      "title": "How to Get Headbutt Fossil (head) in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-headbutt-fossil-tail",
+      "type": "guide",
+      "id": "mtrl-headbutt-fossil-tail",
+      "title": "How to Get Headbutt Fossil (tail) in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-hoppip-water-bottle",
+      "type": "guide",
+      "id": "mtrl-hoppip-water-bottle",
+      "title": "How to Get Hoppip water bottle in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-hot-spring-spout",
+      "type": "guide",
+      "id": "mtrl-hot-spring-spout",
+      "title": "How to Get Hot-spring spout in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-humidifier",
+      "type": "guide",
+      "id": "mtrl-humidifier",
+      "title": "How to Get Humidifier in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-industrial-bed",
+      "type": "guide",
+      "id": "mtrl-industrial-bed",
+      "title": "How to Get Industrial bed in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-industrial-chair",
+      "type": "guide",
+      "id": "mtrl-industrial-chair",
+      "title": "How to Get Industrial chair in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-industrial-desk",
+      "type": "guide",
+      "id": "mtrl-industrial-desk",
+      "title": "How to Get Industrial desk in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-inflatable-boat",
+      "type": "guide",
+      "id": "mtrl-inflatable-boat",
+      "title": "How to Get Inflatable boat in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-iron-bed",
+      "type": "guide",
+      "id": "mtrl-iron-bed",
+      "title": "How to Get Iron bed in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-iron-pipes",
+      "type": "guide",
+      "id": "mtrl-iron-pipes",
+      "title": "How to Get Iron pipes in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-iron-scaffold",
+      "type": "guide",
+      "id": "mtrl-iron-scaffold",
+      "title": "How to Get Iron scaffold in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-iron-table",
+      "type": "guide",
+      "id": "mtrl-iron-table",
+      "title": "How to Get Iron table in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-jaw-fossil",
+      "type": "guide",
+      "id": "mtrl-jaw-fossil",
+      "title": "How to Get Jaw Fossil in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-jumbled-cords",
+      "type": "guide",
+      "id": "mtrl-jumbled-cords",
+      "title": "How to Get Jumbled cords in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-kitchen-table",
+      "type": "guide",
+      "id": "mtrl-kitchen-table",
+      "title": "How to Get Kitchen table in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-knitting-supplies",
+      "type": "guide",
+      "id": "mtrl-knitting-supplies",
+      "title": "How to Get Knitting supplies in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-lantern",
+      "type": "guide",
+      "id": "mtrl-lantern",
+      "title": "How to Get Lantern in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-laptop",
+      "type": "guide",
+      "id": "mtrl-laptop",
+      "title": "How to Get Laptop in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-large-boulder",
+      "type": "guide",
+      "id": "mtrl-large-boulder",
+      "title": "How to Get Large boulder in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-large-palm-tree",
+      "type": "guide",
+      "id": "mtrl-large-palm-tree",
+      "title": "How to Get Large palm tree in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-log-bed",
+      "type": "guide",
+      "id": "mtrl-log-bed",
+      "title": "How to Get Log bed in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-log-chair",
+      "type": "guide",
+      "id": "mtrl-log-chair",
+      "title": "How to Get Log chair in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-log-table",
+      "type": "guide",
+      "id": "mtrl-log-table",
+      "title": "How to Get Log table in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-lunch-box",
+      "type": "guide",
+      "id": "mtrl-lunch-box",
+      "title": "How to Get Lunch box in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-luxury-sofa",
+      "type": "guide",
+      "id": "mtrl-luxury-sofa",
+      "title": "How to Get Luxury sofa in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-magazine-rack",
+      "type": "guide",
+      "id": "mtrl-magazine-rack",
+      "title": "How to Get Magazine rack in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-malicious-armor",
+      "type": "guide",
+      "id": "mtrl-malicious-armor",
+      "title": "How to Get Malicious Armor in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-menu-board",
+      "type": "guide",
+      "id": "mtrl-menu-board",
+      "title": "How to Get Menu board in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-metal-drum",
+      "type": "guide",
+      "id": "mtrl-metal-drum",
+      "title": "How to Get Metal drum in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-microscope",
+      "type": "guide",
+      "id": "mtrl-microscope",
+      "title": "How to Get Microscope in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-modern-sink",
+      "type": "guide",
+      "id": "mtrl-modern-sink",
+      "title": "How to Get Modern sink in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-molten-rock",
+      "type": "guide",
+      "id": "mtrl-molten-rock",
+      "title": "How to Get Molten rock in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-moss",
+      "type": "guide",
+      "id": "mtrl-moss",
+      "title": "How to Get Moss in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-mossy-boulder",
+      "type": "guide",
+      "id": "mtrl-mossy-boulder",
+      "title": "How to Get Mossy boulder in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-mountain-flowers",
+      "type": "guide",
+      "id": "mtrl-mountain-flowers",
+      "title": "How to Get Mountain flowers in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-mug",
+      "type": "guide",
+      "id": "mtrl-mug",
+      "title": "How to Get Mug in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-mushroom-lamp",
+      "type": "guide",
+      "id": "mtrl-mushroom-lamp",
+      "title": "How to Get Mushroom lamp in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-naptime-bed",
+      "type": "guide",
+      "id": "mtrl-naptime-bed",
+      "title": "How to Get Naptime bed in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-newspaper",
+      "type": "guide",
+      "id": "mtrl-newspaper",
+      "title": "How to Get Newspaper in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-office-chair",
+      "type": "guide",
+      "id": "mtrl-office-chair",
+      "title": "How to Get Office chair in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-office-desk",
+      "type": "guide",
+      "id": "mtrl-office-desk",
+      "title": "How to Get Office desk in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-office-locker",
+      "type": "guide",
+      "id": "mtrl-office-locker",
+      "title": "How to Get Office locker in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-office-shelf",
+      "type": "guide",
+      "id": "mtrl-office-shelf",
+      "title": "How to Get Office shelf in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-paper-party-cups",
+      "type": "guide",
+      "id": "mtrl-paper-party-cups",
+      "title": "How to Get Paper party cups in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-party-plate",
+      "type": "guide",
+      "id": "mtrl-party-plate",
+      "title": "How to Get Party plate in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-peaceful-flowers",
+      "type": "guide",
+      "id": "mtrl-peaceful-flowers",
+      "title": "How to Get Peaceful flowers in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-pencil-holder",
+      "type": "guide",
+      "id": "mtrl-pencil-holder",
+      "title": "How to Get Pencil holder in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-picnic-basket",
+      "type": "guide",
+      "id": "mtrl-picnic-basket",
+      "title": "How to Get Picnic basket in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-pikachu-doll",
+      "type": "guide",
+      "id": "mtrl-pikachu-doll",
+      "title": "How to Get Pikachu doll in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-pikachu-sofa",
+      "type": "guide",
+      "id": "mtrl-pikachu-sofa",
+      "title": "How to Get Pikachu sofa in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-pink-tall-grass",
+      "type": "guide",
+      "id": "mtrl-pink-tall-grass",
+      "title": "How to Get Pink tall grass in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-pizza",
+      "type": "guide",
+      "id": "mtrl-pizza",
+      "title": "How to Get Pizza in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-plain-chest",
+      "type": "guide",
+      "id": "mtrl-plain-chest",
+      "title": "How to Get Plain chest in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-plain-lamp",
+      "type": "guide",
+      "id": "mtrl-plain-lamp",
+      "title": "How to Get Plain lamp in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-plain-sofa",
+      "type": "guide",
+      "id": "mtrl-plain-sofa",
+      "title": "How to Get Plain sofa in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-plain-table",
+      "type": "guide",
+      "id": "mtrl-plain-table",
+      "title": "How to Get Plain table in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-pointy-tree",
+      "type": "guide",
+      "id": "mtrl-pointy-tree",
+      "title": "How to Get Pointy tree in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-punching-bag",
+      "type": "guide",
+      "id": "mtrl-punching-bag",
+      "title": "How to Get Punching bag in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-punching-game",
+      "type": "guide",
+      "id": "mtrl-punching-game",
+      "title": "How to Get Punching game in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-raichu-sign",
+      "type": "guide",
+      "id": "mtrl-raichu-sign",
+      "title": "How to Get Raichu sign in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-railway-track",
+      "type": "guide",
+      "id": "mtrl-railway-track",
+      "title": "How to Get Railway track in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-red-tall-grass",
+      "type": "guide",
+      "id": "mtrl-red-tall-grass",
+      "title": "How to Get Red tall grass in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-research-paper",
+      "type": "guide",
+      "id": "mtrl-research-paper",
+      "title": "How to Get Research paper in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-resort-hammock",
+      "type": "guide",
+      "id": "mtrl-resort-hammock",
+      "title": "How to Get Resort hammock in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-resort-sofa",
+      "type": "guide",
+      "id": "mtrl-resort-sofa",
+      "title": "How to Get Resort sofa in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-resort-table",
+      "type": "guide",
+      "id": "mtrl-resort-table",
+      "title": "How to Get Resort table in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-ribbon-cake",
+      "type": "guide",
+      "id": "mtrl-ribbon-cake",
+      "title": "How to Get Ribbon cake in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-sand-bed",
+      "type": "guide",
+      "id": "mtrl-sand-bed",
+      "title": "How to Get Sand bed in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-sandbags",
+      "type": "guide",
+      "id": "mtrl-sandbags",
+      "title": "How to Get Sandbags in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-sandwiches",
+      "type": "guide",
+      "id": "mtrl-sandwiches",
+      "title": "How to Get Sandwiches in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-science-experiment",
+      "type": "guide",
+      "id": "mtrl-science-experiment",
+      "title": "How to Get Science experiment in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-seashore-flowers",
+      "type": "guide",
+      "id": "mtrl-seashore-flowers",
+      "title": "How to Get Seashore flowers in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-shaved-ice",
+      "type": "guide",
+      "id": "mtrl-shaved-ice",
+      "title": "How to Get Shaved ice in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-shield-fossil-body",
+      "type": "guide",
+      "id": "mtrl-shield-fossil-body",
+      "title": "How to Get Shield Fossil (Body) in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-shield-fossil-head",
+      "type": "guide",
+      "id": "mtrl-shield-fossil-head",
+      "title": "How to Get Shield Fossil (Head) in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-shield-fossil-tail",
+      "type": "guide",
+      "id": "mtrl-shield-fossil-tail",
+      "title": "How to Get Shield Fossil (Tail) in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-ship-s-wheel",
+      "type": "guide",
+      "id": "mtrl-ship-s-wheel",
+      "title": "How to Get Ship&#x27;s wheel in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-shower",
+      "type": "guide",
+      "id": "mtrl-shower",
+      "title": "How to Get Shower in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-side-table",
+      "type": "guide",
+      "id": "mtrl-side-table",
+      "title": "How to Get Side table in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-sign",
+      "type": "guide",
+      "id": "mtrl-sign",
+      "title": "How to Get Sign in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-simple-cushion",
+      "type": "guide",
+      "id": "mtrl-simple-cushion",
+      "title": "How to Get Simple cushion in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-skull-fossil",
+      "type": "guide",
+      "id": "mtrl-skull-fossil",
+      "title": "How to Get Skull Fossil in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-skyland-flowers",
+      "type": "guide",
+      "id": "mtrl-skyland-flowers",
+      "title": "How to Get Skyland flowers in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-slender-candle",
+      "type": "guide",
+      "id": "mtrl-slender-candle",
+      "title": "How to Get Slender candle in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-slide",
+      "type": "guide",
+      "id": "mtrl-slide",
+      "title": "How to Get Slide in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-small-stage",
+      "type": "guide",
+      "id": "mtrl-small-stage",
+      "title": "How to Get Small stage in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-smelting-furnace",
+      "type": "guide",
+      "id": "mtrl-smelting-furnace",
+      "title": "How to Get Smelting furnace in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-soda-float",
+      "type": "guide",
+      "id": "mtrl-soda-float",
+      "title": "How to Get Soda float in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-speaker",
+      "type": "guide",
+      "id": "mtrl-speaker",
+      "title": "How to Get Speaker in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-spotlight",
+      "type": "guide",
+      "id": "mtrl-spotlight",
+      "title": "How to Get Spotlight in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-standing-mic",
+      "type": "guide",
+      "id": "mtrl-standing-mic",
+      "title": "How to Get Standing mic in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-step-stool",
+      "type": "guide",
+      "id": "mtrl-step-stool",
+      "title": "How to Get Step stool in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-stepping-stones",
+      "type": "guide",
+      "id": "mtrl-stepping-stones",
+      "title": "How to Get Stepping stones in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-stone-fireplace",
+      "type": "guide",
+      "id": "mtrl-stone-fireplace",
+      "title": "How to Get Stone fireplace in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-straw-bed",
+      "type": "guide",
+      "id": "mtrl-straw-bed",
+      "title": "How to Get Straw bed in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-strength-rock",
+      "type": "guide",
+      "id": "mtrl-strength-rock",
+      "title": "How to Get Strength rock in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-stylish-cooking-pot",
+      "type": "guide",
+      "id": "mtrl-stylish-cooking-pot",
+      "title": "How to Get Stylish cooking pot in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-stylish-hedge",
+      "type": "guide",
+      "id": "mtrl-stylish-hedge",
+      "title": "How to Get Stylish hedge in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-swim-ring",
+      "type": "guide",
+      "id": "mtrl-swim-ring",
+      "title": "How to Get Swim ring in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-tablet",
+      "type": "guide",
+      "id": "mtrl-tablet",
+      "title": "How to Get Tablet in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-tall-grass",
+      "type": "guide",
+      "id": "mtrl-tall-grass",
+      "title": "How to Get Tall grass in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-team-rocket-wall-hanging",
+      "type": "guide",
+      "id": "mtrl-team-rocket-wall-hanging",
+      "title": "How to Get Team Rocket wall hanging in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-television",
+      "type": "guide",
+      "id": "mtrl-television",
+      "title": "How to Get Television in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-tire-toy",
+      "type": "guide",
+      "id": "mtrl-tire-toy",
+      "title": "How to Get Tire toy in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-tires",
+      "type": "guide",
+      "id": "mtrl-tires",
+      "title": "How to Get Tires in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-torch",
+      "type": "guide",
+      "id": "mtrl-torch",
+      "title": "How to Get Torch in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-towel-rack",
+      "type": "guide",
+      "id": "mtrl-towel-rack",
+      "title": "How to Get Towel rack in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-traffic-cone",
+      "type": "guide",
+      "id": "mtrl-traffic-cone",
+      "title": "How to Get Traffic cone in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-tundra-fossil-body",
+      "type": "guide",
+      "id": "mtrl-tundra-fossil-body",
+      "title": "How to Get Tundra Fossil (body) in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-tundra-fossil-head",
+      "type": "guide",
+      "id": "mtrl-tundra-fossil-head",
+      "title": "How to Get Tundra Fossil (head) in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-tundra-fossil-tail",
+      "type": "guide",
+      "id": "mtrl-tundra-fossil-tail",
+      "title": "How to Get Tundra Fossil (tail) in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-utility-pole",
+      "type": "guide",
+      "id": "mtrl-utility-pole",
+      "title": "How to Get Utility pole in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-vending-machine",
+      "type": "guide",
+      "id": "mtrl-vending-machine",
+      "title": "How to Get Vending machine in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-walkway",
+      "type": "guide",
+      "id": "mtrl-walkway",
+      "title": "How to Get Walkway in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-wall-mirror",
+      "type": "guide",
+      "id": "mtrl-wall-mirror",
+      "title": "How to Get Wall mirror in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-water-bucket",
+      "type": "guide",
+      "id": "mtrl-water-bucket",
+      "title": "How to Get Water bucket in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-waterwheel",
+      "type": "guide",
+      "id": "mtrl-waterwheel",
+      "title": "How to Get Waterwheel in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-wheelbarrow",
+      "type": "guide",
+      "id": "mtrl-wheelbarrow",
+      "title": "How to Get Wheelbarrow in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-whiteboard",
+      "type": "guide",
+      "id": "mtrl-whiteboard",
+      "title": "How to Get Whiteboard in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-wildflowers",
+      "type": "guide",
+      "id": "mtrl-wildflowers",
+      "title": "How to Get Wildflowers in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-wing-fossil-body",
+      "type": "guide",
+      "id": "mtrl-wing-fossil-body",
+      "title": "How to Get Wing Fossil (body) in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-wing-fossil-head",
+      "type": "guide",
+      "id": "mtrl-wing-fossil-head",
+      "title": "How to Get Wing Fossil (head) in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-wing-fossil-left-wing",
+      "type": "guide",
+      "id": "mtrl-wing-fossil-left-wing",
+      "title": "How to Get Wing Fossil (left wing) in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-wing-fossil-right-wing",
+      "type": "guide",
+      "id": "mtrl-wing-fossil-right-wing",
+      "title": "How to Get Wing Fossil (right wing) in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-wing-fossil-tail",
+      "type": "guide",
+      "id": "mtrl-wing-fossil-tail",
+      "title": "How to Get Wing Fossil (tail) in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-wooden-birdhouse",
+      "type": "guide",
+      "id": "mtrl-wooden-birdhouse",
+      "title": "How to Get Wooden birdhouse in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-wooden-crate",
+      "type": "guide",
+      "id": "mtrl-wooden-crate",
+      "title": "How to Get Wooden crate in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-wooden-path",
+      "type": "guide",
+      "id": "mtrl-wooden-path",
+      "title": "How to Get Wooden path in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-yellow-tall-grass",
+      "type": "guide",
+      "id": "mtrl-yellow-tall-grass",
+      "title": "How to Get Yellow tall grass in Pokemon Pokopia",
       "currentAction": "KEEP_INDEXED",
       "nextAction": "MONITOR",
       "reason": "Passes current guide publishing gate."
