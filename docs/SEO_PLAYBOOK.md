@@ -19,7 +19,7 @@ The site was not suffering from a keyword problem. It was suffering from an
 
 | Symptom | Real cause | Fix now in place |
 | --- | --- | --- |
-| Pages exist but never rank | 107 of 147 guides were quarantined (`noindex`, planning drafts, or near-verbatim copies). Google sees a large site with almost nothing indexable. | Fail-closed gate (`src/lib/indexing.ts`) + the release scripts. 301 guides are indexable now, and no near-verbatim copy is left in the set. |
+| Pages exist but never rank | 107 of 147 guides were quarantined (`noindex`, planning drafts, or near-verbatim copies). Google sees a large site with almost nothing indexable. | Fail-closed gate (`src/lib/indexing.ts`) + the release scripts. 309 guides are indexable now, and no near-verbatim copy is left in the set. |
 | Search console shows the right pages but no impressions | Titles and descriptions were missing or duplicated, and several pages targeted the same query (`pokopia` was used as a `seo_keyword` by more than one page), so Google picked one and dropped the rest. | One long-tail query per page, enforced by the cannibalization check. |
 | "Related" recommendations were empty or wrong | The internal link graph was built on `pkm###` records that are quarantined, so indexable pages linked to pages that cannot be indexed. | Indexable guides link the verified Pokédex (`related_pokedex`) and sibling guides that share a source URL. |
 | Crawlers wasted budget | The sitemap and the exported HTML disagreed about what was indexable. | The sitemap is generated from the same gate as the pages, and `check:postbuild` fails on any mismatch. |
@@ -201,7 +201,7 @@ the date into the past - fix the record.
 
 ## 5. What to work on next, and in what order
 
-`npm run audit:content` writes `reports/content-inventory.json` (576 URLs, all
+`npm run audit:content` writes `reports/content-inventory.json` (584 URLs, all
 indexable) and `reports/url-migration-manifest.json`.
 
 1. **Finish the indexable set first.** No near-verbatim copy is left in the
@@ -220,7 +220,10 @@ indexable) and `reports/url-migration-manifest.json`.
    I get X" for the things a habitat is built from, each linked to the
    habitat page that asks for it, and each habitat page links the material
    guides it names. See section 5b before adding one.
-4. **One cluster at a time.** A cluster is a hub page plus its member pages
+4. **The human record family is published.** 157 human records now have
+   pages: one per record type and an index page for the collection. See
+   section 5c before adding one.
+5. **One cluster at a time.** A cluster is a hub page plus its member pages
    (for example the type and specialty tags under `/tags/`). Members link up
    to the hub, the hub links down to the members, and the member pages link to
    each other through the shared source rule.
@@ -324,6 +327,42 @@ The rules that follow from this:
 6. These pages are community-confirmed, like every other material page on
    the site. Nintendo publishes no per-item table for Pokémon Pokopia, and
    the label on the page says so.
+
+---
+
+## 5c. The human record pages
+
+Pokémon Pokopia has a collectible set that no page on the site covered: the
+human records. They are the newspapers, diaries, magazines, memos, letters,
+papers and photos that sit around the map, and the community reference lists
+all 157 of them with the type, the number inside that type, the title, the
+place and the reward.
+
+One page is published per type, plus one page for the collection as a whole.
+The type pages carry the long-tail queries a player actually types - "where
+are the newspaper records", "where are the photo records" - and the index
+page answers "how many are there and where do I start".
+
+The rules that follow from this:
+
+1. The location keeps the source's own words, because it names a place and
+   there is no second way to say where a thing is. The sentences around it
+   are the site's own.
+2. The numbering restarts inside each type, and the DLC records are numbered
+   separately from the base-game ones. Every page says so, because a reader
+   who treats "Newspaper 3" as the third record of the whole collection will
+   look in the wrong place.
+3. No source describes how a record is picked up in the world, so no page
+   describes a pickup rule. No source publishes a marker or a coordinate, so
+   the locations stay as directions.
+4. A reward is printed only where the reference names one. Most of them are
+   outfits, hairstyles and emotes, and a record with no reward line on the
+   source is left unmarked rather than given a guess.
+5. Every Pokémon named in the body is linked through `related_pokedex`, and
+   the Pokémon come from the habitat records, which record the regions each
+   Pokémon is found in.
+6. The pages are community-confirmed. Nintendo publishes no human record
+   table for the game, and the label on the page says so.
 
 ---
 

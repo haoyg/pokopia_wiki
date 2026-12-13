@@ -1,0 +1,1264 @@
+{
+  "source": "pokopiaguide",
+  "url": "https://pokopiaguide.com/collectibles/human-records",
+  "read_on": "2026-12-13",
+  "count": 157,
+  "records": [
+    {
+      "type": "Newspaper",
+      "number": 1,
+      "dlc": false,
+      "title": "Road Closure Notice",
+      "location": "Near the Palette Town entrance on the west side of the map",
+      "reward": ""
+    },
+    {
+      "type": "Newspaper",
+      "number": 2,
+      "dlc": false,
+      "title": "The Legendary Ninja Clan",
+      "location": "Ruins of a cabin on the east side of the map",
+      "reward": "Ninja Outfit"
+    },
+    {
+      "type": "Newspaper",
+      "number": 3,
+      "dlc": false,
+      "title": "Trash Sorting Slogan: Kids Division",
+      "location": "Around the Pokemon Center",
+      "reward": ""
+    },
+    {
+      "type": "Newspaper",
+      "number": 4,
+      "dlc": false,
+      "title": "Vermilion Takes 1st Place 4 Years Running",
+      "location": "Along the river near the center of the map",
+      "reward": ""
+    },
+    {
+      "type": "Newspaper",
+      "number": 5,
+      "dlc": false,
+      "title": "Artificial Hot Springs Now Open!",
+      "location": "Inside the cavern west of the Pokemon Center",
+      "reward": ""
+    },
+    {
+      "type": "Newspaper",
+      "number": 6,
+      "dlc": false,
+      "title": "Celadon Department Store Reopens",
+      "location": "East of the Pokemon Center",
+      "reward": ""
+    },
+    {
+      "type": "Newspaper",
+      "number": 7,
+      "dlc": false,
+      "title": "Huge Clearance Sale!!",
+      "location": "Near the iron vein in the southeast of the map",
+      "reward": ""
+    },
+    {
+      "type": "Newspaper",
+      "number": 8,
+      "dlc": false,
+      "title": "Sabrina in a Movie!?",
+      "location": "In front of the cave entrance on the east island of the map",
+      "reward": "Psychic Outfit"
+    },
+    {
+      "type": "Newspaper",
+      "number": 9,
+      "dlc": false,
+      "title": "Column: This Week's Highlights",
+      "location": "Behind the waterfall in front of the dojo on the north side of the map",
+      "reward": ""
+    },
+    {
+      "type": "Newspaper",
+      "number": 10,
+      "dlc": false,
+      "title": "Weather for December 4th",
+      "location": "Random Dream Island find",
+      "reward": ""
+    },
+    {
+      "type": "Newspaper",
+      "number": 11,
+      "dlc": false,
+      "title": "March New Publication Notice",
+      "location": "Random Dream Island find",
+      "reward": ""
+    },
+    {
+      "type": "Newspaper",
+      "number": 12,
+      "dlc": false,
+      "title": "April 12 (Tue) TV Schedule",
+      "location": "Random Dream Island find",
+      "reward": ""
+    },
+    {
+      "type": "Newspaper",
+      "number": 1,
+      "dlc": true,
+      "title": "Café Mattarin Is Open!",
+      "location": "Central deep sea",
+      "reward": ""
+    },
+    {
+      "type": "Newspaper",
+      "number": 2,
+      "dlc": true,
+      "title": "A Request to Town Residents",
+      "location": "Northwest cave in Bubbly Basin",
+      "reward": ""
+    },
+    {
+      "type": "Newspaper",
+      "number": 3,
+      "dlc": true,
+      "title": "New Products in Stock",
+      "location": "South Bubbly Basin",
+      "reward": ""
+    },
+    {
+      "type": "Newspaper",
+      "number": 4,
+      "dlc": true,
+      "title": "Cerulean Jewelers",
+      "location": "Southeast abandoned house in Bubbly Basin",
+      "reward": ""
+    },
+    {
+      "type": "Newspaper",
+      "number": 5,
+      "dlc": true,
+      "title": "Bicycle Catalog",
+      "location": "Western abandoned house in Bubbly Basin",
+      "reward": ""
+    },
+    {
+      "type": "Newspaper",
+      "number": 6,
+      "dlc": true,
+      "title": "Continuous Underwater Power Supply",
+      "location": "Deep sea reached from behind the Pokémon Center",
+      "reward": ""
+    },
+    {
+      "type": "Newspaper",
+      "number": 7,
+      "dlc": true,
+      "title": "Public Pool Opening",
+      "location": "Northeast Bubbly Basin",
+      "reward": "Warm-up emote"
+    },
+    {
+      "type": "Newspaper",
+      "number": 8,
+      "dlc": true,
+      "title": "New Product Announcement",
+      "location": "Random Dream Island find after purchasing the DLC",
+      "reward": "Twin Bangs"
+    },
+    {
+      "type": "Diary",
+      "number": 1,
+      "dlc": false,
+      "title": "Kiichi's Diary",
+      "location": "After climbing the vines near the crafting table in the center of the map",
+      "reward": ""
+    },
+    {
+      "type": "Diary",
+      "number": 2,
+      "dlc": false,
+      "title": "Sailor Tsuyoshi's Diary",
+      "location": "In the back room of the ship on the south side of the map",
+      "reward": ""
+    },
+    {
+      "type": "Diary",
+      "number": 3,
+      "dlc": false,
+      "title": "Himari's Diary",
+      "location": "Inside the building on the south side of the map",
+      "reward": ""
+    },
+    {
+      "type": "Diary",
+      "number": 4,
+      "dlc": false,
+      "title": "A Hacker's Musings 1",
+      "location": "On the elevated area of the southeast island of the map",
+      "reward": ""
+    },
+    {
+      "type": "Diary",
+      "number": 5,
+      "dlc": false,
+      "title": "A Hacker's Musings 2",
+      "location": "Behind the waterfall that flows after using Rock Smash in the plaza on the east side of the map",
+      "reward": ""
+    },
+    {
+      "type": "Diary",
+      "number": 6,
+      "dlc": false,
+      "title": "A Hacker's Musings 3",
+      "location": "Deep inside the underground passage accessed by breaking the wire fence near the gate on the north side of the map",
+      "reward": ""
+    },
+    {
+      "type": "Diary",
+      "number": 7,
+      "dlc": false,
+      "title": "A Hacker's Musings 4",
+      "location": "Beyond the underground cave accessible from the west of the Pokemon Center",
+      "reward": ""
+    },
+    {
+      "type": "Diary",
+      "number": 8,
+      "dlc": false,
+      "title": "A Hacker's Musings 5",
+      "location": "Inside the cavern on the northwest side of the map",
+      "reward": ""
+    },
+    {
+      "type": "Diary",
+      "number": 9,
+      "dlc": false,
+      "title": "A Hacker's Musings 6",
+      "location": "Building near the gate on the east side of the map",
+      "reward": ""
+    },
+    {
+      "type": "Diary",
+      "number": 10,
+      "dlc": false,
+      "title": "A Professor's Diary 1",
+      "location": "Around the tombstones on the elevated area on the west side of the map",
+      "reward": ""
+    },
+    {
+      "type": "Diary",
+      "number": 11,
+      "dlc": false,
+      "title": "A Professor's Diary 2",
+      "location": "Ruins west of the Pokemon Center",
+      "reward": ""
+    },
+    {
+      "type": "Diary",
+      "number": 12,
+      "dlc": false,
+      "title": "A Professor's Diary 3",
+      "location": "Beyond the cave on the northeast side of the map, accessed by using Surf",
+      "reward": ""
+    },
+    {
+      "type": "Diary",
+      "number": 13,
+      "dlc": false,
+      "title": "A Professor's Diary 4",
+      "location": "Near the building on the north side of the map",
+      "reward": ""
+    },
+    {
+      "type": "Diary",
+      "number": 14,
+      "dlc": false,
+      "title": "A Professor's Diary 5",
+      "location": "Cliff in the center of the map overlooking the eastern island",
+      "reward": ""
+    },
+    {
+      "type": "Diary",
+      "number": 15,
+      "dlc": false,
+      "title": "A Professor's Diary 6",
+      "location": "Below the cliff on the path connecting the Pokemon Center island and the building island",
+      "reward": ""
+    },
+    {
+      "type": "Diary",
+      "number": 16,
+      "dlc": false,
+      "title": "A Chef's Diary",
+      "location": "Around the Pokemon Center (appears after completing Greedent's request \"Chef's Kitchen\")",
+      "reward": ""
+    },
+    {
+      "type": "Magazine",
+      "number": 1,
+      "dlc": false,
+      "title": "From the Friendly Shop",
+      "location": "Inside the building near the gate on the north side of the map",
+      "reward": ""
+    },
+    {
+      "type": "Magazine",
+      "number": 2,
+      "dlc": false,
+      "title": "Believe It or Not, From the Garden...",
+      "location": "Near the elevated area on the east side of the map",
+      "reward": "Emote \"Here!\""
+    },
+    {
+      "type": "Magazine",
+      "number": 3,
+      "dlc": false,
+      "title": "Pokemon Greeting Special Feature",
+      "location": "Next to the bench north of the Pokemon Center",
+      "reward": "Emote \"Hey!\""
+    },
+    {
+      "type": "Magazine",
+      "number": 4,
+      "dlc": false,
+      "title": "This Year's Trend Is Here!",
+      "location": "Near the elevated area on the northeast side of the map",
+      "reward": "Hairstyle \"Side Part\""
+    },
+    {
+      "type": "Magazine",
+      "number": 5,
+      "dlc": false,
+      "title": "Getting to Know the Real Misty!",
+      "location": "Inside the hidden cave northeast of the Pokemon Center",
+      "reward": "Hairstyle \"Tomboy\""
+    },
+    {
+      "type": "Magazine",
+      "number": 6,
+      "dlc": false,
+      "title": "Special Feature Interview!",
+      "location": "Inside the tower on the east side of the map",
+      "reward": ""
+    },
+    {
+      "type": "Magazine",
+      "number": 7,
+      "dlc": false,
+      "title": "Recruiting New Members!",
+      "location": "Inside the ruins on the west side of the map",
+      "reward": ""
+    },
+    {
+      "type": "Magazine",
+      "number": 8,
+      "dlc": false,
+      "title": "Getting to Know the Real Lt. Surge!",
+      "location": "Near the power plant on the west side of the map",
+      "reward": "Ranger Outfit"
+    },
+    {
+      "type": "Magazine",
+      "number": 9,
+      "dlc": false,
+      "title": "Contest Champion!",
+      "location": "Inside the building on the elevated area in the center of the map",
+      "reward": ""
+    },
+    {
+      "type": "Magazine",
+      "number": 10,
+      "dlc": false,
+      "title": "Watch Out When Walking Alone at Night!",
+      "location": "Along the coast heading north from the Pokemon Center",
+      "reward": "Emote \"Bye Bye!\""
+    },
+    {
+      "type": "Magazine",
+      "number": 11,
+      "dlc": false,
+      "title": "A Luxury Cruise",
+      "location": "In front of the ship's helm on the south side of the map",
+      "reward": "Sailor Outfit"
+    },
+    {
+      "type": "Magazine",
+      "number": 12,
+      "dlc": false,
+      "title": "Weekly Catch Issue #8",
+      "location": "Near the gate on the east side of the map",
+      "reward": "Emote \"Smile\""
+    },
+    {
+      "type": "Magazine",
+      "number": 13,
+      "dlc": false,
+      "title": "Ophthalmology Journal: Spring Issue",
+      "location": "Cave accessible from inside the building on the north side of the map",
+      "reward": "Super Nerd Outfit"
+    },
+    {
+      "type": "Magazine",
+      "number": 14,
+      "dlc": false,
+      "title": "Comfortable Life vol.866",
+      "location": "Inside the building on the north side of the map",
+      "reward": ""
+    },
+    {
+      "type": "Magazine",
+      "number": 15,
+      "dlc": false,
+      "title": "Bug Pokemon LOVE September Issue",
+      "location": "Beyond the Poke Ball-marked pillar pushed with Strength inside the cave",
+      "reward": ""
+    },
+    {
+      "type": "Magazine",
+      "number": 16,
+      "dlc": false,
+      "title": "Monthly Gym Leader July Issue",
+      "location": "After climbing the ladder from the small room in the eastern underground cave",
+      "reward": "Stone Man Outfit"
+    },
+    {
+      "type": "Magazine",
+      "number": 17,
+      "dlc": false,
+      "title": "Game Corner Newsletter",
+      "location": "After descending the iron stairs on the northwest side of the map",
+      "reward": "Team Rocket Outfit"
+    },
+    {
+      "type": "Magazine",
+      "number": 18,
+      "dlc": false,
+      "title": "Weekly Black Belt Issue #48",
+      "location": "Inside the dojo on the north side of the map",
+      "reward": "Black Belt Outfit"
+    },
+    {
+      "type": "Magazine",
+      "number": 19,
+      "dlc": false,
+      "title": "Monthly Careers Issue #11",
+      "location": "Random Dream Island find",
+      "reward": "Pokemon Center Outfit"
+    },
+    {
+      "type": "Magazine",
+      "number": 20,
+      "dlc": false,
+      "title": "Music and Living September Issue",
+      "location": "Random Dream Island find",
+      "reward": "Emote \"Clap Clap!\""
+    },
+    {
+      "type": "Magazine",
+      "number": 21,
+      "dlc": false,
+      "title": "Comfortable Life vol.2",
+      "location": "Random Dream Island find",
+      "reward": ""
+    },
+    {
+      "type": "Magazine",
+      "number": 22,
+      "dlc": false,
+      "title": "Pocket Quiz Q.34",
+      "location": "Random Dream Island find",
+      "reward": "Emote \"Hmm\""
+    },
+    {
+      "type": "Magazine",
+      "number": 23,
+      "dlc": false,
+      "title": "Super! Alola!! February Issue",
+      "location": "Random Dream Island find",
+      "reward": "Hairstyle \"Long Bangs\""
+    },
+    {
+      "type": "Magazine",
+      "number": 24,
+      "dlc": false,
+      "title": "Alola!! May Issue",
+      "location": "Random Dream Island find",
+      "reward": "Sightseer Outfit"
+    },
+    {
+      "type": "Magazine",
+      "number": 25,
+      "dlc": false,
+      "title": "Alola!! January Issue",
+      "location": "Random Dream Island find",
+      "reward": "Hairstyle \"Fluffy Hair\""
+    },
+    {
+      "type": "Magazine",
+      "number": 26,
+      "dlc": false,
+      "title": "Weekly Pocket Issue #38",
+      "location": "Random Dream Island find",
+      "reward": "Roughneck Outfit"
+    },
+    {
+      "type": "Magazine",
+      "number": 27,
+      "dlc": false,
+      "title": "Monthly Gym Leader June Issue",
+      "location": "Random Dream Island find",
+      "reward": "Hairstyle \"Curly Hair\""
+    },
+    {
+      "type": "Magazine",
+      "number": 28,
+      "dlc": false,
+      "title": "Monthly Bird Pokemon Commemorative Issue",
+      "location": "Random Dream Island find",
+      "reward": "Bird Keeper Outfit"
+    },
+    {
+      "type": "Magazine",
+      "number": 29,
+      "dlc": false,
+      "title": "Monthly The Poke TV July Issue",
+      "location": "Random Dream Island find",
+      "reward": "Professor Outfit"
+    },
+    {
+      "type": "Magazine",
+      "number": 30,
+      "dlc": false,
+      "title": "Monthly Fishing Extra Issue",
+      "location": "Random Dream Island find",
+      "reward": "Hairstyle \"Outward Flip Hair\""
+    },
+    {
+      "type": "Magazine",
+      "number": 31,
+      "dlc": false,
+      "title": "New Bark Town Newsletter February",
+      "location": "Random Dream Island find",
+      "reward": "Hairstyle \"Side-Swept Bangs\""
+    },
+    {
+      "type": "Magazine",
+      "number": 32,
+      "dlc": false,
+      "title": "Saffron City Bulletin",
+      "location": "Random Dream Island find",
+      "reward": "Hairstyle \"Messy\""
+    },
+    {
+      "type": "Magazine",
+      "number": 33,
+      "dlc": false,
+      "title": "Poke Week Issue #122",
+      "location": "Random Dream Island find",
+      "reward": "Red Outfit"
+    },
+    {
+      "type": "Magazine",
+      "number": 34,
+      "dlc": false,
+      "title": "Monthly Gym Leader March Issue",
+      "location": "Random Dream Island find",
+      "reward": "Cool Outfit"
+    },
+    {
+      "type": "Magazine",
+      "number": 35,
+      "dlc": false,
+      "title": "Monthly Island May Issue",
+      "location": "Random Dream Island find",
+      "reward": "Fresh Outfit"
+    },
+    {
+      "type": "Magazine",
+      "number": 36,
+      "dlc": false,
+      "title": "Weekly Pocket Issue #18",
+      "location": "Random Dream Island find",
+      "reward": "Naughty Outfit"
+    },
+    {
+      "type": "Magazine",
+      "number": 37,
+      "dlc": false,
+      "title": "Monthly Breeder Issue #37",
+      "location": "Random Dream Island find",
+      "reward": "Cozy Outfit"
+    },
+    {
+      "type": "Magazine",
+      "number": 38,
+      "dlc": false,
+      "title": "Information Wanted!",
+      "location": "Random Dream Island find",
+      "reward": "Chic Outfit"
+    },
+    {
+      "type": "Magazine",
+      "number": 39,
+      "dlc": false,
+      "title": "Archaeology Magazine Issue #12",
+      "location": "Random Dream Island find",
+      "reward": "Sporty Outfit"
+    },
+    {
+      "type": "Magazine",
+      "number": 40,
+      "dlc": false,
+      "title": "Comfortable Life vol.36",
+      "location": "Random Dream Island find",
+      "reward": ""
+    },
+    {
+      "type": "Magazine",
+      "number": 41,
+      "dlc": false,
+      "title": "Team R Grunt Diary 1",
+      "location": "Inside the building ruins on the west side of the map",
+      "reward": ""
+    },
+    {
+      "type": "Magazine",
+      "number": 42,
+      "dlc": false,
+      "title": "Team R Grunt Diary 2",
+      "location": "Along the coast on the south side of the map",
+      "reward": ""
+    },
+    {
+      "type": "Magazine",
+      "number": 43,
+      "dlc": false,
+      "title": "Team R Grunt Diary 3",
+      "location": "Inside the building ruins in the center of the map",
+      "reward": ""
+    },
+    {
+      "type": "Magazine",
+      "number": 44,
+      "dlc": false,
+      "title": "Team R Grunt Diary 4",
+      "location": "After climbing up using the ladder and rope inside the building on the south side of the map",
+      "reward": ""
+    },
+    {
+      "type": "Magazine",
+      "number": 45,
+      "dlc": false,
+      "title": "Team R Grunt Diary 5",
+      "location": "Hidden passage behind the bookshelf on 1F of the museum on the north side of the map",
+      "reward": ""
+    },
+    {
+      "type": "Magazine",
+      "number": 46,
+      "dlc": false,
+      "title": "Team R Grunt Diary 6",
+      "location": "After going up the stairs of the building in the center of the map",
+      "reward": ""
+    },
+    {
+      "type": "Magazine",
+      "number": 47,
+      "dlc": false,
+      "title": "Team R Grunt Diary 7",
+      "location": "Under the bridge on the east island of the map",
+      "reward": ""
+    },
+    {
+      "type": "Magazine",
+      "number": 48,
+      "dlc": false,
+      "title": "Team R Grunt Diary 8",
+      "location": "After using Rock Smash in the underground passage accessed by breaking the wire fence near the north gate of the map",
+      "reward": ""
+    },
+    {
+      "type": "Magazine",
+      "number": 49,
+      "dlc": false,
+      "title": "PokeLife Development Log 1",
+      "location": "Inside the cliff along the coast on the south side of the map",
+      "reward": ""
+    },
+    {
+      "type": "Magazine",
+      "number": 50,
+      "dlc": false,
+      "title": "PokeLife Development Log 2",
+      "location": "Inside the cave on the west side of the map",
+      "reward": ""
+    },
+    {
+      "type": "Magazine",
+      "number": 51,
+      "dlc": false,
+      "title": "PokeLife Development Log 3",
+      "location": "In the room before the deck of the ship on the south side of the map",
+      "reward": ""
+    },
+    {
+      "type": "Magazine",
+      "number": 52,
+      "dlc": false,
+      "title": "PokeLife Development Log 4",
+      "location": "Near the 4 pillars on the south side of the map",
+      "reward": ""
+    },
+    {
+      "type": "Magazine",
+      "number": 53,
+      "dlc": false,
+      "title": "PokeLife Development Log 5",
+      "location": "Deep inside the hidden path accessed through the manhole next to the building",
+      "reward": ""
+    },
+    {
+      "type": "Magazine",
+      "number": 54,
+      "dlc": false,
+      "title": "Hearthome Newsletter",
+      "location": "Northwest Bleak Beach",
+      "reward": "Lie-down emote"
+    },
+    {
+      "type": "Magazine",
+      "number": 55,
+      "dlc": false,
+      "title": "Weekly Pokét Issue 76",
+      "location": "Random Dream Island find",
+      "reward": "Ready, set, go emote"
+    },
+    {
+      "type": "Magazine",
+      "number": 1,
+      "dlc": true,
+      "title": "Comfortable Living Vol. 11",
+      "location": "Near the Bubbly Basin gate",
+      "reward": ""
+    },
+    {
+      "type": "Magazine",
+      "number": 2,
+      "dlc": true,
+      "title": "Cerulean Water Town Bulletin",
+      "location": "Central Bubbly Basin",
+      "reward": ""
+    },
+    {
+      "type": "Magazine",
+      "number": 3,
+      "dlc": true,
+      "title": "Monthly Kanto: February Issue",
+      "location": "Eastern Bubbly Basin, above water",
+      "reward": "Crest"
+    },
+    {
+      "type": "Magazine",
+      "number": 4,
+      "dlc": true,
+      "title": "Sevii Islands Bulletin",
+      "location": "Northern Bubbly Basin, above water",
+      "reward": "Tail"
+    },
+    {
+      "type": "Magazine",
+      "number": 5,
+      "dlc": true,
+      "title": "Comfortable Life: Vol. 30",
+      "location": "Eastern building in Bubbly Basin (former Gym)",
+      "reward": "Tomboy Outfit"
+    },
+    {
+      "type": "Magazine",
+      "number": 6,
+      "dlc": true,
+      "title": "Monthly Pokémon Sports: September Issue",
+      "location": "Western hill in Bubbly Basin",
+      "reward": "Athlete Outfit"
+    },
+    {
+      "type": "Magazine",
+      "number": 7,
+      "dlc": true,
+      "title": "Monthly Space: Survey Results",
+      "location": "Eastern abandoned house in Bubbly Basin",
+      "reward": ""
+    },
+    {
+      "type": "Magazine",
+      "number": 8,
+      "dlc": true,
+      "title": "Dowsing Made Easy",
+      "location": "Random Dream Island find after purchasing the DLC",
+      "reward": "Long Hair"
+    },
+    {
+      "type": "Magazine",
+      "number": 9,
+      "dlc": true,
+      "title": "PokéWeek: Issue 46",
+      "location": "Random Dream Island find after purchasing the DLC",
+      "reward": "Very Short Hair"
+    },
+    {
+      "type": "Magazine",
+      "number": 10,
+      "dlc": true,
+      "title": "Pokéblock Festival Now On!",
+      "location": "Random Dream Island find after purchasing the DLC",
+      "reward": "Hot-Blooded Outfit"
+    },
+    {
+      "type": "Magazine",
+      "number": 11,
+      "dlc": true,
+      "title": "This Week in Lilycove City",
+      "location": "Random Dream Island find after purchasing the DLC",
+      "reward": "Energetic Outfit"
+    },
+    {
+      "type": "Magazine",
+      "number": 12,
+      "dlc": true,
+      "title": "Pokéweek Issue 37",
+      "location": "Random Dream Island find after purchasing the DLC",
+      "reward": "Hooray emote"
+    },
+    {
+      "type": "Magazine",
+      "number": 13,
+      "dlc": true,
+      "title": "Pokémon Intimidation Feature",
+      "location": "Random Dream Island find after purchasing the DLC",
+      "reward": "Roar emote"
+    },
+    {
+      "type": "Memo",
+      "number": 1,
+      "dlc": false,
+      "title": "Tips for Improving Quality of Life",
+      "location": "Ruins of the cabin near the gate on the east side of the map",
+      "reward": ""
+    },
+    {
+      "type": "Memo",
+      "number": 2,
+      "dlc": false,
+      "title": "What You Need to Prepare for Opening",
+      "location": "Inside the ruins with the crafting table in the center of the map",
+      "reward": ""
+    },
+    {
+      "type": "Memo",
+      "number": 3,
+      "dlc": false,
+      "title": "Tomorrow's Menu Notes",
+      "location": "Inside the ruins on the south side of the map",
+      "reward": ""
+    },
+    {
+      "type": "Memo",
+      "number": 4,
+      "dlc": false,
+      "title": "Observation Notes",
+      "location": "Near the gate on the east island of the map",
+      "reward": ""
+    },
+    {
+      "type": "Memo",
+      "number": 5,
+      "dlc": false,
+      "title": "Shopping Notes",
+      "location": "Random Dream Island find",
+      "reward": ""
+    },
+    {
+      "type": "Memo",
+      "number": 6,
+      "dlc": false,
+      "title": "Schedule Management Notes",
+      "location": "Random Dream Island find",
+      "reward": ""
+    },
+    {
+      "type": "Memo",
+      "number": 7,
+      "dlc": false,
+      "title": "Someone's Diary 1",
+      "location": "After repairing the Withered Wastelands Pokemon Center",
+      "reward": ""
+    },
+    {
+      "type": "Memo",
+      "number": 8,
+      "dlc": false,
+      "title": "Someone's Diary 2",
+      "location": "After repairing the Bleak Beach Pokemon Center",
+      "reward": ""
+    },
+    {
+      "type": "Memo",
+      "number": 9,
+      "dlc": false,
+      "title": "Someone's Diary 3",
+      "location": "After repairing the Rocky Ridges Pokemon Center",
+      "reward": ""
+    },
+    {
+      "type": "Memo",
+      "number": 10,
+      "dlc": false,
+      "title": "Someone's Diary 4",
+      "location": "After repairing the Sparkling Skylands Pokemon Center",
+      "reward": ""
+    },
+    {
+      "type": "Memo",
+      "number": 11,
+      "dlc": false,
+      "title": "Grunt Diary: Draft Notes",
+      "location": "Obtained after the ending",
+      "reward": ""
+    },
+    {
+      "type": "Memo",
+      "number": 1,
+      "dlc": true,
+      "title": "Takeru’s Diary",
+      "location": "Abandoned house west of the Bubbly Basin Pokémon Center",
+      "reward": ""
+    },
+    {
+      "type": "Memo",
+      "number": 2,
+      "dlc": true,
+      "title": "Found and Sheltered",
+      "location": "Western abandoned house in Bubbly Basin",
+      "reward": ""
+    },
+    {
+      "type": "Memo",
+      "number": 3,
+      "dlc": true,
+      "title": "Summer Menu Planning Notes",
+      "location": "Western hill in Bubbly Basin",
+      "reward": ""
+    },
+    {
+      "type": "Memo",
+      "number": 4,
+      "dlc": true,
+      "title": "Survey Member A’s Notes",
+      "location": "Inside the Bubbly Basin Pokémon Center",
+      "reward": ""
+    },
+    {
+      "type": "Memo",
+      "number": 5,
+      "dlc": true,
+      "title": "Survey Member B’s Notes 1",
+      "location": "Central Bubbly Basin",
+      "reward": ""
+    },
+    {
+      "type": "Memo",
+      "number": 6,
+      "dlc": true,
+      "title": "Survey Member B’s Notes 2",
+      "location": "Northeast abandoned house in Bubbly Basin",
+      "reward": ""
+    },
+    {
+      "type": "Letter",
+      "number": 1,
+      "dlc": false,
+      "title": "To Elena",
+      "location": "Elevated area with a view of the lighthouse on the south side of the map",
+      "reward": ""
+    },
+    {
+      "type": "Letter",
+      "number": 2,
+      "dlc": false,
+      "title": "To My Fishing-Loving Brother",
+      "location": "On the pier along the coast",
+      "reward": ""
+    },
+    {
+      "type": "Letter",
+      "number": 3,
+      "dlc": false,
+      "title": "To My Fishing-Loving Little Brother",
+      "location": "On the floating platform on the south side of the map",
+      "reward": ""
+    },
+    {
+      "type": "Letter",
+      "number": 4,
+      "dlc": false,
+      "title": "Post at 6 PM on July 30",
+      "location": "Inside the ruins on the east side of the map",
+      "reward": ""
+    },
+    {
+      "type": "Letter",
+      "number": 5,
+      "dlc": false,
+      "title": "Congratulations, You Won!",
+      "location": "Inside the building south of the Pokemon Center",
+      "reward": ""
+    },
+    {
+      "type": "Letter",
+      "number": 6,
+      "dlc": false,
+      "title": "To Hideo",
+      "location": "Near the stairs heading north from the Pokemon Center",
+      "reward": ""
+    },
+    {
+      "type": "Letter",
+      "number": 7,
+      "dlc": false,
+      "title": "To Kazuki",
+      "location": "Place accessible by climbing down the rope in the underground cave and using Rock Smash",
+      "reward": ""
+    },
+    {
+      "type": "Letter",
+      "number": 8,
+      "dlc": false,
+      "title": "To Yuto",
+      "location": "Inside the ruins near the lift on the east side of the map",
+      "reward": ""
+    },
+    {
+      "type": "Letter",
+      "number": 9,
+      "dlc": false,
+      "title": "I Want to Go Swimming Soon!",
+      "location": "Random Dream Island find",
+      "reward": ""
+    },
+    {
+      "type": "Letter",
+      "number": 10,
+      "dlc": false,
+      "title": "Development Room Newsletter February Issue",
+      "location": "Random Dream Island find",
+      "reward": ""
+    },
+    {
+      "type": "Letter",
+      "number": 11,
+      "dlc": false,
+      "title": "I Need to Talk About Something",
+      "location": "Random Dream Island find",
+      "reward": ""
+    },
+    {
+      "type": "Letter",
+      "number": 12,
+      "dlc": false,
+      "title": "To Dad",
+      "location": "Random Dream Island find",
+      "reward": ""
+    },
+    {
+      "type": "Letter",
+      "number": 1,
+      "dlc": true,
+      "title": "Smiley Newsletter",
+      "location": "Near the northern park in Bubbly Basin",
+      "reward": "Preschooler Outfit"
+    },
+    {
+      "type": "Letter",
+      "number": 2,
+      "dlc": true,
+      "title": "October 25, 2 PM Post",
+      "location": "Southeast Bubbly Basin",
+      "reward": "Giggle emote"
+    },
+    {
+      "type": "Paper",
+      "number": 1,
+      "dlc": false,
+      "title": "Shellos Growth Report",
+      "location": "Near the bench on the elevated area on the west side of the map",
+      "reward": ""
+    },
+    {
+      "type": "Paper",
+      "number": 2,
+      "dlc": false,
+      "title": "Request to Cancel the Plan",
+      "location": "Before entering the cave from the building on the north side of the map",
+      "reward": ""
+    },
+    {
+      "type": "Paper",
+      "number": 3,
+      "dlc": false,
+      "title": "Today's Porygon2 Notes",
+      "location": "Inside the ruins on the east island of the map",
+      "reward": ""
+    },
+    {
+      "type": "Paper",
+      "number": 4,
+      "dlc": false,
+      "title": "New Plan (Title TBD) Proposal",
+      "location": "Random Dream Island find",
+      "reward": ""
+    },
+    {
+      "type": "Photo",
+      "number": 1,
+      "dlc": false,
+      "title": "Photo from Somewhere 1",
+      "location": "Inside the cave on the northwest side of the map",
+      "reward": ""
+    },
+    {
+      "type": "Photo",
+      "number": 2,
+      "dlc": false,
+      "title": "Photo from Somewhere 2",
+      "location": "Near the elevated area on the east side of the map",
+      "reward": ""
+    },
+    {
+      "type": "Photo",
+      "number": 3,
+      "dlc": false,
+      "title": "Photo from Somewhere 3",
+      "location": "Near the gate on the north side of the map",
+      "reward": ""
+    },
+    {
+      "type": "Photo",
+      "number": 4,
+      "dlc": false,
+      "title": "Photo from Somewhere 4",
+      "location": "Crystal room beyond the lava zone in the underground cave",
+      "reward": ""
+    },
+    {
+      "type": "Photo",
+      "number": 5,
+      "dlc": false,
+      "title": "Photo from Somewhere 5",
+      "location": "Beyond the door buried in the wall inside the building on the north side of the map",
+      "reward": ""
+    },
+    {
+      "type": "Photo",
+      "number": 6,
+      "dlc": false,
+      "title": "Photo from Somewhere 6",
+      "location": "Building with an open white ceiling on the northwest side of the map",
+      "reward": ""
+    },
+    {
+      "type": "Photo",
+      "number": 7,
+      "dlc": false,
+      "title": "Photo from Somewhere 7",
+      "location": "Behind the sign of the colorful tower east of the Pokemon Center",
+      "reward": ""
+    },
+    {
+      "type": "Photo",
+      "number": 8,
+      "dlc": false,
+      "title": "Photo from Somewhere 8",
+      "location": "Random Dream Island find",
+      "reward": ""
+    },
+    {
+      "type": "Photo",
+      "number": 9,
+      "dlc": false,
+      "title": "Mysterious Pattern",
+      "location": "Random Dream Island find",
+      "reward": "Mysterious Pattern"
+    },
+    {
+      "type": "Photo",
+      "number": 10,
+      "dlc": false,
+      "title": "Mysterious Pattern",
+      "location": "Random Dream Island find",
+      "reward": "Mysterious Pattern"
+    },
+    {
+      "type": "Photo",
+      "number": 11,
+      "dlc": false,
+      "title": "Mysterious Pattern",
+      "location": "Random Dream Island find",
+      "reward": "Mysterious Pattern"
+    },
+    {
+      "type": "Photo",
+      "number": 12,
+      "dlc": false,
+      "title": "Mysterious Pattern",
+      "location": "Random Dream Island find",
+      "reward": "Mysterious Pattern"
+    },
+    {
+      "type": "Photo",
+      "number": 13,
+      "dlc": false,
+      "title": "Mysterious Pattern",
+      "location": "Random Dream Island find",
+      "reward": "Mysterious Pattern"
+    },
+    {
+      "type": "Photo",
+      "number": 14,
+      "dlc": false,
+      "title": "Mysterious Pattern",
+      "location": "Random Dream Island find",
+      "reward": "Mysterious Pattern"
+    },
+    {
+      "type": "Photo",
+      "number": 15,
+      "dlc": false,
+      "title": "Mysterious Pattern",
+      "location": "Random Dream Island find",
+      "reward": "Mysterious Pattern"
+    },
+    {
+      "type": "Photo",
+      "number": 16,
+      "dlc": false,
+      "title": "Mysterious Pattern",
+      "location": "Random Dream Island find",
+      "reward": "Mysterious Pattern"
+    },
+    {
+      "type": "Photo",
+      "number": 17,
+      "dlc": false,
+      "title": "Mysterious Pattern",
+      "location": "Random Dream Island find",
+      "reward": "Mysterious Pattern"
+    },
+    {
+      "type": "Photo",
+      "number": 18,
+      "dlc": false,
+      "title": "Mysterious Pattern",
+      "location": "Random Dream Island find",
+      "reward": "Mysterious Pattern"
+    }
+  ]
+}

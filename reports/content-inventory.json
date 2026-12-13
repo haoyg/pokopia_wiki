@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-13T07:19:59.279Z",
+  "generatedAt": "2026-12-13T07:32:10.082Z",
   "summary": {
-    "total": 576,
+    "total": 584,
     "byType": {
       "habitat": 275,
-      "guide": 301
+      "guide": 309
     },
-    "KEEP_INDEXED": 576
+    "KEEP_INDEXED": 584
   },
   "rows": [
     {
@@ -5189,6 +5189,78 @@
       "type": "guide",
       "id": "mtrl-yellow-tall-grass",
       "title": "How to Get Yellow tall grass in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/human-record-locations",
+      "type": "guide",
+      "id": "hr-all",
+      "title": "Pokemon Pokopia Human Records: Where to Find Every Record",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/human-record-locations-newspaper",
+      "type": "guide",
+      "id": "hr-newspaper",
+      "title": "Pokemon Pokopia Newspaper Locations: All 20 Human Records",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/human-record-locations-diary",
+      "type": "guide",
+      "id": "hr-diary",
+      "title": "Pokemon Pokopia Diary Locations: All 16 Human Records",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/human-record-locations-magazine",
+      "type": "guide",
+      "id": "hr-magazine",
+      "title": "Pokemon Pokopia Magazine Locations: All 68 Human Records",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/human-record-locations-memo",
+      "type": "guide",
+      "id": "hr-memo",
+      "title": "Pokemon Pokopia Memo Locations: All 17 Human Records",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/human-record-locations-letter",
+      "type": "guide",
+      "id": "hr-letter",
+      "title": "Pokemon Pokopia Letter Locations: All 14 Human Records",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/human-record-locations-paper",
+      "type": "guide",
+      "id": "hr-paper",
+      "title": "Pokemon Pokopia Paper Locations: All 4 Human Records",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/human-record-locations-photo",
+      "type": "guide",
+      "id": "hr-photo",
+      "title": "Pokemon Pokopia Photo Locations: All 18 Human Records",
       "currentAction": "KEEP_INDEXED",
       "nextAction": "MONITOR",
       "reason": "Passes current guide publishing gate."

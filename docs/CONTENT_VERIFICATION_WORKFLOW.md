@@ -137,6 +137,17 @@ JSON, so the evidence trail can be re-checked at any time:
   in the site's own words, with the source line quoted in the confirmed
   context rather than copied into the body. A material with no recorded route
   is not published, no source gives a drop rate, and the page says so.
+- `scripts/fetch-human-records.js` and
+  `scripts/release-human-record-guides.js` - the human record pages. The
+  first reads the Pokopia Guide human records collection on December 13,
+  2026 and records each of the 157 records with its type, its number inside
+  that type, its title, its location, its reward and whether it is marked
+  DLC. The second writes one page per record type plus an index page for
+  the collection, in the site's own words around the source's own location
+  lines. The numbering restarts inside each type and the DLC records are
+  numbered separately, so the pages say so. No source describes how a
+  record is picked up, so no page describes a pickup rule, and a reward is
+  printed only where the reference names one.
 - `scripts/rewrite-guides-batch-paint.js` - the paint guide, rewritten from
   the Nintendo Support update history, the Nintendo tips article, the official
   character page and two pokopiaguide.com pages, all read on December 11,

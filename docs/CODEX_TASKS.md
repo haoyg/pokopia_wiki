@@ -483,6 +483,57 @@ not publish.
 
 ---
 
+## Packet K - Publish the human record pages
+
+Pokémon Pokopia has a collectible set that no page covered: the human
+records - newspapers, diaries, magazines, memos, letters, papers and photos.
+The community reference lists all 157 with the type, the number inside that
+type, the title, the place and the reward. This packet publishes them as one
+page per type plus an index page for the collection.
+
+```text
+You are working in the pokopia_wiki repository (Next.js static export on
+Cloudflare Pages). Read docs/SEO_PLAYBOOK.md, section 5c, and
+docs/CONTENT_VERIFICATION_WORKFLOW.md first.
+
+Task: publish a guide for every type of human record, plus an index page
+for the collection.
+
+Steps:
+1. node scripts/fetch-human-records.js - reads the Pokopia Guide human
+   records collection into scraped_data/human_records_pokopiaguide.json.
+   Each record keeps its type, its number, its title, its location, its
+   reward and whether it is marked DLC.
+2. node scripts/release-human-record-guides.js - writes the guides into
+   src/data/guides.json. Add --dry-run to see what it would publish, and
+   --dry-run --print to read the pages.
+3. npm run build. The editorial audit is advisory:
+   node scripts/check-guide-editorial.js --strict --min=high.
+
+Rules:
+- The location keeps the source's own wording, because it names a place. The
+  sentences around it are the site's own.
+- The numbering restarts inside each type, and the DLC records are numbered
+  separately. Every page says so.
+- No source describes how a record is picked up, so no page describes a
+  pickup rule, and no page gives a marker or a coordinate the source does
+  not publish.
+- A reward is printed only where the reference names one. A record with no
+  reward line is left unmarked rather than given a guess.
+- Every Pokémon named in the body is linked through `related_pokedex`, and
+  the names come from the habitat records, which record where each Pokémon
+  is found.
+- These pages are community-confirmed. Nintendo publishes no human record
+  table for Pokémon Pokopia, and the label on the page says so.
+```
+
+**Definition of done:** all 157 records appear on the site, each type has a
+page in `out/sitemap.xml` with its own query, the index page links every
+type, the build is green, and no page states a pickup rule or a reward the
+source does not publish.
+
+---
+
 ## Packet H - Deploy and notify
 
 ```text
