@@ -38,6 +38,16 @@ function validSources(sources) {
 }
 
 const errors = []
+
+// The slug the site gives a name: lowercase, apostrophes dropped, everything
+// else that is not a letter or a digit folded into a single dash.
+function slugForForm(value) {
+  return String(value)
+    .replace(/['\u2019]/g, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '')
+}
 let publishable = 0
 let quarantined = 0
 
@@ -50,6 +60,21 @@ if (!verifiedPokedex.current_game_version) errors.push('pokedex-verified is miss
 if (!verifiedPokedex.scope || verifiedPokedex.scope.reviewed_here !== verifiedPokedex.pokemon.length) {
   errors.push('pokedex-verified reviewed_here count does not match its Pokémon rows')
 }
+// The scope counts the rows of each Pokédex list, so the coverage notice on
+// the Pokédex index matches the records it lists.
+for (const [scopeKey, group] of [
+  ['base_game', 'standard'],
+  ['bubbly_basin', 'basin'],
+  ['dazzling', 'dazzling'],
+  ['event', 'event'],
+]) {
+  const rows = (verifiedPokedex.pokemon || []).filter((pokemon) => (pokemon.dex_group || 'standard') === group)
+  if (verifiedPokedex.scope && verifiedPokedex.scope[scopeKey] !== rows.length) {
+    errors.push(`pokedex-verified scope ${scopeKey} does not match the ${rows.length} ${group} rows`)
+  }
+}
+// The game keeps four Pokédex lists, and each one numbers its own Pokémon
+// from one, so a number is only unique inside the list it belongs to.
 const pokedexNumbers = new Set()
 const pokedexSlugs = new Set()
 for (const pokemon of verifiedPokedex.pokemon || []) {
@@ -57,9 +82,13 @@ for (const pokemon of verifiedPokedex.pokemon || []) {
     errors.push('pokedex-verified contains a row without a valid name, slug, Pokopia number, or National Pokédex number')
     continue
   }
-  if (pokedexNumbers.has(pokemon.number)) errors.push(`pokedex-verified contains duplicate number ${pokemon.number}`)
+  const dexGroup = pokemon.dex_group || 'standard'
+  const numberKey = `${dexGroup}:${pokemon.number}`
+  if (pokedexNumbers.has(numberKey)) {
+    errors.push(`pokedex-verified contains duplicate number ${pokemon.number} in the ${dexGroup} Pokédex`)
+  }
   if (pokedexSlugs.has(pokemon.slug)) errors.push(`pokedex-verified contains duplicate slug ${pokemon.slug}`)
-  pokedexNumbers.add(pokemon.number)
+  pokedexNumbers.add(numberKey)
   pokedexSlugs.add(pokemon.slug)
   const image = pokedexImages.get(pokemon.slug)
   if (!image) {
@@ -95,8 +124,57 @@ for (const pokemon of verifiedPokedex.pokemon || []) {
   }
   publishable += 1
 }
-for (let expectedNumber = 1; expectedNumber <= verifiedPokedex.pokemon.length; expectedNumber += 1) {
-  if (!pokedexNumbers.has(expectedNumber)) errors.push(`pokedex-verified is missing sequential number ${expectedNumber}`)
+// Each Pokédex list numbers its own Pokémon from one, so every list has to
+// hold a complete run of numbers with no gap in it.
+for (const group of ['standard', 'basin', 'dazzling', 'event']) {
+  const numbers = (verifiedPokedex.pokemon || [])
+    .filter((pokemon) => (pokemon.dex_group || 'standard') === group)
+    .map((pokemon) => pokemon.number)
+    .sort((a, b) => a - b)
+  for (let expectedNumber = 1; expectedNumber <= numbers.length; expectedNumber += 1) {
+    if (numbers[expectedNumber - 1] !== expectedNumber) {
+      errors.push(`the ${group} Pokédex is missing sequential number ${expectedNumber}`)
+    }
+  }
+}
+// The DLC numbers are checked against a second community reference. The
+// community Pokédex on Serebii prints the number each list holds, and the
+// Pokopia Guide Pokédex prints the same number for the same Pokémon, so
+// where both have a number they have to agree.
+const guideNumbersPath = path.join(root, 'scraped_data', 'pokopiaguide_pokedex.json')
+if (fs.existsSync(guideNumbersPath)) {
+  const guideReading = JSON.parse(fs.readFileSync(guideNumbersPath, 'utf8'))
+  const guideNumbers = new Map()
+  for (const entry of guideReading.pokemon || []) {
+    if (entry.dlc_dex_number === undefined) continue
+    if (!guideNumbers.has(entry.slug)) guideNumbers.set(entry.slug, entry.dlc_dex_number)
+  }
+  // A row can be read from two form pages, so the form pages of a species
+  // are looked up under the name the reading uses for them.
+  const guideNumberFor = (pokemon) => {
+    const candidates = [pokemon.slug]
+    for (const form of pokemon.forms || []) {
+      // The reading names a form page "<species>-<form>", without the word
+      // "Form", so the name is stripped before the slug is built.
+      const formName = form.replace(/\s*Form$/i, '').trim()
+      candidates.push(`${pokemon.slug}-${slugForForm(formName)}`)
+      candidates.push(`${slugForForm(formName)}`)
+    }
+    for (const candidate of candidates) {
+      if (guideNumbers.has(candidate)) return guideNumbers.get(candidate)
+    }
+    return undefined
+  }
+  for (const pokemon of verifiedPokedex.pokemon || []) {
+    const dexGroup = pokemon.dex_group || 'standard'
+    if (dexGroup === 'standard' || dexGroup === 'event') continue
+    const guideNumber = guideNumberFor(pokemon)
+    if (guideNumber !== undefined && guideNumber !== pokemon.number) {
+      errors.push(
+        `pokedex-verified:${pokemon.slug} is ${pokemon.number} in the ${dexGroup} Pokédex and ${guideNumber} in the Pokopia Guide reading`,
+      )
+    }
+  }
 }
 for (const image of pokedexImageManifest.images || []) {
   if (!pokedexSlugs.has(image.slug)) errors.push(`pokedex image manifest contains unknown slug ${image.slug}`)

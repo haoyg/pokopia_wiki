@@ -1,12 +1,12 @@
 {
   "min_tag_group_size": 4,
-  "reviewed_at": "2026-11-05",
+  "reviewed_at": "2026-12-13",
   "groups": [
     {
       "key": "bug",
       "label": "Bug",
       "category": "Type",
-      "count": 21,
+      "count": 26,
       "slugs": [
         "paras",
         "parasect",
@@ -28,14 +28,19 @@
         "kricketot",
         "kricketune",
         "larvesta",
-        "volcarona"
+        "volcarona",
+        "wimpod",
+        "golisopod",
+        "caterpie",
+        "metapod",
+        "butterfree"
       ]
     },
     {
       "key": "dark",
       "label": "Dark",
       "category": "Type",
-      "count": 10,
+      "count": 16,
       "slugs": [
         "cacturne",
         "absol",
@@ -46,14 +51,20 @@
         "tyranitar",
         "greninja",
         "meowscarada",
-        "umbreon"
+        "umbreon",
+        "carvanha",
+        "sharpedo",
+        "crawdaunt",
+        "inkay",
+        "malamar",
+        "sableye"
       ]
     },
     {
       "key": "dragon",
       "label": "Dragon",
       "category": "Type",
-      "count": 20,
+      "count": 26,
       "slugs": [
         "axew",
         "fraxure",
@@ -74,14 +85,20 @@
         "drakloak",
         "dragapult",
         "tyrunt",
-        "tyrantrum"
+        "tyrantrum",
+        "kingdra",
+        "applin",
+        "flapple",
+        "appletun",
+        "dipplin",
+        "hydrapple"
       ]
     },
     {
       "key": "electric",
       "label": "Electric",
       "category": "Type",
-      "count": 30,
+      "count": 34,
       "slugs": [
         "magnemite",
         "magneton",
@@ -112,14 +129,18 @@
         "kilowattrel",
         "jolteon",
         "raikou",
-        "zapdos"
+        "zapdos",
+        "chinchou",
+        "lanturn",
+        "stunfisk",
+        "pincurchin"
       ]
     },
     {
       "key": "fairy",
       "label": "Fairy",
       "category": "Type",
-      "count": 23,
+      "count": 28,
       "slugs": [
         "azurill",
         "marill",
@@ -143,7 +164,12 @@
         "tinkatink",
         "tinkatuff",
         "tinkmaster",
-        "sylveon"
+        "sylveon",
+        "primarina",
+        "snubbull",
+        "granbull",
+        "milcery",
+        "alcremie"
       ]
     },
     {
@@ -179,7 +205,7 @@
       "key": "fire",
       "label": "Fire",
       "category": "Type",
-      "count": 35,
+      "count": 38,
       "slugs": [
         "charmander",
         "charmeleon",
@@ -215,14 +241,17 @@
         "entei",
         "volcanion",
         "moltres",
-        "ho-oh"
+        "ho-oh",
+        "fennekin",
+        "braixen",
+        "delphox"
       ]
     },
     {
       "key": "flying",
       "label": "Flying",
       "category": "Type",
-      "count": 40,
+      "count": 47,
       "slugs": [
         "charizard",
         "pidgey",
@@ -263,14 +292,21 @@
         "zapdos",
         "moltres",
         "lugia",
-        "ho-oh"
+        "ho-oh",
+        "butterfree",
+        "doduo",
+        "dodrio",
+        "hoppip",
+        "skiploom",
+        "jumpluff",
+        "delibird"
       ]
     },
     {
       "key": "ghost",
       "label": "Ghost",
       "category": "Type",
-      "count": 21,
+      "count": 27,
       "slugs": [
         "drifloon",
         "drifblim",
@@ -292,14 +328,20 @@
         "dusknoir",
         "dreepy",
         "drakloak",
-        "dragapult"
+        "dragapult",
+        "frillish",
+        "jellicent",
+        "dhelmise",
+        "sableye",
+        "pumpkaboo",
+        "gourgeist"
       ]
     },
     {
       "key": "grass",
       "label": "Grass",
       "category": "Type",
-      "count": 31,
+      "count": 47,
       "slugs": [
         "bulbasaur",
         "ivysaur",
@@ -331,14 +373,30 @@
         "sprigatito",
         "floragato",
         "meowscarada",
-        "leafeon"
+        "leafeon",
+        "dhelmise",
+        "turtwig",
+        "grotle",
+        "torterra",
+        "petilil",
+        "lilligant",
+        "hoppip",
+        "skiploom",
+        "jumpluff",
+        "pumpkaboo",
+        "gourgeist",
+        "applin",
+        "flapple",
+        "appletun",
+        "dipplin",
+        "hydrapple"
       ]
     },
     {
       "key": "ground",
       "label": "Ground",
       "category": "Type",
-      "count": 19,
+      "count": 25,
       "slugs": [
         "onix",
         "steelix",
@@ -358,27 +416,35 @@
         "pupitar",
         "trapinch",
         "vibrava",
-        "flygon"
+        "flygon",
+        "marshtomp",
+        "swampert",
+        "barboach",
+        "whiscash",
+        "stunfisk",
+        "torterra"
       ]
     },
     {
       "key": "ice",
       "label": "Ice",
       "category": "Type",
-      "count": 5,
+      "count": 7,
       "slugs": [
         "lapras",
         "amaura",
         "aurorus",
         "glaceon",
-        "articuno"
+        "articuno",
+        "cloyster",
+        "delibird"
       ]
     },
     {
       "key": "normal",
       "label": "Normal",
       "category": "Type",
-      "count": 33,
+      "count": 37,
       "slugs": [
         "pidgey",
         "pidgeotto",
@@ -412,14 +478,18 @@
         "girafarig",
         "farigiraf",
         "swablu",
-        "eevee"
+        "eevee",
+        "doduo",
+        "dodrio",
+        "skitty",
+        "delcatty"
       ]
     },
     {
       "key": "poison",
       "label": "Poison",
       "category": "Type",
-      "count": 35,
+      "count": 37,
       "slugs": [
         "bulbasaur",
         "ivysaur",
@@ -455,14 +525,16 @@
         "toxel",
         "toxtricity",
         "glimmet",
-        "glimmora"
+        "glimmora",
+        "mareanie",
+        "toxapex"
       ]
     },
     {
       "key": "psychic",
       "label": "Psychic",
       "category": "Type",
-      "count": 24,
+      "count": 32,
       "slugs": [
         "slowpoke",
         "slowbro",
@@ -487,14 +559,22 @@
         "espeon",
         "lugia",
         "mewtwo",
-        "mew"
+        "mew",
+        "starmie",
+        "inkay",
+        "malamar",
+        "bruxish",
+        "veluza",
+        "delphox",
+        "cresselia",
+        "jirachi"
       ]
     },
     {
       "key": "rock",
       "label": "Rock",
       "category": "Type",
-      "count": 23,
+      "count": 25,
       "slugs": [
         "onix",
         "geodude",
@@ -518,14 +598,16 @@
         "tyrunt",
         "tyrantrum",
         "amaura",
-        "aurorus"
+        "aurorus",
+        "corsola",
+        "drednaw"
       ]
     },
     {
       "key": "steel",
       "label": "Steel",
       "category": "Type",
-      "count": 19,
+      "count": 20,
       "slugs": [
         "magnemite",
         "magneton",
@@ -545,14 +627,15 @@
         "tinkatuff",
         "tinkmaster",
         "shieldon",
-        "bastiodon"
+        "bastiodon",
+        "jirachi"
       ]
     },
     {
       "key": "water",
       "label": "Water",
       "category": "Type",
-      "count": 36,
+      "count": 83,
       "slugs": [
         "squirtle",
         "wartortle",
@@ -589,14 +672,61 @@
         "vaporeon",
         "kyogre",
         "suicune",
-        "volcanion"
+        "volcanion",
+        "shellder",
+        "cloyster",
+        "horsea",
+        "seadra",
+        "kingdra",
+        "staryu",
+        "starmie",
+        "totodile",
+        "croconaw",
+        "feraligatr",
+        "chinchou",
+        "lanturn",
+        "corsola",
+        "mudkip",
+        "marshtomp",
+        "swampert",
+        "carvanha",
+        "sharpedo",
+        "barboach",
+        "whiscash",
+        "corphish",
+        "crawdaunt",
+        "luvdisc",
+        "buizel",
+        "floatzel",
+        "finneon",
+        "lumineon",
+        "frillish",
+        "jellicent",
+        "alomomola",
+        "popplio",
+        "brionne",
+        "primarina",
+        "mareanie",
+        "toxapex",
+        "wimpod",
+        "golisopod",
+        "bruxish",
+        "chewtle",
+        "drednaw",
+        "wiglett",
+        "wugtrio",
+        "veluza",
+        "phione",
+        "manaphy",
+        "feebas",
+        "milotic"
       ]
     },
     {
       "key": "build",
       "label": "Build",
       "category": "Specialty",
-      "count": 24,
+      "count": 30,
       "slugs": [
         "cubone",
         "marowak",
@@ -621,14 +751,20 @@
         "mr-mime",
         "gallade",
         "tinkatink",
-        "tinkatuff"
+        "tinkatuff",
+        "marshtomp",
+        "swampert",
+        "corphish",
+        "crawdaunt",
+        "floatzel",
+        "toxapex"
       ]
     },
     {
       "key": "bulldoze",
       "label": "Bulldoze",
       "category": "Specialty",
-      "count": 14,
+      "count": 21,
       "slugs": [
         "onix",
         "steelix",
@@ -643,14 +779,21 @@
         "tyranitar",
         "trapinch",
         "vibrava",
-        "flygon"
+        "flygon",
+        "swampert",
+        "whiscash",
+        "stunfisk",
+        "drednaw",
+        "wiglett",
+        "wugtrio",
+        "torterra"
       ]
     },
     {
       "key": "burn",
       "label": "Burn",
       "category": "Specialty",
-      "count": 34,
+      "count": 39,
       "slugs": [
         "charmander",
         "charmeleon",
@@ -685,14 +828,19 @@
         "typhlosion",
         "flareon",
         "entei",
-        "volcanion"
+        "volcanion",
+        "frillish",
+        "jellicent",
+        "fennekin",
+        "braixen",
+        "delphox"
       ]
     },
     {
       "key": "chop",
       "label": "Chop",
       "category": "Specialty",
-      "count": 22,
+      "count": 30,
       "slugs": [
         "victreebel",
         "scyther",
@@ -715,7 +863,15 @@
         "greninja",
         "rookidee",
         "corvisquire",
-        "corviknight"
+        "corviknight",
+        "totodile",
+        "croconaw",
+        "feraligatr",
+        "carvanha",
+        "buizel",
+        "golisopod",
+        "chewtle",
+        "drednaw"
       ]
     },
     {
@@ -732,7 +888,7 @@
       "key": "crush",
       "label": "Crush",
       "category": "Specialty",
-      "count": 23,
+      "count": 30,
       "slugs": [
         "onix",
         "steelix",
@@ -756,7 +912,14 @@
         "tyrunt",
         "tyrantrum",
         "amaura",
-        "aurorus"
+        "aurorus",
+        "croconaw",
+        "feraligatr",
+        "sharpedo",
+        "crawdaunt",
+        "granbull",
+        "grotle",
+        "appletun"
       ]
     },
     {
@@ -800,7 +963,7 @@
       "key": "fly",
       "label": "Fly",
       "category": "Specialty",
-      "count": 24,
+      "count": 26,
       "slugs": [
         "charizard",
         "pidgey",
@@ -825,14 +988,16 @@
         "aerodactyl",
         "articuno",
         "zapdos",
-        "moltres"
+        "moltres",
+        "dodrio",
+        "flapple"
       ]
     },
     {
       "key": "gather",
       "label": "Gather",
       "category": "Specialty",
-      "count": 24,
+      "count": 32,
       "slugs": [
         "drifblim",
         "gastly",
@@ -857,7 +1022,15 @@
         "dreepy",
         "drakloak",
         "dragapult",
-        "espeon"
+        "espeon",
+        "starmie",
+        "inkay",
+        "malamar",
+        "bruxish",
+        "veluza",
+        "delphox",
+        "cresselia",
+        "gourgeist"
       ]
     },
     {
@@ -873,7 +1046,7 @@
       "key": "generate",
       "label": "Generate",
       "category": "Specialty",
-      "count": 27,
+      "count": 31,
       "slugs": [
         "magnemite",
         "magneton",
@@ -901,14 +1074,18 @@
         "wattrel",
         "kilowattrel",
         "jolteon",
-        "raikou"
+        "raikou",
+        "chinchou",
+        "lanturn",
+        "stunfisk",
+        "pincurchin"
       ]
     },
     {
       "key": "grow",
       "label": "Grow",
       "category": "Specialty",
-      "count": 26,
+      "count": 40,
       "slugs": [
         "bulbasaur",
         "ivysaur",
@@ -935,14 +1112,28 @@
         "sprigatito",
         "floragato",
         "meowscarada",
-        "leafeon"
+        "leafeon",
+        "corsola",
+        "dhelmise",
+        "turtwig",
+        "grotle",
+        "torterra",
+        "petilil",
+        "lilligant",
+        "hoppip",
+        "skiploom",
+        "jumpluff",
+        "applin",
+        "flapple",
+        "appletun",
+        "dipplin"
       ]
     },
     {
       "key": "hype",
       "label": "Hype",
       "category": "Specialty",
-      "count": 24,
+      "count": 37,
       "slugs": [
         "bellossom",
         "volbeat",
@@ -967,14 +1158,27 @@
         "toxtricity",
         "politoed",
         "meowscarada",
-        "sylveon"
+        "sylveon",
+        "luvdisc",
+        "finneon",
+        "lumineon",
+        "popplio",
+        "brionne",
+        "primarina",
+        "manaphy",
+        "skitty",
+        "delcatty",
+        "cresselia",
+        "milotic",
+        "pumpkaboo",
+        "gourgeist"
       ]
     },
     {
       "key": "litter",
       "label": "Litter",
       "category": "Specialty",
-      "count": 33,
+      "count": 44,
       "slugs": [
         "venusaur",
         "vileplume",
@@ -1008,7 +1212,18 @@
         "rampardos",
         "bastiodon",
         "tyrantrum",
-        "aurorus"
+        "aurorus",
+        "shellder",
+        "cloyster",
+        "seadra",
+        "kingdra",
+        "dhelmise",
+        "caterpie",
+        "metapod",
+        "butterfree",
+        "milcery",
+        "jumpluff",
+        "jirachi"
       ]
     },
     {
@@ -1042,7 +1257,7 @@
       "key": "recycle",
       "label": "Recycle",
       "category": "Specialty",
-      "count": 11,
+      "count": 17,
       "slugs": [
         "magnezone",
         "koffing",
@@ -1054,14 +1269,33 @@
         "porygon2",
         "beldum",
         "metang",
-        "metagross"
+        "metagross",
+        "mareanie",
+        "toxapex",
+        "wimpod",
+        "golisopod",
+        "dipplin",
+        "hydrapple"
+      ]
+    },
+    {
+      "key": "scrub",
+      "label": "Scrub",
+      "category": "Specialty",
+      "count": 5,
+      "slugs": [
+        "shellder",
+        "cloyster",
+        "sharpedo",
+        "alomomola",
+        "primarina"
       ]
     },
     {
       "key": "search",
       "label": "Search",
       "category": "Specialty",
-      "count": 29,
+      "count": 40,
       "slugs": [
         "pidgey",
         "pidgeotto",
@@ -1091,24 +1325,36 @@
         "noivern",
         "dreepy",
         "drakloak",
-        "umbreon"
+        "umbreon",
+        "barboach",
+        "whiscash",
+        "frillish",
+        "jellicent",
+        "wugtrio",
+        "doduo",
+        "dodrio",
+        "snubbull",
+        "granbull",
+        "delcatty",
+        "sableye"
       ]
     },
     {
       "key": "storage",
       "label": "Storage",
       "category": "Specialty",
-      "count": 2,
+      "count": 3,
       "slugs": [
         "gulpin",
-        "swalot"
+        "swalot",
+        "delibird"
       ]
     },
     {
       "key": "teleport",
       "label": "Teleport",
       "category": "Specialty",
-      "count": 12,
+      "count": 18,
       "slugs": [
         "slowking",
         "exeggcute",
@@ -1121,14 +1367,20 @@
         "gardevoir",
         "gallade",
         "mewtwo",
-        "mew"
+        "mew",
+        "staryu",
+        "starmie",
+        "inkay",
+        "malamar",
+        "bruxish",
+        "veluza"
       ]
     },
     {
       "key": "trade",
       "label": "Trade",
       "category": "Specialty",
-      "count": 45,
+      "count": 53,
       "slugs": [
         "blastoise",
         "slowbro",
@@ -1174,7 +1426,15 @@
         "dusknoir",
         "dragapult",
         "eevee",
-        "glaceon"
+        "glaceon",
+        "buizel",
+        "floatzel",
+        "brionne",
+        "phione",
+        "manaphy",
+        "lilligant",
+        "braixen",
+        "hydrapple"
       ]
     },
     {
@@ -1187,10 +1447,19 @@
       ]
     },
     {
+      "key": "trendsetting",
+      "label": "Trendsetting",
+      "category": "Specialty",
+      "count": 1,
+      "slugs": [
+        "alcremie"
+      ]
+    },
+    {
       "key": "water-specialty",
       "label": "Water",
       "category": "Specialty",
-      "count": 37,
+      "count": 48,
       "slugs": [
         "squirtle",
         "wartortle",
@@ -1228,7 +1497,18 @@
         "frogadier",
         "greninja",
         "vaporeon",
-        "suicune"
+        "suicune",
+        "horsea",
+        "seadra",
+        "kingdra",
+        "lanturn",
+        "mudkip",
+        "marshtomp",
+        "lumineon",
+        "alomomola",
+        "popplio",
+        "feebas",
+        "milotic"
       ]
     },
     {

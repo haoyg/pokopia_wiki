@@ -31,6 +31,12 @@ const scraped = JSON.parse(fs.readFileSync(path.join(root, 'scraped_data', 'poke
 
 const scrapedBySlug = new Map(scraped.map((entry) => [entry.slug, entry]))
 
+// A row that holds two forms of one Pokémon - Frillish and Jellicent are
+// read from two pages - is keyed by the species name, while the community
+// Pokédex pages are keyed by the form. The reading of the form the row names
+// is used for it.
+const scrapedByFormName = new Map(scraped.map((entry) => [entry.name, entry]))
+
 // The two sources spell the same habitat in different ways: one capitalises
 // every word and adds a location note such as "(Palette Town only)", the
 // other writes it in sentence case. Those are the same habitat, so the
@@ -57,7 +63,13 @@ const conflicts = []
 const records = {}
 
 for (const pokemon of verified.pokemon) {
-  const reading = scrapedBySlug.get(pokemon.slug)
+  let reading = scrapedBySlug.get(pokemon.slug)
+  if (!reading) {
+    const formReading = (pokemon.forms || [])
+      .map((form) => scrapedByFormName.get(form))
+      .find(Boolean)
+    if (formReading) reading = formReading
+  }
   if (!reading) {
     conflicts.push({ slug: pokemon.slug, field: 'reading', verified: 'present', read: 'missing' })
     continue

@@ -44,7 +44,12 @@ async function main() {
   const manifestSlugs = new Set(manifest.images.map((entry) => entry.slug))
   const files = fs.readdirSync(imageDir).filter((file) => file.endsWith('.webp'))
 
-  if (expectedSlugs.size !== 300) failures.push(`expected 300 Pokédex records, found ${expectedSlugs.size}`)
+  // The roster grows as the reviewed lists are added, so the gate checks
+  // that every list is represented rather than a fixed number of records.
+  const groups = new Set(pokedex.pokemon.map((pokemon) => pokemon.dex_group || 'standard'))
+  for (const group of ['standard', 'basin', 'dazzling', 'event']) {
+    if (!groups.has(group)) failures.push(`the roster holds no ${group} Pokédex records`)
+  }
   if (manifest.images.length !== expectedSlugs.size) failures.push(`manifest has ${manifest.images.length} entries for ${expectedSlugs.size} records`)
   if (files.length !== expectedSlugs.size) failures.push(`image directory has ${files.length} WebP files for ${expectedSlugs.size} records`)
 

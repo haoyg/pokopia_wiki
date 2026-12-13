@@ -1,5 +1,6 @@
 import habitatDetailsJson from '@/data/habitat-details.json'
 import habitatImageManifest from '@/data/habitat-image-manifest.json'
+import { pokedexSlugForSpeciesName } from '@/lib/pokedexPublishing'
 
 // The per-habitat reading of the community Habitat Dex, with the evidence
 // behind it. Every field was read from the habitat's own page on the date
@@ -184,9 +185,13 @@ export interface HabitatRecordForPokemon {
 const recordsForPokemon = new Map<string, HabitatRecordForPokemon[]>()
 for (const record of Object.values(habitatDetails)) {
   for (const entry of record.pokemon) {
-    const list = recordsForPokemon.get(entry.slug) ?? []
+    // The Habitat Dex and the Pokédex name the same Pokémon in slightly
+    // different ways, so the records are filed under the Pokédex record
+    // that holds the Pokémon.
+    const key = pokedexSlugForSpeciesName(entry.name) ?? entry.slug
+    const list = recordsForPokemon.get(key) ?? []
     list.push({ habitat: record, entry })
-    recordsForPokemon.set(entry.slug, list)
+    recordsForPokemon.set(key, list)
   }
 }
 

@@ -5,8 +5,8 @@ import { DataStatus } from '@/components/content/DataStatus'
 import { OfficialContext } from '@/components/content/OfficialContext'
 import { BreadcrumbJsonLd, ItemListJsonLd } from '@/components/seo/JsonLd'
 import { pokedexRecords, pokedexEntryHref } from '@/lib/pokedexPublishing'
+import { pokedexTagsReviewedAt } from '@/lib/pokedexTags'
 
-const POKEDEX_REVIEWED_AT = 'November 5, 2026'
 
 const pokedex = pokedexRecords
 
@@ -87,7 +87,11 @@ export default function TierListPage() {
       <DataStatus
         status="Verified Pokédex index"
         note="Every entry on this page comes from the source-checked Pokédex, where each name, type, specialty, and habitat was cross-checked against cited references. There is no strength ranking here, because no official or verified source publishes one."
-        updatedAt={POKEDEX_REVIEWED_AT}
+        updatedAt={new Date(`${pokedexTagsReviewedAt}T00:00:00`).toLocaleDateString('en-US', {
+          year: 'numeric',
+          month: 'long',
+          day: 'numeric',
+        })}
         showPolicyLink
       />
 

@@ -368,6 +368,66 @@ build is green, and the guide lists match the rows in the habitat records.
 
 ---
 
+## Packet I - Extend the Pokédex roster with the DLC and event lists
+
+The game keeps four Pokédex lists and the roster only held the base-game
+list. This packet adds the rows the other three lists hold, so every Pokémon
+the Habitat Dex names has a real page instead of a dead `/pokedex/#slug`
+anchor.
+
+```text
+You are working in the pokopia_wiki repository (Next.js static export on
+Cloudflare Pages). Read docs/SEO_PLAYBOOK.md, section 5a, and
+docs/CONTENT_VERIFICATION_WORKFLOW.md first.
+
+Task: extend the reviewed Pokédex roster with the Bubbly Basin, Dazzling
+Decorations and event lists, and publish the pages they add.
+
+Steps:
+1. node scripts/fetch-pokopiaguide-pokedex.js - reads the Pokopia Guide
+   Pokédex, which prints the number each DLC list holds, into
+   scraped_data/pokopiaguide_pokedex.json. This is the second reading of the
+   DLC numbers.
+2. node scripts/expand-pokedex-roster.js - reads the four community list
+   pages and every per-Pokémon page on them, then writes the rows into
+   src/data/pokedex-verified.json and the readings into
+   scraped_data/pokemon_serebii.json. It reads the National Pokédex number
+   from the PokeAPI species index, checks each DLC number against the
+   Pokopia Guide reading, and it reports every entry it could not read
+   rather than filling it in.
+3. node scripts/build-pokedex-details.js - rebuilds
+   src/data/pokedex-details.json from the two readings and reports every
+   field where they disagree.
+4. The image manifest and the artwork are rebuilt by the prebuild step, and
+   node scripts/generate-pokedex-tags.js and
+   node scripts/generate-search-index.js rebuild the tag pages and the
+   search index.
+5. npm run build.
+
+Rules:
+- A number is only meaningful inside its own list. Every row names its list
+  in `dex_group`, and the page prints the list next to the number.
+- The National Pokédex number is a different number again, and it is
+  labelled as such.
+- Two entries with the same number in one list are two forms of one
+  Pokémon. They become one row with a `forms` list.
+- A Pokémon the community Pokédex records without a habitat gets a note
+  that says so. Never invent a habitat to fill the field.
+- The DLC numbers are read from two community references, and they have to
+  agree. A Pokémon where the community Pokédex and Pokopia Guide print
+  different numbers is reported and left out, not published.
+- scripts/lib/pokedexDetails.js and pokedexDetailDescription in
+  src/lib/pokedexPublishing.ts are twins. A change to one has to be made in
+  the other, or the detail quality gate fails on the description.
+```
+
+**Definition of done:** every row of the four lists has a detail page in
+`out/sitemap.xml`, no `/pokedex/#slug` anchor on a habitat page or in the
+planner is dead, the build is green, and every new row carries its own
+source.
+
+---
+
 ## Packet H - Deploy and notify
 
 ```text

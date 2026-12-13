@@ -116,14 +116,16 @@ export function HabitatBrowser({ entries, habitats }: Props) {
             {habitat.pokemon.map((entry) => (
               <article key={entry.slug} className="tool-card">
                 <div className="tool-profile-row">
-                  <img
-                    className="tool-profile-img"
-                    src={`/images/pokedex/${entry.slug}.webp`}
-                    alt={entry.name}
-                    loading="lazy"
-                    width={48}
-                    height={48}
-                  />
+                  {entry.pokedex_slug ? (
+                    <img
+                      className="tool-profile-img"
+                      src={`/images/pokedex/${entry.pokedex_slug}.webp`}
+                      alt={entry.name}
+                      loading="lazy"
+                      width={48}
+                      height={48}
+                    />
+                  ) : null}
                   <div>
                     <strong>{entry.name}</strong>
                     <p>

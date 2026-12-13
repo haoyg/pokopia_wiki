@@ -211,12 +211,68 @@ habitat pages and 82 guides, all indexable) and
 2. **Then the database pages.** The `/wiki/*` Pokédex and recipe pages are
    quarantined. The Pokédex was published as `/pokedex/<slug>/` and the
    habitat pages as `/habitat/<slug>/`, both read from the community
-   references the site already cites: 300 Pokédex records and 275 habitat
+   references the site already cites: 385 Pokédex records and 275 habitat
    records, each with its own source, review date and verification status.
+   The Pokédex records are split across the four lists the game keeps, so
+   read section 5a before publishing one.
 3. **One cluster at a time.** A cluster is a hub page plus its member pages
    (for example the type and specialty tags under `/tags/`). Members link up
    to the hub, the hub links down to the members, and the member pages link to
    each other through the shared source rule.
+
+---
+
+## 5a. The four Pokédex lists
+
+The game keeps four separate Pokédex lists, and each one numbers its own
+Pokémon from one. The community Pokédex states this on its list pages:
+
+| List | Rows | `dex_group` | Where the list is described |
+| --- | --- | --- | --- |
+| Pokopia Pokédex (base game) | 300 | `standard` | `availablepokemon.shtml` |
+| Basin Pokédex (Bubbly Basin) | 50 | `basin` | `basinpokedex.shtml` |
+| Dazzling Pokédex (Dazzling Decorations) | 20 | `dazzling` | `dazzlingpokedex.shtml` |
+| Event Pokédex (special events) | 15 | `event` | `eventpokedex.shtml` |
+
+A Pokédex number is only meaningful inside its own list. "Basin #014" and
+"Pokopia #014" are different Pokémon, so the site never prints a bare number
+without the list it belongs to.
+
+Three separate numbers can appear on one record, and each is labelled:
+
+- the **list number** — `Pokopia Pokédex #014`, `Basin Pokédex #014`. Stored
+  as `number` together with `dex_group` in `src/data/pokedex-verified.json`.
+- the **National Pokédex number** — the number the species has in the main
+  Pokémon Pokédex. Read from the PokeAPI species index, and labelled as
+  `National #0258` so it is never confused with a list number.
+- nothing else. There is no global "Pokopia #014", and the site does not
+  invent one.
+
+The rules that follow from this:
+
+1. A row in `src/data/pokedex-verified.json` names its list in `dex_group`.
+   The scripts read the list page of that group, so the number is always the
+   number printed in that list.
+2. Two entries with the same number in the same list are two forms of one
+   Pokémon (Frillish Male Form and Frillish Female Form share Basin #028).
+   They become one row with a `forms` list, so the row count matches the list.
+3. `scripts/validate-content-evidence.js` checks number uniqueness and
+   sequential numbering **per list**, not across the whole roster.
+4. The Pokédex index filters by list, because a search for "14" cannot tell
+   the four lists apart on its own. The list name is part of the searchable
+   number on each card.
+5. The DLC numbers are read twice. The community Pokédex prints the number
+   each list holds, and the Pokopia Guide Pokédex prints the same number for
+   the same Pokémon in its `dlcDexNumber` field. All 70 Basin and Dazzling
+   rows agree across the two references, and
+   `scripts/validate-content-evidence.js` fails the build when they do not.
+   The event list has no second reading — Pokopia Guide gives the event
+   Pokémon no list number — so those 15 numbers rest on the community
+   Pokédex alone.
+6. `scripts/lib/pokedexDetails.js` and `pokedexDetailDescription` in
+   `src/lib/pokedexPublishing.ts` are twins. The search index entry and the
+   rendered page have to say the same thing, and the gate compares them
+   exactly, so a change to one has to be made in the other.
 
 ---
 

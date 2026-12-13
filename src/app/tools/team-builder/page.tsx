@@ -5,6 +5,7 @@ import { canonicalUrl } from '@/lib/site'
 import { DataStatus } from '@/components/content/DataStatus'
 import { noIndexMetadata } from '@/lib/indexing'
 import { toolPokemon } from '@/lib/toolData'
+import { pokedexNumberShort, pokedexScope } from '@/lib/pokedexPublishing'
 
 export const metadata: Metadata = {
   robots: noIndexMetadata,
@@ -39,7 +40,7 @@ const checklistFaqs = [
   {
     question: 'What does this checklist track?',
     answer:
-      'It tracks the Pokemon you have befriended, against the 300 reviewed Pokemon records in the source-checked Pokedex. Tick a name and it is marked as done.',
+      `It tracks the Pokemon you have befriended, against the ${pokedexScope.reviewed_here} reviewed Pokemon records in the source-checked Pokedex. Tick a name and it is marked as done.`,
   },
   {
     question: 'Why is there no battle team, role, or type-coverage scoring?',
@@ -56,7 +57,7 @@ const checklistFaqs = [
 export default function TeamBuilderPage() {
   const items = toolPokemon.map((entry) => ({
     id: entry.slug,
-    label: `#${String(entry.number).padStart(3, '0')} ${entry.name}`,
+    label: `${pokedexNumberShort(entry)} ${entry.name}`,
     meta: `${entry.types.join(' / ')}${entry.specialties.length > 0 ? ` · ${entry.specialties.join(' / ')}` : ''}`,
     href: entry.href,
   }))

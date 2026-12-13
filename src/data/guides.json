@@ -136,7 +136,10 @@
       "arcanine",
       "dragonite",
       "drifloon",
-      "gholdengo"
+      "gholdengo",
+      "starmie",
+      "frillish",
+      "phione"
     ],
     "verified_at": "2026-12-11"
   },
@@ -3046,7 +3049,8 @@
     ],
     "related_pokedex": [
       "ho-oh",
-      "lugia"
+      "lugia",
+      "mudkip"
     ],
     "sources": [
       {
@@ -4119,7 +4123,13 @@
       "trapinch",
       "vibrava",
       "flygon",
-      "hitmonchan"
+      "hitmonchan",
+      "swampert",
+      "whiscash",
+      "stunfisk",
+      "drednaw",
+      "wiglett",
+      "wugtrio"
     ],
     "index_status": "indexable",
     "verified_at": "2026-12-11"
@@ -4784,7 +4794,8 @@
     "game_version": "Pokemon Pokopia, update history through version 3.0.0 of December 8, 2026; community pages read December 11, 2026",
     "related_pokedex": [
       "ho-oh",
-      "lugia"
+      "lugia",
+      "horsea"
     ],
     "index_status": "indexable",
     "verified_at": "2026-12-11"
@@ -5344,7 +5355,10 @@
       "slowpoke",
       "slowbro",
       "slowking",
-      "cacturne"
+      "cacturne",
+      "marshtomp",
+      "barboach",
+      "inkay"
     ],
     "index_status": "indexable",
     "verified_at": "2026-12-11"
@@ -5687,7 +5701,8 @@
     ],
     "related_pokedex": [
       "tangrowth",
-      "pikachu"
+      "pikachu",
+      "feraligatr"
     ],
     "index_status": "indexable",
     "verified_at": "2026-12-11"
@@ -5924,7 +5939,13 @@
     "related_pokedex": [
       "bulbasaur",
       "zorua",
-      "drifloon"
+      "drifloon",
+      "hoppip",
+      "skiploom",
+      "jumpluff",
+      "sableye",
+      "jirachi",
+      "feebas"
     ],
     "index_status": "indexable",
     "verified_at": "2026-12-11"
@@ -6483,7 +6504,12 @@
     "game_version": "Pokemon Pokopia, update history through version 3.0.0 of December 8, 2026; community guides read December 11, 2026",
     "related_pokedex": [
       "drifloon",
-      "mewtwo"
+      "mewtwo",
+      "starmie",
+      "frillish",
+      "popplio",
+      "phione",
+      "manaphy"
     ],
     "index_status": "indexable",
     "verified_at": "2026-12-11"
@@ -6697,7 +6723,9 @@
       "drifloon",
       "dragonite",
       "gimmighoul",
-      "gholdengo"
+      "gholdengo",
+      "starmie",
+      "frillish"
     ],
     "index_status": "indexable",
     "verified_at": "2026-12-11"
@@ -6933,7 +6961,13 @@
     ],
     "related_pokedex": [
       "drifloon",
-      "vaporeon"
+      "vaporeon",
+      "shellder",
+      "cloyster",
+      "starmie",
+      "sharpedo",
+      "alomomola",
+      "primarina"
     ],
     "index_status": "indexable",
     "verified_at": "2026-12-11"
@@ -8037,7 +8071,10 @@
     "game_version": "Pokemon Pokopia, update history through version 3.0.0 of December 8, 2026; community guides read December 11, 2026",
     "related_pokedex": [
       "clefairy",
-      "arcanine"
+      "arcanine",
+      "hoppip",
+      "sableye",
+      "jirachi"
     ],
     "index_status": "indexable",
     "verified_at": "2026-12-11"
@@ -8258,7 +8295,8 @@
       "onix",
       "slowpoke",
       "kyogre",
-      "scyther"
+      "scyther",
+      "horsea"
     ],
     "index_status": "indexable",
     "verified_at": "2026-12-11"
@@ -8693,7 +8731,8 @@
     "game_version": "Pokemon Pokopia, update history through version 3.0.0 of December 8, 2026; community pages read December 11, 2026",
     "related_pokedex": [
       "drifloon",
-      "ditto"
+      "ditto",
+      "hoppip"
     ],
     "index_status": "indexable",
     "verified_at": "2026-12-11"

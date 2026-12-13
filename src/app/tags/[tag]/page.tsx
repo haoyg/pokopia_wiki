@@ -5,9 +5,8 @@ import { canonicalUrl } from '@/lib/site'
 import { BreadcrumbJsonLd, ItemListJsonLd } from '@/components/seo/JsonLd'
 import { DataStatus } from '@/components/content/DataStatus'
 import { pokedexEntryHref } from '@/lib/pokedexPublishing'
-import { findTagGroup, publishedTagGroups } from '@/lib/pokedexTags'
+import { findTagGroup, publishedTagGroups, pokedexTagsReviewedAt } from '@/lib/pokedexTags'
 
-const POKEDEX_REVIEWED_AT = 'November 5, 2026'
 
 type PageProps = {
   params: Promise<{ tag: string }>
@@ -95,7 +94,11 @@ export default async function TagPage({ params }: PageProps) {
       <DataStatus
         status="Verified Pokédex index"
         note="Every Pokemon on this page comes from the source-checked Pokédex, where the name, type, specialty, and habitat fields were cross-checked against cited references before publication."
-        updatedAt={POKEDEX_REVIEWED_AT}
+        updatedAt={new Date(`${pokedexTagsReviewedAt}T00:00:00`).toLocaleDateString('en-US', {
+          year: 'numeric',
+          month: 'long',
+          day: 'numeric',
+        })}
         showPolicyLink
       />
 

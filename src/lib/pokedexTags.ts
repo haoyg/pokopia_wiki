@@ -27,6 +27,11 @@ export type PokedexTagGroup = {
 // it stays inside the Pokédex instead of becoming its own page.
 export const MIN_TAG_GROUP_SIZE = tagData.min_tag_group_size
 
+// The day the roster behind these groups was reviewed. The groups are rebuilt
+// from the roster on every build, so the date has to come from the data
+// rather than from a date written into the page.
+export const pokedexTagsReviewedAt = tagData.reviewed_at
+
 const pokedexBySlug = new Map(pokedexRecords.map((entry) => [entry.slug, entry]))
 
 export const pokedexTagGroups: PokedexTagGroup[] = tagData.groups.map((group) => ({

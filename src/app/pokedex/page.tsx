@@ -5,12 +5,21 @@ import imageManifest from '@/data/pokedex-image-manifest.json'
 import { BreadcrumbJsonLd, ItemListJsonLd, WebPageJsonLd } from '@/components/seo/JsonLd'
 import { canonicalUrl } from '@/lib/site'
 import { PokedexFilterControls } from './PokedexFilterControls'
-import { publishedPokedexDetailSlugs, pokedexEntryHref } from '@/lib/pokedexPublishing'
+import {
+  pokedexRoster,
+  publishedPokedexDetailSlugs,
+  pokedexDexGroup,
+  pokedexDexLabel,
+  pokedexDexGroupLabel,
+  pokedexDexGroups,
+  pokedexEntryHref,
+  pokedexNumberShort,
+} from '@/lib/pokedexPublishing'
 
 export const metadata: Metadata = {
   title: 'Pokopia Pokédex — Verified Pokémon, Habitats & Specialties',
   description:
-    'A source-checked Pokopia Pokédex covering all 300 base-game Pokémon with types, specialties, forms, habitats, and unlock methods.',
+    'A source-checked Pokopia Pokédex covering the base game, the Bubbly Basin, Dazzling Decorations and event Pokémon with types, specialties, forms and habitats.',
   alternates: { canonical: canonicalUrl('/pokedex') },
   openGraph: {
     title: 'Pokopia Pokédex — Verified Pokémon, Habitats & Specialties',
@@ -20,13 +29,13 @@ export const metadata: Metadata = {
   },
 }
 
-const itemList = pokedex.pokemon.map((pokemon) => ({
-  name: `#${String(pokemon.number).padStart(3, '0')} ${pokemon.name}`,
+const itemList = pokedexRoster.map((pokemon) => ({
+  name: `${pokedexNumberShort(pokemon)} ${pokemon.name}`,
   url: pokedexEntryHref(pokemon.slug),
 }))
 
 const imageBySlug = new Map(imageManifest.images.map((image) => [image.slug, image]))
-const pokemonTypes = [...new Set(pokedex.pokemon.flatMap((pokemon) => pokemon.types))].sort()
+const pokemonTypes = [...new Set(pokedexRoster.flatMap((pokemon) => pokemon.types))].sort()
 
 export default function PokedexPage() {
   return (
@@ -52,7 +61,8 @@ export default function PokedexPage() {
           <h1>Pokopia Pokédex</h1>
           <p>
             Real Pokémon names, types, specialties, and habitat requirements—published only after cross-checking
-            multiple references. The reviewed database now covers the complete base-game Pokédex, #001–#300.
+            multiple references. The reviewed database covers the base-game Pokédex, #001–#300, and the Pokémon
+            the Bubbly Basin, Dazzling Decorations and event lists add.
           </p>
         </div>
         <aside className="pokedex-scope" aria-label="Pokédex coverage">
@@ -67,18 +77,28 @@ export default function PokedexPage() {
           <h2 id="coverage-heading">Coverage, not guesswork</h2>
           <p>
             Community references currently separate {pokedex.scope.base_game} base-game Pokédex entries,
-            {' '}{pokedex.scope.bubbly_basin} Bubbly Basin entries, and {pokedex.scope.event} event entries in
-            version {pokedex.current_game_version}. Only the {pokedex.scope.reviewed_here} rows checked for this
-            release appear below. Missing rows are still under review—not invented or silently filled.
+            {' '}{pokedex.scope.bubbly_basin} Bubbly Basin entries, {pokedex.scope.dazzling} Dazzling Decorations
+            entries, and {pokedex.scope.event} event entries in version {pokedex.current_game_version}. Each of
+            those lists numbers its own Pokémon from one, so a number is only comparable inside its own list.
+            All {pokedex.scope.reviewed_here} rows checked for this release appear below. Missing rows are still
+            under review—not invented or silently filled.
           </p>
         </div>
         <Link href="/source-policy/">Read the source policy →</Link>
       </section>
 
-      <PokedexFilterControls total={pokedex.pokemon.length} types={pokemonTypes} />
+      <PokedexFilterControls
+        total={pokedexRoster.length}
+        types={pokemonTypes}
+        dexGroups={pokedexDexGroups.map((group) => ({
+          id: group.id,
+          label: group.label,
+          count: pokedexRoster.filter((pokemon) => pokedexDexGroup(pokemon) === group.id).length,
+        }))}
+      />
 
       <section id="pokedex-results" className="pokedex-grid" aria-label="Reviewed Pokopia Pokédex entries">
-        {pokedex.pokemon.map((pokemon) => {
+        {pokedexRoster.map((pokemon) => {
           const image = imageBySlug.get(pokemon.slug)
           return (
           <article
@@ -88,6 +108,8 @@ export default function PokedexPage() {
             data-index={pokemon.number}
             data-name={pokemon.name.toLocaleLowerCase()}
             data-numbers={`${pokemon.number}|${String(pokemon.number).padStart(3, '0')}|${pokemon.national_dex}|${String(pokemon.national_dex).padStart(4, '0')}`}
+            data-list-numbers={`${pokedexDexLabel(pokemon)} #${String(pokemon.number).padStart(3, '0')}|${pokedexNumberShort(pokemon)}|${pokedexDexLabel(pokemon)}|${`${pokedexDexGroupLabel(pokemon)} #${String(pokemon.number).padStart(3, '0')}`.toLocaleLowerCase()}`.toLocaleLowerCase()}
+            data-dex-group={pokedexDexGroup(pokemon)}
             data-specialties={pokemon.specialties.map((specialty) => specialty.toLocaleLowerCase()).join('|')}
             data-habitats={pokemon.habitats.map((habitat) => habitat.toLocaleLowerCase()).join('|')}
             data-types={pokemon.types.map((type) => type.toLocaleLowerCase()).join('|')}
@@ -106,7 +128,7 @@ export default function PokedexPage() {
               </div>
             ) : null}
             <div className="pokedex-card-heading">
-              <span>#{String(pokemon.number).padStart(3, '0')}</span>
+              <span>{pokedexNumberShort(pokemon)}</span>
               <h2>
                 {publishedPokedexDetailSlugs.has(pokemon.slug) ? (
                   <Link href={`/pokedex/${pokemon.slug}/`}>{pokemon.name}</Link>
@@ -169,7 +191,7 @@ export default function PokedexPage() {
 
       <div id="pokedex-load-more" className="pokedex-load-more">
         <button type="button">Show 48 more Pokémon</button>
-        <span data-load-more-status aria-live="polite">48 of {pokedex.pokemon.length} Pokémon shown</span>
+        <span data-load-more-status aria-live="polite">48 of {pokedexRoster.length} Pokémon shown</span>
       </div>
 
       <section className="pokedex-sources" aria-labelledby="sources-heading">

@@ -12,7 +12,7 @@ import {
   habitatWindowText,
   publishedHabitatDetails,
 } from '@/lib/habitatPublishing'
-import { publishedPokedexDetailSlugs } from '@/lib/pokedexPublishing'
+import { pokedexHrefForSpeciesName } from '@/lib/pokedexPublishing'
 import { AdsterraSlot } from '@/components/ads/AdsterraSlot'
 
 type PageProps = { params: Promise<{ slug: string }> }
@@ -173,11 +173,7 @@ export default async function HabitatDetailPage({ params }: PageProps) {
               {habitat.pokemon.map((entry) => (
                 <Link
                   key={entry.slug}
-                  href={
-                    publishedPokedexDetailSlugs.has(entry.slug)
-                      ? `/pokedex/${entry.slug}/`
-                      : `/pokedex/#${entry.slug}`
-                  }
+                  href={pokedexHrefForSpeciesName(entry.name)}
                   className="related-content-card"
                 >
                   <div>

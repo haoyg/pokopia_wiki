@@ -1,12 +1,12 @@
 import type { Metadata } from 'next'
-import verifiedPokedex from '@/data/pokedex-verified.json'
+import { pokedexRoster, pokedexScope } from '@/lib/pokedexPublishing'
 import pokedexImageManifest from '@/data/pokedex-image-manifest.json'
 import { publishedHabitatDetails, habitatImageFor } from '@/lib/habitatPublishing'
 import { canonicalUrl } from '@/lib/site'
 import { WebPageJsonLd } from '@/components/seo/JsonLd'
 import { HeroBackground } from '@/components/HeroBackground'
 import { ResponsiveImage } from '@/components/media/ResponsiveImage'
-import { pokedexEntryHref } from '@/lib/pokedexPublishing'
+import { pokedexEntryHref, pokedexNumberShort } from '@/lib/pokedexPublishing'
 import guidesData from '@/data/guides.json'
 import { isIndexableGuide } from '@/lib/indexing'
 
@@ -33,7 +33,7 @@ const featuredPokemonSlugs = [
 ]
 
 const featuredPokemon = featuredPokemonSlugs.flatMap((slug) => {
-  const pokemon = verifiedPokedex.pokemon.find((entry) => entry.slug === slug)
+  const pokemon = pokedexRoster.find((entry) => entry.slug === slug)
   const image = pokedexImageBySlug.get(slug)
   return pokemon && image ? [{ pokemon, image }] : []
 })
@@ -78,7 +78,7 @@ const portalSections = [
   {
     href: '/pokedex/',
     label: 'Verified Pokédex',
-    description: 'Browse all 300 reviewed base-game Pokémon with cross-checked types, forms, specialties, habitats, and unlock methods.',
+    description: `Browse all ${pokedexScope.reviewed_here} reviewed Pokémon across the base game, Bubbly Basin, Dazzling Decorations and event lists, with cross-checked types, forms, specialties, habitats, and unlock methods.`,
     tags: ['Reviewed entries', 'Source policy'],
     tagHrefs: ['/pokedex/', '/source-policy/'],
   },
@@ -229,7 +229,7 @@ export default function HomePage() {
               <p>Database</p>
               <h2>Verified Pokédex</h2>
             </div>
-            <a href="/pokedex/">Browse all 300 entries →</a>
+            <a href="/pokedex/">Browse all {pokedexScope.reviewed_here} entries →</a>
           </div>
           <div className="home-pokedex-grid">
             {featuredPokemon.map(({ pokemon, image }) => (
@@ -245,7 +245,7 @@ export default function HomePage() {
                   />
                 </span>
                 <span className="home-pokemon-copy">
-                  <small>#{String(pokemon.number).padStart(3, '0')}</small>
+                  <small>{pokedexNumberShort(pokemon)}</small>
                   <strong>{pokemon.name}</strong>
                   <span>{pokemon.types.join(' / ')}</span>
                 </span>

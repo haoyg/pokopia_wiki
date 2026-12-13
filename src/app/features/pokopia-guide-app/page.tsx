@@ -4,6 +4,7 @@ import { DataStatus } from '@/components/content/DataStatus'
 import { BreadcrumbJsonLd, FAQJsonLd, ArticleJsonLd } from '@/components/seo/JsonLd'
 import { BASE_URL, canonicalUrl } from '@/lib/site'
 import { AdsterraSlot } from '@/components/ads/AdsterraSlot'
+import { pokedexScope } from '@/lib/pokedexPublishing'
 
 const pageUrl = '/features/pokopia-guide-app/'
 const reviewedAt = '2026-08-11'
@@ -34,7 +35,7 @@ const faqs = [
 const keyFeatures = [
   {
     title: 'Pokemon Tracker',
-    description: 'Search the 300 reviewed Pokemon records by name, type, specialty, and habitat, then open the entry for the one you want.',
+    description: `Search the ${pokedexScope.reviewed_here} reviewed Pokemon records by name, type, specialty, and habitat, then open the entry for the one you want.`,
     href: '/tools/spawn-tracker/',
   },
   {
@@ -143,7 +144,7 @@ export default function PokopiaGuideAppPage() {
           Pokopia Cloud is built around a structured database that other fan communities lack. Instead of searching Reddit or Discord for a fragment of information, you browse organized pages:
         </p>
         <ul>
-          <li><strong>Pokemon database</strong> — 300 reviewed Pokemon with their types, specialties, and the habitat each one is recorded in.</li>
+          <li><strong>Pokemon database</strong> — {pokedexScope.reviewed_here} reviewed Pokemon with their types, specialties, and the habitat each one is recorded in.</li>
           <li><strong>Habitat records</strong> — every habitat name the Pokedex uses, with the Pokemon recorded for it.</li>
           <li><strong>Crafting guides</strong> — source-checked guides for materials, crops, cooking, and each item, with the sources behind them.</li>
           <li><strong>Planning tools</strong> — Pokemon Tracker, Collection Checklist, Habitat Planner, Crafting Checklist.</li>

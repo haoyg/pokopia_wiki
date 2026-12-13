@@ -3,6 +3,7 @@ import { canonicalUrl } from '@/lib/site'
 import { BreadcrumbJsonLd, ItemListJsonLd } from '@/components/seo/JsonLd'
 import { DataStatus } from '@/components/content/DataStatus'
 import { noIndexMetadata } from '@/lib/indexing'
+import { pokedexScope } from '@/lib/pokedexPublishing'
 
 export const metadata: Metadata = {
   robots: noIndexMetadata,
@@ -40,7 +41,7 @@ const primaryTools = [
     label: 'Pokemon Tracker',
     status: 'Pokedex search',
     summary:
-      'Search the 300 reviewed Pokemon records by name, type, specialty, and habitat, then open the entry for the one you want.',
+      `Search the ${pokedexScope.reviewed_here} reviewed Pokemon records by name, type, specialty, and habitat, then open the entry for the one you want.`,
     outputs: ['Name search', 'Type filter', 'Specialty filter', 'Habitat filter'],
     connects: ['Pokedex', 'Guides'],
   },
@@ -124,7 +125,7 @@ export default function ToolsPage() {
         <div className="tools-hub-panel" aria-label="Tools summary">
           <strong>What the tools read</strong>
           <ol>
-            <li>300 reviewed Pokémon records with types, specialties, and habitats.</li>
+            <li>{pokedexScope.reviewed_here} reviewed Pokémon records with types, specialties, and habitats.</li>
             <li>Published crafting guides that carry their own sources.</li>
             <li>Nothing else - no invented spawn windows, buffs, drops, or roles.</li>
           </ol>

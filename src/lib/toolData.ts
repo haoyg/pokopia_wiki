@@ -1,4 +1,11 @@
-import { pokedexEntryHref, pokedexRecords } from '@/lib/pokedexPublishing'
+import type { PokedexDexGroup } from '@/lib/pokedexPublishing'
+import {
+  pokedexDexGroupRank,
+  pokedexEntryHref,
+  pokedexHrefForSpeciesName,
+  pokedexRecords,
+  pokedexSlugForSpeciesName,
+} from '@/lib/pokedexPublishing'
 import { publishedHabitatDetails } from '@/lib/habitatPublishing'
 
 /**
@@ -19,6 +26,7 @@ import { publishedHabitatDetails } from '@/lib/habitatPublishing'
 export type ToolPokemon = {
   slug: string
   number: number
+  dex_group: PokedexDexGroup
   name: string
   types: string[]
   specialties: string[]
@@ -30,13 +38,18 @@ export const toolPokemon: ToolPokemon[] = pokedexRecords
   .map((entry) => ({
     slug: entry.slug,
     number: entry.number,
+    dex_group: entry.dex_group ?? 'standard',
     name: entry.name,
     types: entry.types,
     specialties: entry.specialties,
     habitats: entry.habitats,
     href: pokedexEntryHref(entry.slug),
   }))
-  .sort((a, b) => a.number - b.number)
+  .sort(
+    (a, b) =>
+      pokedexDexGroupRank(a.dex_group) - pokedexDexGroupRank(b.dex_group) ||
+      a.number - b.number,
+  )
 
 export function uniqueSorted(values: string[]) {
   return Array.from(new Set(values.filter(Boolean))).sort((a, b) => a.localeCompare(b))
@@ -74,6 +87,7 @@ export const toolHabitatNames = toolHabitats.map((habitat) => habitat.name)
 export type ToolHabitatDexPokemon = {
   slug: string
   name: string
+  pokedex_slug: string | null
   rarity: string | null
   time: string[] | null
   weather: string[] | null
@@ -113,7 +127,11 @@ export const toolHabitatDex: ToolHabitatDex[] = publishedHabitatDetails.map((hab
     time: entry.time,
     weather: entry.weather,
     locations: entry.locations,
-    href: pokedexEntryHref(entry.slug),
+    // The Habitat Dex and the Pokédex name the same Pokémon in slightly
+    // different ways, so the page is found by name rather than by the
+    // Habitat Dex slug.
+    pokedex_slug: pokedexSlugForSpeciesName(entry.name) ?? null,
+    href: pokedexHrefForSpeciesName(entry.name),
   })),
 }))
 

@@ -16,6 +16,7 @@
     "www.nintendolife.com",
     "pokopiawiki.com",
     "assets.pokopiawiki.com",
+    "pokeapi.co",
     "pokopiaguide.com",
     "assets.pokopiaguide.com",
     "learn.microsoft.com"
@@ -29,6 +30,6 @@
     "/source-policy",
     "/corrections"
   ],
-  "last_reviewed_at": "2026-11-04",
-  "review_note": "The rendered site is limited to gaming information and browser-side planning tools. Reviewed external hosts include the community references cited by the verified Pokédex. The site does not offer user accounts, public submissions, commerce, software downloads, or advertising. Publisher content policy checks must pass before deployment."
+  "last_reviewed_at": "2026-12-13",
+  "review_note": "The rendered site is limited to gaming information and browser-side planning tools. Reviewed external hosts include the community references cited by the verified Pok\u00e9dex, and PokeAPI, which is cited as the source of the National Pok\u00e9dex number. The site does not offer user accounts, public submissions, commerce, software downloads, or advertising. Publisher content policy checks must pass before deployment."
 }

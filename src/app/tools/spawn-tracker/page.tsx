@@ -5,6 +5,7 @@ import { canonicalUrl } from '@/lib/site'
 import { DataStatus } from '@/components/content/DataStatus'
 import { noIndexMetadata } from '@/lib/indexing'
 import { toolHabitats, toolPokemon, toolSpecialties, toolTypes } from '@/lib/toolData'
+import { pokedexScope } from '@/lib/pokedexPublishing'
 
 export const metadata: Metadata = {
   robots: noIndexMetadata,
@@ -40,7 +41,7 @@ const trackerFaqs = [
   {
     question: 'What does the Pokemon Tracker search?',
     answer:
-      'It searches the 300 reviewed Pokemon records in the source-checked Pokedex. You can filter by name, type, specialty, and habitat, and every result links to its Pokedex entry.',
+      `It searches the ${pokedexScope.reviewed_here} reviewed Pokemon records in the source-checked Pokedex. You can filter by name, type, specialty, and habitat, and every result links to its Pokedex entry.`,
   },
   {
     question: 'Does the tracker show spawn windows, weather, or rarity?',
@@ -71,9 +72,9 @@ export default function SpawnTrackerPage() {
           <span className="tools-hub-kicker">Planning Tools</span>
           <h1>Pokopia Pokemon Tracker</h1>
           <p>
-            Search the source-checked Pokédex. Filter the 300 reviewed Pokemon by name,
-            type, specialty, and habitat, then open the entry for the one you are
-            looking for.
+            Search the source-checked Pokédex. Filter the {pokedexScope.reviewed_here} reviewed
+            Pokemon by name, type, specialty, and habitat, then open the entry for the one
+            you are looking for.
           </p>
         </div>
       </section>

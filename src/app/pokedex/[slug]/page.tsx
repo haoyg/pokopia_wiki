@@ -10,6 +10,10 @@ import {
   pokedexDetailFor,
   pokedexDetailSources,
   pokedexDetailTitle,
+  pokedexDexGroup,
+  pokedexDexGroups,
+  pokedexDexLabel,
+  pokedexNumberText,
   publishedPokedexDetails,
 } from '@/lib/pokedexPublishing'
 import { habitatRecordsForPokemon, habitatSlugForName, habitatWindowText } from '@/lib/habitatPublishing'
@@ -64,8 +68,28 @@ export default async function PokedexDetailPage({ params }: PageProps) {
   const pokemon = publishedPokedexDetails[detailIndex]
   const detail = pokedexDetailFor(pokemon.slug)
   const image = imageBySlug.get(pokemon.slug)
-  const previous = publishedPokedexDetails[detailIndex - 1]
-  const next = publishedPokedexDetails[detailIndex + 1]
+  // The previous and next links stay inside the list the Pokémon belongs to.
+  // Each list numbers its own Pokémon from one, so a link that crossed into
+  // another list would put two unrelated numbers next to each other.
+  const dexGroup = pokedexDexGroup(pokemon)
+  const groupEntries = publishedPokedexDetails.filter((entry) => pokedexDexGroup(entry) === dexGroup)
+  const groupIndex = groupEntries.findIndex((entry) => entry.slug === pokemon.slug)
+  const previous = groupIndex > 0 ? groupEntries[groupIndex - 1] : undefined
+  const next = groupIndex >= 0 && groupIndex < groupEntries.length - 1 ? groupEntries[groupIndex + 1] : undefined
+
+  // The end of a list is where the reader would otherwise stop, so the first
+  // entry of the next list is offered there. The link names the list it
+  // leads to, because the number restarts in that list.
+  const nextGroup =
+    pokedexDexGroups.find((group) => group.id === dexGroup)?.order !== undefined
+      ? pokedexDexGroups.find((group) => group.id === dexGroup)
+      : undefined
+  const followingGroup = nextGroup
+    ? pokedexDexGroups.find((group) => group.order === nextGroup.order + 1)
+    : undefined
+  const followingEntry = followingGroup
+    ? publishedPokedexDetails.find((entry) => pokedexDexGroup(entry) === followingGroup.id)
+    : undefined
 
   // The habitats the record names, linked to the habitat page for each one
   // when the Habitat Dex has that habitat.
@@ -91,7 +115,8 @@ export default async function PokedexDetailPage({ params }: PageProps) {
   const underwater = detail?.go_underwater ?? 'Not recorded'
   const reviewedAt = detail?.reviewed_at ?? pokedex.reviewed_at
 
-  const summary = `${pokemon.name} is Pokopia Pokédex #${String(pokemon.number).padStart(3, '0')}. The community Pokédex records ${pokemon.name} as ${typeText} with the ${specialtyText.toLowerCase()} specialty and a ${classification} classification.`
+  const dexLabel = pokedexDexLabel(pokemon)
+  const summary = `${pokemon.name} is ${dexLabel} #${String(pokemon.number).padStart(3, '0')}. The community Pokédex records ${pokemon.name} as ${typeText} with the ${specialtyText.toLowerCase()} specialty and a ${classification} classification.`
 
   return (
     <main className="pokedex-detail-page">
@@ -103,7 +128,7 @@ export default async function PokedexDetailPage({ params }: PageProps) {
         image={image?.image_url}
         dateModified={reviewedAt}
         properties={[
-          { name: 'Pokopia Pokédex number', value: String(pokemon.number) },
+          { name: 'Pokédex number', value: `${dexLabel} #${String(pokemon.number).padStart(3, '0')}` },
           { name: 'National Pokédex number', value: String(pokemon.national_dex) },
           { name: 'Type', value: typeText },
           { name: 'Specialty', value: specialtyText },
@@ -134,7 +159,7 @@ export default async function PokedexDetailPage({ params }: PageProps) {
           <h1>{pokemon.name} in Pokopia</h1>
           <p>{summary}</p>
           <div className="pokedex-detail-numbers">
-            <span>Pokopia #{String(pokemon.number).padStart(3, '0')}</span>
+            <span>{pokedexNumberText(pokemon)}</span>
             <span>National #{String(pokemon.national_dex).padStart(4, '0')}</span>
           </div>
         </div>
@@ -145,7 +170,7 @@ export default async function PokedexDetailPage({ params }: PageProps) {
           <section>
             <h2>{pokemon.name} in the Pokopia Pokédex</h2>
             <p>
-              {pokemon.name} is Pokopia Pokédex #{String(pokemon.number).padStart(3, '0')} and National
+              {pokemon.name} is {dexLabel} #{String(pokemon.number).padStart(3, '0')} and National
               Pokédex #{String(pokemon.national_dex).padStart(4, '0')}. The community Pokédex records it as{' '}
               {typeText} typing with the {specialtyText.toLowerCase()} specialty, and gives it the{' '}
               {classification} classification. It stands {detail?.height ?? 'an unrecorded height'} tall and weighs{' '}
@@ -156,6 +181,13 @@ export default async function PokedexDetailPage({ params }: PageProps) {
               record is community-confirmed: no official Nintendo page publishes a per-Pokémon Pokopia record, so
               the values here are what the community reference states, not an official game database.
             </p>
+            {pokedexDexGroup(pokemon) === 'standard' ? null : (
+              <p>
+                The game keeps {dexLabel.toLowerCase()} as a list of its own, and it numbers that list from one,
+                so this number is only comparable with the other entries of the same list. The base-game Pokédex
+                is a separate list with its own numbering, and the National Pokédex is a third number again.
+              </p>
+            )}
           </section>
 
           <section>
@@ -347,6 +379,11 @@ export default async function PokedexDetailPage({ params }: PageProps) {
           <h2>Continue browsing</h2>
           {previous ? <Link href={`/pokedex/${previous.slug}/`}>← {previous.name}</Link> : null}
           {next ? <Link href={`/pokedex/${next.slug}/`}>{next.name} →</Link> : null}
+          {!next && followingEntry ? (
+            <Link href={`/pokedex/${followingEntry.slug}/`}>
+              {followingGroup?.label} starts with {followingEntry.name} →
+            </Link>
+          ) : null}
           <Link href={`/pokedex/#${pokemon.slug}`}>View in the complete Pokédex</Link>
           <Link href="/tools/habitat-planner/">Look up habitats</Link>
           <Link href="/tools/team-builder/">Track your collection</Link>

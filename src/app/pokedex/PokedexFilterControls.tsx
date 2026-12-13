@@ -8,13 +8,16 @@ const LOAD_MORE_COUNT = 48
 type PokedexFilterControlsProps = {
   total: number
   types: string[]
+  dexGroups: { id: string; label: string; count: number }[]
 }
 
-export function PokedexFilterControls({ total, types }: PokedexFilterControlsProps) {
+export function PokedexFilterControls({ total, types, dexGroups }: PokedexFilterControlsProps) {
   const searchId = useId()
   const typeId = useId()
+  const groupId = useId()
   const [query, setQuery] = useState('')
   const [type, setType] = useState('all')
+  const [group, setGroup] = useState('all')
   const [resultCount, setResultCount] = useState(total)
   const [visibleCount, setVisibleCount] = useState(Math.min(total, INITIAL_VISIBLE_COUNT))
   const [visibleLimit, setVisibleLimit] = useState(INITIAL_VISIBLE_COUNT)
@@ -35,6 +38,8 @@ export function PokedexFilterControls({ total, types }: PokedexFilterControlsPro
       const requestedType = (params.get('type') || '').toLocaleLowerCase()
       setQuery(nextQuery)
       setType(validTypes.has(requestedType) ? requestedType : 'all')
+      const requestedGroup = (params.get('list') || '').toLocaleLowerCase()
+      setGroup(dexGroups.some((item) => item.id === requestedGroup) ? requestedGroup : 'all')
       setVisibleLimit(INITIAL_VISIBLE_COUNT)
       setAnchorSlug(window.location.hash.replace(/^#/, '') || null)
       setUrlStateReady(true)
@@ -43,7 +48,7 @@ export function PokedexFilterControls({ total, types }: PokedexFilterControlsPro
     restoreFilters()
     window.addEventListener('popstate', restoreFilters)
     return () => window.removeEventListener('popstate', restoreFilters)
-  }, [types])
+  }, [types, dexGroups])
 
   useEffect(() => {
     // A click on an in-page /pokedex/#slug link does not reload the page, so
@@ -76,21 +81,33 @@ export function PokedexFilterControls({ total, types }: PokedexFilterControlsPro
     const loadMore = document.querySelector<HTMLElement>('#pokedex-load-more')
     const loadMoreButton = loadMore?.querySelector<HTMLButtonElement>('button')
     const loadMoreStatus = loadMore?.querySelector<HTMLElement>('[data-load-more-status]')
-    const hasActiveFilters = deferredQuery.length > 0 || type !== 'all'
+    const hasActiveFilters = deferredQuery.length > 0 || type !== 'all' || group !== 'all'
 
     const rankedCards = Array.from(cards).map((card) => {
       const matchReason = card.querySelector<HTMLElement>('.pokedex-match-reason')
       const name = card.dataset.name || ''
       const numbers = card.dataset.numbers?.split('|') || []
+      // Each list numbers its own Pokemon from one, so the list-qualified
+      // number is searchable too: "basin #014" finds one entry, not four.
+      const listNumbers = card.dataset.listNumbers?.split('|') || []
       const specialties = card.dataset.specialties?.split('|') || []
       const habitats = card.dataset.habitats?.split('|') || []
       const matchesName = name.includes(deferredQuery)
-      const matchesNumber = numbers.some((number) => number.includes(deferredQuery))
+      // A query that is only digits is compared as a number, so "014" finds
+      // the entry numbered 14 and not the National number 0140. A query with
+      // words in it is matched against the text, so "basin #014" finds one
+      // entry in one list.
+      const matchesNumber = /^[0-9]+$/.test(deferredQuery)
+        ? numbers.some((number) => Number(number) === Number(deferredQuery))
+        : listNumbers.some((number) => number.includes(deferredQuery))
       const matchesSpecialty = specialties.some((specialty) => specialty.includes(deferredQuery))
       const matchesHabitat = habitats.some((habitat) => habitat.includes(deferredQuery))
       const matchesQuery = deferredQuery.length === 0 || matchesName || matchesNumber || matchesSpecialty || matchesHabitat
       const matchesType = type === 'all' || card.dataset.types?.split('|').includes(type)
-      const matches = Boolean(matchesQuery && matchesType)
+      // Each list numbers its own Pokémon from one, so a list filter is the
+      // only way to tell "Basin #014" apart from "Pokopia #014".
+      const matchesGroup = group === 'all' || card.dataset.dexGroup === group
+      const matches = Boolean(matchesQuery && matchesType && matchesGroup)
 
       let rank = Number(card.dataset.index || Number.MAX_SAFE_INTEGER)
       let reason = ''
@@ -106,7 +123,9 @@ export function PokedexFilterControls({ total, types }: PokedexFilterControlsPro
           reason = 'Name match'
         } else if (matchesNumber) {
           rank = 3
-          reason = 'Pokédex number match'
+          reason = listNumbers.some((number) => number.includes(deferredQuery))
+            ? 'Pokédex list and number match'
+            : 'Pokédex number match'
         } else if (matchesSpecialty) {
           rank = 4
           reason = 'Specialty match'
@@ -158,7 +177,7 @@ export function PokedexFilterControls({ total, types }: PokedexFilterControlsPro
 
     setResultCount(matchedCount)
     setVisibleCount(shownCount)
-  }, [deferredQuery, type, visibleLimit, anchorSlug])
+  }, [deferredQuery, type, group, visibleLimit, anchorSlug])
 
   useEffect(() => {
     if (!urlStateReady) return
@@ -169,11 +188,13 @@ export function PokedexFilterControls({ total, types }: PokedexFilterControlsPro
     else url.searchParams.delete('q')
     if (type !== 'all') url.searchParams.set('type', type)
     else url.searchParams.delete('type')
+    if (group !== 'all') url.searchParams.set('list', group)
+    else url.searchParams.delete('list')
 
     window.history.replaceState(window.history.state, '', `${url.pathname}${url.search}${url.hash}`)
-  }, [query, type, urlStateReady])
+  }, [query, type, group, urlStateReady])
 
-  const hasFilters = query.length > 0 || type !== 'all'
+  const hasFilters = query.length > 0 || type !== 'all' || group !== 'all'
   const countLabel = hasFilters ? String(resultCount) : `${visibleCount} / ${resultCount}`
 
   return (
@@ -188,7 +209,7 @@ export function PokedexFilterControls({ total, types }: PokedexFilterControlsPro
             setQuery(event.target.value)
             setVisibleLimit(INITIAL_VISIBLE_COUNT)
           }}
-          placeholder="Name, number, specialty, or habitat"
+          placeholder="Name, number, list, specialty, or habitat"
           autoComplete="off"
         />
       </div>
@@ -205,6 +226,24 @@ export function PokedexFilterControls({ total, types }: PokedexFilterControlsPro
           <option value="all">All types</option>
           {types.map((pokemonType) => (
             <option key={pokemonType} value={pokemonType.toLocaleLowerCase()}>{pokemonType}</option>
+          ))}
+        </select>
+      </div>
+      <div className="pokedex-filter-field">
+        <label htmlFor={groupId}>Pokédex list</label>
+        <select
+          id={groupId}
+          value={group}
+          onChange={(event) => {
+            setGroup(event.target.value)
+            setVisibleLimit(INITIAL_VISIBLE_COUNT)
+          }}
+        >
+          <option value="all">All lists</option>
+          {dexGroups.map((dexGroup) => (
+            <option key={dexGroup.id} value={dexGroup.id}>
+              {dexGroup.label} ({dexGroup.count})
+            </option>
           ))}
         </select>
       </div>

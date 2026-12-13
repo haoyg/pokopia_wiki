@@ -3,9 +3,8 @@ import Link from 'next/link'
 import { canonicalUrl } from '@/lib/site'
 import { BreadcrumbJsonLd, ItemListJsonLd } from '@/components/seo/JsonLd'
 import { DataStatus } from '@/components/content/DataStatus'
-import { publishedTagGroups, unpublishedTagGroups } from '@/lib/pokedexTags'
+import { publishedTagGroups, unpublishedTagGroups, pokedexTagsReviewedAt } from '@/lib/pokedexTags'
 
-const POKEDEX_REVIEWED_AT = 'November 5, 2026'
 
 const typeGroups = publishedTagGroups.filter((group) => group.category === 'Type')
 const specialtyGroups = publishedTagGroups.filter((group) => group.category === 'Specialty')
@@ -76,7 +75,11 @@ export default function TagsPage() {
       <DataStatus
         status="Verified Pokédex index"
         note="Counts come from the source-checked Pokédex, where every record was cross-checked against cited references before publication. Groups with fewer than four Pokemon stay inside the Pokédex instead of getting their own page."
-        updatedAt={POKEDEX_REVIEWED_AT}
+        updatedAt={new Date(`${pokedexTagsReviewedAt}T00:00:00`).toLocaleDateString('en-US', {
+          year: 'numeric',
+          month: 'long',
+          day: 'numeric',
+        })}
         showPolicyLink
       />
 
