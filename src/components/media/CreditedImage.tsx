@@ -1,5 +1,6 @@
 import { CLEARED_MEDIA_RIGHTS_STATUSES } from '@/lib/mediaRights'
 import imageVariants from '@/generated/imageVariants.json'
+import { normalizeHref } from '@/lib/site'
 
 type CreditedImageProps = {
   src?: string
@@ -69,7 +70,7 @@ export function CreditedImage({
       <figcaption style={{ color: '#777', fontSize: '0.75rem', lineHeight: 1.5, marginTop: '0.35rem' }}>
         {showCredit && (
           <span>
-            Image source: {canUseCreditedImage && sourceUrl && creditLink ? <a href={sourceUrl} rel="nofollow noopener noreferrer" target="_blank">{imageSource}</a> : imageSource}
+            Image source: {canUseCreditedImage && sourceUrl && creditLink ? <a href={normalizeHref(sourceUrl)} rel="nofollow noopener noreferrer" target="_blank">{imageSource}</a> : imageSource}
           </span>
         )}
         {canUseCreditedImage && originalMedia && (

@@ -1,3 +1,5 @@
+import { normalizeHref } from '@/lib/site'
+
 interface OfficialContextLink {
   href: string
   label: string
@@ -31,7 +33,7 @@ export function OfficialContext({
       </div>
       <div className="official-context-links">
         {links.map((link) => (
-          <a key={link.href} href={link.href}>
+          <a key={link.href} href={normalizeHref(link.href)}>
             {link.label}
           </a>
         ))}

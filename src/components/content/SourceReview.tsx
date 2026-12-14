@@ -1,3 +1,5 @@
+import { normalizeHref } from '@/lib/site'
+
 type Source = {
   label?: string
   url?: string
@@ -23,7 +25,7 @@ export function SourceReview({ className, sources, confirmedFacts, editorialLimi
       {linkedSources.length > 0 && (
         <ul>
           {linkedSources.map((source) => (
-            <li key={source.url}><a href={source.url}>{source.label}</a></li>
+            <li key={source.url}><a href={normalizeHref(source.url)}>{source.label}</a></li>
           ))}
         </ul>
       )}
