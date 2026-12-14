@@ -24,7 +24,9 @@
     "notify:bing:removed": "node scripts/indexnow.js --removed",
     "gsc:performance": "node scripts/gsc-report.js --performance",
     "gsc:inspection": "node scripts/gsc-report.js --inspection",
-    "gsc:sitemaps": "node scripts/gsc-report.js --sitemaps"
+    "gsc:sitemaps": "node scripts/gsc-report.js --sitemaps",
+    "notify:bing:all": "node scripts/indexnow.js --notify --all",
+    "notify:bing:seed": "node scripts/indexnow.js --notify --seed"
   },
   "dependencies": {
     "next": "^15.0.0",

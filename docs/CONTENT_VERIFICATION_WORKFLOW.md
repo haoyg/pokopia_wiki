@@ -407,7 +407,21 @@ push protocol Bing uses to learn about changes:
 - Bing Webmaster Tools keeps its own "IndexNow is set up" state per property.
   Paste the same key and the host `pokopia.cloud` into the IndexNow card in
   the dashboard so the account and the site agree on the key.
-- `npm run notify:bing` pushes every URL in `out/sitemap.xml`.
+- `npm run notify:bing` pushes only the URLs that actually changed. Every
+  sitemap URL is hashed from its exported HTML and compared with the snapshot
+  taken at the previous notification (`.cache/indexnow-state.json`, generated,
+  git-ignored); new, edited and removed URLs are sent, untouched ones are not.
+  Bing meters every IndexNow request against the site's crawl quota, so
+  re-announcing all ~1050 URLs on each deploy is what burns it.
+  The hash is taken over the exported markup with the build-specific noise
+  removed (Next.js's per-build id and the hashed chunk filenames), so a rebuild
+  of unchanged content reports zero changed URLs.
+  - `npm run notify:bing:all` pushes every URL in `out/sitemap.xml` regardless
+    of the diff. Use it after a bulk change that the diff cannot see, or to
+    recover from a missed notification.
+  - `npm run notify:bing:seed` records the current build as the baseline
+    without sending anything.
+  - `node scripts/indexnow.js --notify --dry-run` prints what would be sent.
 - `npm run notify:bing:removed` pushes the retired URLs in
   `reports/url-redirect-map.json`, so Bing re-crawls them and records the 301
   or 410 instead of keeping the old "Not found" state.

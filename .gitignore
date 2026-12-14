@@ -9,3 +9,6 @@ out/
 
 # Search Console service account key (never commit)
 .gsc/
+
+# IndexNow change-detection baseline (generated)
+.cache/
