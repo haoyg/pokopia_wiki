@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import officialData from '@/data/official.json'
-import { canonicalUrl } from '@/lib/site'
+import { canonicalUrl, normalizeHref } from '@/lib/site'
 import { reviewDateIso } from '@/lib/dates'
 import { cleanDescription, cleanTitle } from '@/lib/seoText'
 import { DataStatus } from '@/components/content/DataStatus'
@@ -225,7 +225,7 @@ export default async function OfficialInfoDetailPage({ params }: Props) {
             {page.sources.map((source) => (
               <a
                 key={source.url}
-                href={source.url}
+                href={normalizeHref(source.url)}
                 rel="nofollow noopener noreferrer"
                 target="_blank"
                 className="card"
@@ -246,7 +246,7 @@ export default async function OfficialInfoDetailPage({ params }: Props) {
         </div>
         <div>
           {page.related_links.map((item) => (
-            <Link key={item.href} href={item.href} className="card">
+            <Link key={item.href} href={normalizeHref(item.href)} className="card">
               {item.label}
             </Link>
           ))}

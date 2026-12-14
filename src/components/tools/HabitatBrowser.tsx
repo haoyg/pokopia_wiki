@@ -3,6 +3,7 @@
 import { useMemo, useState } from 'react'
 import { habitatWindowText } from '@/lib/habitatPublishing'
 import type { ToolHabitatDex, ToolPokemon } from '@/lib/toolData'
+import { normalizeHref } from '@/lib/site'
 
 type Props = {
   entries: ToolPokemon[]
@@ -137,14 +138,14 @@ export function HabitatBrowser({ entries, habitats }: Props) {
                     ) : null}
                   </div>
                 </div>
-                <a className="tool-pill tool-pill-sm" href={entry.href}>
+                <a className="tool-pill tool-pill-sm" href={normalizeHref(entry.href)}>
                   Open Pokédex entry
                 </a>
               </article>
             ))}
           </div>
           <p style={{ marginTop: '1rem' }}>
-            <a className="tool-pill tool-pill-sm" href={habitat.href}>
+            <a className="tool-pill tool-pill-sm" href={normalizeHref(habitat.href)}>
               Open the {habitat.name} habitat page
             </a>
           </p>
@@ -177,7 +178,7 @@ export function HabitatBrowser({ entries, habitats }: Props) {
                           .join(', ')}
                       </p>
                     )}
-                    <a className="tool-pill tool-pill-sm" href={entry.href}>
+                    <a className="tool-pill tool-pill-sm" href={normalizeHref(entry.href)}>
                       Open Pokédex entry
                     </a>
                   </article>

@@ -1,6 +1,6 @@
 import { Metadata } from 'next'
 import Link from 'next/link'
-import { canonicalUrl } from '@/lib/site'
+import { canonicalUrl, normalizeHref } from '@/lib/site'
 import { DataStatus } from '@/components/content/DataStatus'
 import { OfficialContext } from '@/components/content/OfficialContext'
 import { BreadcrumbJsonLd, ItemListJsonLd } from '@/components/seo/JsonLd'
@@ -153,7 +153,7 @@ export default function TierListPage() {
               </h3>
               <div>
                 {group.entries.map((entry) => (
-                  <Link key={entry.slug} href={pokedexHref(entry.slug)}>
+                  <Link key={entry.slug} href={normalizeHref(pokedexHref(entry.slug))}>
                     <img
                       src={`/images/pokedex/${entry.slug}.webp`}
                       alt={entry.name}
@@ -186,7 +186,7 @@ export default function TierListPage() {
               </h3>
               <div>
                 {group.entries.map((entry) => (
-                  <Link key={entry.slug} href={pokedexHref(entry.slug)}>
+                  <Link key={entry.slug} href={normalizeHref(pokedexHref(entry.slug))}>
                     <img
                       src={`/images/pokedex/${entry.slug}.webp`}
                       alt={entry.name}

@@ -1,6 +1,6 @@
 import { Metadata } from 'next'
 import newsData from '@/data/news.json'
-import { canonicalUrl } from '@/lib/site'
+import { canonicalUrl, normalizeHref } from '@/lib/site'
 import { reviewDateIso } from '@/lib/dates'
 import { BreadcrumbJsonLd, ItemListJsonLd } from '@/components/seo/JsonLd'
 import { NewsEditorialCover } from '@/components/news/NewsEditorialCover'
@@ -111,7 +111,7 @@ export default function NewsPage() {
       </section>
 
       <section className="news-lead-panel">
-        <a href={`/news/${leadNews.slug}/`} className="news-lead-card">
+        <a href={normalizeHref(`/news/${leadNews.slug}/`)} className="news-lead-card">
           <NewsEditorialCover category={leadNews.category} title={leadNews.title} className="news-lead-image" />
           <div>
             <span className={`badge ${leadNews.category}`}>{categoryLabels[leadNews.category] || leadNews.category}</span>
@@ -157,7 +157,7 @@ export default function NewsPage() {
           </div>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(300px, 1fr))', gap: 'var(--space-4)' }}>
             {newsData.slice(1, 5).map((item) => (
-              <a key={item.id} href={`/news/${item.slug}/`} className="card" style={{ background: 'var(--color-bg-card)', borderRadius: 'var(--radius-lg)', overflow: 'hidden', textDecoration: 'none', boxShadow: 'var(--shadow-sm)', display: 'flex', flexDirection: 'column' }}>
+              <a key={item.id} href={normalizeHref(`/news/${item.slug}/`)} className="card" style={{ background: 'var(--color-bg-card)', borderRadius: 'var(--radius-lg)', overflow: 'hidden', textDecoration: 'none', boxShadow: 'var(--shadow-sm)', display: 'flex', flexDirection: 'column' }}>
                 <NewsEditorialCover category={item.category} title={item.title} compact />
                 <div style={{ padding: 'var(--space-3)', flex: 1 }}>
                   <div style={{ display: 'flex', alignItems: 'center', gap: 'var(--space-2)', marginBottom: '6px' }}>
@@ -191,7 +191,7 @@ export default function NewsPage() {
                   const item = findNews(slug)
                   if (!item) return null
                   return (
-                    <a key={slug} href={`/news/${item.slug}/`}>
+                    <a key={slug} href={normalizeHref(`/news/${item.slug}/`)}>
                       {item.title}
                     </a>
                   )
@@ -204,7 +204,7 @@ export default function NewsPage() {
 
       <div className="news-grid">
         {newsData.slice(1).map((item) => (
-          <a key={item.id} href={`/news/${item.slug}/`} className="card">
+          <a key={item.id} href={normalizeHref(`/news/${item.slug}/`)} className="card">
             <NewsEditorialCover category={item.category} title={item.title} compact />
             <span className={`badge ${item.category}`}>{categoryLabels[item.category] || item.category}</span>
             <h3>{item.title}</h3>

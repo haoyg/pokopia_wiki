@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { DataStatus } from '@/components/content/DataStatus'
 import { BreadcrumbJsonLd, FAQJsonLd, ArticleJsonLd } from '@/components/seo/JsonLd'
-import { BASE_URL, canonicalUrl } from '@/lib/site'
+import { BASE_URL, canonicalUrl, normalizeHref } from '@/lib/site'
 import { AdsterraSlot } from '@/components/ads/AdsterraSlot'
 import { pokedexScope } from '@/lib/pokedexPublishing'
 
@@ -163,7 +163,7 @@ export default function PokopiaGuideAppPage() {
             <article key={feature.title} className="topic-step-card">
               <strong>{feature.title}</strong>
               <p>{feature.description}</p>
-              <Link href={feature.href} className="card-link">Use {feature.title.toLowerCase()}</Link>
+              <Link href={normalizeHref(feature.href)} className="card-link">Use {feature.title.toLowerCase()}</Link>
             </article>
           ))}
         </div>
@@ -248,7 +248,7 @@ export default function PokopiaGuideAppPage() {
         <h2>Keep Exploring Pokopia Cloud</h2>
         <div className="topic-resource-grid">
           {relatedPages.map((item) => (
-            <Link key={item.url} href={item.url} className="card">
+            <Link key={item.url} href={normalizeHref(item.url)} className="card">
               <h3>{item.name}</h3>
               <p>Explore {item.name.toLowerCase()} on Pokopia Cloud.</p>
             </Link>

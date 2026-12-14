@@ -3,7 +3,7 @@ import Link from 'next/link'
 import { DataStatus } from '@/components/content/DataStatus'
 import { OfficialContext } from '@/components/content/OfficialContext'
 import { ArticleJsonLd, BreadcrumbJsonLd, FAQJsonLd, ItemListJsonLd } from '@/components/seo/JsonLd'
-import { BASE_URL, canonicalUrl } from '@/lib/site'
+import { BASE_URL, canonicalUrl, normalizeHref } from '@/lib/site'
 import { noIndexMetadata } from '@/lib/indexing'
 
 const pageUrl = '/builds/home-design-ideas/'
@@ -197,7 +197,7 @@ export default function HomeDesignIdeasPage() {
         <h2>Connect Design Ideas to Real Routes</h2>
         <div className="topic-resource-grid">
           {relatedPages.map((item) => (
-            <a key={item.url} href={item.url} className="card">
+            <a key={item.url} href={normalizeHref(item.url)} className="card">
               <span className="badge guides">Related</span>
               <h3>{item.name}</h3>
               <p>Use this page to connect home layouts with routes, recipes, tools, or community submission standards.</p>

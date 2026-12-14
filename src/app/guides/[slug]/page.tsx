@@ -2,7 +2,7 @@ import { Metadata } from 'next'
 import guidesData from '@/data/guides.json'
 import verifiedPokedex from '@/data/pokedex-verified.json'
 import { ArticleJsonLd, BreadcrumbJsonLd, FAQJsonLd, HowToJsonLd } from '@/components/seo/JsonLd'
-import { canonicalUrl } from '@/lib/site'
+import { canonicalUrl, normalizeHref } from '@/lib/site'
 import { cleanDescription, cleanTitle } from '@/lib/seoText'
 import { CreditedImage } from '@/components/media/CreditedImage'
 import { MediaReviewPlaceholder } from '@/components/media/MediaReviewPlaceholder'
@@ -276,7 +276,7 @@ export default async function GuideDetailPage({ params }: Props) {
                   <ul>
                     {enrichedGuide.sources.map((source) => (
                       <li key={source.url}>
-                        <a href={source.url} target="_blank" rel="nofollow noopener noreferrer">{source.label}</a>
+                        <a href={normalizeHref(source.url)} target="_blank" rel="nofollow noopener noreferrer">{source.label}</a>
                       </li>
                     ))}
                   </ul>
@@ -388,7 +388,7 @@ export default async function GuideDetailPage({ params }: Props) {
               <h3 className="related-content-subhead">Related source-backed guides</h3>
               <div className="related-content-grid">
                 {relatedGuides.map((entry) => (
-                  <a key={entry.id} href={`/guides/${entry.slug}/`} className="related-content-card related-content-card--text">
+                  <a key={entry.id} href={normalizeHref(`/guides/${entry.slug}/`)} className="related-content-card related-content-card--text">
                     <div>
                       <span style={{ fontSize: 'var(--font-size-xs)', color: 'var(--color-secondary)', fontWeight: 800, textTransform: 'uppercase' }}>Guide</span>
                       <strong>{entry.title}</strong>
@@ -406,7 +406,7 @@ export default async function GuideDetailPage({ params }: Props) {
                 {relatedHabitats.map((habitat) => (
                   <a
                     key={habitat.slug}
-                    href={`/habitat/${habitat.slug}/`}
+                    href={normalizeHref(`/habitat/${habitat.slug}/`)}
                     className="related-content-card related-content-card--text"
                   >
                     <div>
@@ -426,7 +426,7 @@ export default async function GuideDetailPage({ params }: Props) {
                 {relatedPokedex.map((entry) => (
                   <a
                     key={entry.slug}
-                    href={pokedexEntryHref(entry.slug)}
+                    href={normalizeHref(pokedexEntryHref(entry.slug))}
                     className="related-content-card"
                   >
                     <div style={{ width: 48, height: 48, borderRadius: 'var(--radius-md)', overflow: 'hidden', flexShrink: 0, background: 'var(--color-bg-alt)' }}>

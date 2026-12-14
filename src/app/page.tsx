@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import { pokedexRoster, pokedexScope } from '@/lib/pokedexPublishing'
 import pokedexImageManifest from '@/data/pokedex-image-manifest.json'
 import { publishedHabitatDetails, habitatImageFor } from '@/lib/habitatPublishing'
-import { canonicalUrl } from '@/lib/site'
+import { canonicalUrl, normalizeHref } from '@/lib/site'
 import { WebPageJsonLd } from '@/components/seo/JsonLd'
 import { HeroBackground } from '@/components/HeroBackground'
 import { ResponsiveImage } from '@/components/media/ResponsiveImage'
@@ -168,13 +168,13 @@ export default function HomePage() {
         <div className="home-explore-grid">
           {portalSections.map((section) => (
             <div key={section.href} className="home-explore-card">
-              <a href={section.href}>
+              <a href={normalizeHref(section.href)}>
                 <strong>{section.label}</strong>
                 <p>{section.description}</p>
               </a>
               <div>
                 {section.tags.map((tag, i) => (
-                  <a key={tag} href={section.tagHrefs[i]}>{tag}</a>
+                  <a key={tag} href={normalizeHref(section.tagHrefs[i])}>{tag}</a>
                 ))}
               </div>
             </div>
@@ -186,7 +186,7 @@ export default function HomePage() {
       <section className="route-board">
         <div className="route-board-grid">
           {featuredGuides.map((guide) => (
-            <a key={guide.href} href={guide.href} className="route-card">
+            <a key={guide.href} href={normalizeHref(guide.href)} className="route-card">
               <div className="card-cover">
                 <ResponsiveImage src={guide.image} alt="" sizes="(max-width: 640px) 100vw, 275px" />
               </div>
@@ -209,7 +209,7 @@ export default function HomePage() {
           </div>
           <div className="home-pokedex-grid">
             {publishedGuides.slice(0, 6).map((guide) => (
-              <a key={guide.id} href={`/guides/${guide.slug}/`} className="home-pokemon-card">
+              <a key={guide.id} href={normalizeHref(`/guides/${guide.slug}/`)} className="home-pokemon-card">
                 <span className="home-pokemon-copy">
                   <small>{guide.data_status}</small>
                   <strong>{guide.title}</strong>
@@ -233,7 +233,7 @@ export default function HomePage() {
           </div>
           <div className="home-pokedex-grid">
             {featuredPokemon.map(({ pokemon, image }) => (
-              <a key={pokemon.slug} href={featuredPokemonHref(pokemon.slug)} className="home-pokemon-card">
+              <a key={pokemon.slug} href={normalizeHref(featuredPokemonHref(pokemon.slug))} className="home-pokemon-card">
                 <span className="home-pokemon-art">
                   <img
                     src={image.image_url}
@@ -271,7 +271,7 @@ export default function HomePage() {
             {topHabitats.map((hab) => {
               const image = habitatImageFor(hab.slug)
               return (
-                <a key={hab.slug} href={`/habitat/${hab.slug}/`} className="card" style={{ background: 'var(--color-bg-card)', borderRadius: 'var(--radius-lg)', padding: 'var(--space-3)', boxShadow: 'var(--shadow-sm)', display: 'block' }}>
+                <a key={hab.slug} href={normalizeHref(`/habitat/${hab.slug}/`)} className="card" style={{ background: 'var(--color-bg-card)', borderRadius: 'var(--radius-lg)', padding: 'var(--space-3)', boxShadow: 'var(--shadow-sm)', display: 'block' }}>
                   {image ? (
                     <img src={image.image_url} alt={image.image_alt} width={image.width} height={image.height} loading="lazy" style={{ width: '100%', height: 'auto', borderRadius: 'var(--radius-md)', marginBottom: 'var(--space-2)' }} />
                   ) : null}
@@ -299,7 +299,7 @@ export default function HomePage() {
           </div>
           <div className="pill-list">
             {quickLinks.map((link) => (
-              <a key={link.href} href={link.href}>{link.label}</a>
+              <a key={link.href} href={normalizeHref(link.href)}>{link.label}</a>
             ))}
           </div>
         </div>

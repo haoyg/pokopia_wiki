@@ -1,7 +1,7 @@
 import { Metadata } from 'next'
 import Link from 'next/link'
 import guidesData from '@/data/guides.json'
-import { canonicalUrl } from '@/lib/site'
+import { canonicalUrl, normalizeHref } from '@/lib/site'
 import { OfficialContext } from '@/components/content/OfficialContext'
 import { BreadcrumbJsonLd, ItemListJsonLd } from '@/components/seo/JsonLd'
 import { isIndexableGuide } from '@/lib/indexing'
@@ -157,7 +157,7 @@ export default function FeaturesPage() {
         </div>
         <div className="features-topic-grid">
           {featuredTopics.map((topic) => (
-            <Link key={topic.href} href={topic.href} className="card">
+            <Link key={topic.href} href={normalizeHref(topic.href)} className="card">
               <span className="badge source-roundup">{topic.category}</span>
               <h3 className="index-card-title">
                 {topic.title}
@@ -183,7 +183,7 @@ export default function FeaturesPage() {
         </div>
         <div className="features-guide-list">
           {featuredGuides.map((guide) => (
-            <Link key={guide.id} href={`/guides/${guide.slug}/`} className="feature-guide-row">
+            <Link key={guide.id} href={normalizeHref(`/guides/${guide.slug}/`)} className="feature-guide-row">
               <span className={`badge ${guide.category}`}>{guide.category}</span>
               <strong>{guide.title}</strong>
               <small>Open</small>

@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import officialData from '@/data/official.json'
-import { canonicalUrl } from '@/lib/site'
+import { canonicalUrl, normalizeHref } from '@/lib/site'
 import { BreadcrumbJsonLd, ItemListJsonLd } from '@/components/seo/JsonLd'
 
 export const metadata: Metadata = {
@@ -61,7 +61,7 @@ export default function OfficialInfoPage() {
         </div>
         <div className="guides-grid">
           {officialData.map((page) => (
-            <Link key={page.id} href={`/official/${page.slug}/`} className="card">
+            <Link key={page.id} href={normalizeHref(`/official/${page.slug}/`)} className="card">
               <span className="badge announcement">{page.category}</span>
               <h3>{page.title}</h3>
               <p className="index-card-summary">{page.summary}</p>

@@ -4,7 +4,7 @@ import { notFound } from 'next/navigation'
 import imageManifest from '@/data/pokedex-image-manifest.json'
 import pokedex from '@/data/pokedex-verified.json'
 import { BreadcrumbJsonLd, WikiPageJsonLd } from '@/components/seo/JsonLd'
-import { canonicalUrl } from '@/lib/site'
+import { canonicalUrl, normalizeHref } from '@/lib/site'
 import {
   pokedexDetailDescription,
   pokedexDetailFor,
@@ -205,7 +205,7 @@ export default async function PokedexDetailPage({ params }: PageProps) {
                 {habitatLinks.map((habitat, index) => (
                   <span key={habitat.slug}>
                     {index > 0 ? ', ' : ''}
-                    <Link href={`/habitat/${habitat.slug}/`}>{habitat.name}</Link>
+                    <Link href={normalizeHref(`/habitat/${habitat.slug}/`)}>{habitat.name}</Link>
                   </span>
                 ))}
                 .
@@ -234,7 +234,7 @@ export default async function PokedexDetailPage({ params }: PageProps) {
                   {habitatRecords.map(({ habitat, entry }) => (
                     <div key={habitat.slug}>
                       <dt>
-                        <Link href={`/habitat/${habitat.slug}/`}>{habitat.name}</Link>
+                        <Link href={normalizeHref(`/habitat/${habitat.slug}/`)}>{habitat.name}</Link>
                       </dt>
                       <dd>
                         {entry.rarity ? `${entry.rarity} rarity` : 'No rarity label recorded'} ·{' '}
@@ -356,14 +356,14 @@ export default async function PokedexDetailPage({ params }: PageProps) {
             <ul>
               {detail?.record_url ? (
                 <li>
-                  <a href={detail.record_url} rel="nofollow noopener noreferrer">
+                  <a href={normalizeHref(detail.record_url)} rel="nofollow noopener noreferrer">
                     Serebii — Pokémon Pokopia Pokédex: {pokemon.name}
                   </a>
                 </li>
               ) : null}
               {pokedexDetailSources.map((source) => (
                 <li key={source.id}>
-                  <a href={source.url} rel="nofollow noopener noreferrer">{source.name}</a>
+                  <a href={normalizeHref(source.url)} rel="nofollow noopener noreferrer">{source.name}</a>
                 </li>
               ))}
             </ul>
@@ -377,14 +377,14 @@ export default async function PokedexDetailPage({ params }: PageProps) {
 
         <aside className="pokedex-detail-related" aria-label="Related Pokédex entries">
           <h2>Continue browsing</h2>
-          {previous ? <Link href={`/pokedex/${previous.slug}/`}>← {previous.name}</Link> : null}
-          {next ? <Link href={`/pokedex/${next.slug}/`}>{next.name} →</Link> : null}
+          {previous ? <Link href={normalizeHref(`/pokedex/${previous.slug}/`)}>← {previous.name}</Link> : null}
+          {next ? <Link href={normalizeHref(`/pokedex/${next.slug}/`)}>{next.name} →</Link> : null}
           {!next && followingEntry ? (
-            <Link href={`/pokedex/${followingEntry.slug}/`}>
+            <Link href={normalizeHref(`/pokedex/${followingEntry.slug}/`)}>
               {followingGroup?.label} starts with {followingEntry.name} →
             </Link>
           ) : null}
-          <Link href={`/pokedex/#${pokemon.slug}`}>View in the complete Pokédex</Link>
+          <Link href={normalizeHref(`/pokedex/#${pokemon.slug}`)}>View in the complete Pokédex</Link>
           <Link href="/tools/habitat-planner/">Look up habitats</Link>
           <Link href="/tools/team-builder/">Track your collection</Link>
         </aside>

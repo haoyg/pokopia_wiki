@@ -2,7 +2,7 @@ import { Metadata } from 'next'
 import newsData from '@/data/news.json'
 import guidesData from '@/data/guides.json'
 import { ArticleJsonLd, BreadcrumbJsonLd } from '@/components/seo/JsonLd'
-import { canonicalUrl } from '@/lib/site'
+import { canonicalUrl, normalizeHref } from '@/lib/site'
 import { reviewDateIso } from '@/lib/dates'
 import { cleanDescription, cleanTitle } from '@/lib/seoText'
 import { DataStatus } from '@/components/content/DataStatus'
@@ -152,7 +152,7 @@ export default async function NewsDetailPage({ params }: Props) {
               </div>
               <p>
                 <a
-                  href={news.source_url}
+                  href={normalizeHref(news.source_url)}
                   rel={isExternalSource ? 'nofollow noopener noreferrer' : undefined}
                   target={isExternalSource ? '_blank' : undefined}
                 >
@@ -244,7 +244,7 @@ export default async function NewsDetailPage({ params }: Props) {
           <ul>
             {relatedNews.map((n) => (
               <li key={n.id}>
-                <a href={`/news/${n.slug}/`}>{n.title}</a>
+                <a href={normalizeHref(`/news/${n.slug}/`)}>{n.title}</a>
               </li>
             ))}
           </ul>
@@ -258,7 +258,7 @@ export default async function NewsDetailPage({ params }: Props) {
           <ul>
             {relatedGuides.map((g) => (
               <li key={g.id}>
-                <a href={`/guides/${g.slug}/`}>{g.title}</a>
+                <a href={normalizeHref(`/guides/${g.slug}/`)}>{g.title}</a>
               </li>
             ))}
           </ul>

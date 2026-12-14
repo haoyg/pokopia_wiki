@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { BreadcrumbJsonLd, WikiPageJsonLd } from '@/components/seo/JsonLd'
-import { canonicalUrl } from '@/lib/site'
+import { canonicalUrl, normalizeHref } from '@/lib/site'
 import {
   habitatDetailDescription,
   habitatDetailFor,
@@ -156,7 +156,7 @@ export default async function HabitatDetailPage({ params }: PageProps) {
                   <li key={requirement.item}>
                     <strong>{requirement.quantity}</strong> ×{' '}
                     {guideSlug ? (
-                      <Link href={`/guides/${guideSlug}/`}>{requirement.item}</Link>
+                      <Link href={normalizeHref(`/guides/${guideSlug}/`)}>{requirement.item}</Link>
                     ) : (
                       requirement.item
                     )}
@@ -185,7 +185,7 @@ export default async function HabitatDetailPage({ params }: PageProps) {
               {habitat.pokemon.map((entry) => (
                 <Link
                   key={entry.slug}
-                  href={pokedexHrefForSpeciesName(entry.name)}
+                  href={normalizeHref(pokedexHrefForSpeciesName(entry.name))}
                   className="related-content-card"
                 >
                   <div>
@@ -264,14 +264,14 @@ export default async function HabitatDetailPage({ params }: PageProps) {
             <ul>
               {habitat.record_url ? (
                 <li>
-                  <a href={habitat.record_url} rel="nofollow noopener noreferrer">
+                  <a href={normalizeHref(habitat.record_url)} rel="nofollow noopener noreferrer">
                     Serebii — Pokémon Pokopia Habitat Dex: {habitat.name}
                   </a>
                 </li>
               ) : null}
               {habitatDetailSources.map((source) => (
                 <li key={source.id}>
-                  <a href={source.url} rel="nofollow noopener noreferrer">{source.name}</a>
+                  <a href={normalizeHref(source.url)} rel="nofollow noopener noreferrer">{source.name}</a>
                 </li>
               ))}
             </ul>
@@ -285,8 +285,8 @@ export default async function HabitatDetailPage({ params }: PageProps) {
 
         <aside className="pokedex-detail-related" aria-label="Related habitat pages">
           <h2>Continue browsing</h2>
-          {previous ? <Link href={`/habitat/${previous.slug}/`}>← {previous.name}</Link> : null}
-          {next ? <Link href={`/habitat/${next.slug}/`}>{next.name} →</Link> : null}
+          {previous ? <Link href={normalizeHref(`/habitat/${previous.slug}/`)}>← {previous.name}</Link> : null}
+          {next ? <Link href={normalizeHref(`/habitat/${next.slug}/`)}>{next.name} →</Link> : null}
           <Link href="/habitat/">All habitats</Link>
           <Link href="/tools/habitat-planner/">Look up habitats</Link>
           <Link href="/guides/habitats-building/">How habitats work</Link>

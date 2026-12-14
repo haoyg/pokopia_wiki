@@ -3,7 +3,7 @@ import Link from 'next/link'
 import pokedex from '@/data/pokedex-verified.json'
 import imageManifest from '@/data/pokedex-image-manifest.json'
 import { BreadcrumbJsonLd, ItemListJsonLd, WebPageJsonLd } from '@/components/seo/JsonLd'
-import { canonicalUrl } from '@/lib/site'
+import { canonicalUrl, normalizeHref } from '@/lib/site'
 import { PokedexFilterControls } from './PokedexFilterControls'
 import {
   pokedexRoster,
@@ -131,11 +131,11 @@ export default function PokedexPage() {
               <span>{pokedexNumberShort(pokemon)}</span>
               <h2>
                 {publishedPokedexDetailSlugs.has(pokemon.slug) ? (
-                  <Link href={`/pokedex/${pokemon.slug}/`}>{pokemon.name}</Link>
+                  <Link href={normalizeHref(`/pokedex/${pokemon.slug}/`)}>{pokemon.name}</Link>
                 ) : (
                   // Records without a published detail page stay on the index
                   // and are addressed by fragment.
-                  <a href={`/pokedex/#${pokemon.slug}`}>{pokemon.name}</a>
+                  <a href={normalizeHref(`/pokedex/#${pokemon.slug}`)}>{pokemon.name}</a>
                 )}
               </h2>
               <small>National #{String(pokemon.national_dex).padStart(4, '0')}</small>
@@ -206,7 +206,7 @@ export default function PokedexPage() {
         <ul>
           {pokedex.sources.map((source) => (
             <li key={source.id}>
-              <a href={source.url} rel="nofollow noopener noreferrer">{source.name}</a>
+              <a href={normalizeHref(source.url)} rel="nofollow noopener noreferrer">{source.name}</a>
             </li>
           ))}
         </ul>

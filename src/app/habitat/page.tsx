@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { BreadcrumbJsonLd, ItemListJsonLd } from '@/components/seo/JsonLd'
-import { canonicalUrl } from '@/lib/site'
+import { canonicalUrl, normalizeHref } from '@/lib/site'
 import {
   habitatDetailsReviewedAt,
   habitatGroupOrder,
@@ -121,7 +121,7 @@ export default function HabitatIndexPage() {
             {habitats
               .filter((habitat) => habitat.group === group)
               .map((habitat) => (
-                <Link key={habitat.slug} href={`/habitat/${habitat.slug}/`} className="card">
+                <Link key={habitat.slug} href={normalizeHref(`/habitat/${habitat.slug}/`)} className="card">
                   <h3 className="index-card-title index-card-title-center">{habitat.name}</h3>
                   <p className="index-card-submeta">
                     {habitat.pokemon_count === 1

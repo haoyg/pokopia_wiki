@@ -1,6 +1,7 @@
 'use client'
 
 import { useEffect, useMemo, useState } from 'react'
+import { normalizeHref } from '@/lib/site'
 
 export type TickItem = {
   id: string
@@ -115,7 +116,7 @@ export function TickList({ storageKey, items, emptyNote, progressLabel }: Props)
                   aria-label={item.label}
                 />
                 <span style={{ flex: 1 }}>
-                  {item.href ? <a href={item.href}>{item.label}</a> : item.label}
+                  {item.href ? <a href={normalizeHref(item.href)}>{item.label}</a> : item.label}
                   {item.meta ? (
                     <span style={{ display: 'block', fontSize: 'var(--font-size-xs)', color: 'var(--color-text-secondary)' }}>
                       {item.meta}

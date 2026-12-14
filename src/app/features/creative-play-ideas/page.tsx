@@ -3,7 +3,7 @@ import Link from 'next/link'
 import { DataStatus } from '@/components/content/DataStatus'
 import { OfficialContext } from '@/components/content/OfficialContext'
 import { ArticleJsonLd, BreadcrumbJsonLd, FAQJsonLd, ItemListJsonLd } from '@/components/seo/JsonLd'
-import { BASE_URL, canonicalUrl } from '@/lib/site'
+import { BASE_URL, canonicalUrl, normalizeHref } from '@/lib/site'
 import { AdsterraSlot } from '@/components/ads/AdsterraSlot'
 
 const pageUrl = '/features/creative-play-ideas/'
@@ -186,7 +186,7 @@ export default function CreativePlayIdeasPage() {
             <article key={idea.title} className="topic-step-card">
               <strong>{idea.title}</strong>
               <p>{idea.summary}</p>
-              <a href={idea.route}>Related page</a>
+              <a href={normalizeHref(idea.route)}>Related page</a>
             </article>
           ))}
         </div>
@@ -220,7 +220,7 @@ export default function CreativePlayIdeasPage() {
         <h2>Turn Ideas Into Useful Routes</h2>
         <div className="topic-resource-grid">
           {relatedPages.map((item) => (
-            <a key={item.url} href={item.url} className="card">
+            <a key={item.url} href={normalizeHref(item.url)} className="card">
               <span className="badge guides">Related</span>
               <h3>{item.name}</h3>
               <p>Use this page to connect a creative idea with practical Pokopia planning and source-aware site standards.</p>

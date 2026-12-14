@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
-import { canonicalUrl } from '@/lib/site'
+import { canonicalUrl, normalizeHref } from '@/lib/site'
 import { BreadcrumbJsonLd, ItemListJsonLd } from '@/components/seo/JsonLd'
 import { DataStatus } from '@/components/content/DataStatus'
 import { pokedexEntryHref } from '@/lib/pokedexPublishing'
@@ -110,7 +110,7 @@ export default async function TagPage({ params }: PageProps) {
           {group.entries.map((entry) => (
             <Link
               key={entry.slug}
-              href={pokedexEntryHref(entry.slug)}
+              href={normalizeHref(pokedexEntryHref(entry.slug))}
               className="card"
             >
               <div style={{ width: 64, height: 64, margin: '0 auto', background: 'var(--color-bg-alt)', borderRadius: 'var(--radius-md)', overflow: 'hidden' }}>
@@ -145,7 +145,7 @@ export default async function TagPage({ params }: PageProps) {
           {relatedGroups.map((entry) => (
             <Link
               key={entry.key}
-              href={`/tags/${entry.key}/`}
+              href={normalizeHref(`/tags/${entry.key}/`)}
               style={{
                 display: 'inline-block',
                 padding: '0.35rem 0.85rem',

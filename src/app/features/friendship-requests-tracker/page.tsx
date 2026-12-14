@@ -3,7 +3,7 @@ import Link from 'next/link'
 import { DataStatus } from '@/components/content/DataStatus'
 import { OfficialContext } from '@/components/content/OfficialContext'
 import { ArticleJsonLd, BreadcrumbJsonLd, FAQJsonLd, ItemListJsonLd } from '@/components/seo/JsonLd'
-import { BASE_URL, canonicalUrl } from '@/lib/site'
+import { BASE_URL, canonicalUrl, normalizeHref } from '@/lib/site'
 import { AdsterraSlot } from '@/components/ads/AdsterraSlot'
 
 const pageUrl = '/features/friendship-requests-tracker/'
@@ -211,7 +211,7 @@ export default function FriendshipRequestsTrackerPage() {
         <h2>Read These Before Writing Request Guides</h2>
         <div className="topic-resource-grid">
           {relatedPages.map((item) => (
-            <a key={item.url} href={item.url} className="card">
+            <a key={item.url} href={normalizeHref(item.url)} className="card">
               <span className="badge official">Source</span>
               <h3>{item.name}</h3>
               <p>Use this source-aware page to keep request, friendship, and visit coverage grounded in confirmed information.</p>

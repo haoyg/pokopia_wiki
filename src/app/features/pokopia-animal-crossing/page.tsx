@@ -3,7 +3,7 @@ import Link from 'next/link'
 import { DataStatus } from '@/components/content/DataStatus'
 import { OfficialContext } from '@/components/content/OfficialContext'
 import { ArticleJsonLd, BreadcrumbJsonLd, FAQJsonLd, ItemListJsonLd } from '@/components/seo/JsonLd'
-import { BASE_URL, canonicalUrl } from '@/lib/site'
+import { BASE_URL, canonicalUrl, normalizeHref } from '@/lib/site'
 import { AdsterraSlot } from '@/components/ads/AdsterraSlot'
 
 const pageUrl = '/features/pokopia-animal-crossing/'
@@ -205,7 +205,7 @@ export default function PokopiaAnimalCrossingFeaturePage() {
         <h2>What to Read After This Comparison</h2>
         <div className="topic-resource-grid">
           {readerPaths.map((item) => (
-            <a key={item.url} href={item.url} className="card">
+            <a key={item.url} href={normalizeHref(item.url)} className="card">
               <span className="badge guides">Next</span>
               <h3>{item.name}</h3>
               <p>

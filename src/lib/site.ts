@@ -16,6 +16,8 @@ export function canonicalUrl(path = '/') {
  * External URLs, protocol-relative URLs, asset paths (anything with a file
  * extension in the last segment) and query-only links are returned unchanged.
  */
+export function normalizeHref(href: string): string
+export function normalizeHref(href?: string | null): string | undefined
 export function normalizeHref(href?: string | null): string | undefined {
   if (typeof href !== 'string') return undefined
   if (!href.startsWith('/') || href.startsWith('//')) return href

@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { canonicalUrl } from '@/lib/site'
+import { canonicalUrl, normalizeHref } from '@/lib/site'
 import { BreadcrumbJsonLd, ItemListJsonLd } from '@/components/seo/JsonLd'
 import { DataStatus } from '@/components/content/DataStatus'
 import { publishedTagGroups, unpublishedTagGroups, pokedexTagsReviewedAt } from '@/lib/pokedexTags'
@@ -98,7 +98,7 @@ export default function TagsPage() {
           {typeGroups.map((group) => (
             <Link
               key={group.key}
-              href={groupHref(group.key)}
+              href={normalizeHref(groupHref(group.key))}
               style={{
                 display: 'flex',
                 flexDirection: 'column',
@@ -135,7 +135,7 @@ export default function TagsPage() {
           {specialtyGroups.map((group) => (
             <Link
               key={group.key}
-              href={groupHref(group.key)}
+              href={normalizeHref(groupHref(group.key))}
               style={{
                 display: 'flex',
                 flexDirection: 'column',

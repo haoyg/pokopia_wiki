@@ -3,6 +3,7 @@
 import Link from 'next/link'
 import { useSearchParams } from 'next/navigation'
 import { SearchResult, popularSearches, searchContent } from '@/lib/search'
+import { normalizeHref } from '@/lib/site'
 
 const typeOrder: SearchResult['type'][] = ['Official', 'News', 'Guide', 'Feature', 'Tool', 'Pokemon', 'Habitat', 'Recipe']
 
@@ -98,7 +99,7 @@ export function SearchClient() {
             </div>
             <div className="search-quick-grid">
               {quickPaths.map((item) => (
-                <Link key={item.href} href={item.href} className="search-quick-card">
+                <Link key={item.href} href={normalizeHref(item.href)} className="search-quick-card">
                   <span className="badge source-roundup">{item.label}</span>
                   <strong>{item.title}</strong>
                   <p>{item.description}</p>
@@ -113,7 +114,7 @@ export function SearchClient() {
                 <h2>Popular Searches</h2>
                 <div className="pill-list">
                   {popularSearches.map((term) => (
-                    <Link key={term} href={`/search/?q=${encodeURIComponent(term)}`}>
+                    <Link key={term} href={normalizeHref(`/search/?q=${encodeURIComponent(term)}`)}>
                       {term}
                     </Link>
                   ))}
@@ -123,7 +124,7 @@ export function SearchClient() {
                 <h2>Search by Topic</h2>
                 <div className="pill-list">
                   {topicSearches.map((item) => (
-                    <Link key={item.href} href={item.href}>
+                    <Link key={item.href} href={normalizeHref(item.href)}>
                       {item.label}
                     </Link>
                   ))}
@@ -147,7 +148,7 @@ export function SearchClient() {
                   </div>
                   <div className="result-list">
                     {group.results.map((result) => (
-                      <Link key={`${result.type}-${result.id}`} href={result.href} className="result-card">
+                      <Link key={`${result.type}-${result.id}`} href={normalizeHref(result.href)} className="result-card">
                         <span className={`badge ${result.type.toLowerCase()}`}>{typeLabels[result.type]}</span>
                         <h3>{result.title}</h3>
                         <p>{result.description}</p>

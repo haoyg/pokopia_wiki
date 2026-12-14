@@ -1,5 +1,5 @@
 import { Metadata } from 'next'
-import { canonicalUrl } from '@/lib/site'
+import { canonicalUrl, normalizeHref } from '@/lib/site'
 import { BreadcrumbJsonLd, ItemListJsonLd } from '@/components/seo/JsonLd'
 import { DataStatus } from '@/components/content/DataStatus'
 import { noIndexMetadata } from '@/lib/indexing'
@@ -146,7 +146,7 @@ export default function ToolsPage() {
 
         <div className="tools-feature-grid">
           {primaryTools.map((tool) => (
-            <a key={tool.href} href={tool.href} className="tool-feature-card">
+            <a key={tool.href} href={normalizeHref(tool.href)} className="tool-feature-card">
               <div className="tool-feature-topline">
                 <span>{tool.status}</span>
                 <strong>{tool.label}</strong>
@@ -178,7 +178,7 @@ export default function ToolsPage() {
 
         <div className="tools-support-grid">
           {supportTools.map((tool) => (
-            <a key={tool.href} href={tool.href} className="tool-support-card">
+            <a key={tool.href} href={normalizeHref(tool.href)} className="tool-support-card">
               <div>
                 <span>{tool.status}</span>
                 <h3>{tool.label}</h3>
@@ -204,7 +204,7 @@ export default function ToolsPage() {
             <div key={item.href}>
               <strong>{item.label}</strong>
               <p>{item.text}</p>
-              <a href={item.href}>Open official context</a>
+              <a href={normalizeHref(item.href)}>Open official context</a>
             </div>
           ))}
         </div>

@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from 'react'
 import type { ToolPokemon } from '@/lib/toolData'
+import { normalizeHref } from '@/lib/site'
 
 type Props = {
   entries: ToolPokemon[]
@@ -156,7 +157,7 @@ export function PokemonSearch({ entries, types, specialties, habitats }: Props) 
               <p>
                 Habitats: {entry.habitats.length > 0 ? entry.habitats.join(', ') : 'none recorded'}
               </p>
-              <a className="tool-pill tool-pill-sm" href={entry.href}>
+              <a className="tool-pill tool-pill-sm" href={normalizeHref(entry.href)}>
                 Open Pokédex entry
               </a>
             </article>

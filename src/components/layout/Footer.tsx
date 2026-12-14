@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import { AnalyticsSettingsButton } from '@/components/analytics/AnalyticsSettingsButton'
+import { normalizeHref } from '@/lib/site'
 
 const footerGroups = [
   {
@@ -69,7 +70,7 @@ export function Footer() {
               <h2>{group.title}</h2>
               <div>
                 {group.links.map((link) => (
-                  <Link key={link.href} href={link.href}>{link.label}</Link>
+                  <Link key={link.href} href={normalizeHref(link.href)}>{link.label}</Link>
                 ))}
               </div>
             </section>

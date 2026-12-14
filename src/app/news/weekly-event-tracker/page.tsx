@@ -4,7 +4,7 @@ import newsData from '@/data/news.json'
 import { DataStatus } from '@/components/content/DataStatus'
 import { OfficialContext } from '@/components/content/OfficialContext'
 import { ArticleJsonLd, BreadcrumbJsonLd, FAQJsonLd, ItemListJsonLd } from '@/components/seo/JsonLd'
-import { BASE_URL, canonicalUrl } from '@/lib/site'
+import { BASE_URL, canonicalUrl, normalizeHref } from '@/lib/site'
 import { AdsterraSlot } from '@/components/ads/AdsterraSlot'
 
 const pageUrl = '/news/weekly-event-tracker/'
@@ -191,7 +191,7 @@ export default function WeeklyEventTrackerPage() {
           <h2>Recent Source-Backed Pages</h2>
           <div className="topic-link-list">
             {officialUpdates.map((item) => (
-              <a key={item.id} href={`/news/${item.slug}/`}>
+              <a key={item.id} href={normalizeHref(`/news/${item.slug}/`)}>
                 <strong>{item.title}</strong>
                 <span>{item.source_label}</span>
               </a>

@@ -3,6 +3,7 @@
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { useState } from 'react'
+import { normalizeHref } from '@/lib/site'
 
 const navItems = [
   { href: '/', label: 'Home' },
@@ -41,7 +42,7 @@ export function Header() {
           {navItems.map((item) => (
             <Link
               key={item.href}
-              href={item.href}
+              href={normalizeHref(item.href)}
               aria-current={pathname === item.href || (item.href !== '/' && pathname.startsWith(`${item.href}/`)) ? 'page' : undefined}
               onClick={() => setMenuOpen(false)}
             >

@@ -3,7 +3,7 @@ import Link from 'next/link'
 import { DataStatus } from '@/components/content/DataStatus'
 import { OfficialContext } from '@/components/content/OfficialContext'
 import { ArticleJsonLd, BreadcrumbJsonLd, FAQJsonLd, ItemListJsonLd } from '@/components/seo/JsonLd'
-import { BASE_URL, canonicalUrl } from '@/lib/site'
+import { BASE_URL, canonicalUrl, normalizeHref } from '@/lib/site'
 import { noIndexMetadata } from '@/lib/indexing'
 
 const pageUrl = '/community/showcase/'
@@ -159,7 +159,7 @@ export default function CommunityShowcasePage() {
             <article key={category.title} className="topic-step-card">
               <strong>{category.title}</strong>
               <p>{category.summary}</p>
-              <a href={category.href}>Related page</a>
+              <a href={normalizeHref(category.href)}>Related page</a>
             </article>
           ))}
         </div>
@@ -194,7 +194,7 @@ export default function CommunityShowcasePage() {
         <h2>Pages That Support Future Submissions</h2>
         <div className="topic-resource-grid">
           {relatedPages.map((item) => (
-            <a key={item.url} href={item.url} className="card">
+            <a key={item.url} href={normalizeHref(item.url)} className="card">
               <span className="badge official">Standard</span>
               <h3>{item.name}</h3>
               <p>Use this page to keep community content useful, credited, and connected to the rest of Pokopia Portal.</p>
