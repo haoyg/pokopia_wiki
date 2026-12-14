@@ -376,10 +376,24 @@ authoring datasets, which no page fetches or links to.
 project `pokopiacloud` with the Wrangler CLI, and pushes the sitemap to Bing.
 The production domain `pokopia.cloud` is attached to that project.
 
-The other Pages project in the account, `pokopia-wiki`, is connected to the
-GitHub repository and its builds fail. It is not the production domain, so a
-failed Git build there does not mean the site is down - the deployment that
-serves `pokopia.cloud` is the CLI upload above.
+The account has one Pages project, `pokopiacloud`, and it has no Git
+integration: a push to GitHub does not build or deploy anything. Every
+deployment is the CLI upload above, so `pokopia.cloud` only changes when
+`npm run deploy` runs.
+
+There used to be a second project, `pokopia-wiki`, created minutes after this
+one and connected to the GitHub repository. Its builds had never succeeded
+(the empty build command and output directory did not fit a Next.js static
+export), so it only burned build minutes on every push and left a red
+failed-build record in the dashboard, and it kept serving a stale copy of the
+whole site on `pokopia-wiki.pages.dev`. It carried no custom domain, so
+deleting it on 2026-12-14 changed nothing for `pokopia.cloud`.
+
+The `www.pokopia.cloud` custom domain is registered on the same project and
+sits in `pending` with "CNAME record not set" until the DNS record is added
+by hand: CNAME `www` -> `pokopiawiki.pages.dev` (the project's own domain,
+not `pokopiacloud.pages.dev`, which does not exist), proxied. Pages then
+answers `www` with a 301 to the apex.
 
 ## Telling Bing about changes
 
