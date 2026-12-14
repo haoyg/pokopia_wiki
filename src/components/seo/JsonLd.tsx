@@ -1,4 +1,4 @@
-import { BASE_URL } from '@/lib/site'
+import { BASE_URL, canonicalUrl } from '@/lib/site'
 
 type JsonLdProps = {
   data: Record<string, any>
@@ -63,7 +63,7 @@ export function OrganizationJsonLd() {
       email: 'hello@pokopia.cloud',
       availableLanguage: ['English'],
     },
-    publishingPrinciples: `${BASE_URL}/editorial-policy`,
+    publishingPrinciples: canonicalUrl('/editorial-policy'),
     sameAs: [],
   }
 

@@ -41,7 +41,7 @@ export const metadata: Metadata = {
 }
 
 function groupHref(key: string) {
-  return `/tags/${key}`
+  return `/tags/${key}/`
 }
 
 export default function TagsPage() {
