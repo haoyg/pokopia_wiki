@@ -22,14 +22,14 @@ export const metadata: Metadata = {
     title: 'Pokopia Collection Checklist: Track the Pokemon You Have Befriended',
     description:
       'Tick off the Pokemon you have befriended against the source-checked Pokopia Pokedex.',
-    images: ['/og-image.svg'],
+    images: ['/og-image.png'],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Pokopia Collection Checklist: Track the Pokemon You Have Befriended',
     description:
       'Tick off the Pokemon you have befriended against the source-checked Pokopia Pokedex.',
-    images: ['/og-image.svg'],
+    images: ['/og-image.png'],
   },
   alternates: {
     canonical: canonicalUrl('/tools/team-builder'),

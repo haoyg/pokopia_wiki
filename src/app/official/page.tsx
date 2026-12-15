@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Pokémon Pokopia Official Source Roundups',
     description: 'Independent source-backed summaries of Pokémon Pokopia information published by Nintendo and Pokémon sources.',
-    images: ['/og-image.svg'],
+    images: ['/og-image.png'],
   },
   alternates: {
     canonical: canonicalUrl('/official'),

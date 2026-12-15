@@ -21,14 +21,14 @@ export const metadata: Metadata = {
     title: 'Pokopia Habitat Planner: Find the Pokemon in Each Habitat',
     description:
       'Search every habitat in the community Pokopia Habitat Dex, see the items each one is built from, and find the Pokemon recorded for it.',
-    images: ['/og-image.svg'],
+    images: ['/og-image.png'],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Pokopia Habitat Planner: Find the Pokemon in Each Habitat',
     description:
       'Search every habitat in the community Pokopia Habitat Dex, see the items each one is built from, and find the Pokemon recorded for it.',
-    images: ['/og-image.svg'],
+    images: ['/og-image.png'],
   },
   alternates: {
     canonical: canonicalUrl('/tools/habitat-planner'),

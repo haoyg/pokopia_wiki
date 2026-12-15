@@ -21,14 +21,14 @@ export const metadata: Metadata = {
     title: 'Pokopia Tools: Pokedex Search, Habitat Planner, Checklists',
     description:
       'Planning tools built on the source-checked Pokopia Pokedex: search Pokemon, find the habitat a Pokemon uses, and track what you have made.',
-    images: ['/og-image.svg'],
+    images: ['/og-image.png'],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Pokopia Tools: Pokedex Search, Habitat Planner, Checklists',
     description:
       'Planning tools built on the source-checked Pokopia Pokedex: search Pokemon, find the habitat a Pokemon uses, and track what you have made.',
-    images: ['/og-image.svg'],
+    images: ['/og-image.png'],
   },
   alternates: {
     canonical: canonicalUrl('/tools'),

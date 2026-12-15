@@ -73,7 +73,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Official News & Source Updates',
     description: 'Source-based Pokémon Pokopia news tracking and official information roundups.',
-    images: ['/og-image.svg'],
+    images: ['/og-image.png'],
   },
   alternates: {
     canonical: canonicalUrl('/news'),

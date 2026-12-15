@@ -1,0 +1,19 @@
+{
+  "_comment": "The day each hand-written page's copy was last reviewed. These pages have no data file to read a date from, so the day is recorded here instead of being guessed at build time. Every value is the day the page's own source file last changed; keep them in step when the copy changes. The sitemap reads this file and the indexing gate checks the sitemap against it, so the two can never disagree.",
+  "/features/": "2026-12-14",
+  "/features/pokopia-animal-crossing/": "2026-12-14",
+  "/features/pokopia-guide-app/": "2026-12-14",
+  "/features/friendship-requests-tracker/": "2026-12-14",
+  "/features/creative-play-ideas/": "2026-12-14",
+  "/features/meta-analysis/": "2026-12-12",
+  "/news/weekly-event-tracker/": "2026-12-14",
+  "/about/": "2026-12-12",
+  "/contact/": "2026-12-12",
+  "/editorial-policy/": "2026-12-12",
+  "/source-policy/": "2026-12-12",
+  "/corrections/": "2026-12-12",
+  "/privacy-policy/": "2026-12-12",
+  "/disclaimer/": "2026-07-21",
+  "/copyright/": "2026-07-21",
+  "/terms/": "2026-05-23"
+}

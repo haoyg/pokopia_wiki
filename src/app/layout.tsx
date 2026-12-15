@@ -49,7 +49,7 @@ export const metadata: Metadata = {
     description: 'Official source roundups, guides, Pokemon database pages, habitat notes, recipes, and tools for Pokopia.',
     images: [
       {
-        url: '/og-image.svg',
+        url: '/og-image.png',
         width: 1200,
         height: 630,
         alt: 'Pokopia Portal',
@@ -60,7 +60,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Pokopia Portal',
     description: 'Pokopia wiki with official source notes, guides, Pokemon database pages, recipes, and tools.',
-    images: ['/og-image.svg'],
+    images: ['/og-image.png'],
   },
   robots: {
     index: true,
@@ -83,6 +83,12 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
+        {/* The feed link is written into the document head rather than into
+            the metadata object, because a page that sets its own canonical
+            URL replaces the layout's `alternates` block entirely. The feed
+            has to be advertised on every page, including the ones with their
+            own canonical URL. */}
+        <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Pokopia Portal News" />
         <WebsiteJsonLd />
         <OrganizationJsonLd />
       </head>

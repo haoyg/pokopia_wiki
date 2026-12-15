@@ -67,14 +67,14 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Pokopia vs Animal Crossing: Cozy Life Sim Comparison',
     description: 'How Pokémon Pokopia compares with Animal Crossing, based on confirmed Pokopia systems and careful editorial interpretation.',
-    images: ['/og-image.svg'],
+    images: ['/og-image.png'],
     type: 'article',
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Pokopia vs Animal Crossing: Cozy Life Sim Comparison',
     description: 'A source-aware guide for cozy game players comparing Pokopia with Animal Crossing.',
-    images: ['/og-image.svg'],
+    images: ['/og-image.png'],
   },
 }
 
@@ -87,7 +87,7 @@ export default function PokopiaAnimalCrossingFeaturePage() {
         url={pageUrl}
         publishedAt={reviewedAt}
         modifiedAt={reviewedAt}
-        image={`${BASE_URL}/og-image.svg`}
+        image={`${BASE_URL}/og-image.png`}
       />
       <BreadcrumbJsonLd
         items={[

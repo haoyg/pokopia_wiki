@@ -19,13 +19,13 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Pokopia Recipe Calculator - Recipe Buffs, Timing, and Route Planning',
     description: 'Compare Pokopia recipes by route goal, rarity, buff timing, common mistakes, related Pokemon, and habitat support before spending ingredients.',
-    images: ['/og-image.svg'],
+    images: ['/og-image.png'],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Pokopia Recipe Calculator - Recipe Buffs, Timing, and Route Planning',
     description: 'Compare Pokopia recipes by route goal, rarity, buff timing, common mistakes, related Pokemon, and habitat support before spending ingredients.',
-    images: ['/og-image.svg'],
+    images: ['/og-image.png'],
   },
   alternates: {
     canonical: canonicalUrl('/tools/recipe-calculator'),

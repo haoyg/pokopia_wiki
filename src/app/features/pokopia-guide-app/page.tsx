@@ -85,14 +85,14 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Pokopia Guide App – The Best Pokopia Wiki and Planning Tools',
     description: 'Pokopia Cloud is a structured free guide app for Pokopia players. No download or install is required.',
-    images: ['/og-image.svg'],
+    images: ['/og-image.png'],
     type: 'article',
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Pokopia Guide App – The Best Pokopia Wiki and Planning Tools',
     description: 'Pokopia Cloud is a structured free guide app for Pokopia players. No download or install is required.',
-    images: ['/og-image.svg'],
+    images: ['/og-image.png'],
   },
 }
 
@@ -105,7 +105,7 @@ export default function PokopiaGuideAppPage() {
         url={pageUrl}
         publishedAt={reviewedAt}
         modifiedAt={reviewedAt}
-        image={`${BASE_URL}/og-image.svg`}
+        image={`${BASE_URL}/og-image.png`}
       />
       <BreadcrumbJsonLd
         items={[

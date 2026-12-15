@@ -75,14 +75,14 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Pokopia Weekly Event Tracker',
     description: 'Track confirmed Pokopia event-related updates without inventing unverified schedules or rewards.',
-    images: ['/og-image.svg'],
+    images: ['/og-image.png'],
     type: 'article',
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Pokopia Weekly Event Tracker',
     description: 'Confirmed, watching, and archived event update tracking for Pokopia.',
-    images: ['/og-image.svg'],
+    images: ['/og-image.png'],
   },
 }
 
@@ -95,7 +95,7 @@ export default function WeeklyEventTrackerPage() {
         url={pageUrl}
         publishedAt={reviewedAt}
         modifiedAt={reviewedAt}
-        image={`${BASE_URL}/og-image.svg`}
+        image={`${BASE_URL}/og-image.png`}
       />
       <BreadcrumbJsonLd
         items={[

@@ -23,14 +23,14 @@ export const metadata: Metadata = {
     title: 'Pokopia Pokemon Tracker: Search the Verified Pokedex',
     description:
       'Search the source-checked Pokopia Pokedex by name, type, specialty, and habitat.',
-    images: ['/og-image.svg'],
+    images: ['/og-image.png'],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Pokopia Pokemon Tracker: Search the Verified Pokedex',
     description:
       'Search the source-checked Pokopia Pokedex by name, type, specialty, and habitat.',
-    images: ['/og-image.svg'],
+    images: ['/og-image.png'],
   },
   alternates: {
     canonical: canonicalUrl('/tools/spawn-tracker'),

@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Pokémon Pokopia Confirmed Systems Analysis',
     description: 'A source-aware editorial explainer based on official Nintendo and Pokémon information.',
-    images: ['/og-image.svg'],
+    images: ['/og-image.png'],
     type: 'article',
   },
 }
@@ -44,7 +44,7 @@ export default function MetaAnalysisPage() {
         url={pageUrl}
         publishedAt={reviewedAt}
         modifiedAt={reviewedAt}
-        image={`${BASE_URL}/og-image.svg`}
+        image={`${BASE_URL}/og-image.png`}
       />
       <BreadcrumbJsonLd
         items={[

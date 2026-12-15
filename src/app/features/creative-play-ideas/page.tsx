@@ -82,14 +82,14 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Pokopia Creative Play Ideas and Builds',
     description: 'Home builds, habitat themes, recipe workshops, route challenges, and community showcase ideas for Pokopia.',
-    images: ['/og-image.svg'],
+    images: ['/og-image.png'],
     type: 'article',
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Pokopia Creative Play Ideas and Builds',
     description: 'Home builds, habitat themes, recipe workshops, route challenges, and community showcase ideas for Pokopia.',
-    images: ['/og-image.svg'],
+    images: ['/og-image.png'],
   },
 }
 
@@ -102,7 +102,7 @@ export default function CreativePlayIdeasPage() {
         url={pageUrl}
         publishedAt={reviewedAt}
         modifiedAt={reviewedAt}
-        image={`${BASE_URL}/og-image.svg`}
+        image={`${BASE_URL}/og-image.png`}
       />
       <BreadcrumbJsonLd
         items={[

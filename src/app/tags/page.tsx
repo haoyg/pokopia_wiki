@@ -26,14 +26,14 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Pokopia Pokemon Types and Specialties: Browse the Verified Pokédex',
     description: 'Browse Pokopia Pokemon by type and by specialty, using the source-checked Pokédex.',
-    images: ['/og-image.svg'],
+    images: ['/og-image.png'],
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Pokopia Pokemon Types and Specialties: Browse the Verified Pokédex',
     description: 'Browse Pokopia Pokemon by type and by specialty, using the source-checked Pokédex.',
-    images: ['/og-image.svg'],
+    images: ['/og-image.png'],
   },
   alternates: {
     canonical: canonicalUrl('/tags'),

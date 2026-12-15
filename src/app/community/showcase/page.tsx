@@ -72,14 +72,14 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Pokopia Community Showcase Index',
     description: 'Submission standards and future index structure for verified Pokopia community content.',
-    images: ['/og-image.svg'],
+    images: ['/og-image.png'],
     type: 'article',
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Pokopia Community Showcase Index',
     description: 'Future community showcase standards for Pokopia screenshots, builds, and route notes.',
-    images: ['/og-image.svg'],
+    images: ['/og-image.png'],
   },
 }
 
@@ -92,7 +92,7 @@ export default function CommunityShowcasePage() {
         url={pageUrl}
         publishedAt={reviewedAt}
         modifiedAt={reviewedAt}
-        image={`${BASE_URL}/og-image.svg`}
+        image={`${BASE_URL}/og-image.png`}
       />
       <BreadcrumbJsonLd
         items={[

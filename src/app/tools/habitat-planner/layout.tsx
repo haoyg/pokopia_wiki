@@ -19,13 +19,13 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Pokopia Habitat Planner - Routes, Unlocks, Weather, and Spawns',
     description: 'Plan Pokopia habitat routes by goal, player level, difficulty, weather, recipe support, Pokemon spawns, and related guide links.',
-    images: ['/og-image.svg'],
+    images: ['/og-image.png'],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Pokopia Habitat Planner - Routes, Unlocks, Weather, and Spawns',
     description: 'Plan Pokopia habitat routes by goal, player level, difficulty, weather, recipe support, Pokemon spawns, and related guide links.',
-    images: ['/og-image.svg'],
+    images: ['/og-image.png'],
   },
   alternates: {
     canonical: canonicalUrl('/tools/habitat-planner'),

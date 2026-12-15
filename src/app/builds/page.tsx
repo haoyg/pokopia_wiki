@@ -20,13 +20,13 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Pokopia Build Planning Standards',
     description: 'Team roles, habitat routes, recipe timing, evidence notes, and internal links for Pokopia build planning.',
-    images: ['/og-image.svg'],
+    images: ['/og-image.png'],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Pokopia Build Planning Standards',
     description: 'Team roles, habitat routes, recipe timing, evidence notes, and internal links for Pokopia build planning.',
-    images: ['/og-image.svg'],
+    images: ['/og-image.png'],
   },
   alternates: {
     canonical: canonicalUrl('/builds'),

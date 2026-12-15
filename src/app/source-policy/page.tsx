@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Source Policy',
     description: 'How Pokopia Portal ranks official sources, third-party references, screenshots, submissions, and unsupported claims.',
-    images: ['/og-image.svg'],
+    images: ['/og-image.png'],
     type: 'article',
   },
 }
@@ -30,7 +30,7 @@ export default function SourcePolicyPage() {
         url={pageUrl}
         publishedAt={reviewedAt}
         modifiedAt={reviewedAt}
-        image={`${BASE_URL}/og-image.svg`}
+        image={`${BASE_URL}/og-image.png`}
       />
       <BreadcrumbJsonLd
         items={[

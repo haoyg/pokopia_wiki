@@ -1,0 +1,4 @@
+{
+  "_comment": "How many records one numbered page of a hub page carries. The app reads this to build the pages and the build gates read it to check the sitemap and the search index against the same number, so the two can never disagree about how many pages the list has.",
+  "pageSize": 24
+}

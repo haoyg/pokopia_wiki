@@ -21,6 +21,15 @@ function readHead(file) {
   return headEnd === -1 ? html : html.slice(0, headEnd)
 }
 
+function collectIndexFiles(directory, results = []) {
+  for (const entry of fs.readdirSync(directory, { withFileTypes: true })) {
+    const entryPath = path.join(directory, entry.name)
+    if (entry.isDirectory()) collectIndexFiles(entryPath, results)
+    else if (entry.name === 'index.html') results.push(entryPath)
+  }
+  return results
+}
+
 function attribute(tag, name) {
   const match = tag.match(new RegExp(`\\b${name}=["']([^"']+)["']`, 'i'))
   return match?.[1] || ''
@@ -82,10 +91,51 @@ for (const url of sitemapUrls) {
   }
 }
 
+// --- 5. Every exported page needs a social preview image that actually exists ---
+// Facebook, Twitter, LinkedIn and Slack do not render an SVG og:image, so a
+// page pointing at one gets no preview at all. The image also has to be in the
+// export, or the crawler gets a 404 and caches the failure.
+const RASTER_EXTENSIONS = ['png', 'jpg', 'jpeg', 'webp', 'gif']
+const outDir = path.join(root, 'out')
+const ogImageValues = new Set()
+let ogImagePages = 0
+
+for (const file of collectIndexFiles(outDir)) {
+  const routePath = '/' + path.relative(outDir, file).replace(/\\/g, '/').replace(/index\.html$/, '')
+  const head = readHead(file)
+  const ogTag = head.match(/<meta\b[^>]*\bproperty=["']og:image["'][^>]*>/i)
+  if (!ogTag) {
+    issues.push(`${routePath} has no og:image`)
+    continue
+  }
+  ogImagePages += 1
+  const ogValue = attribute(ogTag[0], 'content')
+  ogImageValues.add(ogValue)
+
+  const pathname = (() => {
+    try {
+      return new URL(ogValue, baseUrl).pathname
+    } catch {
+      return ''
+    }
+  })()
+  const extension = pathname.split('.').pop()?.toLowerCase() || ''
+  if (!RASTER_EXTENSIONS.includes(extension)) {
+    issues.push(`${routePath} has a non-raster og:image (social platforms will not render it): ${ogValue}`)
+    continue
+  }
+  const exported = path.join(outDir, pathname.replace(/^\//, ''))
+  if (!fs.existsSync(exported)) {
+    issues.push(`${routePath} points og:image at a file that is not in the export: ${ogValue}`)
+  }
+}
+
 if (issues.length > 0) {
   console.error('Rendered SEO check failed:')
   for (const issue of issues) console.error(`- ${issue}`)
   process.exit(1)
 }
 
-console.log(`Rendered SEO check passed for ${sitemapUrls.length} sitemap pages.`)
+console.log(
+  `Rendered SEO check passed for ${sitemapUrls.length} sitemap pages. ${ogImagePages} exported pages carry a raster og:image (${ogImageValues.size} distinct).`,
+)

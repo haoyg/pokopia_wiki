@@ -19,13 +19,13 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Pokopia Team Builder: Best Team Planner',
     description: 'Build Pokopia teams by goal, role, type coverage, recipes, habitat routes, Pokemon links, and related guides.',
-    images: ['/og-image.svg'],
+    images: ['/og-image.png'],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Pokopia Team Builder: Best Team Planner',
     description: 'Build Pokopia teams by goal, role, type coverage, recipes, habitat routes, Pokemon links, and related guides.',
-    images: ['/og-image.svg'],
+    images: ['/og-image.png'],
   },
   alternates: {
     canonical: canonicalUrl('/tools/team-builder'),

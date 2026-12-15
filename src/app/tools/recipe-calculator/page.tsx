@@ -22,14 +22,14 @@ export const metadata: Metadata = {
     title: 'Pokopia Crafting Checklist: Track the Items You Have Made',
     description:
       'Tick off the Pokopia items you have crafted against the source-checked crafting guides.',
-    images: ['/og-image.svg'],
+    images: ['/og-image.png'],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Pokopia Crafting Checklist: Track the Items You Have Made',
     description:
       'Tick off the Pokopia items you have crafted against the source-checked crafting guides.',
-    images: ['/og-image.svg'],
+    images: ['/og-image.png'],
   },
   alternates: {
     canonical: canonicalUrl('/tools/recipe-calculator'),

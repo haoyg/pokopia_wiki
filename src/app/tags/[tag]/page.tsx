@@ -39,14 +39,14 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     openGraph: {
       title,
       description,
-      images: ['/og-image.svg'],
+      images: ['/og-image.png'],
       type: 'website',
     },
     twitter: {
       card: 'summary_large_image',
       title,
       description,
-      images: ['/og-image.svg'],
+      images: ['/og-image.png'],
     },
     alternates: { canonical: canonicalUrl(`/tags/${group.key}`) },
   }

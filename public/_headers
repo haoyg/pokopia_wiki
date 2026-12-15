@@ -1,0 +1,8 @@
+# Cloudflare Pages response headers.
+#
+# A static export serves every file by its extension, so /feed.xml would be
+# answered as application/xml. Feed readers expect the RSS media type, and
+# the rule below restores it without putting the feed through a Worker.
+
+/feed.xml
+  Content-Type: application/rss+xml; charset=utf-8

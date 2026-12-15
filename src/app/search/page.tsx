@@ -11,13 +11,13 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Search Pokopia Portal',
     description: 'Search Pokopia news, guides, Pokemon, habitats, recipes, and tools.',
-    images: ['/og-image.svg'],
+    images: ['/og-image.png'],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Search Pokopia Portal',
     description: 'Search Pokopia news, guides, Pokemon, habitats, recipes, and tools.',
-    images: ['/og-image.svg'],
+    images: ['/og-image.png'],
   },
   alternates: {
     canonical: canonicalUrl('/search'),

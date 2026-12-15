@@ -140,5 +140,33 @@
       "src": "/logo-1200.webp",
       "width": 1200
     }
+  ],
+  "/og-image.png": [
+    {
+      "src": "/og-image-480.webp",
+      "width": 480
+    },
+    {
+      "src": "/og-image-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/og-image-1200.webp",
+      "width": 1200
+    }
+  ],
+  "/og-tier-list.png": [
+    {
+      "src": "/og-tier-list-480.webp",
+      "width": 480
+    },
+    {
+      "src": "/og-tier-list-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/og-tier-list-1200.webp",
+      "width": 1200
+    }
   ]
 }

@@ -88,7 +88,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     openGraph: {
       title,
       description,
-      images: isIndexableGuide(guide) && hasClearedMediaRights(guide) ? [guide.image_url] : ['/og-image.svg'],
+      images: isIndexableGuide(guide) && hasClearedMediaRights(guide) ? [guide.image_url] : ['/og-image.png'],
       type: 'article',
       publishedTime: reviewDateIso(guide.published_at),
       modifiedTime: reviewDateIso(guide.updated_at) || reviewDateIso(guide.published_at),
@@ -97,7 +97,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       card: 'summary_large_image',
       title,
       description,
-      images: isIndexableGuide(guide) && hasClearedMediaRights(guide) ? [guide.image_url] : ['/og-image.svg'],
+      images: isIndexableGuide(guide) && hasClearedMediaRights(guide) ? [guide.image_url] : ['/og-image.png'],
     },
     alternates: {
       canonical: canonicalUrl(`/guides/${guide.slug}`),
@@ -166,6 +166,49 @@ export default async function GuideDetailPage({ params }: Props) {
   const guideTerms = guideTermCounts(
     `${guide.title} ${guide.seo_keyword} ${guide.answer} ${guide.content}`,
   )
+  // Guides that answer the same kind of question are useful next clicks even
+  // when they rest on different source pages. A reader who wants to know how
+  // to get one material usually wants the next one as well, so a material
+  // guide gets a short list of its siblings instead of only the guides that
+  // happen to share a source page with it.
+  const guideFamilyOf = (entry: { slug: string; material_slug?: string | null }) =>
+    entry.material_slug ? 'material' : /^how-to-/.test(entry.slug) ? 'how-to' : null
+
+  const guideFamily = guideFamilyOf(guide as { slug: string; material_slug?: string | null })
+  const familySiblings = guideFamily
+    ? (() => {
+        const family = publishedGuides
+          .filter((entry) => guideFamilyOf(entry) === guideFamily)
+          .sort((a, b) => String(a.slug).localeCompare(String(b.slug)))
+        const position = family.findIndex((entry) => entry.slug === guide.slug)
+        if (position < 0 || family.length < 2) return []
+
+        // Three of the six siblings are the closest ones by wording. The other
+        // three are taken by walking the family in a fixed order, so every
+        // sibling is linked from a reader's route and none of them ends up
+        // reachable from a single page only.
+        const closest = family
+          .filter((entry) => entry.slug !== guide.slug)
+          .map((entry) => ({
+            entry,
+            overlap: guideTermSimilarity(guideTerms, guideTermCounts(`${entry.title || ''} ${entry.seo_keyword || ''}`)),
+          }))
+          .sort((a, b) => b.overlap - a.overlap || String(a.entry.title).localeCompare(String(b.entry.title)))
+          .slice(0, 3)
+          .map((candidate) => candidate.entry)
+
+        const chosen = new Set(closest.map((entry) => entry.slug))
+        const walked: typeof family = []
+        for (let step = 1; step <= family.length && walked.length < 3; step += 1) {
+          const candidate = family[(position + step) % family.length]
+          if (candidate.slug === guide.slug || chosen.has(candidate.slug)) continue
+          chosen.add(candidate.slug)
+          walked.push(candidate)
+        }
+        return [...closest, ...walked]
+      })()
+    : []
+
   const relatedGuides = publishedGuides
     .filter((entry) => entry.slug !== guide.slug)
     .map((entry) => {
@@ -393,6 +436,29 @@ export default async function GuideDetailPage({ params }: Props) {
                       <span style={{ fontSize: 'var(--font-size-xs)', color: 'var(--color-secondary)', fontWeight: 800, textTransform: 'uppercase' }}>Guide</span>
                       <strong>{entry.title}</strong>
                       <p>{entry.answer}</p>
+                    </div>
+                  </a>
+                ))}
+              </div>
+            </>
+          )}
+          {guideIsIndexable && familySiblings.length > 0 && (
+            <>
+              <h3 className="related-content-subhead">
+                {guideFamily === 'material' ? 'More material routes' : 'More how-to guides'}
+              </h3>
+              <div className="related-content-grid">
+                {familySiblings.map((entry) => (
+                  <a
+                    key={entry.id}
+                    href={normalizeHref(`/guides/${entry.slug}/`)}
+                    className="related-content-card related-content-card--text"
+                  >
+                    <div>
+                      <span style={{ fontSize: 'var(--font-size-xs)', color: 'var(--color-secondary)', fontWeight: 800, textTransform: 'uppercase' }}>
+                        {guideFamily === 'material' ? 'Material' : 'Guide'}
+                      </span>
+                      <strong>{entry.title}</strong>
                     </div>
                   </a>
                 ))}

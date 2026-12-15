@@ -5,7 +5,7 @@ const {
   isIndexableDatabaseEntry,
   isIndexableGuide,
 } = require('./lib/indexing')
-const { isFutureDate } = require('./lib/dates')
+const { isFutureDate, parseReviewDate } = require('./lib/dates')
 
 const root = path.join(__dirname, '..')
 const issues = []
@@ -96,10 +96,19 @@ const forbiddenIndexPathPatterns = [
 // routes on disk instead of being written out by hand: a hand-written guide
 // page that nobody adds to this file would otherwise ship with no gate
 // coverage at all and could be indexed without anyone noticing.
+const guidesRouteDir = path.join(root, 'src', 'app', 'guides')
+// A directory that holds a numbered page of a hub index is not a hand-written
+// guide. Those pages are indexable and are checked against the sitemap below.
+const paginationRouteDirs = new Set(
+  fs
+    .readdirSync(guidesRouteDir, { withFileTypes: true })
+    .filter((entry) => entry.isDirectory() && fs.existsSync(path.join(guidesRouteDir, entry.name, '[n]', 'page.tsx')))
+    .map((entry) => entry.name)
+)
 const staticGuideRoutes = new Set(
   fs
-    .readdirSync(path.join(root, 'src', 'app', 'guides'), { withFileTypes: true })
-    .filter((entry) => entry.isDirectory() && entry.name !== '[slug]')
+    .readdirSync(guidesRouteDir, { withFileTypes: true })
+    .filter((entry) => entry.isDirectory() && entry.name !== '[slug]' && !paginationRouteDirs.has(entry.name))
     .map((entry) => `/guides/${entry.name}/`)
 )
 
@@ -180,39 +189,128 @@ if (fs.existsSync(sitemapPath)) {
   }
 }
 
-const expectedUndatedSitemapPaths = new Set([
-  '/official/',
-  '/news/',
-  '/news/weekly-event-tracker/',
-  '/tags/',
-  '/features/',
-  '/features/pokopia-animal-crossing/',
-  '/features/pokopia-guide-app/',
-  '/features/friendship-requests-tracker/',
-  '/features/creative-play-ideas/',
-  '/features/meta-analysis/',
-  '/about/',
-  '/contact/',
-  '/editorial-policy/',
-  '/source-policy/',
-  '/corrections/',
-  '/disclaimer/',
-  '/copyright/',
-  '/privacy-policy/',
-  '/terms/',
-])
-for (const pagePath of expectedUndatedSitemapPaths) {
-  assert(sitemapPagePaths.includes(pagePath), `expected static sitemap page is missing: ${pagePath}`)
-  assert(!sitemapLastModified.has(pagePath), `static sitemap page has lastmod without page-specific evidence: ${pagePath}`)
+// Every sitemap URL carries a review date. The date has to be the one the
+// page's own evidence supports: a hub page cannot claim to be newer than the
+// records it lists, and a page with its own record cannot claim a date the
+// record does not carry.
+const latestIso = (...values) => {
+  const dates = values.map((value) => parseReviewDate(value)).filter((date) => date !== null)
+  if (dates.length === 0) return undefined
+  return new Date(Math.max(...dates.map((date) => date.getTime()))).toISOString()
 }
-for (const pagePath of ['/', '/pokedex/']) {
+
+const pokedexDetailsData = readJson('src/data/pokedex-details.json')
+const pokedexTagsData = readJson('src/data/pokedex-tags.json')
+const official = readJson('src/data/official.json')
+const pageReviewDates = readJson('src/data/page-review-dates.json')
+const redirectedNewsSlugs = new Set(readJson('src/data/redirected-news.json').slugs)
+
+const publishedNews = news.filter((entry) => !redirectedNewsSlugs.has(entry.slug))
+const publishedHabitatRecords = publishedHabitatPaths()
+  .map((pagePath) => habitatDetails.records[pagePath.replace('/habitat/', '').replace(/\/$/, '')])
+  .filter(Boolean)
+
+const guideDates = guides.filter(isIndexableGuide).map((guide) => guide.updated_at || guide.published_at)
+const newsDates = publishedNews.map((entry) => entry.updated_at || entry.published_at)
+const officialDates = official.map((entry) => entry.updated_at)
+const habitatDates = publishedHabitatRecords.map((habitat) => habitat.reviewed_at)
+
+// The date each hub page has to carry: the newest review date among the
+// records it lists.
+const expectedHubDates = new Map([
+  ['/', latestIso(...newsDates, ...guideDates, pokedexDetailsData.reviewed_at)],
+  ['/guides/', latestIso(...guideDates)],
+  ['/news/', latestIso(...newsDates)],
+  ['/official/', latestIso(...officialDates)],
+  ['/habitat/', latestIso(habitatDetails.reviewed_at, ...habitatDates)],
+  ['/pokedex/', latestIso(pokedexDetailsData.reviewed_at)],
+  ['/tier-list/', latestIso(pokedexDetailsData.reviewed_at)],
+  ['/tags/', latestIso(pokedexTagsData.reviewed_at)],
+])
+
+for (const [pagePath, expected] of expectedHubDates) {
+  assert(sitemapPagePaths.includes(pagePath), `expected static sitemap page is missing: ${pagePath}`)
   assert(
-    sitemapLastModified.get(pagePath) === '2026-11-05T00:00:00.000Z',
-    `reviewed sitemap page has incorrect lastmod: ${pagePath}`
+    sitemapLastModified.get(pagePath) === expected,
+    `sitemap lastmod does not match the reviewed data for ${pagePath}: expected ${expected}, received ${sitemapLastModified.get(pagePath) || 'missing'}`
   )
 }
 
-for (const item of news.filter((entry) => entry.updated_at)) {
+// The hand-written pages have no data file behind them, so their review day
+// is declared in src/data/page-review-dates.json. The gate checks that the
+// sitemap reports that day and that the day is not in the future.
+for (const [pagePath, reviewedDay] of Object.entries(pageReviewDates)) {
+  if (pagePath.startsWith('_')) continue
+  assert(sitemapPagePaths.includes(pagePath), `expected static sitemap page is missing: ${pagePath}`)
+  assert(sitemapLastModified.has(pagePath), `hand-written page has no lastmod: ${pagePath}`)
+  assert(
+    sitemapLastModified.get(pagePath) === parseReviewDate(reviewedDay).toISOString(),
+    `sitemap lastmod does not match the declared review day for ${pagePath}: expected ${reviewedDay}, received ${sitemapLastModified.get(pagePath) || 'missing'}`
+  )
+  assert(!isFutureDate(reviewedDay), `hand-written page has a future review day: ${pagePath}`)
+}
+
+// Every guide page reports the day its own record was last updated.
+for (const item of guides.filter(isIndexableGuide)) {
+  const pagePath = `/guides/${item.slug}/`
+  const expected = parseReviewDate(item.updated_at || item.published_at)?.toISOString()
+  assert(
+    sitemapLastModified.get(pagePath) === expected,
+    `guide sitemap lastmod does not match the guide record for ${pagePath}: expected ${expected}, received ${sitemapLastModified.get(pagePath) || 'missing'}`
+  )
+}
+
+// Every numbered page of the guide index reports the newest guide it lists.
+const hubPageSize = readJson('src/data/hub-pagination.json').pageSize
+const indexableGuides = guides.filter(isIndexableGuide)
+const guidePageCount = Math.ceil(indexableGuides.length / hubPageSize)
+for (let page = 2; page <= guidePageCount; page += 1) {
+  const pagePath = `/guides/page/${page}/`
+  const slice = indexableGuides.slice((page - 1) * hubPageSize, page * hubPageSize)
+  const expected = latestIso(...slice.map((guide) => guide.updated_at || guide.published_at))
+  assert(sitemapPagePaths.includes(pagePath), `guide index page is missing from the sitemap: ${pagePath}`)
+  assert(
+    sitemapLastModified.get(pagePath) === expected,
+    `guide index page lastmod does not match the guides it lists for ${pagePath}: expected ${expected}, received ${sitemapLastModified.get(pagePath) || 'missing'}`
+  )
+}
+
+// Every numbered page of the habitat index reports the newest habitat it lists.
+const habitatIndexPageCount = Math.ceil(publishedHabitatRecords.length / hubPageSize)
+for (let page = 2; page <= habitatIndexPageCount; page += 1) {
+  const pagePath = `/habitat/page/${page}/`
+  const slice = publishedHabitatRecords.slice((page - 1) * hubPageSize, page * hubPageSize)
+  const expected = latestIso(...slice.map((habitat) => habitat.reviewed_at))
+  assert(sitemapPagePaths.includes(pagePath), `habitat index page is missing from the sitemap: ${pagePath}`)
+  assert(
+    sitemapLastModified.get(pagePath) === expected,
+    `habitat index page lastmod does not match the habitats it lists for ${pagePath}: expected ${expected}, received ${sitemapLastModified.get(pagePath) || 'missing'}`
+  )
+}
+
+// Every Pokédex page reports the day its own detail record was reviewed.
+for (const record of Object.values(pokedexDetailsData.records || {})) {
+  const pagePath = `/pokedex/${record.slug}/`
+  if (!sitemapLastModified.has(pagePath) || !record.reviewed_at) continue
+  const expected = parseReviewDate(record.reviewed_at)?.toISOString()
+  assert(
+    sitemapLastModified.get(pagePath) === expected,
+    `Pokédex sitemap lastmod does not match the detail record for ${pagePath}: expected ${expected}, received ${sitemapLastModified.get(pagePath) || 'missing'}`
+  )
+}
+
+// Every habitat page reports the day its own detail record was reviewed.
+for (const record of Object.values(habitatDetails.records || {})) {
+  const pagePath = `/habitat/${record.slug}/`
+  if (!sitemapLastModified.has(pagePath) || !record.reviewed_at) continue
+  const expected = parseReviewDate(record.reviewed_at)?.toISOString()
+  assert(
+    sitemapLastModified.get(pagePath) === expected,
+    `habitat sitemap lastmod does not match the detail record for ${pagePath}: expected ${expected}, received ${sitemapLastModified.get(pagePath) || 'missing'}`
+  )
+}
+
+for (const item of publishedNews.filter((entry) => entry.updated_at)) {
   const pagePath = `/news/${item.slug}/`
   const sitemapDate = sitemapLastModified.get(pagePath)
   const expectedDate = new Date(item.updated_at).toISOString()
@@ -282,7 +380,10 @@ for (const item of searchIndex) {
   if (/^\/habitat\/[^/]+\/$/.test(pagePath)) {
     assert(indexableDatabasePaths.has(pagePath), `search index includes habitat page without evidence: ${pagePath}`)
   }
-  if (item.type === 'Guide' && pagePath !== '/guides/') {
+  // A numbered page of the guide index is a hub page, not a guide. It is
+  // checked against the guides it lists further down in this file.
+  const isGuideHubPage = pagePath === '/guides/' || /^\/guides\/page\/\d+\/$/.test(pagePath)
+  if (item.type === 'Guide' && !isGuideHubPage) {
     assert(indexableGuidePaths.has(pagePath), `search index includes guide without complete review data: ${pagePath}`)
   }
 }

@@ -1,0 +1,7 @@
+{
+  "_comment": "News articles that were redirected to a newer article. They are kept in news.json so the old URLs and their redirect rules stay traceable, but they must not be published as their own pages and must not be listed in the sitemap or the search index.",
+  "slugs": [
+    "pokemon-pokopia-multiplayer-gameshare-details",
+    "pokemon-pokopia-switch-2-online-local-gameshare"
+  ]
+}

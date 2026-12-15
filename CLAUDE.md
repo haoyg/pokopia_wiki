@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 Pokopia Portal is an AI-driven gaming content platform (GameWith + IGN + Pokédex hybrid) built on Cloudflare's edge infrastructure. The goal is SEO-driven content at scale with AI-assisted content generation.
 
-**Tech Stack**: Cloudflare Pages + Next.js (frontend) | Cloudflare Workers (API/AI layer) | Cloudflare D1 (database) | Cloudflare R2 (media storage) | Cloudflare KV (caching) | Cloudflare Vectorize (future AI search)
+**Tech Stack**: Cloudflare Pages + Next.js 15 static export (frontend) | Cloudflare Pages Functions (redirect and gone handling) | Cloudflare Workers (the legacy domain redirect) | JSON content files in `src/data/` (content database)
 
 **Content Priority**: Content > Data > SEO > Tools > Community
 
@@ -15,23 +15,33 @@ Pokopia Portal is an AI-driven gaming content platform (GameWith + IGN + Pokéde
 ## Architecture
 
 ```
-Users → Cloudflare CDN → Cloudflare Pages (Next.js)
+Users → Cloudflare CDN → Cloudflare Pages (static export of `out/`)
                               ↓
-                      Cloudflare Workers API
-                              ↓
-              D1 (DB) | R2 (storage) | KV (cache)
+                    Pages Functions (410 for retired paths)
 ```
+
+The site is built with `output: 'export'`: every route is prerendered to
+static HTML, and `npm run build` is the gate that keeps the export honest.
+Content lives in the JSON files under `src/data/` and in the checked-in
+media under `public/`.
 
 ---
 
-## Database Schema (Cloudflare D1)
+## Content Data
 
-Core tables require structured data as AI generation depends on it:
-- `pokemon`: id, name, type, rarity, habitat, favorite_food, spawn_time, weather, specialty, skills, drops, description
-- `habitats`: id, name, unlock_condition, spawn_list, recommended_build, weather, difficulty, resource_bonus
-- `recipes`: id, name, ingredients, buff, effect_duration, rarity, best_use
-- `guides`: id, title, slug, category, seo_keyword, related_pokemon, related_items, related_habitats
-- `news`, `items`, `events`, `builds`, `users`
+The site is a static export: every page is built from the JSON files in
+`src/data/`. There is no runtime database. Each file carries the evidence
+behind the page, and the build gates check the rendered output against it.
+
+- `pokedex-verified.json`: the reviewed Pokédex roster, its scope, and its sources
+- `pokedex-details.json`: one record per Pokémon, each with its own `reviewed_at`
+- `pokedex-tags.json`: the type and specialty groups published under `/tags/`
+- `habitat-details.json`: the Habitat Dex, one record per habitat
+- `guides.json`: guide records, each with `answer`, `steps`, sources, and review dates
+- `news.json`: news articles, each with its source label and review dates
+- `official.json`: official source roundups
+- `page-review-dates.json`: the review day of each hand-written page
+- `hub-pagination.json`: how many records one numbered page of a hub carries
 
 ---
 
@@ -39,20 +49,34 @@ Core tables require structured data as AI generation depends on it:
 
 ```
 /                  - Portal homepage (Hero, Latest News, Trending, Events, Tier List)
-/news              - News articles (fast-moving, SEO lifecycle短)
-/guides            -攻略 (SEO core, one question per page)
-/wiki/pokemon/:id  - Pokemon database pages
-/wiki/habitat/:id  - Habitat database pages
-/wiki/recipe/:id   - Recipe database pages
-/wiki/item/:id     - Item database pages
+/news              - News index
+/news/:slug        - News articles (fast-moving, SEO lifecycle短)
+/news/weekly-event-tracker - Weekly event tracker
+/guides            - Guide index, page 1
+/guides/page/:n   - Guide index, pages 2 and up
+/guides/:slug      - Guide pages (SEO core, one question per page)
+/pokedex           - Pokédex index with the type and list filters
+/pokedex/:slug     - Pokédex detail pages
+/tags              - Type and specialty index
+/tags/:tag         - One type or specialty group
+/habitat           - Habitat index, page 1
+/habitat/page/:n   - Habitat index, pages 2 and up
+/habitat/:slug     - Habitat detail pages
+/official          - Official source roundup index
+/official/:slug    - Official source roundups
 /features          - IGN-style deep features
+/features/:slug    - One feature
 /tools             - Habitat Planner, Recipe Calculator, Spawn Tracker, Team Builder
+/tools/:slug       - One planning tool
+/tier-list         - Type and specialty index (no invented rankings)
 /builds            - User-submitted builds
-/tier-list         - Meta tier rankings
 /community         - Community hub
+/search            - Search results
+/feed.xml          - RSS feed of the news articles
 ```
 
 **Internal Linking Rule**: Every page must link Related Pokémon, Guides, Builds, and News.
+
 
 ---
 

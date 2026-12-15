@@ -59,7 +59,7 @@ export const metadata: Metadata = {
     title: 'Pokopia Wiki — Official Info and Source-Checked Guides',
     description:
       'Official information, cited updates, and source-checked Pokopia guides.',
-    images: ['/og-image.svg'],
+    images: ['/og-image.png'],
     type: 'website',
   },
   twitter: {
@@ -67,7 +67,7 @@ export const metadata: Metadata = {
     title: 'Pokopia Wiki — Official Info and Source-Checked Guides',
     description:
       'Official information, cited updates, and source-checked Pokopia guides.',
-    images: ['/og-image.svg'],
+    images: ['/og-image.png'],
   },
   alternates: {
     canonical: canonicalUrl('/'),

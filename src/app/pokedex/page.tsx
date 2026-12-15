@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     title: 'Pokopia Pokédex — Verified Pokémon, Habitats & Specialties',
     description: 'Source-checked Pokémon, specialties, and habitat requirements for Pokémon Pokopia.',
     type: 'website',
-    images: ['/og-image.svg'],
+    images: ['/og-image.png'],
   },
 }
 

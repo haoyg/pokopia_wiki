@@ -44,13 +44,13 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Pokopia Pokemon Tier List: Types and Specialties From the Verified Pokédex',
     description: 'Every source-checked Pokémon grouped by type and specialty, without inventing a strength ranking.',
-    images: ['/og-tier-list.svg'],
+    images: ['/og-tier-list.png'],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Pokopia Pokemon Tier List: Types and Specialties From the Verified Pokédex',
     description: 'Every source-checked Pokémon grouped by type and specialty, without inventing a strength ranking.',
-    images: ['/og-tier-list.svg'],
+    images: ['/og-tier-list.png'],
   },
   alternates: {
     canonical: canonicalUrl('/tier-list'),

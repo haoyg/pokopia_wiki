@@ -82,13 +82,13 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Features and Official Context',
     description: 'Source-aware features and editorial explainers for Pokémon Pokopia.',
-    images: ['/og-image.svg'],
+    images: ['/og-image.png'],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Features and Official Context',
     description: 'Source-aware features and editorial explainers for Pokémon Pokopia.',
-    images: ['/og-image.svg'],
+    images: ['/og-image.png'],
   },
   alternates: {
     canonical: canonicalUrl('/features'),

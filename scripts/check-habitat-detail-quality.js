@@ -106,9 +106,20 @@ for (const habitat of published) {
   }
 }
 
-// The index page lists every published habitat, so a habitat that is not
-// linked from anywhere cannot be reached.
-const indexHtml = fs.readFileSync(path.join(outDir, 'habitat', 'index.html'), 'utf8')
+// The habitat index is split into numbered pages, so a published habitat is
+// listed on one of them. Every page of the index is read, because a habitat
+// that is not linked from anywhere cannot be reached.
+const habitatIndexDir = path.join(outDir, 'habitat')
+const indexPages = [path.join(habitatIndexDir, 'index.html')]
+const pageDir = path.join(habitatIndexDir, 'page')
+if (fs.existsSync(pageDir)) {
+  for (const entry of fs.readdirSync(pageDir, { withFileTypes: true })) {
+    if (!entry.isDirectory()) continue
+    const pageHtml = path.join(pageDir, entry.name, 'index.html')
+    if (fs.existsSync(pageHtml)) indexPages.push(pageHtml)
+  }
+}
+const indexHtml = indexPages.map((file) => fs.readFileSync(file, 'utf8')).join('\n')
 for (const habitat of published) {
   if (!indexHtml.includes(`href="/habitat/${habitat.slug}/"`)) {
     failures.push(`${habitat.slug}: the habitat index does not link to it`)

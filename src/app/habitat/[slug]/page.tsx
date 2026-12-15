@@ -39,13 +39,13 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       title,
       description,
       type: 'article',
-      images: image ? [image.image_url] : ['/og-image.svg'],
+      images: image ? [image.image_url] : ['/og-image.png'],
     },
     twitter: {
       card: 'summary_large_image',
       title,
       description,
-      images: image ? [image.image_url] : ['/og-image.svg'],
+      images: image ? [image.image_url] : ['/og-image.png'],
     },
   }
 }

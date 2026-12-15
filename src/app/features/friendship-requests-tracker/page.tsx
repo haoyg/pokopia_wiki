@@ -74,14 +74,14 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Pokopia Friendship and Requests Tracker',
     description: 'Confirmed friendship and request signals for Pokémon Pokopia, with clear boundaries around unconfirmed NPC systems.',
-    images: ['/og-image.svg'],
+    images: ['/og-image.png'],
     type: 'article',
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Pokopia Friendship and Requests Tracker',
     description: 'Track confirmed Pokopia request and friendship signals without inventing NPC mechanics.',
-    images: ['/og-image.svg'],
+    images: ['/og-image.png'],
   },
 }
 
@@ -94,7 +94,7 @@ export default function FriendshipRequestsTrackerPage() {
         url={pageUrl}
         publishedAt={reviewedAt}
         modifiedAt={reviewedAt}
-        image={`${BASE_URL}/og-image.svg`}
+        image={`${BASE_URL}/og-image.png`}
       />
       <BreadcrumbJsonLd
         items={[

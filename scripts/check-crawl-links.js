@@ -91,6 +91,18 @@ for (const required of ['/ads.txt', '/sitemap.xml', '/robots.txt']) {
   if (isBlocked(groups, required)) issues.push(`robots.txt blocks ${required}`)
 }
 
+// --- 2b. Every sitemap URL must carry a lastmod ---
+// A URL without a date gives a crawler no reason to come back, and a date
+// that is older than the content it describes actively discourages a recrawl.
+const sitemapBlocks = [...sitemap.matchAll(/<url>([\s\S]*?)<\/url>/g)].map((match) => match[1])
+const undated = sitemapBlocks
+  .filter((block) => !/<lastmod>[^<]+<\/lastmod>/.test(block))
+  .map((block) => (block.match(/<loc>([^<]+)<\/loc>/) || [])[1])
+  .filter(Boolean)
+for (const value of undated) {
+  issues.push(`sitemap URL has no lastmod date: ${value}`)
+}
+
 // --- 3. No exported page may link to the slash-less variant of a route ---
 function collectIndexFiles(directory, results = []) {
   for (const entry of fs.readdirSync(directory, { withFileTypes: true })) {
@@ -142,5 +154,5 @@ if (issues.length > 0) {
 }
 
 console.log(
-  `Crawl link check passed: ${sitemapUrls.length} sitemap URLs are crawlable, no exported page links to a slash-less internal route, and nothing links to ${LEGACY_HOST}.`,
+  `Crawl link check passed: ${sitemapUrls.length} sitemap URLs are crawlable and dated, no exported page links to a slash-less internal route, and nothing links to ${LEGACY_HOST}.`,
 )

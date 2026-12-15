@@ -121,10 +121,36 @@ const publishedHabitatDetails = Object.values(habitatDetailRecords)
 const publishedPokedexDetails = verifiedPokedex.pokemon.filter(
   (item) => (detailRecords[item.slug] && detailRecords[item.slug].record_url) || item.acquisition || item.variants?.length,
 )
-const redirectedNewsSlugs = new Set([
-  'pokemon-pokopia-multiplayer-gameshare-details',
-  'pokemon-pokopia-switch-2-online-local-gameshare',
-])
+const redirectedNewsSlugs = new Set(readJson('src/data/redirected-news.json').slugs)
+
+// The guide index is split into numbered pages. Every page after the first is
+// its own page, so each one needs its own search entry.
+const hubPageSize = readJson('src/data/hub-pagination.json').pageSize
+const indexableGuides = guides.filter(isIndexableGuide)
+const guideIndexPageCount = Math.ceil(indexableGuides.length / hubPageSize)
+const guideIndexPages = Array.from({ length: Math.max(0, guideIndexPageCount - 1) }, (_, index) => {
+  const page = index + 2
+  const slice = indexableGuides.slice((page - 1) * hubPageSize, page * hubPageSize)
+  const updatedAt = slice
+    .map((guide) => dateOnly(guide.updated_at || guide.published_at))
+    .filter(Boolean)
+    .sort()
+    .pop()
+  return { page, updatedAt: updatedAt || null }
+})
+
+// The habitat index is split into numbered pages as well.
+const habitatIndexPageCount = Math.ceil(publishedHabitatDetails.length / hubPageSize)
+const habitatIndexPages = Array.from({ length: Math.max(0, habitatIndexPageCount - 1) }, (_, index) => {
+  const page = index + 2
+  const slice = publishedHabitatDetails.slice((page - 1) * hubPageSize, page * hubPageSize)
+  const updatedAt = slice
+    .map((habitat) => dateOnly(habitat.reviewed_at))
+    .filter(Boolean)
+    .sort()
+    .pop()
+  return { page, updatedAt: updatedAt || null }
+})
 
 const staticEntries = [
   entry({
@@ -389,6 +415,30 @@ const index = [
       csv(item.related_habitats).join(' '),
       csv(item.related_items).join(' '),
     ].join(' '),
+  })),
+  ...guideIndexPages.map((page) => entry({
+    id: `guides-page-${page.page}`,
+    type: 'Guide',
+    title: `Pokopia Guides Page ${page.page}`,
+    href: `/guides/page/${page.page}`,
+    description: `Source-backed Pokopia route guides on page ${page.page} of ${guideIndexPageCount}: walkthroughs, farming routes, and team advice, each one checked against a cited source page.`,
+    meta: 'Guide index page',
+    status: 'Source-backed guide hub',
+    updatedAt: dateOnly(page.updatedAt),
+    priority: 70,
+    keywords: `guides page ${page.page} pokopia guide index`,
+  })),
+  ...habitatIndexPages.map((page) => entry({
+    id: `habitat-page-${page.page}`,
+    type: 'Habitat',
+    title: `Pokopia Habitat List Page ${page.page}`,
+    href: `/habitat/page/${page.page}`,
+    description: `Page ${page.page} of ${habitatIndexPageCount} in the community Pokopia Habitat Dex: the items each habitat is built from, the Pokémon recorded for it, and the times and weather the reference gives.`,
+    meta: 'Habitat index page',
+    status: 'Reviewed habitat index',
+    updatedAt: dateOnly(page.updatedAt),
+    priority: 62,
+    keywords: `habitats page ${page.page} pokopia habitat dex`,
   })),
   ...official.map((item) => entry({
     id: item.id,

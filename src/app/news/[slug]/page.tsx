@@ -52,7 +52,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     openGraph: {
       title,
       description,
-      images: hasClearedMediaRights(news) ? [news.image_url] : ['/og-image.svg'],
+      images: hasClearedMediaRights(news) ? [news.image_url] : ['/og-image.png'],
       type: 'article',
       publishedTime: reviewDateIso(news.published_at),
       modifiedTime: reviewDateIso(news.updated_at) || reviewDateIso(news.published_at),
@@ -62,7 +62,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       card: 'summary_large_image',
       title,
       description,
-      images: hasClearedMediaRights(news) ? [news.image_url] : ['/og-image.svg'],
+      images: hasClearedMediaRights(news) ? [news.image_url] : ['/og-image.png'],
     },
     alternates: {
       canonical: canonicalUrl(`/news/${news.slug}`),

@@ -19,13 +19,13 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Pokopia Contribution Guidelines',
     description: 'Correction, screenshot, route observation, source, and review standards for Pokopia Portal.',
-    images: ['/og-image.svg'],
+    images: ['/og-image.png'],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Pokopia Contribution Guidelines',
     description: 'Correction, screenshot, route observation, source, and review standards for Pokopia Portal.',
-    images: ['/og-image.svg'],
+    images: ['/og-image.png'],
   },
   alternates: {
     canonical: canonicalUrl('/community'),

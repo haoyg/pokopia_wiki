@@ -75,14 +75,14 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Pokopia Home Design Ideas and Building Showcase',
     description: 'Cozy and practical Pokopia building concepts that can later support verified community screenshots.',
-    images: ['/og-image.svg'],
+    images: ['/og-image.png'],
     type: 'article',
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Pokopia Home Design Ideas and Building Showcase',
     description: 'Design ideas for Pokopia homes, bases, workshops, and future community showcases.',
-    images: ['/og-image.svg'],
+    images: ['/og-image.png'],
   },
 }
 
@@ -95,7 +95,7 @@ export default function HomeDesignIdeasPage() {
         url={pageUrl}
         publishedAt={reviewedAt}
         modifiedAt={reviewedAt}
-        image={`${BASE_URL}/og-image.svg`}
+        image={`${BASE_URL}/og-image.png`}
       />
       <BreadcrumbJsonLd
         items={[

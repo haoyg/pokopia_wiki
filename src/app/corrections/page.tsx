@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Corrections',
     description: 'How to report outdated Pokopia Portal information, source issues, image attribution problems, and unclear guide advice.',
-    images: ['/og-image.svg'],
+    images: ['/og-image.png'],
     type: 'article',
   },
 }
@@ -30,7 +30,7 @@ export default function CorrectionsPage() {
         url={pageUrl}
         publishedAt={reviewedAt}
         modifiedAt={reviewedAt}
-        image={`${BASE_URL}/og-image.svg`}
+        image={`${BASE_URL}/og-image.png`}
       />
       <BreadcrumbJsonLd
         items={[
