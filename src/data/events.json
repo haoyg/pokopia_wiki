@@ -44,8 +44,10 @@
     "source_url": "https://pokopiaguide.com/events/apples-to-applin",
     "source_type": "Community guide",
     "verified_status": "Community-confirmed event guide",
-    "news_slug": "",
-    "guide_slugs": [],
+    "news_slug": "pokemon-pokopia-apples-to-applin-event-rewards",
+    "guide_slugs": [
+      "how-to-get-apples-to-applin-rewards"
+    ],
     "reviewed_at": "2026-12-15",
     "data_status_note": "Archived after the December 1, 2026 end date."
   },
@@ -88,7 +90,7 @@
     "verified_status": "Community-confirmed event guide",
     "news_slug": "",
     "guide_slugs": [
-      "how-to-get-hoppin-skiploom-and-jumpluff"
+      "how-to-get-hoppip-skiploom-and-jumpluff"
     ],
     "reviewed_at": "2026-12-15",
     "data_status_note": "Archived after the September 28, 2026 end date. The Jump Rope Trophy is recorded as one of the items that cannot be recovered."

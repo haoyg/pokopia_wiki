@@ -1,5 +1,117 @@
 [
   {
+    "id": "news022",
+    "title": "Pokemon Pokopia Apples to Applin Event: Rewards, Habitat Recipes and the December 1 End Date",
+    "seo_title": "Pokemon Pokopia Apples to Applin Event",
+    "seo_description": "The Apples to Applin event ran in Pokemon Pokopia from November 16 to December 1, 2026, with five event Pokemon, three habitat recipes and seven exchanges.",
+    "slug": "pokemon-pokopia-apples-to-applin-event-rewards",
+    "category": "event",
+    "excerpt": "The Apples to Applin event ran from November 16 to December 1, 2026, with five Pokemon, three habitat recipes and seven exchanges priced in Syrupy Apples.",
+    "content": "The Apples to Applin event ran in Pokemon Pokopia from November 16, 2026 at 5:00 a.m. to December 1, 2026 at 4:59 a.m., timed to the console's local clock. The community event guide that documents it is explicit that the seasonal exchange counter is no longer a current way to obtain the rewards once that window has passed, so this article is a record of a finished event rather than a live one.\n\nFive Pokemon were part of it: Applin, Flapple, Appletun, Dipplin and Hydrapple. The guide records Applin in three habitats, with Abundant apples, Sweet apple pie and Apple kitchen, Flapple in the Apple kitchen, Appletun in the Sweet apple pie habitat, and Dipplin and Hydrapple in the Abundant apples habitat.\n\nThe exchange counter sold seven reward bundles, and the guide prices one of each at 80 Syrupy Apples. Five Syrupy Apple seeds cost 5 apples, a Dipplin mixing bowl 15, an Appley blender 15, an Apple pie 10, a Harvest basket 10, cooking utensils 10 and a Kitchen scale 15. Kitchen table is not one of the counter rewards, which matters because the third habitat recipe needs three of them.\n\nThe three habitat recipes are the part that survives the event. Abundant apples takes a mature Syrupy Apple tree and a Harvest basket. Sweet apple pie takes an Apple pie, a table of any kind and a seat of any kind, with the pie on the table and the seat kept with the arrangement. Apple kitchen takes three Kitchen tables, a Dipplin mixing bowl, an Appley blender and a Kitchen scale, and the guide is specific that the bowl, blender and scale go on the tables rather than on arbitrary furniture.\n\nThe counter itself worked through Applin. After updating to version 2.0.1 or later and rebuilding a participating town's Pokemon Center, you speak to Applin nearby. Internet was required at the first start, and Cloud Islands and Bubbly Basin did not host the event.\n\nSyrupy Apples were collected on a Dream Island. You show Drifloon a doll, visit the island, and headbutt the special apple trees to knock down the apples, then collect them. The guide records that the number available varies and warns that a daily yield is not guaranteed. It also warns that the Abundant apples habitat needs a mature Syrupy Apple tree rather than a loose apple or an unripe sapling, which is why the tree can be carried back with Magnet Rise or grown from the event seeds.\n\nWhat is left after the event is stated as plainly as the rest. Pokemon already befriended during the event remain in your town, and you keep the furniture, trees and seeds you collected. The guide has not independently verified a first encounter with a previously unbefriended event Pokemon after the deadline, and it says that building the furniture alone should not be presented as a guaranteed way to bypass the event. No repeat date is confirmed, and the guide warns against mistaking the December paid DLC for a repeat of this free event.",
+    "source_label": "Pokopia Guide: Apples to Applin: All Habitats, Rewards & Event Dates",
+    "source_url": "https://pokopiaguide.com/events/apples-to-applin",
+    "source_type": "Community guide",
+    "verified_status": "Community-confirmed event guide",
+    "published_at": 1794787200,
+    "updated_at": "2026-12-15",
+    "image_url": "",
+    "image_alt": "Editorial cover card for the Pokemon Pokopia Apples to Applin event archive",
+    "image_source": "",
+    "image_source_url": "",
+    "related_pokemon": "",
+    "related_habitats": "",
+    "related_guides": "how-to-get-apples-to-applin-rewards,how-to-get-kitchen-table,how-to-unlock-magnet-rise,how-to-get-delibirds-gift-boxes",
+    "source_review_notes": [
+      "Primary source: the Pokopia Guide Apples to Applin event page, read on December 15, 2026.",
+      "The dates, the exchange prices, the five Pokemon and the three habitat recipes are taken from that page.",
+      "The after-event rules and the warning against a rerun are stated on the same page and are repeated here rather than inferred."
+    ],
+    "claim_limits": [
+      "Do not present this as a running event, because the exchange counter closed with the December 1, 2026 end date.",
+      "Do not claim that building the habitat furniture lets you befriend the event Pokemon after the deadline, because the source says that has not been verified.",
+      "Do not announce a rerun or a repeat date; none is confirmed.",
+      "Do not describe the December paid DLC as a repeat of this free event."
+    ],
+    "recheck_triggers": [
+      "The source publishes a rerun date or a repeat window for the event.",
+      "The source revises the exchange prices or the habitat recipes.",
+      "The source adds a first-encounter rule for event Pokemon after the deadline."
+    ],
+    "confirmed_facts": [
+      "The community event guide gives the event period as \"2026-11-16 ~ 2026-12-01\" and states that it ran \"November 16 at 05:00 to December 1 at 04:59\" on the console clock.",
+      "The guide names five event Pokemon, with Applin in three habitats, Flapple in the Apple kitchen, Appletun in the Sweet apple pie habitat, and Dipplin and Hydrapple in the Abundant apples habitat.",
+      "The guide prices the exchange bundles at 5 Syrupy Apple seeds for 5 apples, 15 for a Dipplin mixing bowl, 15 for an Appley blender, 10 for an Apple pie, 10 for a Harvest basket, 10 for cooking utensils and 15 for a Kitchen scale, with one of each bundle costing 80 Syrupy Apples.",
+      "The guide states that Kitchen table is not one of the counter rewards.",
+      "The guide gives the three habitat recipes for Abundant apples, Sweet apple pie and Apple kitchen.",
+      "The guide states that the event needed version 2.0.1 or later, a rebuilt Pokemon Center and an internet connection at the first start, and that Cloud Islands and Bubbly Basin did not host it.",
+      "The guide states that Syrupy Apples are collected on a Dream Island by showing Drifloon a doll and headbutting the special apple trees, and that the amount varies so a daily yield is not guaranteed.",
+      "The guide states that Pokemon already befriended during the event remain in the town and that the collected furniture, trees and seeds are kept."
+    ],
+    "reader_takeaways": [
+      "The prices are a record: one of each exchange bundle cost 80 Syrupy Apples, and the seed exchange gave five seeds for five apples.",
+      "The three habitat recipes still work, because they use ordinary furniture and the items you kept from the event.",
+      "Collecting happened on a Dream Island with Drifloon and a doll, and the number of apples varied from visit to visit.",
+      "Nothing here announces a rerun, and the paid December DLC is not a repeat of this free event."
+    ],
+    "data_status_note": "Community-confirmed archive of a finished event. The dates, prices and recipes come from one community event guide read on December 15, 2026, and the page carries that guide's own warning that the exchange counter is closed."
+  },
+  {
+    "id": "news021",
+    "title": "Pokemon Pokopia Version 3.0.0 Update: Every New Feature and Fix From December 8, 2026",
+    "seo_title": "Pokemon Pokopia Version 3.0.0 Update",
+    "seo_description": "Version 3.0.0 of Pokemon Pokopia landed on December 8, 2026 with photo decoration, a drone camera, item search, a third Cloud Island and a new jam item.",
+    "slug": "pokemon-pokopia-version-3-0-0-update-new-features",
+    "category": "official",
+    "excerpt": "Pokemon Pokopia version 3.0.0 landed on December 8, 2026 with photo decoration, a drone camera, item search, a third Cloud Island and Smearguru's signature jam.",
+    "content": "Version 3.0.0 is the current software release for Pokemon Pokopia. Nintendo's support page lists it as \"Latest update: Ver. 3.0.0 (Released December 8, 2026)\" and asks players to download and install the update while the Nintendo Switch 2 console is connected to the internet. The same page carries the full list of features, improvements and fixes, and it is the source this article summarises. The official Pokemon Pokopia update page still shows the older underwater update announcement, so the support page is where the 3.0.0 wording actually lives.\n\nPhotography takes the largest share of the notes. The update adds the ability to decorate photos, adds a drone camera that can be used to take photos while you are in the air once you buy it from the shop, and adds two new photo frames, Terastallization and Mega Evolution, which can be received from the PC at a Pokemon Center if you have save data for the applicable games. The album grows from 80 photos to 200, and you can now take a photo even when the album is full and delete an older one afterwards.\n\nThe camera work goes further than the drone. The notes say that while you are using a fixed camera or the drone camera you can place items such as chairs and beds by pressing the Y Button, that photography with the handheld, selfie and fixed cameras is now possible while using Magnet Rise, and that fixed-camera photography now works during Rollout, Surf or Glide.\n\nFinding things is the other large addition. You can now search for the locations of specific items from the Collection menu of your Pokedex, and the feature becomes available after you buy the item-search upgrade from the shop. Cloud Islands change too: the maximum number of Cloud Islands you can create per user rises to three, you can choose an approximate size or build one from a preset island layout, and Cloud Island settings gain a darkness level for underground and deep sea areas.\n\nThe item list adds Smearguru's signature jam, which lets you summon Smearguru anywhere, a simple curtain with an adjustable attachment method, and an industrial shelf. Items can now be placed inside the iron rack, 14 new emotes cover Pokemon moves, and spotlights can be painted. The Settings menu gains graphics quality and lighting range options, and the handy bag gains a setting for item storage priority.\n\nThe gameplay improvements are worth a separate pass. More Pokemon can appear in a single town, although the number may not rise when many Pokemon are already making requests there. The item line-up in Collect trades with Gimmighoul and Gholdengo has been adjusted, more items can be attached to walls and roofs in certain houses, certain building kits and buildings can be copied with the 3D printer, and you can exchange multiple items at once during in-game events. Smearguru and Tinkmaster, once they can move underwater, can now stay active underwater even when they are not accompanied.\n\nThe fix list is long, and a few entries are the kind players notice. The notes record fixes for Bulbasaur and Zorua getting stuck in place, Pokemon freezing during tag, blocks and items left over from a previous Dream Island visit, construction and party cooking that stops progressing, liquids disappearing from Ditto's mouth, Surf that cannot be cancelled, unresponsive controls during multiplayer hide-and-sneak contests, and cases where the game itself froze.\n\nOne thing the notes do not do is announce an event schedule. There is no event calendar in this update, and the community event guide that tracks the running Delibird's Gift Swap asks for version 3.0.0 or later, so the practical order for a player today is to install this version first and then check the running event.",
+    "source_label": "Nintendo Support: Pokémon Pokopia update history",
+    "source_url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/71348/p/1095/c/120",
+    "source_type": "Official",
+    "verified_status": "Official update page",
+    "published_at": 1796688000,
+    "updated_at": "2026-12-15",
+    "image_url": "",
+    "image_alt": "Editorial cover card for the Pokemon Pokopia version 3.0.0 update roundup",
+    "image_source": "",
+    "image_source_url": "",
+    "related_pokemon": "",
+    "related_habitats": "",
+    "related_guides": "how-to-use-the-drone-camera-in-pokopia,photo-ops-guide,how-to-use-security-cameras,gimmighoul-trading-framed-items-rare-rewards",
+    "source_review_notes": [
+      "Primary source: the Nintendo support page for the Pokemon Pokopia update history, read on December 15, 2026.",
+      "The version number, the release date and every feature, improvement and fix on this page are quoted or paraphrased from that page.",
+      "The official Pokemon Pokopia update page was checked on the same day and still shows the older underwater update, so it is not cited here for the 3.0.0 wording."
+    ],
+    "claim_limits": [
+      "Do not add a price, a button sequence or a flight limit for the drone camera, because the update notes do not state them.",
+      "Do not present this update as an event announcement; the notes list features rather than an event schedule.",
+      "Do not present the community event calendar as an official Nintendo schedule.",
+      "Do not imply the new photo frames are available without save data for Pokemon Scarlet, Pokemon Violet or Pokemon Legends: Z-A."
+    ],
+    "recheck_triggers": [
+      "A newer version appears on the Nintendo update history page.",
+      "Nintendo rewrites the 3.0.0 notes, or the official Pokemon Pokopia update page replaces the older underwater announcement.",
+      "The official pages add event or release information that the update notes do not carry."
+    ],
+    "confirmed_facts": [
+      "Nintendo's support page lists \"Latest update: Ver. 3.0.0 (Released December 8, 2026)\".",
+      "The notes list \"Added the ability to decorate photos\" and \"Added the ability to take photos using a drone camera while in the air\", with the drone camera bought from the shop.",
+      "The notes list \"Increased the maximum number of photos that can be stored in the album from 80 to 200\" and say that photos can now be taken even when the album is full.",
+      "The notes list new photo frames for Terastallization and Mega Evolution that can be received from the PC at a Pokemon Center when the player has save data for the applicable games.",
+      "The notes list \"Added the ability to search for the locations of specific items from the Collection menu of your Pokedex\", available after buying the item-search upgrade from the shop.",
+      "The notes list \"Increased the maximum number of Cloud Islands that can be created per user to three\" and a new darkness level setting for underground and deep sea areas.",
+      "The notes list \"Added a new item, Smearguru's signature jam, which allows you to summon Smearguru anywhere\".",
+      "The notes list \"Added the ability to exchange multiple items at once during in-game events\" and that certain building kits and buildings can now be copied using the 3D printer."
+    ],
+    "reader_takeaways": [
+      "Install version 3.0.0 first, because the community event guide for the running Delibird's Gift Swap asks for 3.0.0 or later.",
+      "The drone camera is a shop purchase rather than a reward, and the notes do not give a price.",
+      "The album now holds 200 photos, so the old 80-photo limit is no longer the reason to delete a shot.",
+      "The notes are a feature list. They do not announce an event schedule."
+    ],
+    "data_status_note": "Official update notes read from Nintendo's support page on December 15, 2026. Every feature on this page is quoted or paraphrased from that page, and where the notes are silent this article stays silent too."
+  },
+  {
     "id": "news020",
     "title": "Pokemon Pokopia Delibird's Gift Swap: Dates, Gift Box Budget and the New Year Fireworks",
     "seo_title": "Pokemon Pokopia Delibird's Gift Swap: Dates and Rewards",

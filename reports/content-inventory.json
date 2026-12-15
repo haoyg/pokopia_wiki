@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-15T13:46:07.439Z",
+  "generatedAt": "2026-12-15T14:31:35.852Z",
   "summary": {
-    "total": 587,
+    "total": 589,
     "byType": {
       "habitat": 275,
-      "guide": 312
+      "guide": 314
     },
-    "KEEP_INDEXED": 587
+    "KEEP_INDEXED": 589
   },
   "rows": [
     {
@@ -5288,6 +5288,24 @@
       "type": "guide",
       "id": "guid312",
       "title": "How to Build Delibird's Habitat in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-use-the-drone-camera-in-pokopia",
+      "type": "guide",
+      "id": "guid313",
+      "title": "How to Use the Drone Camera in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-apples-to-applin-rewards",
+      "type": "guide",
+      "id": "guid314",
+      "title": "How to Get the Apples to Applin Event Rewards in Pokemon Pokopia",
       "currentAction": "KEEP_INDEXED",
       "nextAction": "MONITOR",
       "reason": "Passes current guide publishing gate."

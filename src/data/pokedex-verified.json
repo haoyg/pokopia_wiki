@@ -2179,7 +2179,8 @@
         "Tiny Atelier"
       ],
       "field_notes": {
-        "forms": "Community references use Smearguru and Decorator for this Pokopia-specific Smeargle presentation."
+        "forms": "Community references use Smearguru and Decorator for this Pokopia-specific Smeargle presentation.",
+        "official_name": "Nintendo calls this Pokemon Smearguru. The version 3.0.0 update notes of December 8, 2026 read \"Added a new item, Smearguru's signature jam, which allows you to summon Smearguru anywhere\" and \"After Smearguru and Tinkmaster gain the ability to move underwater, they can now remain active underwater at all times\"."
       },
       "dex_group": "standard"
     },
@@ -4888,7 +4889,7 @@
         "Oversized Dumping Ground"
       ],
       "field_notes": {
-        "forms": "Nintendo Life calls the story-specific Tinkaton Tinkmaster; Bulbapedia labels the same Pokopia presentation Supervisor. Both names are carried on this page so the story form is findable under either label, and the ordinary Tinkaton record stays in one place."
+        "forms": "Nintendo Life calls the story-specific Tinkaton Tinkmaster, Bulbapedia labels the same Pokopia presentation Supervisor, and Nintendo's own version 3.0.0 update notes use Tinkmaster as well. The community Pokedex prints the entry as Tinkaton, which is the name on this page, and all three labels refer to the same Pokemon."
       },
       "dex_group": "standard"
     },

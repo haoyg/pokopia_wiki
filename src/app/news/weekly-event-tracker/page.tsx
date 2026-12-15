@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { Fragment } from 'react'
 import Link from 'next/link'
 import newsData from '@/data/news.json'
 import eventsData from '@/data/events.json'
@@ -293,12 +294,26 @@ export default function WeeklyEventTrackerPage() {
         </p>
         <div className="topic-link-list">
           {archivedEvents.map((event) => (
-            <a key={event.id} href={event.source_url}>
-              <strong>{event.title}</strong>
-              <span>
-                {event.start_date} to {event.end_date} &middot; {event.summary}
-              </span>
-            </a>
+            <Fragment key={event.id}>
+              <a href={event.source_url}>
+                <strong>{event.title}</strong>
+                <span>
+                  {event.start_date} to {event.end_date} &middot; {event.summary}
+                </span>
+              </a>
+              {event.news_slug && (
+                <a href={normalizeHref(`/news/${event.news_slug}/`)}>
+                  <strong>Event roundup</strong>
+                  <span>What the event was, what it cost and what is left</span>
+                </a>
+              )}
+              {event.guide_slugs.map((slug) => (
+                <a key={slug} href={normalizeHref(`/guides/${slug}/`)}>
+                  <strong>Step-by-step guide</strong>
+                  <span>{slug.replace(/^how-to-/, '').replace(/-/g, ' ')}</span>
+                </a>
+              ))}
+            </Fragment>
           ))}
         </div>
       </section>

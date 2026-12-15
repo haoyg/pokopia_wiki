@@ -528,7 +528,7 @@ const events = [
     source_type: 'Community guide',
     verified_status: 'Community-confirmed event guide',
     news_slug: '',
-    guide_slugs: ['how-to-get-hoppin-skiploom-and-jumpluff'],
+    guide_slugs: ['how-to-get-hoppip-skiploom-and-jumpluff'],
     reviewed_at: REVIEWED_AT,
     data_status_note:
       'Archived after the September 28, 2026 end date. The Jump Rope Trophy is recorded as one of the items that cannot be recovered.',
