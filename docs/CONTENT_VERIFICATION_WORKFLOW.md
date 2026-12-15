@@ -438,10 +438,18 @@ now a **redirect-only zone** at Cloudflare: every path on `pokopia.wiki` and
 `www.pokopia.wiki` answers `301` to the same path on `pokopia.cloud`, with the
 query string preserved.
 
-- The redirect is done with a zone-level Single Redirect ruleset (phase
-  `http_request_dynamic_redirect`), **not** with a Pages custom domain. A
-  Pages domain would serve a second copy of the site and split the canonical
-  signals.
+- The redirect is done with a Worker route on the `pokopia.wiki` zone
+  (`workers/pokopia-redirect.js`, script name `pokopia-redirect`, bound to
+  `pokopia.wiki/*` and `www.pokopia.wiki/*`), **not** with a Pages custom
+  domain. A Pages domain would serve a second copy of the site and split the
+  canonical signals.
+- The Worker answers before any origin is contacted, so it is a plain
+  `301` to `https://pokopia.cloud` plus the original path and query string.
+  Redeploy it with `node scripts/deploy-legacy-redirect.js` after editing the
+  source. A zone-level Single Redirect ruleset would do the same job; the
+  Worker is what the available API token could create
+  (`workers_scripts:write` and `workers_routes:write`, not
+  `Zone -> Rulesets -> Edit`).
 - The path-level redirects on `pokopia.cloud` itself are unchanged and stay
   where they are: `public/_redirects` answers `301` for the 56
   `recommendation=redirect` records in `reports/url-redirect-map.json`, and
