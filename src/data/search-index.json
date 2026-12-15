@@ -5733,6 +5733,58 @@
     "keywords": "Pokopia Expansion Pass Part 2: Dazzling Decorations Arrives December 9, 2026 The official Pokemon Pokopia Expansion Pass page lists Part 2, Dazzling Decorations, as available from December 9, 2026, requiring the ver. 3.0.0 free software update and three unlock conditions. Official DLC page Official DLC page official Official Pokemon Pokopia Expansion Pass Page Official"
   },
   {
+    "id": "news025",
+    "type": "News",
+    "title": "Pokemon Pokopia Pumpkaboo Sweet Surprises: Halloween Event",
+    "href": "/news/pokemon-pokopia-pumpkaboo-halloween-event-candy-and-habitats",
+    "description": "Pumpkaboo Sweet Surprises ran October 17 to November 1, 2026, with a candy exchange, a Camouflage scare loop and two Halloween habitats.",
+    "meta": "Community-confirmed event guide",
+    "status": "Community-confirmed event guide",
+    "source": "Pokopia Guide: Pokopia Halloween Habitats & Pumpkin Candy",
+    "updatedAt": "2026-10-17",
+    "priority": 95,
+    "keywords": "Pokemon Pokopia Pumpkaboo Sweet Surprises: Halloween Event Pumpkaboo Sweet Surprises ran October 17 to November 1, 2026, with a candy exchange, a Camouflage scare loop and two Halloween habitats. Community-confirmed event guide Community-confirmed event guide event Pokopia Guide: Pokopia Halloween Habitats & Pumpkin Candy Community guide"
+  },
+  {
+    "id": "news026",
+    "type": "News",
+    "title": "Pokemon Pokopia Bulbasaur Jump Rope Contest: Reward Thresholds",
+    "href": "/news/pokemon-pokopia-bulbasaur-jump-rope-contest-rewards",
+    "description": "The Bulbasaur jump rope contest ran September 20 to 28, 2026, and its reward table runs from a Leppa Berry at 2 jumps to Rare PokeMetal at 141.",
+    "meta": "Community-confirmed event guide",
+    "status": "Community-confirmed event guide",
+    "source": "Pokopia Guide: Pokopia Jump Rope Contest: September 2026",
+    "updatedAt": "2026-09-20",
+    "priority": 95,
+    "keywords": "Pokemon Pokopia Bulbasaur Jump Rope Contest: Reward Thresholds The Bulbasaur jump rope contest ran September 20 to 28, 2026, and its reward table runs from a Leppa Berry at 2 jumps to Rare PokeMetal at 141. Community-confirmed event guide Community-confirmed event guide event Pokopia Guide: Pokopia Jump Rope Contest: September 2026 Community guide"
+  },
+  {
+    "id": "news023",
+    "type": "News",
+    "title": "Pokemon Pokopia Feebas and Milotic Event: Prism Scales and Habitats",
+    "href": "/news/pokemon-pokopia-feebas-milotic-event-prism-scales",
+    "description": "The Feebas and Milotic event ran August 13 to 28, 2026, with Prism Scale prices, two habitat recipes and a Dream Island farming route.",
+    "meta": "Community-confirmed event guide",
+    "status": "Community-confirmed event guide",
+    "source": "Pokopia Guide: Feebas Event & Milotic Habitat",
+    "updatedAt": "2026-08-13",
+    "priority": 95,
+    "keywords": "Pokemon Pokopia Feebas and Milotic Event: Prism Scales and Habitats The Feebas and Milotic event ran August 13 to 28, 2026, with Prism Scale prices, two habitat recipes and a Dream Island farming route. Community-confirmed event guide Community-confirmed event guide event Pokopia Guide: Feebas Event & Milotic Habitat Community guide"
+  },
+  {
+    "id": "news024",
+    "type": "News",
+    "title": "Pokemon Pokopia Zorua Hide-and-Sneak Contest: How It Worked",
+    "href": "/news/pokemon-pokopia-zorua-hide-and-sneak-contest-archive",
+    "description": "The Zorua Hide-and-Sneak Contest ran July 19 to 27, 2026, with speed-based rewards, its own multiplayer prize rules and a Cloud Island record.",
+    "meta": "Community-confirmed event guide",
+    "status": "Community-confirmed event guide",
+    "source": "Pokopia Guide: Pokopia Zorua Hide-and-Sneak Event",
+    "updatedAt": "2026-07-19",
+    "priority": 95,
+    "keywords": "Pokemon Pokopia Zorua Hide-and-Sneak Contest: How It Worked The Zorua Hide-and-Sneak Contest ran July 19 to 27, 2026, with speed-based rewards, its own multiplayer prize rules and a Cloud Island record. Community-confirmed event guide Community-confirmed event guide event Pokopia Guide: Pokopia Zorua Hide-and-Sneak Event Community guide"
+  },
+  {
     "id": "news016",
     "type": "News",
     "title": "Pokopia Dive Update: How to Unlock the Dive Move and What It Opens Up",
@@ -10023,6 +10075,45 @@
     "keywords": "How to Get the Apples to Applin Event Rewards in Pokemon Pokopia The Apples to Applin event ran November 16 to December 1, 2026, and its counter is closed. One of each reward bundle cost 80 Syrupy Apples. guides Reviewed guide pokemon pokopia apples to applin event rewards   "
   },
   {
+    "id": "guid315",
+    "type": "Guide",
+    "title": "How to Get Feebas and Milotic in Pokemon Pokopia",
+    "href": "/guides/how-to-get-feebas-and-milotic-prism-scales",
+    "description": "Collect Prism Scales from a Dream Island, exchange them with Feebas for summer furniture, and build Exciting beach and Marine leisure habitats for both Pokemon.",
+    "meta": "guides",
+    "status": "Reviewed guide",
+    "source": "Pokopia Portal original editorial illustration",
+    "updatedAt": "2026-12-16",
+    "priority": 85,
+    "keywords": "How to Get Feebas and Milotic in Pokemon Pokopia Collect Prism Scales from a Dream Island, exchange them with Feebas for summer furniture, and build Exciting beach and Marine leisure habitats for both Pokemon. guides Reviewed guide pokemon pokopia feebas milotic prism scale event   "
+  },
+  {
+    "id": "guid316",
+    "type": "Guide",
+    "title": "How to Build Pumpkaboo and Gourgeist Habitats in Pokemon Pokopia",
+    "href": "/guides/how-to-build-pumpkaboo-and-gourgeist-halloween-habitats",
+    "description": "Build the Pumpkaboo habitat with a table, a ghost smoke projector and a candy bucket, and the Gourgeist habitat with a streetlight and two stacked lanterns.",
+    "meta": "guides",
+    "status": "Reviewed guide",
+    "source": "Pokopia Portal original editorial illustration",
+    "updatedAt": "2026-12-16",
+    "priority": 85,
+    "keywords": "How to Build Pumpkaboo and Gourgeist Habitats in Pokemon Pokopia Build the Pumpkaboo habitat with a table, a ghost smoke projector and a candy bucket, and the Gourgeist habitat with a streetlight and two stacked lanterns. guides Reviewed guide pokemon pokopia pumpkaboo gourgeist halloween habitat   "
+  },
+  {
+    "id": "guid317",
+    "type": "Guide",
+    "title": "How to Win the Bulbasaur Jump Rope Contest in Pokemon Pokopia",
+    "href": "/guides/how-to-win-bulbasaur-jump-rope-contest",
+    "description": "The Bulbasaur jump rope contest awards a Leppa Berry at 2 jumps, a Star Piece at 11 and the Jump Rope Trophy at 51 consecutive jumps.",
+    "meta": "guides",
+    "status": "Reviewed guide",
+    "source": "Pokopia Portal original editorial illustration",
+    "updatedAt": "2026-12-16",
+    "priority": 85,
+    "keywords": "How to Win the Bulbasaur Jump Rope Contest in Pokemon Pokopia The Bulbasaur jump rope contest awards a Leppa Berry at 2 jumps, a Star Piece at 11 and the Jump Rope Trophy at 51 consecutive jumps. guides Reviewed guide pokemon pokopia bulbasaur jump rope contest rewards   "
+  },
+  {
     "id": "guides-page-2",
     "type": "Guide",
     "title": "Pokopia Guides Page 2",
@@ -10187,7 +10278,7 @@
     "meta": "Guide index page",
     "status": "Source-backed guide hub",
     "source": null,
-    "updatedAt": "2026-12-15",
+    "updatedAt": "2026-12-16",
     "priority": 70,
     "keywords": "Pokopia Guides Page 14 Source-backed Pokopia route guides on page 14 of 14: walkthroughs, farming routes, and team advice, each one checked against a cited source page. Guide index page Source-backed guide hub guides page 14 pokopia guide index"
   },

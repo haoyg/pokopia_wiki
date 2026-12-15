@@ -4368,6 +4368,76 @@
       "matched_source_slug": "all-hidden-furniture-guide",
       "has_sources": true,
       "classification": "original"
+    },
+    {
+      "id": "guid313",
+      "slug": "how-to-use-the-drone-camera-in-pokopia",
+      "title": "How to Use the Drone Camera in Pokemon Pokopia",
+      "data_status": "Source-backed guide",
+      "similarity": 0.034,
+      "shingle_jaccard": 0,
+      "longest_common_substring_words": 20,
+      "longest_common_substring_ratio": 0.034,
+      "matched_source": "guides_pokopiawiki.json",
+      "matched_source_slug": "all-hidden-furniture-guide",
+      "has_sources": true,
+      "classification": "original"
+    },
+    {
+      "id": "guid314",
+      "slug": "how-to-get-apples-to-applin-rewards",
+      "title": "How to Get the Apples to Applin Event Rewards in Pokemon Pokopia",
+      "data_status": "Community source guide",
+      "similarity": 0.016,
+      "shingle_jaccard": 0,
+      "longest_common_substring_words": 11,
+      "longest_common_substring_ratio": 0.016,
+      "matched_source": "guides_pokopiawiki.json",
+      "matched_source_slug": "all-hidden-furniture-guide",
+      "has_sources": true,
+      "classification": "original"
+    },
+    {
+      "id": "guid315",
+      "slug": "how-to-get-feebas-and-milotic-prism-scales",
+      "title": "Feebas and Milotic: Prism Scale Costs and Habitats",
+      "data_status": "Community source guide",
+      "similarity": 0.033,
+      "shingle_jaccard": 0,
+      "longest_common_substring_words": 20,
+      "longest_common_substring_ratio": 0.033,
+      "matched_source": "guides_pokopiawiki.json",
+      "matched_source_slug": "all-hidden-furniture-guide",
+      "has_sources": true,
+      "classification": "original"
+    },
+    {
+      "id": "guid316",
+      "slug": "how-to-build-pumpkaboo-and-gourgeist-halloween-habitats",
+      "title": "Pumpkaboo and Gourgeist: Halloween Habitat Recipes",
+      "data_status": "Community source guide",
+      "similarity": 0.031,
+      "shingle_jaccard": 0,
+      "longest_common_substring_words": 20,
+      "longest_common_substring_ratio": 0.031,
+      "matched_source": "guides_pokopiawiki.json",
+      "matched_source_slug": "all-hidden-furniture-guide",
+      "has_sources": true,
+      "classification": "original"
+    },
+    {
+      "id": "guid317",
+      "slug": "how-to-win-bulbasaur-jump-rope-contest",
+      "title": "Bulbasaur Jump Rope Contest: Rewards by Jump Count",
+      "data_status": "Community source guide",
+      "similarity": 0.036,
+      "shingle_jaccard": 0,
+      "longest_common_substring_words": 20,
+      "longest_common_substring_ratio": 0.036,
+      "matched_source": "guides_pokopiawiki.json",
+      "matched_source_slug": "all-hidden-furniture-guide",
+      "has_sources": true,
+      "classification": "original"
     }
   ]
 }

@@ -66,9 +66,11 @@
     "source_url": "https://pokopiaguide.com/events/pumpkaboo-halloween-event",
     "source_type": "Community guide",
     "verified_status": "Community-confirmed event guide",
-    "news_slug": "",
-    "guide_slugs": [],
-    "reviewed_at": "2026-12-15",
+    "news_slug": "pokemon-pokopia-pumpkaboo-halloween-event-candy-and-habitats",
+    "guide_slugs": [
+      "how-to-build-pumpkaboo-and-gourgeist-halloween-habitats"
+    ],
+    "reviewed_at": "2026-12-16",
     "data_status_note": "Archived after the November 1, 2026 end date."
   },
   {
@@ -88,11 +90,11 @@
     "source_url": "https://pokopiaguide.com/events/bulbasaur-jump-rope",
     "source_type": "Community guide",
     "verified_status": "Community-confirmed event guide",
-    "news_slug": "",
+    "news_slug": "pokemon-pokopia-bulbasaur-jump-rope-contest-rewards",
     "guide_slugs": [
-      "how-to-get-hoppip-skiploom-and-jumpluff"
+      "how-to-win-bulbasaur-jump-rope-contest"
     ],
-    "reviewed_at": "2026-12-15",
+    "reviewed_at": "2026-12-16",
     "data_status_note": "Archived after the September 28, 2026 end date. The Jump Rope Trophy is recorded as one of the items that cannot be recovered."
   },
   {
@@ -111,9 +113,11 @@
     "source_url": "https://pokopiaguide.com/events/feebas-beautiful-scale-collection",
     "source_type": "Community guide",
     "verified_status": "Community-confirmed event guide",
-    "news_slug": "",
-    "guide_slugs": [],
-    "reviewed_at": "2026-12-15",
+    "news_slug": "pokemon-pokopia-feebas-milotic-event-prism-scales",
+    "guide_slugs": [
+      "how-to-get-feebas-and-milotic-prism-scales"
+    ],
+    "reviewed_at": "2026-12-16",
     "data_status_note": "Archived after the August 28, 2026 end date."
   },
   {
@@ -131,11 +135,11 @@
     "source_url": "https://pokopiaguide.com/events/zorua-hide-and-sneak-event",
     "source_type": "Community guide",
     "verified_status": "Community-confirmed event guide",
-    "news_slug": "",
+    "news_slug": "pokemon-pokopia-zorua-hide-and-sneak-contest-archive",
     "guide_slugs": [
       "zorua-hide-and-sneak-contest-guide"
     ],
-    "reviewed_at": "2026-12-15",
+    "reviewed_at": "2026-12-16",
     "data_status_note": "Archived after the July 27, 2026 end date."
   },
   {
@@ -200,5 +204,31 @@
     ],
     "reviewed_at": "2026-12-15",
     "data_status_note": "Archived after the April 1, 2026 end date."
+  },
+  {
+    "id": "event-more-spores-for-hoppip",
+    "slug": "more-spores-for-hoppip",
+    "title": "More Spores for Hoppip",
+    "status": "archived",
+    "start_date": "2026-03-09",
+    "end_date": "2026-03-24",
+    "start_time": "13:00",
+    "end_time": "12:59",
+    "summary": "The first limited-time event, with cotton spores on Dream Islands and three habitats to build.",
+    "key_facts": [
+      "Ran from March 9 to March 24, 2026.",
+      "Needed a rebuilt Pokemon Center and roughly 30 minutes of play before the event content opened.",
+      "The event did not run on Cloud Islands."
+    ],
+    "source_label": "Pokopia Guide: More Spores for Hoppip",
+    "source_url": "https://pokopiaguide.com/events/more-spores-for-hoppip",
+    "source_type": "Community guide",
+    "verified_status": "Community-confirmed event guide",
+    "news_slug": "pokemon-pokopia-more-spores-for-hoppip-archived",
+    "guide_slugs": [
+      "how-to-get-hoppip-skiploom-and-jumpluff"
+    ],
+    "reviewed_at": "2026-12-16",
+    "data_status_note": "Archived after the March 24, 2026 end date. The source gives the start and end times in Pacific time, and the three Pokemon can still spawn from recreated habitats."
   }
 ]

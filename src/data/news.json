@@ -221,6 +221,233 @@
     "data_status_note": "This is a reviewed official-source summary of Expansion Pass Part 2. Content lists, the version requirement, and request conditions must be rechecked against the official Expansion Pass page before purchase."
   },
   {
+    "id": "news025",
+    "title": "Pokemon Pokopia Pumpkaboo Sweet Surprises: Halloween Event",
+    "seo_title": "Pumpkaboo Sweet Surprises Event",
+    "seo_description": "Pumpkaboo Sweet Surprises ran October 17 to November 1, 2026. The candy prices, the scare loop and both Halloween habitats are listed.",
+    "slug": "pokemon-pokopia-pumpkaboo-halloween-event-candy-and-habitats",
+    "category": "event",
+    "excerpt": "Pumpkaboo Sweet Surprises ran October 17 to November 1, 2026, with a candy exchange, a Camouflage scare loop and two Halloween habitats.",
+    "content": "Pumpkaboo's Sweet Surprises ran from October 17 at 05:00 to November 1, 2026 at 04:59 local time. The community guide that documents it treats the event as two separate builds, and that is the first thing to understand: Pumpkaboo and Gourgeist each have their own habitat recipe, and finishing one does not finish the other.\n\nThe requirements were specific. The guide asks for version 2.0.1, finishing the town's important request, a rebuilt Pokemon Center, and Camouflage learned from Zorua in Bleak Beach. The game has to be launched with an internet connection for the first activation and the console clock has to be on the real date; if the requirements were finished after the event had already started, the fix is to visit another town once or to save, quit and relaunch. The event did not run on Cloud Islands or in Bubbly Basin, and for multiplayer the guide points at Palette Town, talking to Pumpkaboo before Link Play, and normal play rather than Spectator Mode.\n\nCandy came from surprises. The loop is: talk to Pumpkaboo before you start, choose a piece of furniture or a toy that the target Pokemon likes, use Camouflage and move where that Pokemon can see you, wait for a speech bubble reacting to the object you have become, and only then change back to startle it and take the candy. When a scare fails, the guide's advice is to pick another liked object or move rather than reveal yourself immediately, to remember that a Pokemon already in conversation may ignore you, and to leave time after a successful scare instead of retrying the same Pokemon straight away.\n\nThe exchange is priced in candy and the whole set is small. An Eerie statue cost 3, a Cofagrigus locker 3, a Candy bucket 2, a Trevenant streetlight 2, a Pumpkin lantern 2, a Pumpkin lantern tower 2, a Ghost smoke projector 3, a Huge table 1 and Fun balloons 2, so one of each of the nine items costs 20 candy. The guide adds the budget note that makes the choice easier: the two habitats together need 11 candy plus a table you already own, or 12 candy if you also buy the Huge table.\n\nThe two recipes are the part that survives. Pumpkaboo's Give me something good to eat is a Table of any kind, a Ghost smoke projector and a Candy bucket, which is 5 candy for the two event pieces if you already own a table. Gourgeist's Creepy pumpkins is a Trevenant streetlight, a Pumpkin lantern and a Pumpkin lantern tower, 6 candy, with the tower placed on top of the lantern.\n\nAfter the event, the Pokemon you befriended stay, so the exchange is best finished while the shop is still open. The guide is careful about one point: meeting Pumpkaboo does not automatically complete Gourgeist's separate habitat, so a town with one Halloween set is only half done.\n\nThe guide also lists which object each Pokemon reacts to, which is the practical starting point for a scare: Bulbasaur likes a log table, Eevee a simple cushion, Squirtle a water basin, Gastly a gravestone, Scyther a pencil holder and Meowth a tablet. A preference match is a starting point rather than a guarantee, because a busy Pokemon, the position you take or a recent scare can still stop the reaction bubble from appearing.",
+    "source_label": "Pokopia Guide: Pokopia Halloween Habitats & Pumpkin Candy",
+    "source_url": "https://pokopiaguide.com/events/pumpkaboo-halloween-event",
+    "source_type": "Community guide",
+    "verified_status": "Community-confirmed event guide",
+    "published_at": 1792195200,
+    "updated_at": "2026-12-16",
+    "image_url": "",
+    "image_alt": "Editorial cover card for the Pokemon Pokopia Pumpkaboo Halloween event archive",
+    "image_source": "",
+    "image_source_url": "",
+    "related_pokemon": "",
+    "related_habitats": "",
+    "related_guides": "how-to-build-pumpkaboo-and-gourgeist-halloween-habitats,how-to-get-apples-to-applin-rewards,how-to-build-delibirds-habitat,habitats-building",
+    "source_review_notes": [
+      "Primary source: the Pokopia Guide Halloween habitats and pumpkin candy page, read on December 16, 2026.",
+      "The dates, the requirements, the scare loop, the exchange prices and the two recipes are taken from that page.",
+      "The layout proposal on the same page is the author's own decoration idea, and nothing from it is presented here as a game requirement."
+    ],
+    "claim_limits": [
+      "Do not present this as a running event, because the window closed on November 1, 2026.",
+      "Do not promise a candy amount per scare, because the source gives the exchange prices and not a drop rate.",
+      "Do not say a liked object guarantees a reaction bubble, because the guide calls it a starting point.",
+      "Do not treat the two habitat recipes as interchangeable, because each Pokemon has its own."
+    ],
+    "recheck_triggers": [
+      "The source publishes a rerun window for the Halloween event.",
+      "The source changes the candy prices or either habitat recipe.",
+      "The source adds a first-encounter rule for Pumpkaboo or Gourgeist after the deadline."
+    ],
+    "confirmed_facts": [
+      "The guide states the event \"runs from October 17 at 05:00 to November 1, 2026 at 04:59, in local time\".",
+      "It requires \"Ver. 2.0.1\", the town's important request, a rebuilt Pokemon Center and Camouflage learned from Zorua in Bleak Beach, plus an internet connection at first activation and the real date on the console clock.",
+      "It states that \"The event itself does not run on Cloud Islands or in Bubbly Basin\" and that multiplayer uses Palette Town, talking to Pumpkaboo before Link Play, and normal play rather than Spectator Mode.",
+      "The scare loop is described as choosing a liked object, using Camouflage where the Pokemon can see you, waiting for a reaction bubble and then changing back to startle it and collect the candy.",
+      "The exchange table prices an Eerie statue at 3, a Cofagrigus locker at 3, a Candy bucket at 2, a Trevenant streetlight at 2, a Pumpkin lantern at 2, a Pumpkin lantern tower at 2, a Ghost smoke projector at 3, a Huge table at 1 and Fun balloons at 2, so \"One of each of the nine furniture items costs 20 candy\".",
+      "The guide states that \"The two habitats together need 11 candy plus a table you already own, or 12 candy if you also buy Huge table\".",
+      "It gives the Pumpkaboo habitat as \"Table (any) x1 + Ghost smoke projector x1 + Candy bucket x1\" and the Gourgeist habitat as \"Trevenant streetlight x1 + Pumpkin lantern x1 + Pumpkin lantern tower x1\", with the tower placed on top of the lantern.",
+      "It states that \"Pokemon you have befriended remain after the event\" and that \"Having met Pumpkaboo does not automatically complete Gourgeist's separate habitat\"."
+    ],
+    "reader_takeaways": [
+      "Two habitats and two recipes, and meeting Pumpkaboo does not finish Gourgeist.",
+      "Budget 11 candy for both habitats if you own a table, or 12 if you buy the Huge table as well.",
+      "A failed scare usually means the wrong object, the wrong position or a Pokemon that is busy.",
+      "Finish the exchanges while the event shop is open, because the Pokemon stay and the shop does not."
+    ],
+    "data_status_note": "Community-confirmed archive of a finished event. The dates, the candy prices and the two Halloween habitat recipes come from one community event guide read on December 16, 2026, and that guide states the event shop closed with the November 1 end date."
+  },
+  {
+    "id": "news026",
+    "title": "Pokemon Pokopia Bulbasaur Jump Rope Contest: Reward Thresholds",
+    "seo_title": "Bulbasaur Jump Rope Contest Rewards",
+    "seo_description": "The Bulbasaur jump rope contest ran September 20 to 28, 2026. The reward table by jump count, the trophy threshold and the multiplayer rules.",
+    "slug": "pokemon-pokopia-bulbasaur-jump-rope-contest-rewards",
+    "category": "event",
+    "excerpt": "The Bulbasaur jump rope contest ran September 20 to 28, 2026, and its reward table runs from a Leppa Berry at 2 jumps to Rare PokeMetal at 141.",
+    "content": "Bulbasaur's September contest ran from September 20 at 5:00 a.m. through September 28 at 4:59 a.m. local time, and the reward table was replaced rather than extended: the April thresholds were gone and the September ones applied. The community guide that records it summarises the two headline prizes, a Star Piece at 11 jumps and a Jump Rope Trophy at 51.\n\nJoining it took a specific order of operations. The guide asks for version 2.0.1, an internet connection at launch, and the Switch 2 clock on the real local date and time, with the warning that changing the clock back to an old event date will not start the rerun. You also had to complete Yawn up a Storm! in Withered Wastelands, and if you finished that request during the event, you had to travel to another town or restart the game to trigger it. After that you talked to Bulbasaur outside a Pokemon Center and set your best consecutive jump count. The contest did not take place in Bubbly Basin.\n\nMultiplayer splits the prize in two ways. In another player's town both host and guests can jump, but only the host receives the prize for that town's best score. On a Cloud Island the prize goes only to the player who set the best score, and to join on a Cloud Island you must already be friends with its Bulbasaur.\n\nThe reward table itself is where the sourcing matters, and the guide is careful about it. The September table follows the GameWith event guide updated on September 26, Bulbapedia independently lists the same first major rewards through 101 jumps, and The Pokemon Company confirms score-based prizes but does not publish every threshold. The five Rare PokeMetal awards through 141 jumps are listed by GameWith and total 50. Reading that as one table is convenient; attributing every row to Nintendo would be wrong.\n\nThe rewards run from small to considerable: 2 jumps for a Leppa Berry x3, 6 for Honey x3, 11 for a Star Piece, 21 for Large Lost Relic x3, 31 for Rainbow Feather x3, 41 for Silver Feather x3, 51 for the Jump Rope Trophy, 76 for PokeMetal x30, 101 for Rare PokeMetal x10, and a further Rare PokeMetal x10 at 111, 121, 131 and 141.\n\nThe contest is over, and the trophy stays a record of it. The practical value of the table now is planning: it shows which score was worth chasing and how closely spaced the Rare PokeMetal steps were, and it shows why the 51-jump trophy was the real target in a contest that lasted eight days.",
+    "source_label": "Pokopia Guide: Pokopia Jump Rope Contest: September 2026",
+    "source_url": "https://pokopiaguide.com/events/bulbasaur-jump-rope",
+    "source_type": "Community guide",
+    "verified_status": "Community-confirmed event guide",
+    "published_at": 1789862400,
+    "updated_at": "2026-12-16",
+    "image_url": "",
+    "image_alt": "Editorial cover card for the Pokemon Pokopia Bulbasaur jump rope contest archive",
+    "image_source": "",
+    "image_source_url": "",
+    "related_pokemon": "",
+    "related_habitats": "",
+    "related_guides": "how-to-win-bulbasaur-jump-rope-contest,multiplayer-guide,town-visit-multiplayer-guide,palette-town-gameshare-guide",
+    "source_review_notes": [
+      "Primary source: the Pokopia Guide September 2026 jump rope contest page, read on December 16, 2026.",
+      "The dates, the entry steps, the multiplayer rules and the reward table are taken from that page, and the page itself names GameWith as the origin of the thresholds.",
+      "The Bulbapedia and The Pokemon Company references are reported as the source reports them, and no other reward table was consulted."
+    ],
+    "claim_limits": [
+      "Do not present this as a running contest, because the window closed on September 28, 2026.",
+      "Do not attribute every reward threshold to Nintendo, because The Pokemon Company confirms score-based prizes without publishing the thresholds.",
+      "Do not present the Rare PokeMetal steps beyond 101 jumps as independently confirmed.",
+      "Do not describe the Jump Rope Trophy as recoverable after the deadline."
+    ],
+    "recheck_triggers": [
+      "The source publishes a rerun window for the jump rope contest.",
+      "GameWith or Bulbapedia revise the reward table.",
+      "The source corrects a threshold or a reward name."
+    ],
+    "confirmed_facts": [
+      "The guide states the event \"runs September 20 at 5:00 a.m. through September 28 at 4:59 a.m. local time\" and that \"The April table has been replaced with September thresholds\".",
+      "It awards \"a Star Piece at 11 jumps and a Jump Rope Trophy at 51 jumps\".",
+      "It requires \"Ver. 2.0.1\", an internet connection at launch and the real local date and time, and warns that \"Changing the clock to an old event date will not start this rerun\".",
+      "It requires completing \"Yawn up a Storm! in Withered Wastelands\" and says that finishing it during the event means travelling to another town or restarting the game to trigger it.",
+      "It states that the event \"does not take place in Bubbly Basin\".",
+      "On multiplayer it says \"both host and guests can jump, but only the host receives the prize for that town's best score\", while on a Cloud Island \"the prize goes only to the player who set the best score\" and joining requires being friends with its Bulbasaur.",
+      "It attributes the table to the GameWith event guide updated September 26, notes that Bulbapedia lists the same first major rewards through 101 jumps, and that The Pokemon Company confirms score-based prizes without publishing every threshold.",
+      "The table lists Leppa Berry x3 at 2 jumps, Honey x3 at 6, Star Piece x1 at 11, Large Lost Relic x3 at 21, Rainbow Feather x3 at 31, Silver Feather x3 at 41, Jump Rope Trophy x1 at 51, PokeMetal x30 at 76 and Rare PokeMetal x10 at 101, 111, 121, 131 and 141."
+    ],
+    "reader_takeaways": [
+      "The Star Piece at 11 jumps is the early goal and the Jump Rope Trophy at 51 is the real one.",
+      "The host takes the prize in another town, while on a Cloud Island the fastest player takes it.",
+      "The reward table is a community table with an official confirmation of score-based prizes, not an official Nintendo table.",
+      "The event is over, so the table is a record now rather than a target."
+    ],
+    "data_status_note": "Community-confirmed archive of a finished contest. The dates, the entry steps and the reward table come from one community event guide read on December 16, 2026, and that guide names the GameWith table as the origin of the thresholds."
+  },
+  {
+    "id": "news023",
+    "title": "Pokemon Pokopia Feebas and Milotic Event: Prism Scales and Habitats",
+    "seo_title": "Feebas Event: Prism Scales",
+    "seo_description": "The Feebas and Milotic event ran August 13 to 28, 2026, with two habitat recipes, Prism Scale exchange prices and a Dream Island farming route.",
+    "slug": "pokemon-pokopia-feebas-milotic-event-prism-scales",
+    "category": "event",
+    "excerpt": "The Feebas and Milotic event ran August 13 to 28, 2026, with Prism Scale prices, two habitat recipes and a Dream Island farming route.",
+    "content": "Feebas's Beautiful Scale Collection ran in Pokemon Pokopia from August 13, 2026 at 5:00 a.m. to August 28, 2026 at 4:59 a.m., and the window was tied to the console clock rather than to one global release moment. The community event guide that documents it calls the run limited and states the aftermath plainly: building the habitat furniture afterwards does not reopen the collection quest or the exchange shop. What is left is a record, and a set of recipes that still work.\n\nThe entry conditions were ordinary. The guide asks for version 2.0.0, a town with at least one rebuilt Pokemon Center, and a console clock set to the real time. The event did not run in Bubbly Basin or on a Cloud Island, and Nintendo Switch Online was not needed. You spoke to Feebas outside the Pokemon Center, showed Drifloon a doll to reach a Dream Island, and came back to exchange what you had collected.\n\nThe currency was the Prism Scale. The guide puts a normal Dream Island visit at roughly 40 to 50 scales, and says that the DLC Starmie Doll opens an underwater Dream Island where one visit can provide roughly 100. It also gives the budget rule that matters most: 60 Prism Scales buys one of every item in the event exchange. Dream Island travel is limited to one destination per day, so the underwater island is the one to pick when you are close to the full set. One naming wrinkle is worth flagging, because the same page titles the collection around Beautiful Scales and prices the exchange in Prism Scales.\n\nThe exchange itself was short. A Swim ring cost 5 scales, a Sand bed 10, a Big swim ring 10, a Cooler 10, a Floating lantern 10 and a Beach volleyball set 15. Those five pieces are exactly the furniture the two habitats need, which is why the guide tells you to buy them before spending on anything else.\n\nThe habitats are where the event leaves something usable. Feebas appears in Exciting beach, which needs a Sand bed and a Big swim ring, and Milotic appears in Marine leisure activities, which needs a Swim ring, a Cooler and a Beach volleyball set. Both work in any area, at any time of day, in sun, cloud or rain, and both are listed as common spawns. Feebas shows up outside the Pokemon Center when the event opens, so its habitat is not needed to start; Milotic arrives once its habitat is built.\n\nThat is the part that survives the deadline. The guide states that once you own the required furniture, Feebas and Milotic can still appear from those habitats after the collection period closes. It also warns against the obvious shortcut: do not manually change the console clock, because an incorrect date can stop the event from appearing at all.",
+    "source_label": "Pokopia Guide: Feebas Event & Milotic Habitat",
+    "source_url": "https://pokopiaguide.com/events/feebas-beautiful-scale-collection",
+    "source_type": "Community guide",
+    "verified_status": "Community-confirmed event guide",
+    "published_at": 1786579200,
+    "updated_at": "2026-12-16",
+    "image_url": "",
+    "image_alt": "Editorial cover card for the Pokemon Pokopia Feebas and Milotic event archive",
+    "image_source": "",
+    "image_source_url": "",
+    "related_pokemon": "",
+    "related_habitats": "",
+    "related_guides": "how-to-get-feebas-and-milotic-prism-scales,how-to-get-apples-to-applin-rewards,how-to-build-delibirds-habitat,habitats-building",
+    "source_review_notes": [
+      "Primary source: the Pokopia Guide Feebas event and Milotic habitat page, read on December 16, 2026.",
+      "The dates, the exchange prices, the two habitat recipes and the after-event rules are taken from that page.",
+      "Nintendo publishes no event calendar, so the page is cited as a community guide rather than as an official announcement."
+    ],
+    "claim_limits": [
+      "Do not present this as a running event, because the window closed on August 28, 2026.",
+      "Do not quote a fixed daily scale yield, because the guide gives ranges rather than guaranteed numbers.",
+      "Do not rename the currency. The source titles the event around Beautiful Scales and prices the exchange in Prism Scales.",
+      "Do not claim that the quest or the exchange shop reopen after the deadline."
+    ],
+    "recheck_triggers": [
+      "The source publishes a rerun window for the Feebas and Milotic collection.",
+      "The source revises the exchange prices or the two habitat recipes.",
+      "The source adds a first-encounter rule for Milotic after the deadline."
+    ],
+    "confirmed_facts": [
+      "The guide gives the event period as \"August 13, 2026, 5:00 AM to August 28, 2026, 4:59 AM\" and the time basis as \"Your Nintendo Switch 2 system time\".",
+      "The same guide lists \"Required version Ver. 2.0.0\", \"Prerequisite: Rebuild at least one Pokemon Center\" and \"Nintendo Switch Online: Not required\".",
+      "It states \"Where it occurs: A town with a rebuilt Pokemon Center; not Bubbly Basin or a Cloud Island\".",
+      "It lists the event Pokemon as \"Feebas; Milotic appears as the event progresses\".",
+      "It gives the recipes as \"Exciting beach - Sand bed x1, Big swim ring x1\" for Feebas and \"Marine leisure activities - Swim ring x1, Cooler x1, Beach volleyball set x1\" for Milotic, both \"Any area, any time, any weather; common\".",
+      "It records that \"A normal Dream Island visit yields roughly 40-50 scales\" and that with the Starmie Doll \"one visit can provide roughly 100 scales\".",
+      "It states \"You need 60 Prism Scales to exchange for one of every event item\" and that \"Dream Island travel is limited to one destination per day\".",
+      "It prices the exchange at Swim ring 5, Sand bed 10, Big swim ring 10, Cooler 10, Floating lantern 10 and Beach volleyball set 15.",
+      "It states that building the furniture \"does not reopen the collection quest or exchange shop\" and that Feebas and Milotic \"can still appear from these habitats after the collection period closes\".",
+      "It warns: \"Do not manually change the console clock: an incorrect date can prevent the event from appearing.\""
+    ],
+    "reader_takeaways": [
+      "The exchange is closed, but the two habitats are not. Own the five pieces and both Pokemon can still appear.",
+      "Sixty Prism Scales covers one of every item, and a normal Dream Island visit yields roughly 40 to 50.",
+      "Buy the Sand bed, Big swim ring, Swim ring, Cooler and Beach volleyball set first, because they are the habitats.",
+      "Never move the console clock. An incorrect date on its own is enough to hide the event."
+    ],
+    "data_status_note": "Community-confirmed archive of a finished event. The dates, the Prism Scale prices and the two habitat recipes come from one community event guide read on December 16, 2026, and that guide states the exchange shop closed with the August 28 end date."
+  },
+  {
+    "id": "news024",
+    "title": "Pokemon Pokopia Zorua Hide-and-Sneak Contest: How It Worked",
+    "seo_title": "Zorua Hide-and-Sneak Contest",
+    "seo_description": "The Zorua Hide-and-Sneak Contest ran July 19 to 27, 2026. Here are the version, the unlock steps and the multiplayer prize rules.",
+    "slug": "pokemon-pokopia-zorua-hide-and-sneak-contest-archive",
+    "category": "event",
+    "excerpt": "The Zorua Hide-and-Sneak Contest ran July 19 to 27, 2026, with speed-based rewards, its own multiplayer prize rules and a Cloud Island record.",
+    "content": "Zorua's Hide-and-Sneak Contest ran from July 19, 2026 at 5:00 a.m. to July 27, 2026 at 4:59 a.m. local time. The community guide that records it describes a competition with no event currency and no habitat to build: the only thing that mattered was a clock. Your best recorded time decided your reward tier, and a trophy was part of the ladder.\n\nThe entry steps are short. You needed version 1.1.1, and the prerequisite was not a rebuild but a request: complete Zorua's request in Bleak Beach to unlock hide-and-sneak. After that you spoke to Zorua outside a Pokemon Center to take the challenge. The guide is explicit that the flow required the real system date, and that Nintendo's event notice said the event would not occur outside its official dates.\n\nMultiplayer is where the rules get odd enough to be worth reading twice. In another player's town, host and guests all played, and the fastest time any participant set became that town's record, but only the host received the prize for it. Spectator mode could not be used for the event at all. On a Cloud Island every player on the island could take part, the fastest participant set the island record, and again only that fastest player was paid. For multiplayer from your own town, the official instructions specified Palette Town and required the host to speak to Zorua and receive the event details before starting.\n\nThe tool that made the challenge playable was Ditto. Mimic lets Ditto transform into nearby objects, and the guide calls that the key movement tool for avoiding detection during hide-and-sneak, so a group that wants a clean run needs a Ditto that can copy the right furniture.\n\nThe contest is over and cannot be reopened through the official flow. The guide records that it ended on July 27, 2026 and that the event required the system date to sit inside the official window and match real-world time. Zorua's request and the hide-and-sneak mechanic itself are still part of the game, which is why the separate Zorua guide is still worth reading.",
+    "source_label": "Pokopia Guide: Pokopia Zorua Hide-and-Sneak Event",
+    "source_url": "https://pokopiaguide.com/events/zorua-hide-and-sneak-event",
+    "source_type": "Community guide",
+    "verified_status": "Community-confirmed event guide",
+    "published_at": 1784419200,
+    "updated_at": "2026-12-16",
+    "image_url": "",
+    "image_alt": "Editorial cover card for the Pokemon Pokopia Zorua hide-and-sneak contest archive",
+    "image_source": "",
+    "image_source_url": "",
+    "related_pokemon": "",
+    "related_habitats": "",
+    "related_guides": "zorua-hide-and-sneak-contest-guide,multiplayer-guide,palette-town-gameshare-guide,cloud-island-virtual-mode-guide",
+    "source_review_notes": [
+      "Primary source: the Pokopia Guide Zorua hide-and-sneak event page, read on December 16, 2026.",
+      "The dates, the version requirement, the unlock prerequisite and the multiplayer prize rules are taken from that page.",
+      "The page states that Nintendo's event notice required the system clock to use the real-world time, and that notice is reported here as the guide reports it."
+    ],
+    "claim_limits": [
+      "Do not present this as a running contest, because the source marks the event as ended.",
+      "Do not quote a reward threshold in seconds, because the source describes reward tiers without printing a full time table.",
+      "Do not describe a rerun, because none is confirmed.",
+      "Do not say the event was open to spectators, because the source states that spectator mode could not be used."
+    ],
+    "recheck_triggers": [
+      "The source publishes a rerun window for the hide-and-sneak contest.",
+      "The source adds the full time-to-reward table.",
+      "Nintendo reopens the event outside the original dates."
+    ],
+    "confirmed_facts": [
+      "The guide gives \"Start July 19, 2026, 5:00 AM (local time)\" and \"End July 27, 2026, 4:59 AM (local time)\".",
+      "It lists \"Game Version: Ver. 1.1.1\" and \"Prerequisite: Complete Zorua's request in Bleak Beach and unlock hide-and-sneak\".",
+      "It records \"Where to Start: Talk to Zorua outside a Pokemon Center\" and \"Current Status: Ended\".",
+      "It states that \"Your best recorded time determined your reward tier, including a trophy reward\" and that the objective was speed rather than collecting event currency or building a habitat.",
+      "On multiplayer in another town it states that \"Only the host received prizes for the town record\" and that \"Spectator mode could not be used for the event\".",
+      "On a Cloud Island it states that \"The fastest participant set the island record\" and that \"Only the player who set that fastest time received prizes\".",
+      "For multiplayer from your own town it says the official instructions specified Palette Town and required the host to speak to Zorua and receive the event details before starting multiplayer.",
+      "It notes that \"Mimic lets Ditto transform into nearby objects, which is the key movement tool for avoiding detection during hide-and-sneak\".",
+      "It reports that the event \"would not occur outside its official dates\" while the system clock used the real-world time."
+    ],
+    "reader_takeaways": [
+      "Speed was the whole event: no currency, no habitat, just your best time.",
+      "In another town the host takes the prize, and on a Cloud Island the fastest player takes it, so plan for who needs it.",
+      "Spectator mode was not usable for the event.",
+      "Ditto's Mimic is what makes hide-and-sneak practical."
+    ],
+    "data_status_note": "Community-confirmed archive of a finished contest. The dates, the unlock prerequisite and the multiplayer prize rules come from one community event guide read on December 16, 2026, and that guide records the contest as ended."
+  },
+  {
     "id": "news016",
     "title": "Pokopia Dive Update: How to Unlock the Dive Move and What It Opens Up",
     "seo_title": "Pokopia Dive Update",

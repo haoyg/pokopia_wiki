@@ -10,7 +10,7 @@ import { BASE_URL, canonicalUrl, normalizeHref } from '@/lib/site'
 import { AdsterraSlot } from '@/components/ads/AdsterraSlot'
 
 const pageUrl = '/news/weekly-event-tracker/'
-const reviewedAt = '2026-12-15'
+const reviewedAt = '2026-12-16'
 
 const officialUpdates = newsData
   .filter((item) => item.verified_status === 'Official source roundup')
@@ -150,7 +150,7 @@ export default function WeeklyEventTrackerPage() {
       <DataStatus
         status="One live event tracked, labelled community-confirmed"
         note="This tracker does not invent limited-time events, rewards, countdowns, or dates. The running event is published because a named community source documents its dates, requirements and rewards; Nintendo publishes no event calendar, so it is not presented as official."
-        updatedAt="December 15, 2026"
+        updatedAt="December 16, 2026"
       />
 
       <OfficialContext

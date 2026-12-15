@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-15T14:31:35.852Z",
+  "generatedAt": "2026-12-15T17:32:51.974Z",
   "summary": {
-    "total": 589,
+    "total": 592,
     "byType": {
       "habitat": 275,
-      "guide": 314
+      "guide": 317
     },
-    "KEEP_INDEXED": 589
+    "KEEP_INDEXED": 592
   },
   "rows": [
     {
@@ -5306,6 +5306,33 @@
       "type": "guide",
       "id": "guid314",
       "title": "How to Get the Apples to Applin Event Rewards in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-feebas-and-milotic-prism-scales",
+      "type": "guide",
+      "id": "guid315",
+      "title": "How to Get Feebas and Milotic in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-build-pumpkaboo-and-gourgeist-halloween-habitats",
+      "type": "guide",
+      "id": "guid316",
+      "title": "How to Build Pumpkaboo and Gourgeist Habitats in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-win-bulbasaur-jump-rope-contest",
+      "type": "guide",
+      "id": "guid317",
+      "title": "How to Win the Bulbasaur Jump Rope Contest in Pokemon Pokopia",
       "currentAction": "KEEP_INDEXED",
       "nextAction": "MONITOR",
       "reason": "Passes current guide publishing gate."
