@@ -20,7 +20,7 @@ const liveEvent = eventsData.find((event) => event.status === 'live')
 const archivedEvents = eventsData.filter((event) => event.status !== 'live')
 const communityEventPages = newsData
   .filter((item) => item.verified_status === 'Community-confirmed event guide')
-  .slice(0, 6)
+  .slice(0, 8)
 
 const trackerSections = [
   {
@@ -298,7 +298,8 @@ export default function WeeklyEventTrackerPage() {
               <a href={event.source_url}>
                 <strong>{event.title}</strong>
                 <span>
-                  {event.start_date} to {event.end_date} &middot; {event.summary}
+                  {event.end_date ? `${event.start_date} to ${event.end_date}` : event.start_date}
+                  {event.deadline ? ` · code valid to ${event.deadline}` : ''} &middot; {event.summary}
                 </span>
               </a>
               {event.news_slug && (

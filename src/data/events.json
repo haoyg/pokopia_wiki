@@ -27,7 +27,8 @@
       "how-to-build-delibirds-habitat"
     ],
     "reviewed_at": "2026-12-15",
-    "data_status_note": "Live community-confirmed event. The dates, prices and party steps come from one community event guide read on December 15, 2026."
+    "data_status_note": "Live community-confirmed event. The dates, prices and party steps come from one community event guide read on December 15, 2026.",
+    "deadline": ""
   },
   {
     "id": "event-apples-to-applin",
@@ -49,7 +50,8 @@
       "how-to-get-apples-to-applin-rewards"
     ],
     "reviewed_at": "2026-12-15",
-    "data_status_note": "Archived after the December 1, 2026 end date."
+    "data_status_note": "Archived after the December 1, 2026 end date.",
+    "deadline": ""
   },
   {
     "id": "event-halloween-habitats",
@@ -71,7 +73,8 @@
       "how-to-build-pumpkaboo-and-gourgeist-halloween-habitats"
     ],
     "reviewed_at": "2026-12-16",
-    "data_status_note": "Archived after the November 1, 2026 end date."
+    "data_status_note": "Archived after the November 1, 2026 end date.",
+    "deadline": ""
   },
   {
     "id": "event-bulbasaur-jump-rope",
@@ -95,7 +98,8 @@
       "how-to-win-bulbasaur-jump-rope-contest"
     ],
     "reviewed_at": "2026-12-16",
-    "data_status_note": "Archived after the September 28, 2026 end date. The Jump Rope Trophy is recorded as one of the items that cannot be recovered."
+    "data_status_note": "Archived after the September 28, 2026 end date. The Jump Rope Trophy is recorded as one of the items that cannot be recovered.",
+    "deadline": ""
   },
   {
     "id": "event-feebas",
@@ -118,7 +122,8 @@
       "how-to-get-feebas-and-milotic-prism-scales"
     ],
     "reviewed_at": "2026-12-16",
-    "data_status_note": "Archived after the August 28, 2026 end date."
+    "data_status_note": "Archived after the August 28, 2026 end date.",
+    "deadline": ""
   },
   {
     "id": "event-zorua",
@@ -140,7 +145,8 @@
       "zorua-hide-and-sneak-contest-guide"
     ],
     "reviewed_at": "2026-12-16",
-    "data_status_note": "Archived after the July 27, 2026 end date."
+    "data_status_note": "Archived after the July 27, 2026 end date.",
+    "deadline": ""
   },
   {
     "id": "event-jirachi",
@@ -160,7 +166,8 @@
     "news_slug": "pokemon-pokopia-wish-upon-a-jirachi-event",
     "guide_slugs": [],
     "reviewed_at": "2026-12-15",
-    "data_status_note": "Archived after the July 8, 2026 end date."
+    "data_status_note": "Archived after the July 8, 2026 end date.",
+    "deadline": ""
   },
   {
     "id": "event-sableye",
@@ -180,7 +187,8 @@
     "news_slug": "pokemon-pokopia-sableye-gem-hunt-archived",
     "guide_slugs": [],
     "reviewed_at": "2026-12-15",
-    "data_status_note": "Archived after the May 14, 2026 end date."
+    "data_status_note": "Archived after the May 14, 2026 end date.",
+    "deadline": ""
   },
   {
     "id": "event-april-fools",
@@ -192,18 +200,22 @@
     "summary": "A one-day event where Pokémon give a quiz and three correct guesses earn the Inflatable Sudowoodo decoration.",
     "key_facts": [
       "Ran on April 1, 2026 only.",
-      "Required a rebuilt Pokémon Center."
+      "Required a rebuilt Pokemon Center.",
+      "Residents gave an impersonation quiz and three correct answers claimed the Inflatable Sudowoodo.",
+      "The community archive calls the same single day the Copycat Challenge."
     ],
     "source_label": "Pokopia Guide: Pokemon Pokopia April Fools Day event",
     "source_url": "https://pokopiaguide.com/events/april-fools-day",
     "source_type": "Community guide",
     "verified_status": "Community-confirmed event guide",
-    "news_slug": "",
+    "news_slug": "pokemon-pokopia-copycat-challenge-impersonation-quiz",
     "guide_slugs": [
+      "pokemon-pokopia-copycat-challenge-impersonation-quiz",
       "how-to-get-inflatable-sudowoodo"
     ],
-    "reviewed_at": "2026-12-15",
-    "data_status_note": "Archived after the April 1, 2026 end date."
+    "reviewed_at": "2026-12-16",
+    "data_status_note": "Archived after the April 1, 2026 end date. The community archive calls the same day the Copycat Challenge and records the impersonation quiz, and the two names are kept together here.",
+    "deadline": ""
   },
   {
     "id": "event-more-spores-for-hoppip",
@@ -229,6 +241,157 @@
       "how-to-get-hoppip-skiploom-and-jumpluff"
     ],
     "reviewed_at": "2026-12-16",
-    "data_status_note": "Archived after the March 24, 2026 end date. The source gives the start and end times in Pacific time, and the three Pokemon can still spawn from recreated habitats."
+    "data_status_note": "Archived after the March 24, 2026 end date. The source gives the start and end times in Pacific time, and the three Pokemon can still spawn from recreated habitats.",
+    "deadline": ""
+  },
+  {
+    "id": "event-flat-top-tree",
+    "slug": "flat-top-tree",
+    "title": "Flat-Top Tree",
+    "status": "archived",
+    "start_date": "2026-03-05",
+    "end_date": "",
+    "deadline": "2027-01-31",
+    "summary": "A serial code in retailer packaging that unlocked the Flat Topped Tree plant decoration.",
+    "key_facts": [
+      "Released on March 5, 2026.",
+      "Came with ordering the game from retailers, listed as Amazon in Japan, ShopTo in the United Kingdom and Best Buy in America.",
+      "The other community code list records the same promotion as the Flat Tree, with a January 31, 2027 deadline."
+    ],
+    "source_label": "Pokopia Wiki: Flat-Top Tree",
+    "source_url": "https://pokopiawiki.com/events/flat-top-tree",
+    "guide_slugs": [
+      "mystery-gift-codes"
+    ],
+    "data_status_note": "Archived launch-window promotion. The reward and the release day come from the community event archive, and the deadline comes from the community code list, which describes the retail footprint differently.",
+    "source_type": "Community guide",
+    "verified_status": "Community-confirmed event guide",
+    "news_slug": "",
+    "reviewed_at": "2026-12-16"
+  },
+  {
+    "id": "event-crafting-set",
+    "slug": "crafting-set",
+    "title": "Crafting Set",
+    "status": "archived",
+    "start_date": "2026-03-08",
+    "end_date": "",
+    "deadline": "2027-02-28",
+    "summary": "A code for two Leppa Berry, two Fresh Carrot and two Beans, handed out by the official Pokemon X post.",
+    "key_facts": [
+      "Released on March 8, 2026.",
+      "Came from a campaign on the official Pokemon X account, where interacting with the post handed out the code.",
+      "The other community code list records the same promotion as the Munch Munch Set, with a February 28, 2027 deadline."
+    ],
+    "source_label": "Pokopia Wiki: Crafting Set",
+    "source_url": "https://pokopiawiki.com/events/crafting-set",
+    "guide_slugs": [
+      "mystery-gift-codes"
+    ],
+    "data_status_note": "Archived launch-window promotion. The reward and the release day come from the community event archive, and the deadline comes from the community code list, which names the promotion differently.",
+    "source_type": "Community guide",
+    "verified_status": "Community-confirmed event guide",
+    "news_slug": "",
+    "reviewed_at": "2026-12-16"
+  },
+  {
+    "id": "event-crafting-set-2",
+    "slug": "crafting-set-2",
+    "title": "Crafting Set (Starter Book Code)",
+    "status": "archived",
+    "start_date": "2026-03-08",
+    "end_date": "",
+    "deadline": "2027-03-05",
+    "summary": "A starter book code for one Workbench, one Storage Box, ten Lumber, five Sturdy Stick and five Stone.",
+    "key_facts": [
+      "Released on March 8, 2026.",
+      "Came with the Pokemon Pokopia official starter book sold in Japan.",
+      "The other community code list records the same promotion as the Crafting Support Set, with a March 5, 2027 deadline."
+    ],
+    "source_label": "Pokopia Wiki: Crafting Set (starter book code)",
+    "source_url": "https://pokopiawiki.com/events/crafting-set-2",
+    "guide_slugs": [
+      "mystery-gift-codes"
+    ],
+    "data_status_note": "Archived launch-window promotion. The reward and the release day come from the community event archive, and the deadline comes from the community code list, which names the promotion differently.",
+    "source_type": "Community guide",
+    "verified_status": "Community-confirmed event guide",
+    "news_slug": "",
+    "reviewed_at": "2026-12-16"
+  },
+  {
+    "id": "event-daily-support-set",
+    "slug": "daily-support-set",
+    "title": "Daily Support Set",
+    "status": "archived",
+    "start_date": "2026-03-15",
+    "end_date": "",
+    "deadline": "",
+    "summary": "A magazine code for one Large Mirror, one Storage Box, ten Leppa Berry and ten Tomato Seeds.",
+    "key_facts": [
+      "Released on March 15, 2026, with the Coro Coro April 2026 issue.",
+      "Came with the Coro Coro April 2026 magazine issue.",
+      "Neither community source publishes a deadline for this code, so none is claimed here."
+    ],
+    "source_label": "Pokopia Wiki: Daily Support Set",
+    "source_url": "https://pokopiawiki.com/events/daily-support-set",
+    "guide_slugs": [
+      "mystery-gift-codes"
+    ],
+    "data_status_note": "Archived launch-window promotion. The reward and the release day come from the community event archive, and no community source publishes an expiry for it.",
+    "source_type": "Community guide",
+    "verified_status": "Community-confirmed event guide",
+    "news_slug": "",
+    "reviewed_at": "2026-12-16"
+  },
+  {
+    "id": "event-chansey-plan",
+    "slug": "chansey-plan",
+    "title": "Chansey Plan",
+    "status": "archived",
+    "start_date": "2026-03-31",
+    "end_date": "2026-10-07",
+    "deadline": "",
+    "summary": "The code P0K0P1AGARDENS, given for the Pokopia Gardens activations in London, Berlin and Paris, for a Chansey Plant.",
+    "key_facts": [
+      "Ran in Europe from March 31 to October 7, 2026.",
+      "Came from the Pokopia Gardens live activations in Acton, London, Berlin and Paris.",
+      "The code is P0K0P1AGARDENS, and the other community code list calls the same reward the Lucky Tree plant."
+    ],
+    "source_label": "Pokopia Wiki: Chansey Plan",
+    "source_url": "https://pokopiawiki.com/events/chansey-plan",
+    "guide_slugs": [
+      "mystery-gift-codes"
+    ],
+    "data_status_note": "Archived launch-window promotion. The code, the reward and the European window come from the community event archive, and the community code list records the same code with a different reward name.",
+    "source_type": "Community guide",
+    "verified_status": "Community-confirmed event guide",
+    "news_slug": "",
+    "reviewed_at": "2026-12-16"
+  },
+  {
+    "id": "event-furniture-set",
+    "slug": "furniture-set",
+    "title": "Furniture Set",
+    "status": "archived",
+    "start_date": "2026-04-15",
+    "end_date": "",
+    "deadline": "2026-07-12",
+    "summary": "A magazine code for one Poke Ball Chest, one Poke Ball table and one Poke Ball light.",
+    "key_facts": [
+      "Released on April 15, 2026, with the Coro Coro May 2026 issue.",
+      "Came with the Coro Coro May 2026 magazine issue.",
+      "The other community code list records the same promotion as the Monsterball Set, with a July 12, 2026 deadline."
+    ],
+    "source_label": "Pokopia Wiki: Furniture Set",
+    "source_url": "https://pokopiawiki.com/events/furniture-set",
+    "guide_slugs": [
+      "mystery-gift-codes"
+    ],
+    "data_status_note": "Archived launch-window promotion. The reward and the release day come from the community event archive, and the deadline comes from the community code list, which names the promotion differently.",
+    "source_type": "Community guide",
+    "verified_status": "Community-confirmed event guide",
+    "news_slug": "",
+    "reviewed_at": "2026-12-16"
   }
 ]

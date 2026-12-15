@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-15T17:32:51.974Z",
+  "generatedAt": "2026-12-15T23:48:21.691Z",
   "summary": {
-    "total": 592,
+    "total": 593,
     "byType": {
       "habitat": 275,
-      "guide": 317
+      "guide": 318
     },
-    "KEEP_INDEXED": 592
+    "KEEP_INDEXED": 593
   },
   "rows": [
     {
@@ -2722,7 +2722,7 @@
       "url": "/guides/mystery-gift-codes",
       "type": "guide",
       "id": "guid105",
-      "title": "Pokemon Pokopia Mystery Gift: How to Claim the Ditto Rug and Bonus Items",
+      "title": "Pokemon Pokopia Mystery Gift Codes and What They Gave",
       "currentAction": "KEEP_INDEXED",
       "nextAction": "MONITOR",
       "reason": "Passes current guide publishing gate."
@@ -5333,6 +5333,15 @@
       "type": "guide",
       "id": "guid317",
       "title": "How to Win the Bulbasaur Jump Rope Contest in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/pokemon-pokopia-copycat-challenge-impersonation-quiz",
+      "type": "guide",
+      "id": "guid318",
+      "title": "How to Win the Pokemon Pokopia Copycat Challenge",
       "currentAction": "KEEP_INDEXED",
       "nextAction": "MONITOR",
       "reason": "Passes current guide publishing gate."

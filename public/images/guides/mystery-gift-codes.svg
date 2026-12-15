@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Pokemon Pokopia Mystery Gift: How to Claim the Ditto Rug and Bonus Items">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Pokemon Pokopia Mystery Gift Codes and What They Gave">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#123a5c"/>
@@ -20,10 +20,10 @@
   <rect x="80" y="120" width="92" height="8" rx="4" fill="#ffd166"/>
   <text x="80" y="104" class="kicker">POKOPIA PORTAL GUIDE</text>
   <text x="80" y="232" class="title">Pokemon Pokopia Mystery</text>
-    <text x="80" y="300" class="title">Gift: How to Claim the</text>
-    <text x="80" y="368" class="title">Ditto Rug and Bonus Items</text>
-  <text x="80" y="520" class="meta">Source-backed guide · guide</text>
-  <text x="80" y="566" class="meta">Source-backed guide · pokopia.cloud</text>
+    <text x="80" y="300" class="title">Gift Codes and What They</text>
+    <text x="80" y="368" class="title">Gave</text>
+  <text x="80" y="520" class="meta">Community source guide · guides</text>
+  <text x="80" y="566" class="meta">Community source guide · pokopia.cloud</text>
   <style>
     .kicker { font: 700 26px 'Segoe UI', system-ui, sans-serif; fill: #ffd166; letter-spacing: 4px; }
     .title { font: 800 58px 'Segoe UI', system-ui, sans-serif; fill: #ffffff; }

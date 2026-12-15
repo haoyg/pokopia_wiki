@@ -221,6 +221,60 @@
     "data_status_note": "This is a reviewed official-source summary of Expansion Pass Part 2. Content lists, the version requirement, and request conditions must be rechecked against the official Expansion Pass page before purchase."
   },
   {
+    "id": "news027",
+    "title": "Pokemon Pokopia Copycat Challenge: The April 1 Quiz",
+    "seo_title": "Pokopia Copycat Challenge Quiz",
+    "seo_description": "The Pokemon Pokopia Copycat Challenge ran on April 1, 2026. Three correct impersonation answers gave the Inflatable Sudowoodo decoration.",
+    "slug": "pokemon-pokopia-copycat-challenge-impersonation-quiz",
+    "category": "event",
+    "excerpt": "The Copycat Challenge was a one-day quiz on April 1, 2026, where three correct impersonation answers earned the Inflatable Sudowoodo decoration.",
+    "content": "The Copycat Challenge was a one-day event on April 1, 2026, and it worked like a quiz rather than a costume. The community event page that records it describes a special one-day event in which Pokemon gave a quiz, and says that guessing the Pokemon they were imitating correctly three times earned an Inflatable Sudowoodo decoration. A second community source calls the same day the April Fools' Day event and gives the same period, the same requirement and the same reward, so the two names describe one run rather than two.\n\nThe town was the quiz board. A separate community guide for the same reward fills in the part the event page leaves out: residents in your town imitate another Pokemon and give a quiz, and the ones taking part are the Pokemon with an ellipsis in the speech bubble above their heads. You talk to them, name the Pokemon they are imitating, and three correct answers claim the decoration from the Challenges menu at the Pokemon Center PC. The guide also records the rule that decides how wide the answer pool is - a resident only imitates a species that lives in its own region, so residents in Withered Wastelands copy other Withered Wastelands dwellers rather than Pokemon from elsewhere. That is why a wrong guess is usually a resident from the wrong area rather than a random shot.\n\nThe reward list was short. The event's new-item table carries the Inflatable Sudowoodo and nothing beside it, described as a balloon shaped like Sudowoodo that stands up and dances around just like the real thing. The guide adds two details the event page does not: extra copies can be printed once the first one is unlocked, from the 3D Printer in any Pokemon Center, for 2 Rare Pokemetals each, and a missed one-day event can be recovered because the game runs on the console clock.\n\nThat recovery route needs the caveat it gets elsewhere on this site. The community guide for this event says to save the game, turn off the automatic clock sync in the system settings, set the date to April 1, 2026, relaunch the game and claim the decoration, then turn the sync back on. A separate community guide for the Bulbasaur jump rope contest says the opposite for that event, warning that changing the clock back to an old event date does not start the rerun. The two statements are about different events with different rules, so the clock method is recorded here as something documented for the April Fools' event rather than as a rule of the game.\n\nThe window has closed. The event ran on April 1, 2026 only, the requirement was a rebuilt Pokemon Center in your town, and Cloud Island was listed as unavailable. What the archive is worth now is the record of how it worked: a resident-level impersonation quiz with a regional answer pool, one decoration as the whole reward, and a printing cost of 2 Rare Pokemetals for every copy after the first.",
+    "source_label": "Pokopia Wiki: Copycat Challenge",
+    "source_url": "https://pokopiawiki.com/events/copycat-challenge",
+    "source_type": "Community guide",
+    "verified_status": "Community-confirmed event guide",
+    "published_at": 1775001600,
+    "updated_at": "2026-12-16",
+    "image_url": "",
+    "image_alt": "Editorial cover card for the Pokemon Pokopia Copycat Challenge archive",
+    "image_source": "",
+    "image_source_url": "",
+    "related_pokemon": "",
+    "related_habitats": "",
+    "related_guides": "pokemon-pokopia-copycat-challenge-impersonation-quiz,how-to-get-inflatable-sudowoodo,mystery-gift-codes",
+    "source_review_notes": [
+      "Primary source: the Pokopia Wiki Copycat Challenge event page, read on December 16, 2026.",
+      "The second source is the Pokopia Wiki guide for the same reward, which documents the impersonation quiz, the regional rule and the printing cost.",
+      "The Pokopia Guide April Fools Day event page was read for the event window, the requirement and the Cloud Island note."
+    ],
+    "claim_limits": [
+      "Do not present this as a running event, because the window was a single day on April 1, 2026.",
+      "Do not name the Pokemon that took part, because no source lists them.",
+      "Do not present the console-clock recovery as a general rule of the game, because another community guide records the opposite for the Bulbasaur contest.",
+      "Do not say the event will run again, because no rerun window has been published."
+    ],
+    "recheck_triggers": [
+      "The source publishes a rerun window for the Copycat Challenge.",
+      "The event page adds a date, a requirement or an item to the table.",
+      "The community guide revises the regional rule or the printing cost."
+    ],
+    "confirmed_facts": [
+      "The event page describes \"a special one-day only event that features Pokémon giving a special quiz\" and says that guessing the Pokemon they are imitating correctly three times gives an Inflatable Sudowoodo decoration.",
+      "The same page lists the Inflatable Sudowoodo as the only new item in the event, described as \"A balloon shaped like Sudowoodo. It stands up and dances around just like a real Sudowoodo too!\"",
+      "The community guide for the same reward says the impersonators are the Pokemon with \"...\" in a speech bubble above their heads, and that three correct answers claim the decoration from the Challenges menu at the PC.",
+      "The same guide states that a resident only imitates a species that lives in their own region, giving Withered Wasteland residents copying other Withered Wasteland dwellers as the example.",
+      "The same guide states that extra copies can be printed with the 3D Printer in any Pokemon Center for 2 Rare Pokemetals each.",
+      "The Pokopia Guide event page for the same day gives the period as \"April 1, 2026 (one day only)\", the requirement \"Must have rebuilt a Pokemon Center in your town\" and lists Cloud Island as \"Not available\"."
+    ],
+    "reader_takeaways": [
+      "The April 1, 2026 event was a resident impersonation quiz, and the town itself was the board.",
+      "The answer pool is regional, because a resident only copies a species that lives in the same region.",
+      "The Inflatable Sudowoodo was the only reward, and every copy after the first costs 2 Rare Pokemetals.",
+      "Two community sources name the same single day differently, and both point at the same reward."
+    ],
+    "data_status_note": "Community-confirmed archive of a one-day event. The event page, the community guide for the same reward and the second event page were read on December 16, 2026, and Nintendo publishes no event calendar for the game."
+  },
+  {
     "id": "news025",
     "title": "Pokemon Pokopia Pumpkaboo Sweet Surprises: Halloween Event",
     "seo_title": "Pumpkaboo Sweet Surprises Event",

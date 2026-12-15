@@ -5733,6 +5733,19 @@
     "keywords": "Pokopia Expansion Pass Part 2: Dazzling Decorations Arrives December 9, 2026 The official Pokemon Pokopia Expansion Pass page lists Part 2, Dazzling Decorations, as available from December 9, 2026, requiring the ver. 3.0.0 free software update and three unlock conditions. Official DLC page Official DLC page official Official Pokemon Pokopia Expansion Pass Page Official"
   },
   {
+    "id": "news027",
+    "type": "News",
+    "title": "Pokemon Pokopia Copycat Challenge: The April 1 Quiz",
+    "href": "/news/pokemon-pokopia-copycat-challenge-impersonation-quiz",
+    "description": "The Copycat Challenge was a one-day quiz on April 1, 2026, where three correct impersonation answers earned the Inflatable Sudowoodo decoration.",
+    "meta": "Community-confirmed event guide",
+    "status": "Community-confirmed event guide",
+    "source": "Pokopia Wiki: Copycat Challenge",
+    "updatedAt": "2026-04-01",
+    "priority": 95,
+    "keywords": "Pokemon Pokopia Copycat Challenge: The April 1 Quiz The Copycat Challenge was a one-day quiz on April 1, 2026, where three correct impersonation answers earned the Inflatable Sudowoodo decoration. Community-confirmed event guide Community-confirmed event guide event Pokopia Wiki: Copycat Challenge Community guide"
+  },
+  {
     "id": "news025",
     "type": "News",
     "title": "Pokemon Pokopia Pumpkaboo Sweet Surprises: Halloween Event",
@@ -6333,15 +6346,15 @@
   {
     "id": "guid105",
     "type": "Guide",
-    "title": "Pokemon Pokopia Mystery Gift: How to Claim the Ditto Rug and Bonus Items",
+    "title": "Pokemon Pokopia Mystery Gift Codes and What They Gave",
     "href": "/guides/mystery-gift-codes",
-    "description": "Pokemon Pokopia mystery gift codes are limited, because Nintendo publishes only two documented gifts: an in-game Ditto rug for early purchasers, claimable by January 31, 2027, and a code for 30 rare Pokemetal ingots t...",
-    "meta": "guide",
-    "status": "Source-backed guide",
-    "source": "Pokopia Portal",
-    "updatedAt": "2026-12-10",
+    "description": "Pokemon Pokopia mystery gift codes include two Nintendo gifts plus launch-window codes, and a community guide lists each code, its reward and its deadline.",
+    "meta": "guides",
+    "status": "Reviewed guide",
+    "source": "Pokopia Portal original editorial illustration",
+    "updatedAt": "2026-12-16",
     "priority": 85,
-    "keywords": "Pokemon Pokopia Mystery Gift: How to Claim the Ditto Rug and Bonus Items Pokemon Pokopia mystery gift codes are limited, because Nintendo publishes only two documented gifts: an in-game Ditto rug for early purchasers, claimable by January 31, 2027, and a code for 30 rare Pokemetal ingots that Expansion Pass buyers receive by email. Both are claimed through the Pokémon Center PC, and no official list of general-purpose codes exists. guide Source-backed guide pokemon pokopia mystery gift codes   "
+    "keywords": "Pokemon Pokopia Mystery Gift Codes and What They Gave Pokemon Pokopia mystery gift codes include two Nintendo gifts plus launch-window codes, and a community guide lists each code, its reward and its deadline. guides Reviewed guide pokemon pokopia mystery gift codes   "
   },
   {
     "id": "guid106",
@@ -6712,13 +6725,13 @@
     "type": "Guide",
     "title": "Inflatable Sudowoodo in Pokemon Pokopia: The April Fools Reward",
     "href": "/guides/how-to-get-inflatable-sudowoodo",
-    "description": "The Inflatable Sudowoodo in Pokemon Pokopia was the reward for the April Fools Day event, which ran for one day on April 1, 2026. You claimed it from the PC in a rebuilt Pokemon Center, and no quests or spore collecti...",
+    "description": "The Inflatable Sudowoodo was the April Fools Day reward on April 1, 2026. Three correct answers in the Pokemon quiz claimed the decoration from the PC.",
     "meta": "guides",
     "status": "Reviewed guide",
     "source": "Pokopia Portal original editorial illustration",
-    "updatedAt": "2026-12-11",
+    "updatedAt": "2026-12-16",
     "priority": 85,
-    "keywords": "Inflatable Sudowoodo in Pokemon Pokopia: The April Fools Reward The Inflatable Sudowoodo in Pokemon Pokopia was the reward for the April Fools Day event, which ran for one day on April 1, 2026. You claimed it from the PC in a rebuilt Pokemon Center, and no quests or spore collecting were needed. guides Reviewed guide pokemon pokopia inflatable sudowoodo april fools event   "
+    "keywords": "Inflatable Sudowoodo in Pokemon Pokopia: The April Fools Reward The Inflatable Sudowoodo was the April Fools Day reward on April 1, 2026. Three correct answers in the Pokemon quiz claimed the decoration from the PC. guides Reviewed guide pokemon pokopia inflatable sudowoodo april fools event   "
   },
   {
     "id": "guid147",
@@ -10114,6 +10127,19 @@
     "keywords": "How to Win the Bulbasaur Jump Rope Contest in Pokemon Pokopia The Bulbasaur jump rope contest awards a Leppa Berry at 2 jumps, a Star Piece at 11 and the Jump Rope Trophy at 51 consecutive jumps. guides Reviewed guide pokemon pokopia bulbasaur jump rope contest rewards   "
   },
   {
+    "id": "guid318",
+    "type": "Guide",
+    "title": "How to Win the Pokemon Pokopia Copycat Challenge",
+    "href": "/guides/pokemon-pokopia-copycat-challenge-impersonation-quiz",
+    "description": "Find the Pokemon imitating another one in your town, answer three Copycat Challenge quizzes correctly on April 1, 2026 and claim the Inflatable Sudowoodo.",
+    "meta": "guides",
+    "status": "Reviewed guide",
+    "source": "Pokopia Portal original editorial illustration",
+    "updatedAt": "2026-12-16",
+    "priority": 85,
+    "keywords": "How to Win the Pokemon Pokopia Copycat Challenge Find the Pokemon imitating another one in your town, answer three Copycat Challenge quizzes correctly on April 1, 2026 and claim the Inflatable Sudowoodo. guides Reviewed guide pokemon pokopia copycat challenge   "
+  },
+  {
     "id": "guides-page-2",
     "type": "Guide",
     "title": "Pokopia Guides Page 2",
@@ -10122,7 +10148,7 @@
     "meta": "Guide index page",
     "status": "Source-backed guide hub",
     "source": null,
-    "updatedAt": "2026-12-11",
+    "updatedAt": "2026-12-16",
     "priority": 70,
     "keywords": "Pokopia Guides Page 2 Source-backed Pokopia route guides on page 2 of 14: walkthroughs, farming routes, and team advice, each one checked against a cited source page. Guide index page Source-backed guide hub guides page 2 pokopia guide index"
   },
@@ -10135,7 +10161,7 @@
     "meta": "Guide index page",
     "status": "Source-backed guide hub",
     "source": null,
-    "updatedAt": "2026-12-11",
+    "updatedAt": "2026-12-16",
     "priority": 70,
     "keywords": "Pokopia Guides Page 3 Source-backed Pokopia route guides on page 3 of 14: walkthroughs, farming routes, and team advice, each one checked against a cited source page. Guide index page Source-backed guide hub guides page 3 pokopia guide index"
   },
