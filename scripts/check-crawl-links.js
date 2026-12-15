@@ -121,6 +121,20 @@ for (const [href, sources] of slashless) {
   issues.push(`slash-less internal link ${href} (on ${[...sources].slice(0, 3).join(', ')})`)
 }
 
+// --- 4. The legacy domain is a redirect, never a link target ---
+const LEGACY_HOST = 'pokopia.wiki'
+for (const value of sitemapUrls) {
+  if (new URL(value).hostname === LEGACY_HOST) {
+    issues.push(`sitemap lists the legacy redirect domain: ${value}`)
+  }
+}
+for (const file of collectIndexFiles(outDir)) {
+  const html = fs.readFileSync(file, 'utf8')
+  if (!html.includes(LEGACY_HOST)) continue
+  const route = path.relative(outDir, file).replaceAll('\\', '/')
+  issues.push(`exported page links to the legacy redirect domain ${LEGACY_HOST} (on ${route})`)
+}
+
 if (issues.length > 0) {
   console.error('Crawl link check failed:')
   for (const issue of issues) console.error(`- ${issue}`)
@@ -128,5 +142,5 @@ if (issues.length > 0) {
 }
 
 console.log(
-  `Crawl link check passed: ${sitemapUrls.length} sitemap URLs are crawlable and no exported page links to a slash-less internal route.`,
+  `Crawl link check passed: ${sitemapUrls.length} sitemap URLs are crawlable, no exported page links to a slash-less internal route, and nothing links to ${LEGACY_HOST}.`,
 )

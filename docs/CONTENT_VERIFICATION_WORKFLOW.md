@@ -431,6 +431,34 @@ After adding, changing or retiring a URL, run `npm run notify:bing` (and
 `npm run notify:bing:removed` for retirements) instead of waiting for the next
 crawl.
 
+## The legacy domain
+
+`pokopia.wiki` was the site's base URL from 2026-05-08 to 2026-05-23. It is
+now a **redirect-only zone** at Cloudflare: every path on `pokopia.wiki` and
+`www.pokopia.wiki` answers `301` to the same path on `pokopia.cloud`, with the
+query string preserved.
+
+- The redirect is done with a zone-level Single Redirect ruleset (phase
+  `http_request_dynamic_redirect`), **not** with a Pages custom domain. A
+  Pages domain would serve a second copy of the site and split the canonical
+  signals.
+- The path-level redirects on `pokopia.cloud` itself are unchanged and stay
+  where they are: `public/_redirects` answers `301` for the 56
+  `recommendation=redirect` records in `reports/url-redirect-map.json`, and
+  `functions/[[path]].js` answers `410` for the 131 `recommendation=gone`
+  records. The `.wiki` rule only moves the request to the right host; it does
+  not decide the path's fate.
+- The zone's DNS points at the unroutable placeholder `192.0.2.1` on purpose.
+  The redirect rule fires before any origin is contacted, and the placeholder
+  only makes Cloudflare provision the Universal SSL certificate for both
+  hosts.
+- **Never add `pokopia.wiki` to the sitemap, to `robots.txt`, or to the code.**
+  It is not a page, it is a redirect. `npm run check:postbuild` fails if any
+  exported page links to it.
+- The Namecheap email-forwarding records (5 MX plus the SPF TXT) are kept on
+  purpose, so forwarding set up there keeps working. They have no effect on
+  the HTTP redirect.
+
 ## Analytics and consent
 
 Microsoft Clarity is the only analytics provider. It records sessions, so it
