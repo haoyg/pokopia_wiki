@@ -3773,8 +3773,8 @@
       "height": 256
     },
     {
-      "slug": "tinkmaster",
-      "image_url": "/images/pokedex/tinkmaster.webp",
+      "slug": "tinkaton",
+      "image_url": "/images/pokedex/tinkaton.webp",
       "image_alt": "Tinkaton (Tinkmaster / Supervisor) Pokémon artwork for the Pokopia Pokédex",
       "image_source": "PokeAPI sprites repository",
       "image_source_url": "https://github.com/PokeAPI/sprites",

@@ -4872,7 +4872,7 @@
     {
       "number": 270,
       "national_dex": 959,
-      "slug": "tinkmaster",
+      "slug": "tinkaton",
       "name": "Tinkaton",
       "forms": [
         "Tinkmaster / Supervisor"
@@ -4888,7 +4888,7 @@
         "Oversized Dumping Ground"
       ],
       "field_notes": {
-        "forms": "Nintendo Life calls the story-specific Tinkaton Tinkmaster; Bulbapedia labels the same Pokopia presentation Supervisor. It is kept separate from ordinary Tinkaton data."
+        "forms": "Nintendo Life calls the story-specific Tinkaton Tinkmaster; Bulbapedia labels the same Pokopia presentation Supervisor. Both names are carried on this page so the story form is findable under either label, and the ordinary Tinkaton record stays in one place."
       },
       "dex_group": "standard"
     },

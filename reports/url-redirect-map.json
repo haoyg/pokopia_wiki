@@ -2576,6 +2576,19 @@
       "target_title": null,
       "confidence": "high",
       "rationale": "The page scored Pokemon against role coverage, type complement, defensive synergy, habitat variety and time-of-day balance, and claimed that pairing Pokemon from different habitats doubles the material drop tables available in a session. Pokemon Pokopia has no combat roles, no team slots, no drop tables and no time-of-day balance, so the feature described a system the game does not have. Its inputs were the retired editorial Pokemon and habitat datasets. No live page replaces it, so the URL is retired with a 410."
+    },
+    {
+      "url": "/pokedex/tinkmaster/",
+      "kind": "pokemon",
+      "old_title": "Tinkaton in Pokopia — Type, Specialty, Habitat & Rarity | Pokopia Portal",
+      "old_summary": "The #270 Pokédex record for Tinkaton, published under the story-form slug “tinkmaster” while the page itself is named Tinkaton.",
+      "found_in_history": true,
+      "old_data_status": "community-confirmed",
+      "recommendation": "redirect",
+      "target": "/pokedex/tinkaton/",
+      "target_title": "Tinkaton in Pokopia — Type, Specialty, Habitat & Rarity | Pokopia Portal",
+      "confidence": "high",
+      "rationale": "The record is the same Pokémon under a slug that carried the story-form name rather than the species name: the verified roster names #270 Tinkaton, the community Habitat Dex prints the entry as Tinkmaster while the Pokédex page reads Tinkaton, and the live guide already linked to /pokedex/tinkaton/, which had no page. The record, its artwork and every reference moved to the plain species slug, so the old URL is retired with a 301 to the same content."
     }
   ]
 }

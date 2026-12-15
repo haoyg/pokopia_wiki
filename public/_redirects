@@ -165,3 +165,10 @@
 /wiki/habitat/hab067/ /habitat/good-old-fashioned-antiques/ 301
 /wiki/habitat/hab068/ /habitat/nothin-but-poke-balls/ 301
 /wiki/habitat/hab069/ /habitat/yellow-tall-grass/ 301
+
+# The #270 Pokédex record was published under the story-form slug
+# "tinkmaster" while the page itself is named Tinkaton, and the community
+# Habitat Dex prints the same entry under both names. The record now lives at
+# the plain species slug so the URL matches the name on the page.
+# Migration record: reports/url-redirect-map.json
+/pokedex/tinkmaster/ /pokedex/tinkaton/ 301
