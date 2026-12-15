@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-15T09:04:13.211Z",
+  "generatedAt": "2026-12-15T13:15:10.400Z",
   "summary": {
-    "total": 584,
+    "total": 587,
     "byType": {
       "habitat": 275,
-      "guide": 309
+      "guide": 312
     },
-    "KEEP_INDEXED": 584
+    "KEEP_INDEXED": 587
   },
   "rows": [
     {
@@ -5261,6 +5261,33 @@
       "type": "guide",
       "id": "hr-photo",
       "title": "Pokemon Pokopia Photo Locations: All 18 Human Records",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-new-year-fireworks-launcher",
+      "type": "guide",
+      "id": "guid310",
+      "title": "How to Get the New Year Fireworks Launcher in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-get-delibirds-gift-boxes",
+      "type": "guide",
+      "id": "guid311",
+      "title": "How to Get White and Red Gift Boxes in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-build-delibirds-habitat",
+      "type": "guide",
+      "id": "guid312",
+      "title": "How to Build Delibird's Habitat in Pokemon Pokopia",
       "currentAction": "KEEP_INDEXED",
       "nextAction": "MONITOR",
       "reason": "Passes current guide publishing gate."

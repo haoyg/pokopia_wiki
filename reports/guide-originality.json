@@ -4326,6 +4326,48 @@
       "matched_source_slug": "all-hidden-furniture-guide",
       "has_sources": true,
       "classification": "original"
+    },
+    {
+      "id": "guid310",
+      "slug": "how-to-get-new-year-fireworks-launcher",
+      "title": "How to Get the New Year Fireworks Launcher in Pokemon Pokopia",
+      "data_status": "Community source guide",
+      "similarity": 0.031,
+      "shingle_jaccard": 0,
+      "longest_common_substring_words": 20,
+      "longest_common_substring_ratio": 0.031,
+      "matched_source": "guides_pokopiawiki.json",
+      "matched_source_slug": "all-hidden-furniture-guide",
+      "has_sources": true,
+      "classification": "original"
+    },
+    {
+      "id": "guid311",
+      "slug": "how-to-get-delibirds-gift-boxes",
+      "title": "How to Get White and Red Gift Boxes in Pokemon Pokopia",
+      "data_status": "Community source guide",
+      "similarity": 0.029,
+      "shingle_jaccard": 0,
+      "longest_common_substring_words": 20,
+      "longest_common_substring_ratio": 0.029,
+      "matched_source": "guides_pokopiawiki.json",
+      "matched_source_slug": "all-hidden-furniture-guide",
+      "has_sources": true,
+      "classification": "original"
+    },
+    {
+      "id": "guid312",
+      "slug": "how-to-build-delibirds-habitat",
+      "title": "How to Build Delibird's Habitat in Pokemon Pokopia",
+      "data_status": "Community source guide",
+      "similarity": 0.038,
+      "shingle_jaccard": 0,
+      "longest_common_substring_words": 20,
+      "longest_common_substring_ratio": 0.038,
+      "matched_source": "guides_pokopiawiki.json",
+      "matched_source_slug": "all-hidden-furniture-guide",
+      "has_sources": true,
+      "classification": "original"
     }
   ]
 }

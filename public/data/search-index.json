@@ -5681,6 +5681,19 @@
     "keywords": "Pokopia Water Specialty Pokemon: Full List From the Verified Pokédex Every Water specialty Pokemon in the source-checked Pokopia Pokédex, with types, specialties, and habitat requirements for all 48 entries. Specialty group Verified Pokédex index Water Specialty Squirtle Wartortle Blastoise Slowpoke Slowbro Slowking Gyarados Shellos Gastrodon Goomy Sliggoo Goodra Cramorant Lapras Azurill Marill Azumarill Wingull Pelipper Piplup Prinplup Empoleon Lotad Lombre Ludicolo Poliwag Poliwhirl Poliwrath Politoed Dratini Dragonair Dragonite Froakie Frogadier Greninja Vaporeon Suicune Horsea Seadra Kingdra Lanturn Mudkip Marshtomp Lumineon Alomomola Popplio Feebas Milotic"
   },
   {
+    "id": "news020",
+    "type": "News",
+    "title": "Pokemon Pokopia Delibird's Gift Swap: Dates, Gift Box Budget and the New Year Fireworks",
+    "href": "/news/pokemon-pokopia-delibirds-gift-swap-event",
+    "description": "Delibird's Gift Swap runs from December 11, 2026 at 5:00 a.m. until January 10, 2027 at 4:59 a.m. local time. The event splits into two phases on December 26, and the currency and reward list change at that boundary.",
+    "meta": "Community-confirmed event guide",
+    "status": "Community-confirmed event guide",
+    "source": "Pokopia Guide: Delibird's Gift Swap: Dates, All Rewards & Habitat",
+    "updatedAt": "2026-12-15",
+    "priority": 95,
+    "keywords": "Pokemon Pokopia Delibird's Gift Swap: Dates, Gift Box Budget and the New Year Fireworks Delibird's Gift Swap runs from December 11, 2026 at 5:00 a.m. until January 10, 2027 at 4:59 a.m. local time. The event splits into two phases on December 26, and the currency and reward list change at that boundary. Community-confirmed event guide Community-confirmed event guide event Pokopia Guide: Delibird's Gift Swap: Dates, All Rewards & Habitat Community guide"
+  },
+  {
     "id": "news019",
     "type": "News",
     "title": "Pokopia Expansion Pass Part 2: Dazzling Decorations Arrives December 9, 2026",
@@ -9919,6 +9932,45 @@
     "keywords": "Pokemon Pokopia Photo Locations: All 18 Human Records Pokemon Pokopia has 18 photo records in the human record collection. The community reference lists each one by number with the place it is found, and this page prints all 18 of them, including the 0 marked DLC. guides Reviewed guide pokemon pokopia photo locations   "
   },
   {
+    "id": "guid310",
+    "type": "Guide",
+    "title": "How to Get the New Year Fireworks Launcher in Pokemon Pokopia",
+    "href": "/guides/how-to-get-new-year-fireworks-launcher",
+    "description": "To get the New Year fireworks launcher in Pokemon Pokopia, finish Delibird’s party during Delibird’s Gift Swap. The party needs 20 Red gift boxes and five Pokemon including a Build helper, and Delibird hands over the...",
+    "meta": "guides",
+    "status": "Reviewed guide",
+    "source": "Pokopia Portal original editorial illustration",
+    "updatedAt": "2026-12-15",
+    "priority": 85,
+    "keywords": "How to Get the New Year Fireworks Launcher in Pokemon Pokopia To get the New Year fireworks launcher in Pokemon Pokopia, finish Delibird’s party during Delibird’s Gift Swap. The party needs 20 Red gift boxes and five Pokemon including a Build helper, and Delibird hands over the launcher once the party is complete. Its lights count down from December 26 and it fires at the New Year transition. guides Reviewed guide pokemon pokopia new year fireworks launcher   "
+  },
+  {
+    "id": "guid311",
+    "type": "Guide",
+    "title": "How to Get White and Red Gift Boxes in Pokemon Pokopia",
+    "href": "/guides/how-to-get-delibirds-gift-boxes",
+    "description": "To get white and Red gift boxes in Pokemon Pokopia, show Drifloon a doll, travel to a Dream Island and pick the boxes up by hand. Phase 1, which ends on December 26, 2026, gives both colours and Phase 2 gives red boxe...",
+    "meta": "guides",
+    "status": "Reviewed guide",
+    "source": "Pokopia Portal original editorial illustration",
+    "updatedAt": "2026-12-15",
+    "priority": 85,
+    "keywords": "How to Get White and Red Gift Boxes in Pokemon Pokopia To get white and Red gift boxes in Pokemon Pokopia, show Drifloon a doll, travel to a Dream Island and pick the boxes up by hand. Phase 1, which ends on December 26, 2026, gives both colours and Phase 2 gives red boxes only. One of each exchange bundle costs 75 white boxes. guides Reviewed guide pokemon pokopia white gift boxes red gift boxes   "
+  },
+  {
+    "id": "guid312",
+    "type": "Guide",
+    "title": "How to Build Delibird's Habitat in Pokemon Pokopia",
+    "href": "/guides/how-to-build-delibirds-habitat",
+    "description": "To build Delibird's habitat in Pokemon Pokopia, place two Ornamental Stantler in front of one Sleigh during Delibird's Gift Swap. In Phase 1 the furniture costs 25 white boxes, and the furnishings stay in your town af...",
+    "meta": "guides",
+    "status": "Reviewed guide",
+    "source": "Pokopia Portal original editorial illustration",
+    "updatedAt": "2026-12-15",
+    "priority": 85,
+    "keywords": "How to Build Delibird's Habitat in Pokemon Pokopia To build Delibird's habitat in Pokemon Pokopia, place two Ornamental Stantler in front of one Sleigh during Delibird's Gift Swap. In Phase 1 the furniture costs 25 white boxes, and the furnishings stay in your town after the event ends. guides Reviewed guide pokemon pokopia delibird habitat   "
+  },
+  {
     "id": "guides-page-2",
     "type": "Guide",
     "title": "Pokopia Guides Page 2",
@@ -10070,7 +10122,7 @@
     "meta": "Guide index page",
     "status": "Source-backed guide hub",
     "source": null,
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-15",
     "priority": 70,
     "keywords": "Pokopia Guides Page 13 Source-backed Pokopia route guides on page 13 of 13: walkthroughs, farming routes, and team advice, each one checked against a cited source page. Guide index page Source-backed guide hub guides page 13 pokopia guide index"
   },

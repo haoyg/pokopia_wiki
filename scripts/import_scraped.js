@@ -190,6 +190,28 @@ function transformItems(data) {
   });
 }
 
+// The event scraper read the wrong DOM nodes, so `duration` and `rewards`
+// hold fragments of the site's Tailwind class attributes rather than the
+// event data. Anything that still looks like markup is dropped instead of
+// being copied into the content files.
+function looksLikeMarkup(value) {
+  if (typeof value !== 'string') return false;
+  return /class=|href=|<[a-z/]|"|print:|md:|max-lg:|rounded-|text-|gap-|flex|center/.test(value);
+}
+
+// HTML entities left over from the scrape, e.g. `April Fools&#x27; Day`.
+function decodeEntities(value) {
+  if (typeof value !== 'string') return value;
+  return value
+    .replace(/&#x27;/g, "'")
+    .replace(/&#39;/g, "'")
+    .replace(/&quot;/g, '"')
+    .replace(/&amp;/g, '&')
+    .replace(/&nbsp;/g, ' ')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>');
+}
+
 // Transform Events
 function transformEvents(data) {
   return data.map((e, index) => {
@@ -197,11 +219,20 @@ function transformEvents(data) {
 
     return {
       id,
-      name: e.title?.replace(' | Pokopia Wiki', '').replace(' | Pokopia Guide', '') || e.slug,
+      name: decodeEntities(
+        e.title
+          ?.replace(' | Pokémon Pokopia Event Guide | Wiki', '')
+          .replace(' | Pokopia Wiki', '')
+          .replace(' | Pokopia Guide', '')
+      ) || e.slug,
       slug: e.slug,
-      description: e.description || '',
-      duration: e.duration || '',
-      rewards: e.rewards || [],
+      description: decodeEntities(e.description || ''),
+      // The scraped `duration` and `rewards` fields hold page markup and word
+      // fragments, not event data, so they are dropped rather than guessed at.
+      // The reward and date details live on the source page itself.
+      duration: '',
+      rewards: [],
+      data_note: 'The source scrape captured page markup instead of the event date and reward list, so those two fields are empty. Read the source page for the reward and the release date.',
       source: e.source,
       source_url: e.url,
       start_date: '',
@@ -212,11 +243,8 @@ function transformEvents(data) {
   });
 }
 
-// Main import function
-async function main() {
-  console.log('Starting data import...\n');
-
-  // Import Pokemon
+// Import Pokemon
+function importPokemon() {
   console.log('=== Importing Pokemon ===');
   const scrapedPokemon = loadScrapedData('pokemon_pokopiaguide.json');
   const existingPokemon = loadExistingData('pokemon.json');
@@ -229,8 +257,11 @@ async function main() {
 
   writeFileSync(join(DATA_DIR, 'pokemon.json'), JSON.stringify(mergedPokemon, null, 2));
   console.log(`  Existing: ${existingPokemon.length}, New: ${toAdd.length}, Total: ${mergedPokemon.length}\n`);
+  return mergedPokemon.length;
+}
 
-  // Import Guides
+// Import Guides
+function importGuides() {
   console.log('=== Importing Guides ===');
 
   // Guides from pokopiaguide
@@ -252,8 +283,11 @@ async function main() {
   console.log(`  From pokopiaguide: ${newGuidesGuide.length}`);
   console.log(`  From pokopiawiki: ${newGuidesWiki.length}`);
   console.log(`  Existing: ${existingGuides.length}, New: ${toAddGuide.length}, Total: ${mergedGuides.length}\n`);
+  return mergedGuides.length;
+}
 
-  // Import Habitats
+// Import Habitats
+function importHabitats() {
   console.log('=== Importing Habitats ===');
   const scrapedHabitats = loadScrapedData('habitats_pokopiawiki.json');
   const newHabitats = transformHabitats(scrapedHabitats);
@@ -265,8 +299,11 @@ async function main() {
 
   writeFileSync(join(DATA_DIR, 'habitats.json'), JSON.stringify(mergedHabitats, null, 2));
   console.log(`  Existing: ${existingHabitats.length}, New: ${toAddHabitat.length}, Total: ${mergedHabitats.length}\n`);
+  return mergedHabitats.length;
+}
 
-  // Import Habitat Materials
+// Import Habitat Materials
+function importMaterials() {
   console.log('=== Importing Habitat Materials ===');
   const scrapedMaterials = loadScrapedData('habitat_materials_pokopiaguide.json');
   const newMaterials = transformHabitatMaterials(scrapedMaterials);
@@ -274,16 +311,22 @@ async function main() {
   // Save to a separate file for materials (not in main schema but useful)
   writeFileSync(join(DATA_DIR, 'materials.json'), JSON.stringify(newMaterials, null, 2));
   console.log(`  Saved to materials.json\n`);
+  return newMaterials.length;
+}
 
-  // Import Items
+// Import Items
+function importItems() {
   console.log('=== Importing Items ===');
   const scrapedItems = loadScrapedData('items_pokopiawiki.json');
   const newItems = transformItems(scrapedItems);
   console.log(`  New items: ${newItems.length}`);
   writeFileSync(join(DATA_DIR, 'items.json'), JSON.stringify(newItems, null, 2));
   console.log(`  Saved to items.json\n`);
+  return newItems.length;
+}
 
-  // Import Events
+// Import Events
+function importEvents() {
   console.log('=== Importing Events ===');
   const scrapedEventsGuide = loadScrapedData('events_pokopiaguide.json');
   const scrapedEventsWiki = loadScrapedData('events_pokopiawiki.json');
@@ -291,17 +334,46 @@ async function main() {
   console.log(`  From pokopiaguide: ${scrapedEventsGuide.length}`);
   console.log(`  From pokopiawiki: ${scrapedEventsWiki.length}`);
   console.log(`  Total new events: ${newEvents.length}`);
-  writeFileSync(join(DATA_DIR, 'events.json'), JSON.stringify(newEvents, null, 2));
-  console.log(`  Saved to events.json\n`);
+  writeFileSync(join(DATA_DIR, 'scraped-events.json'), JSON.stringify(newEvents, null, 2));
+  console.log(`  Saved to scraped-events.json\n`);
+  return newEvents.length;
+}
+
+// Main import function
+async function main() {
+  console.log('Starting data import...\n');
+
+  // `--only=events` regenerates a single content file. The full import
+  // rewrites every file in src/data, which is not something to run against
+  // a live content set.
+  const only = (process.argv.find((arg) => arg.startsWith('--only=')) || '').replace('--only=', '') || null;
+  const sections = {
+    pokemon: importPokemon,
+    guides: importGuides,
+    habitats: importHabitats,
+    materials: importMaterials,
+    items: importItems,
+    events: importEvents
+  };
+  const selected = only
+    ? Object.entries(sections).filter(([name]) => name === only)
+    : Object.entries(sections);
+  if (only && selected.length === 0) {
+    console.error(`Unknown section "${only}". Known sections: ${Object.keys(sections).join(', ')}`);
+    process.exitCode = 1;
+    return;
+  }
+
+  const counts = {};
+  for (const [name, run] of selected) {
+    counts[name] = run();
+  }
 
   // Summary
   console.log('=== Import Summary ===');
-  console.log(`  Pokemon: ${mergedPokemon.length} total`);
-  console.log(`  Guides: ${mergedGuides.length} total`);
-  console.log(`  Habitats: ${mergedHabitats.length} total`);
-  console.log(`  Materials: ${newMaterials.length}`);
-  console.log(`  Items: ${newItems.length}`);
-  console.log(`  Events: ${newEvents.length}`);
+  for (const [name, total] of Object.entries(counts)) {
+    console.log(`  ${name[0].toUpperCase()}${name.slice(1)}: ${total} total`);
+  }
 
   console.log('\nImport complete!');
   console.log('Next steps:');

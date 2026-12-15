@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import newsData from '@/data/news.json'
+import eventsData from '@/data/events.json'
 import { DataStatus } from '@/components/content/DataStatus'
 import { OfficialContext } from '@/components/content/OfficialContext'
 import { ArticleJsonLd, BreadcrumbJsonLd, FAQJsonLd, ItemListJsonLd } from '@/components/seo/JsonLd'
@@ -8,10 +9,16 @@ import { BASE_URL, canonicalUrl, normalizeHref } from '@/lib/site'
 import { AdsterraSlot } from '@/components/ads/AdsterraSlot'
 
 const pageUrl = '/news/weekly-event-tracker/'
-const reviewedAt = '2026-07-11'
+const reviewedAt = '2026-12-15'
 
 const officialUpdates = newsData
   .filter((item) => item.verified_status === 'Official source roundup')
+  .slice(0, 6)
+
+const liveEvent = eventsData.find((event) => event.status === 'live')
+const archivedEvents = eventsData.filter((event) => event.status !== 'live')
+const communityEventPages = newsData
+  .filter((item) => item.verified_status === 'Community-confirmed event guide')
   .slice(0, 6)
 
 const trackerSections = [
@@ -19,6 +26,11 @@ const trackerSections = [
     status: 'Confirmed',
     title: 'Official source updates',
     summary: 'Use this section only for Nintendo, The Pokémon Company, official store pages, official trailers, or clearly identified primary sources.',
+  },
+  {
+    status: 'Live',
+    title: 'Running community-confirmed event',
+    summary: 'An event that a named community source documents with dates, requirements and rewards. Labelled community-confirmed because Nintendo publishes no event calendar.',
   },
   {
     status: 'Watching',
@@ -43,22 +55,28 @@ const sourceReviewNotes = [
   'Uses official Nintendo, Pokemon, store, trailer, support, or clearly identified primary sources for confirmed event-related updates.',
   'Keeps monitoring topics separate from active events so readers can see what is confirmed and what only needs rechecking.',
   'Links recent source-backed pages instead of creating unsupported event schedules, reward lists, or countdown pages.',
+  'Carries a running event only when a named community source gives its dates, requirements and rewards, and labels it community-confirmed rather than official.',
 ]
 
 const claimLimits = [
   'Do not publish an active event unless the source confirms timing, reward, eligibility, and participation rules.',
   'Do not add event names, dates, reward quantities, or reset schedules from guesses or genre expectations.',
   'Do not treat archived or regional information as globally current unless the source supports that wording.',
+  'Do not present a community-confirmed event as an official Nintendo announcement, because Nintendo publishes no event calendar.',
 ]
 
 const faqs = [
   {
     question: 'Does Pokopia Portal publish weekly events without official confirmation?',
-    answer: 'No. This tracker separates confirmed official updates from topics that need rechecking. It should not invent weekly events, rewards, countdowns, or limited-time schedules.',
+    answer: 'No. This tracker separates confirmed official updates from topics that need rechecking and from community-confirmed events. It does not invent weekly events, rewards, countdowns, or limited-time schedules.',
   },
   {
     question: 'What counts as a confirmed Pokopia event update?',
     answer: 'A confirmed update should come from an official Nintendo page, official Pokémon page, official store page, official trailer, or another clearly identified primary source.',
+  },
+  {
+    question: 'Why does the tracker list a community event rather than only official ones?',
+    answer: 'Nintendo publishes no event calendar for Pokémon Pokopia, so an event that a named community guide documents with dates, requirements and rewards is published under a community-confirmed label, with the source named and the archive kept separate.',
   },
   {
     question: 'Why keep a tracker if there are no confirmed weekly events?',
@@ -68,7 +86,8 @@ const faqs = [
 
 export const metadata: Metadata = {
   title: 'Pokopia Weekly Event Tracker',
-  description: 'A source-aware Pokopia weekly event tracker that separates confirmed official updates, topics to recheck, and archived event information.',
+  description:
+    'A source-aware Pokopia weekly event tracker: the running community-confirmed event, confirmed official updates, topics to recheck, and an archive of past events.',
   alternates: {
     canonical: canonicalUrl(pageUrl),
   },
@@ -81,7 +100,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Pokopia Weekly Event Tracker',
-    description: 'Confirmed, watching, and archived event update tracking for Pokopia.',
+    description: 'Confirmed, live, watching, and archived event update tracking for Pokopia.',
     images: ['/og-image.png'],
   },
 }
@@ -119,7 +138,7 @@ export default function WeeklyEventTrackerPage() {
         </div>
         <h1>Pokopia Weekly Event Tracker</h1>
         <p>
-          A source-aware tracker for Pokopia event-related updates. This page is designed to avoid fake event schedules by separating confirmed official information, topics that need rechecking, and archived notes.
+          A source-aware tracker for Pokopia event-related updates. This page is designed to avoid fake event schedules by separating confirmed official information, the one running community-confirmed event, topics that need rechecking, and archived notes.
         </p>
         <div className="topic-hero-actions">
           <a href="/official/">Open official source roundups</a>
@@ -128,9 +147,9 @@ export default function WeeklyEventTrackerPage() {
       </header>
 
       <DataStatus
-        status="No unverified weekly event schedule is published"
-        note="This tracker does not invent limited-time events, rewards, countdowns, or dates. It records what should be checked and links readers to source-backed updates."
-        updatedAt="July 11, 2026"
+        status="One live event tracked, labelled community-confirmed"
+        note="This tracker does not invent limited-time events, rewards, countdowns, or dates. The running event is published because a named community source documents its dates, requirements and rewards; Nintendo publishes no event calendar, so it is not presented as official."
+        updatedAt="December 15, 2026"
       />
 
       <OfficialContext
@@ -147,10 +166,10 @@ export default function WeeklyEventTrackerPage() {
         <span className="panel-kicker">Tracker Policy</span>
         <h2>Confirmed First, No Invented Events</h2>
         <p>
-          Weekly event pages can help readers return to the site, but they also create a quality risk if they publish guesses as facts. Pokopia Portal should only label an event as active when a primary source confirms the timing, reward, and participation rules.
+          Weekly event pages can help readers return to the site, but they also create a quality risk if they publish guesses as facts. Pokopia Portal should only label an event as active when a source confirms the timing, reward, and participation rules.
         </p>
         <p>
-          Until confirmed weekly events exist, this page works as a transparent monitoring hub. It tells readers what is confirmed, what should be rechecked, and where source-backed updates will be linked.
+          Nintendo publishes no event calendar for Pokemon Pokopia, so most of what is known about a running event comes from named community guides that document its dates, requirements and rewards. This page tracks that event under a community-confirmed label, names the source, and keeps the archived runs separate. Official announcements stay in their own section, and topics that only need rechecking stay out of both.
         </p>
       </section>
 
@@ -185,6 +204,47 @@ export default function WeeklyEventTrackerPage() {
         </div>
       </section>
 
+      {liveEvent && (
+        <section className="topic-section">
+          <span className="panel-kicker">Running Now</span>
+          <h2>{liveEvent.title}</h2>
+          <p>
+            <strong>
+              {liveEvent.start_date} {liveEvent.start_time} to {liveEvent.end_date} {liveEvent.end_time}
+            </strong>{' '}
+            on the console clock. {liveEvent.summary}
+          </p>
+          <h3>What the source confirms</h3>
+          <ul>
+            {liveEvent.key_facts.map((fact) => (
+              <li key={fact}>{fact}</li>
+            ))}
+          </ul>
+          <h3>Read next</h3>
+          <div className="topic-link-list">
+            {liveEvent.news_slug && (
+              <a href={normalizeHref(`/news/${liveEvent.news_slug}/`)}>
+                <strong>Event roundup with the full schedule and exchange list</strong>
+                <span>News</span>
+              </a>
+            )}
+            {liveEvent.guide_slugs.map((slug) => (
+              <a key={slug} href={normalizeHref(`/guides/${slug}/`)}>
+                <strong>Step-by-step guide</strong>
+                <span>{slug.replace(/^how-to-/, '').replace(/-/g, ' ')}</span>
+              </a>
+            ))}
+            <a href={liveEvent.source_url}>
+              <strong>Original source</strong>
+              <span>{liveEvent.source_label}</span>
+            </a>
+          </div>
+          <p>
+            <small>{liveEvent.data_status_note}</small>
+          </p>
+        </section>
+      )}
+
       <section className="topic-two-column">
         <section className="topic-section">
           <span className="panel-kicker">Confirmed Updates</span>
@@ -208,6 +268,39 @@ export default function WeeklyEventTrackerPage() {
             ))}
           </ul>
         </section>
+      </section>
+
+      {communityEventPages.length > 0 && (
+        <section className="topic-section">
+          <span className="panel-kicker">Community-Confirmed Event Pages</span>
+          <h2>Event Roundups From Named Community Sources</h2>
+          <div className="topic-link-list">
+            {communityEventPages.map((item) => (
+              <a key={item.id} href={normalizeHref(`/news/${item.slug}/`)}>
+                <strong>{item.title}</strong>
+                <span>{item.source_label}</span>
+              </a>
+            ))}
+          </div>
+        </section>
+      )}
+
+      <section className="topic-section">
+        <span className="panel-kicker">Archive</span>
+        <h2>Past Events</h2>
+        <p>
+          These events have ended. Their dates are kept so that a rerun can be told apart from the original run, and their source is named so that the record can be checked rather than trusted.
+        </p>
+        <div className="topic-link-list">
+          {archivedEvents.map((event) => (
+            <a key={event.id} href={event.source_url}>
+              <strong>{event.title}</strong>
+              <span>
+                {event.start_date} to {event.end_date} &middot; {event.summary}
+              </span>
+            </a>
+          ))}
+        </div>
       </section>
 
       <section className="topic-section">
