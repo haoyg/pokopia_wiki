@@ -14,6 +14,34 @@ a defect in the page, not a gate to be relaxed.
 
 ---
 
+## Where the site stands (2026-12-15)
+
+Read this before picking a packet. Several packets describe work that is
+already finished, and the numbers in the older packets were written when the
+site was a fraction of its current size.
+
+| Packet | State |
+| --- | --- |
+| 0 - pick the next work | Live. This is how the next release is chosen. |
+| A - release one guide | Rewritten. No planning draft or copied guide is left to rewrite: all 309 guides are indexable. Use it as the workflow for a guide written from scratch. |
+| B - release one database page | Mostly spent. The `/wiki/*` records are quarantined; the Pokédex and habitats were published as `/pokedex/<slug>/` and `/habitat/<slug>/`. |
+| C - build a cluster | Live. |
+| D - triage a gate failure | Live. |
+| E - audit only | Live. |
+| F - URL retirement | Live. |
+| G - publish a news item | Live, and it is the packet that matters most now: the site has 17 published news articles, so freshness is the weakest signal it sends. |
+| D - refresh the data layer | Live and recurring. |
+| H - deploy and notify | Live. |
+| I - extend the Pokédex roster | Done. All four lists are published: 300 base, 50 Basin, 20 Dazzling, 15 event. |
+| J - publish the material guides | Done. 219 material guides are published. |
+| K - publish the human record pages | Done. 157 records, published as 8 guide pages (one per record type plus the index). |
+
+Current size: 1073 indexable pages, 1066 search-index entries, 309 guides
+(26 source-backed, 283 community-confirmed), 385 Pokédex records, 275 habitat
+records, 17 published news articles, 5 official roundups.
+
+---
+
 ## Packet 0 - Pick the next work
 
 ```text
@@ -25,10 +53,13 @@ Task: decide which page to release next, and report the choice with reasons.
 
 Steps:
 1. Run `npm run audit:content` and read reports/content-inventory.json
-   (268 URLs: 81 indexed, 187 noindex) and reports/guide-originality.json
-   (128 guides classified as original, 0 as near-verbatim-copy).
-2. The backlog is: 47 records whose data_status is "Editorial planning
-   guide". No near-verbatim copy is left in the set: each one has been
+   (584 URLs: 309 guides and 275 habitats, all indexable) and
+   reports/guide-originality.json (309 guides classified as original, 0 as
+   near-verbatim-copy). The site publishes 1073 indexable pages in total and
+   the search index holds 1066 entries.
+2. The backlog is: no guide is quarantined any more. All 309 guides are
+   indexable - 283 read as "Community source guide" and 26 as "Source-backed
+   guide" - and no near-verbatim copy is left in the set: each one has been
    rewritten from a fetched source or retired with a 301 to an indexable
    guide. The /wiki/pokemon and /wiki/recipe pages are quarantined as well,
    and the /wiki/habitat pages were retired with a 301 to the habitat pages
@@ -51,9 +82,10 @@ No files changed.
 
 ## Packet A - Release one guide from a copy or a planning draft
 
-This is the main production packet. It is how the 47 planning drafts turn
-into indexable pages, and how a copied page that still has no source is
-retired with a 301 to one that does.
+This is the main production packet. It is how a guide written from a fetched
+source becomes an indexable page, and how a copied page that still has no
+source is retired with a 301 to one that does. No planning draft is left to
+rewrite: every guide in the set is indexable now.
 
 ```text
 You are working in the pokopia_wiki repository (Next.js static export on

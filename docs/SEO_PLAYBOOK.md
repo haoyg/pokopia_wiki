@@ -118,7 +118,15 @@ The site has no authority to waste, so internal links are the main lever:
 - Hub pages - `/guides/`, `/pokedex/`, `/tags/<key>/`, `/official/` all list
   their members; a page that is not listed on a hub must still be reachable
   from at least one exported page (`check-orphan-pages.js` fails the build
-  otherwise).
+  otherwise). The guide and habitat indexes are paginated: `/guides/` and
+  `/habitat/` hold the first 24 records and the rest live on
+  `/guides/page/N/` and `/habitat/page/N/`. A new guide lands on whichever
+  page its position falls in, so the page count in the sitemap grows with
+  the record count and the sitemap `lastmod` of each numbered page is the
+  newest review date of the records on it.
+- Sibling guides - a material guide also lists the other material guides
+  next to it under "More material routes", so an item route is never
+  reachable only from its own page of the index.
 - Never link a quarantined route from an indexable page. `pkm###` records and
   the `/wiki/(pokemon|recipe)/:id/` pages are quarantined; the
   `check-indexing-link-boundaries.js` gate fails the build if you do. The
@@ -181,17 +189,58 @@ publisher policy checks. A page is not released until all of them pass.
 
 ## 4. Gate reference
 
+`npm run build` runs every gate below: `check:prebuild` first, then the
+export, then `check:postbuild`. A page is only released when the whole build
+is green.
+
+### Prebuild gates
+
 | Script | Fails when | Fix |
 | --- | --- | --- |
-| `check-guide-editorial.js` | Missing title/keyword, keyword absent from title or first 100 words, density over 3%, answer under 25 words, content under 250 words, fewer than 3 FAQs, unlinked named Pokémon, repeated sentence openings, mechanical phrasing, shared `seo_keyword`, duplicate title | Rewrite the field it names. The finding text says what and why. |
+| `generate-og-image.js` | The raster og:image cannot be rendered from its SVG, is not 1200x630, or is over 100 kB | Fix the SVG or the encoder settings. It writes `public/og-image.png` and `public/og-tier-list.png`. |
+| `check-meta-quality.js` | A title is too short or too long, a description is too short or too long, or the site identity asset is over the size cap | Fix the metadata. |
+| `check-image-credits.js` | A media file has no recorded credit, or the credit names a source that is not on file | Record the credit, or remove the asset. |
+| `check-pokedex-image-quality.js` | A Pokédex image is missing, is suspiciously small, or does not match the manifest URL | Re-fetch the artwork or fix the manifest. |
 | `check-guide-provenance.js` | The body is a near-verbatim copy of something in `scraped_data/` | Rewrite in site wording from the same source. |
 | `validate-content-evidence.js` | Missing or future dates, no `game_version`, untyped sources, self-citations, publishable status that fails the gate | Fill the record, or move it out of the index. |
-| `check-indexing-quality.js` | Sitemap `lastmod` in the future, duplicate titles, missing canonical, noindex URL in the sitemap | Fix the metadata, not the checker. |
+| `check-adsense-identity.js` | `public/ads.txt` does not match the account-readiness record, or the publisher id is not in `pub-################` form | Fix the record or `public/ads.txt`. |
+| `check-ad-program-policy.js` | Ad-click encouragement copy, ad code while ad code is disabled, or a placement scope that disagrees with the readiness profile | Fix the copy or the profile. |
+| `check-privacy-audience.js` | Precise-location APIs, cookie writes on a Google domain, or targeting the readiness profile does not permit | Remove the code or narrow the profile. |
+| `check-consent-management.js` | A tracking or advertising tag is present before the CMP is configured, or the configuration and the profile disagree | Configure the CMP, or record it as not configured. |
+| `check-adsense-audit-completeness.js` | The exhaustive checklist is missing a row, has a duplicate row, or cannot be found | Update `docs/ADSENSE_FINAL_AUDIT.md`. |
+
+`check-guide-editorial.js` is advisory, not a build gate. It reports a missing
+title or keyword, a keyword absent from the title or the first 100 words,
+keyword density over 3%, an answer under 25 words, content under 250 words,
+fewer than 3 FAQs, an unlinked named Pokémon, repeated sentence openings,
+mechanical phrasing, a shared `seo_keyword`, and a duplicate title. The
+finding text says what and why.
+
+### Postbuild gates
+
+| Script | Fails when | Fix |
+| --- | --- | --- |
+| `check-indexing-quality.js` | A sitemap `lastmod` is in the future, disagrees with the review date the data supports, is missing, or names a page that is not published | Fix the metadata or the date, not the checker. |
 | `check-indexing-link-boundaries.js` | An indexable page links a quarantined route | Remove the link or verify and publish the target. |
-| `check-orphan-pages.js` | A sitemap page has no inbound link | Link it from a hub or a sibling guide. |
-| `check-rendered-seo.js` | Missing title, title under 12 chars, duplicate titles, description under 50 chars, wrong or duplicate canonical | Fix the page metadata. |
+| `check-crawl-links.js` | A sitemap URL is blocked by robots.txt, `/ads.txt` or `/sitemap.xml` is blocked, a sitemap URL has no `lastmod`, an exported page links a slash-less route, or anything links to the retired domain | Fix the link, the robots rule, or the sitemap. |
+| `check-rss-feed.js` | The feed is missing, is not RSS 2.0, does not advertise itself as the self link, lists a different number of items than there are published articles, points at an article that is not published or has been redirected, or the site does not advertise the feed | Fix the feed route or the data it reads. |
 | `check-search-date-quality.js` | A date in the future, an invalid date, or a date on a page with no page-specific evidence | Fix the date or remove it. |
+| `check-content-quality.js` | A sitemap page has no h2, is too short, or a news record is missing its source label, its verified status, or its review date | Write the section or fill the record. |
+| `check-orphan-pages.js` | A sitemap page has no inbound link | Link it from a hub or a sibling guide. |
+| `check-html-structure.js` | Nested anchor tags, or a document that does not parse | Fix the markup. |
+| `check-rendered-seo.js` | Missing title, title under 12 chars, duplicate titles, description under 50 chars, wrong or duplicate canonical, an og:image that is not a raster file, or an og:image that is not in the export | Fix the page metadata. |
 | `check-rendered-media-rights.js` | Media referenced without a recorded rights status | Record the rights or remove the asset. |
+| `check-pokedex-detail-quality.js` | A published Pokédex page is missing, too short, has the wrong canonical, is noindex, or disagrees with its detail record | Fix the page or the record. |
+| `check-habitat-detail-quality.js` | A published habitat page is missing, too short, has the wrong canonical, is noindex, or is not linked from a page of the habitat index | Fix the page, the record, or the index. |
+| `audit-rendered-image-usage.js` | A public image is not referenced by any exported page | Use it or remove it. `--fail-unused` makes it a build gate. |
+| `check-consent-management.js` | The rendered pages carry a tracking or advertising tag that the configuration does not allow | Fix the configuration or the page. |
+| `check-publisher-identity.js` | A rendered page is missing the site-wide non-affiliation disclosure, or the About page does not identify the publisher | Add the disclosure. |
+| `check-crawler-readiness.js` | A sitemap URL is invalid, does not use the canonical HTTPS domain, carries user-specific state, or has no exported page | Fix the sitemap entry. |
+| `check-navigation-trust.js` | A page is missing the global navigation or the trust routes, or links to an internal target that does not exist | Add the link or fix the href. |
+| `check-publisher-content-policy.js` | Advertising on a route that must stay ad-free, an unreviewed external host, a credential, upload or payment flow, a download, an embed, or an external script | Remove it. |
+| `check-publisher-restrictions.js` | A readiness field contradicts the AdSense profile, or the restricted inventory (weapon sales, tobacco, alcohol, gambling, prescription drugs, video) appears on the site | Remove it or narrow the profile. |
+| `check-adsterra-integration.js` | An ad placement is not on the permitted list, names an unknown ad unit, or uses an intrusive format | Fix the placement or the configuration. |
+| `check-analytics-consent.js` | The consent configuration does not record Clarity as the analytics provider, or analytics is not opt-in | Fix `config/consent-management.json`. |
 
 Dates are calendar days, not instants: `scripts/lib/dates.js` compares
 `YYYY-MM-DD` values in the local frame. Do not "fix" a date error by moving
@@ -206,9 +255,10 @@ indexable) and `reports/url-migration-manifest.json`.
 
 1. **Finish the indexable set first.** No near-verbatim copy is left in the
    set: every one has been rewritten from a fetched source or retired with a
-   301 to an indexable guide. The 47 "Editorial planning guide" records are
-   the only quarantined guides now, and each one has to be rewritten from a
-   fetched source, not paraphrased from the copy already in the repo.
+   301 to an indexable guide. No guide is quarantined any more - all 309 are
+   indexable, 26 of them read as "Source-backed guide" and 283 as "Community
+   source guide". A guide added from here on is written from a fetched
+   source, not paraphrased from a copy already in the repo.
 2. **Then the database pages.** The `/wiki/*` Pokédex and recipe pages are
    quarantined. The Pokédex was published as `/pokedex/<slug>/` and the
    habitat pages as `/habitat/<slug>/`, both read from the community
