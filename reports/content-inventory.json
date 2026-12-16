@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-15T23:48:21.691Z",
+  "generatedAt": "2026-12-16T04:31:48.909Z",
   "summary": {
-    "total": 593,
+    "total": 603,
     "byType": {
       "habitat": 275,
-      "guide": 318
+      "guide": 328
     },
-    "KEEP_INDEXED": 593
+    "KEEP_INDEXED": 603
   },
   "rows": [
     {
@@ -5342,6 +5342,96 @@
       "type": "guide",
       "id": "guid318",
       "title": "How to Win the Pokemon Pokopia Copycat Challenge",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-befriend-mew-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid319",
+      "title": "How to Befriend Mew in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-befriend-mewtwo-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid320",
+      "title": "How to Befriend Mewtwo in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-befriend-articuno-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid321",
+      "title": "How to Befriend Articuno in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-befriend-zapdos-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid322",
+      "title": "How to Befriend Zapdos in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-befriend-moltres-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid323",
+      "title": "How to Befriend Moltres in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-befriend-raikou-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid324",
+      "title": "How to Befriend Raikou in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-befriend-entei-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid325",
+      "title": "How to Befriend Entei in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-befriend-suicune-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid326",
+      "title": "How to Befriend Suicune in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-befriend-ho-oh-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid327",
+      "title": "How to Befriend Ho-Oh in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-befriend-lugia-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid328",
+      "title": "How to Befriend Lugia in Pokemon Pokopia",
       "currentAction": "KEEP_INDEXED",
       "nextAction": "MONITOR",
       "reason": "Passes current guide publishing gate."

@@ -197,7 +197,7 @@ const copycatGuide = {
   image_alt:
     'Pokemon Pokopia Copycat Challenge guide illustration: a balloon-shaped Sudowoodo beside a speech bubble and a quiz board',
   answer:
-    'Find the Pokemon imitating another one in your town, answer three Copycat Challenge quizzes correctly on April 1, 2026 and claim the Inflatable Sudowoodo.',
+    'Find the Pokemon imitating another one in your town, answer three Copycat Challenge quizzes correctly on April 1, 2026 and claim the Inflatable Sudowoodo prize.',
   steps: [
     'Rebuild the Pokemon Center in your town, because the event page lists that as the requirement and the challenge is opened from the PC.',
     'Open the Pokemon Center and use the PC to start the April Fools challenge, which the community guide calls the Pokemon impersonation quiz.',
@@ -298,7 +298,7 @@ const mysteryGiftGuide = {
   image_alt:
     'Pokemon Pokopia mystery gift codes guide illustration: a Pokemon Center PC screen with a serial code entry panel',
   answer:
-    'Pokemon Pokopia mystery gift codes include two Nintendo gifts plus launch-window codes, and a community guide lists each code, its reward and its deadline.',
+    'Pokemon Pokopia mystery gift codes include two Nintendo gifts plus launch-window codes, and a community guide lists each code, its reward and its expiry date.',
   steps: [
     'Play for roughly 30 minutes so the Mystery Gift option becomes available.',
     'Link your system user profile to a Nintendo Account so the console can reach the internet.',
