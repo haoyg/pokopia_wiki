@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-16T04:31:48.909Z",
+  "generatedAt": "2026-12-17T03:27:01.038Z",
   "summary": {
-    "total": 603,
+    "total": 610,
     "byType": {
       "habitat": 275,
-      "guide": 328
+      "guide": 335
     },
-    "KEEP_INDEXED": 603
+    "KEEP_INDEXED": 610
   },
   "rows": [
     {
@@ -5432,6 +5432,69 @@
       "type": "guide",
       "id": "guid328",
       "title": "How to Befriend Lugia in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-use-the-3d-printer-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid329",
+      "title": "How to Use the 3D Printer in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-build-an-automatic-honey-farm-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid330",
+      "title": "How to Build an Automatic Honey Farm in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/treasure-maps-in-pokemon-pokopia-bubbly-basin-hunt",
+      "type": "guide",
+      "id": "guid331",
+      "title": "Treasure Maps in Pokemon Pokopia: The Bubbly Basin Hunt",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/best-settings-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid332",
+      "title": "Best Settings in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/hidden-furniture-and-comfy-level-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid333",
+      "title": "Hidden Furniture and Comfy Level in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/photo-ops-in-pokemon-pokopia-highlight-reel",
+      "type": "guide",
+      "id": "guid334",
+      "title": "Photo Ops in Pokemon Pokopia: Every Highlight Reel Moment",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/dream-islands-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid335",
+      "title": "Dream Islands in Pokemon Pokopia: Dolls, Resources and Daily Rules",
       "currentAction": "KEEP_INDEXED",
       "nextAction": "MONITOR",
       "reason": "Passes current guide publishing gate."
