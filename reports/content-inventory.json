@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-17T03:27:01.038Z",
+  "generatedAt": "2026-12-17T08:40:16.188Z",
   "summary": {
-    "total": 610,
+    "total": 622,
     "byType": {
       "habitat": 275,
-      "guide": 335
+      "guide": 347
     },
-    "KEEP_INDEXED": 610
+    "KEEP_INDEXED": 622
   },
   "rows": [
     {
@@ -5495,6 +5495,114 @@
       "type": "guide",
       "id": "guid335",
       "title": "Dream Islands in Pokemon Pokopia: Dolls, Resources and Daily Rules",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-befriend-popplio-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid336",
+      "title": "How to Befriend Popplio in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-befriend-staryu-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid337",
+      "title": "How to Befriend Staryu in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-befriend-totodile-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid338",
+      "title": "How to Befriend Totodile in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-befriend-carvanha-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid339",
+      "title": "How to Befriend Carvanha in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-befriend-wimpod-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid340",
+      "title": "How to Befriend Wimpod in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-befriend-chinchou-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid341",
+      "title": "How to Befriend Chinchou in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-befriend-finneon-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid342",
+      "title": "How to Befriend Finneon in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-befriend-froakie-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid343",
+      "title": "How to Befriend Froakie in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-befriend-rowlet-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid344",
+      "title": "How to Befriend Rowlet in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-befriend-phione-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid345",
+      "title": "How to Befriend Phione in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/sprinkler-and-berry-tree-farming-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid346",
+      "title": "Sprinkler Farming in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/base-layouts-that-work-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid347",
+      "title": "Base Layouts That Work in Pokemon Pokopia",
       "currentAction": "KEEP_INDEXED",
       "nextAction": "MONITOR",
       "reason": "Passes current guide publishing gate."
