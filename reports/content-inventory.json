@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-18T03:32:49.222Z",
+  "generatedAt": "2026-12-18T04:45:44.423Z",
   "summary": {
-    "total": 622,
+    "total": 659,
     "byType": {
       "habitat": 275,
-      "guide": 347
+      "guide": 384
     },
-    "KEEP_INDEXED": 622
+    "KEEP_INDEXED": 659
   },
   "rows": [
     {
@@ -5603,6 +5603,339 @@
       "type": "guide",
       "id": "guid347",
       "title": "Base Layouts That Work in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-befriend-bellsprout-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid348",
+      "title": "How to Befriend Bellsprout in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-befriend-tyrogue-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid349",
+      "title": "How to Befriend Tyrogue in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-befriend-scizor-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid350",
+      "title": "How to Befriend Scizor in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-befriend-cramorant-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid351",
+      "title": "How to Befriend Cramorant in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-befriend-farfetchd-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid352",
+      "title": "How to Befriend Farfetch'd in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-befriend-minccino-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid353",
+      "title": "How to Befriend Minccino in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-befriend-magby-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid354",
+      "title": "How to Befriend Magby in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-befriend-skwovet-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid355",
+      "title": "How to Befriend Skwovet in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-befriend-corvisquire-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid356",
+      "title": "How to Befriend Corvisquire in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-befriend-wattrel-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid357",
+      "title": "How to Befriend Wattrel in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-befriend-seadra-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid358",
+      "title": "How to Befriend Seadra in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-befriend-kingdra-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid359",
+      "title": "How to Befriend Kingdra in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-befriend-corsola-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid360",
+      "title": "How to Befriend Corsola in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-befriend-corphish-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid361",
+      "title": "How to Befriend Corphish in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-befriend-crawdaunt-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid362",
+      "title": "How to Befriend Crawdaunt in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-befriend-floatzel-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid363",
+      "title": "How to Befriend Floatzel in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-befriend-jellicent-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid364",
+      "title": "How to Befriend Jellicent in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-befriend-malamar-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid365",
+      "title": "How to Befriend Malamar in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-befriend-bruxish-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid366",
+      "title": "How to Befriend Bruxish in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-befriend-dhelmise-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid367",
+      "title": "How to Befriend Dhelmise in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-befriend-chewtle-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid368",
+      "title": "How to Befriend Chewtle in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-befriend-pincurchin-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid369",
+      "title": "How to Befriend Pincurchin in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-befriend-caterpie-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid370",
+      "title": "How to Befriend Caterpie in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-befriend-metapod-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid371",
+      "title": "How to Befriend Metapod in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-befriend-doduo-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid372",
+      "title": "How to Befriend Doduo in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-befriend-dodrio-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid373",
+      "title": "How to Befriend Dodrio in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-befriend-granbull-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid374",
+      "title": "How to Befriend Granbull in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-befriend-delcatty-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid375",
+      "title": "How to Befriend Delcatty in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-befriend-grotle-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid376",
+      "title": "How to Befriend Grotle in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-befriend-petilil-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid377",
+      "title": "How to Befriend Petilil in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-befriend-lilligant-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid378",
+      "title": "How to Befriend Lilligant in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-befriend-fennekin-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid379",
+      "title": "How to Befriend Fennekin in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-befriend-braixen-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid380",
+      "title": "How to Befriend Braixen in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-befriend-delphox-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid381",
+      "title": "How to Befriend Delphox in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-befriend-milcery-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid382",
+      "title": "How to Befriend Milcery in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-befriend-alcremie-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid383",
+      "title": "How to Befriend Alcremie in Pokemon Pokopia",
+      "currentAction": "KEEP_INDEXED",
+      "nextAction": "MONITOR",
+      "reason": "Passes current guide publishing gate."
+    },
+    {
+      "url": "/guides/how-to-befriend-cresselia-in-pokemon-pokopia",
+      "type": "guide",
+      "id": "guid384",
+      "title": "How to Befriend Cresselia in Pokemon Pokopia",
       "currentAction": "KEEP_INDEXED",
       "nextAction": "MONITOR",
       "reason": "Passes current guide publishing gate."
